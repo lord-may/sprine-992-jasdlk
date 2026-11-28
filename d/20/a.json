@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.134581,42.025245],"type":"Point"},"properties":{"EstRest":"11/28/2026 10:00:00 PM","Outages":80,"county":"ALLEGANY","customers":11032,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.954169,42.522408],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:30:00 PM","Outages":2,"county":"LIVINGSTON","customers":6498,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.715891,43.201692],"type":"Point"},"properties":{"EstRest":"11/28/2026 6:15:00 PM","Outages":62,"county":"MONROE","customers":304665,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.722567,43.204502],"type":"Point"},"properties":{"EstRest":"11/28/2026 6:15:00 PM","Outages":12,"cause":"","county":"MONROE","crewstatus":"     ","customers":19,"hamlet":"ROCHESTER","incidentnumber":"011MKC","incidents":1,"level":"street","opco":"RGE","street":"GORDON DR","town":"GREECE"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.307048,42.521192],"type":"Point"},"properties":{"EstRest":"11/28/2026 11:00:00 PM","Outages":6,"county":"WYOMING","customers":1197,"incidents":4,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.134581,42.025245],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:00:00 PM","Outages":68,"county":"ALLEGANY","customers":11032,"incidents":7,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.845381,42.552176],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:30:00 PM","Outages":1,"cause":"","county":"LIVINGSTON","crewstatus":"     ","customers":17,"hamlet":"DALTON","incidentnumber":"011LH5","incidents":1,"level":"street","opco":"RGE","street":"SHUTE RD","town":"NUNDA"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.845381,42.552176],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:30:00 PM","Outages":1,"county":"LIVINGSTON","customers":6498,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.652049,43.220091],"type":"Point"},"properties":{"EstRest":"11/28/2026 6:30:00 PM","Outages":83,"county":"MONROE","customers":304665,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.307048,42.521192],"type":"Point"},"properties":{"EstRest":"11/28/2026 11:00:00 PM","Outages":7,"county":"WYOMING","customers":1197,"incidents":5,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
