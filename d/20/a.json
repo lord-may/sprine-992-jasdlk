@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.134581,42.025245],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:00:00 PM","Outages":128,"county":"ALLEGANY","customers":11032,"incidents":7,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.845381,42.552176],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:30:00 PM","Outages":1,"cause":"","county":"LIVINGSTON","crewstatus":"     ","customers":17,"hamlet":"DALTON","incidentnumber":"011LH5","incidents":1,"level":"street","opco":"RGE","street":"SHUTE RD","town":"NUNDA"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.845381,42.552176],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:30:00 PM","Outages":1,"county":"LIVINGSTON","customers":6498,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.166886,42.564822],"type":"Point"},"properties":{"EstRest":"11/28/2026 10:00:00 PM","Outages":4,"county":"WYOMING","customers":1197,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.134581,42.025245],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:00:00 PM","Outages":127,"county":"ALLEGANY","customers":11032,"incidents":6,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.166886,42.564822],"type":"Point"},"properties":{"EstRest":"11/28/2026 5:20:00 PM","Outages":4,"county":"WYOMING","customers":1197,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
