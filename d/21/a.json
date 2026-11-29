@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.195272,43.802825],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":66,"county":"CUMBERLAND","customers":182407,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.710741,44.23046],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":18,"hamlet":"WATERFORD","incidentnumber":"0048G3","incidents":1,"level":"street","opco":"CMP","street":"PAPOOSE POND RD","town":"WATERFORD"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.71833,44.232657],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":17,"county":"OXFORD","customers":44086,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.457763,43.513578],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:45:00 AM","Outages":70,"county":"YORK","customers":132723,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.901352,43.849477],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":66,"county":"CUMBERLAND","customers":182407,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.711798,44.230594],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":17,"county":"OXFORD","customers":44086,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.713027,44.230854],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":1,"hamlet":"WATERFORD","incidentnumber":"0048G3","incidents":1,"level":"street","opco":"CMP","street":"COLBY LN","town":"WATERFORD"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.876228,43.297551],"type":"Point"},"properties":{"EstRest":"11/29/2026 10:30:00 AM","Outages":102,"county":"YORK","customers":132723,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
