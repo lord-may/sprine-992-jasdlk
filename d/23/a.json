@@ -331,7 +331,6 @@
 {"geometry":{"coordinates":[-75.68335,41.56596],"type":"Point"},"properties":{"a":"41.56596","cty":"LACKAWANNA","hp":true,"id":8848681,"mun":"NORTH ABINGTON TWP","nc":37,"ne":{"a":"41.57143","o":"-75.66732"},"o":"-75.68335","sw":{"a":"41.56049","o":"-75.69938"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.8594,40.328503],"type":"Point"},"properties":{"a":"40.328503","cty":"DAUPHIN","id":8848694,"mun":"SUSQUEHANNA TWP","nc":6,"o":"-76.8594"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.499073,41.254901],"type":"Point"},"properties":{"a":"41.254901","cty":"LACKAWANNA","id":8848710,"mun":"CLIFTON TWP","nc":2,"o":"-75.499073"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.0715,39.980108],"type":"Point"},"properties":{"a":"39.980108","cty":"LANCASTER","id":8848748,"mun":"PARADISE TWP","nc":1,"o":"-76.0715"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.18979,40.88458],"type":"Point"},"properties":{"a":"40.88458","cty":"SCHUYLKILL","hp":true,"id":8848757,"mun":"EAST UNION TWP","nc":89,"ne":{"a":"40.90164","o":"-76.16688"},"o":"-76.18979","sw":{"a":"40.86752","o":"-76.21269"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.494206,40.744092],"type":"Point"},"properties":{"a":"40.744092","cty":"NORTHUMBERLAND","id":8848786,"mun":"EAST CAMERON TWP","nc":2,"o":"-76.494206"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.462862,40.922124],"type":"Point"},"properties":{"a":"40.922124","cty":"MONROE","id":8848833,"mun":"POLK TWP","nc":3,"o":"-75.462862"},"type":"Feature"},
@@ -790,5 +789,9 @@
 {"geometry":{"coordinates":[-76.426859,40.043208],"type":"Point"},"properties":{"a":"40.043208","cty":"LANCASTER","id":8860014,"mun":"MOUNTVILLE BORO","nc":1,"o":"-76.426859"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.312395,41.041241],"type":"Point"},"properties":{"a":"41.041241","cty":"MONROE","id":8860015,"mun":"POCONO TWP","nc":2,"o":"-75.312395"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.316934,40.316591],"type":"Point"},"properties":{"a":"40.316591","cty":"MONTGOMERY","id":8860016,"mun":"SOUDERTON BORO","nc":5,"o":"-75.316934"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.282792,41.613266],"type":"Point"},"properties":{"a":"41.613266","cty":"WAYNE","id":8860017,"mun":"DYBERRY TWP","nc":2,"o":"-75.282792"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.282792,41.613266],"type":"Point"},"properties":{"a":"41.613266","cty":"WAYNE","id":8860017,"mun":"DYBERRY TWP","nc":2,"o":"-75.282792"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.224587,41.284352],"type":"Point"},"properties":{"a":"41.284352","cty":"PIKE","id":8860018,"mun":"GREENE TWP","nc":1,"o":"-75.224587"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.630952,41.310271],"type":"Point"},"properties":{"a":"41.310271","cty":"LACKAWANNA","id":8860019,"mun":"SPRING BROOK TWP","nc":1,"o":"-75.630952"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.954937,40.943765],"type":"Point"},"properties":{"a":"40.943765","cty":"LUZERNE","id":8860020,"mun":"HAZLETON","nc":8,"o":"-75.954937"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.673313,41.630418],"type":"Point"},"properties":{"a":"41.630418","cty":"LACKAWANNA","id":8860021,"mun":"BENTON TWP","nc":1,"o":"-75.673313"},"type":"Feature"}
 ]}
