@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.172966,44.079868],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:15:00 AM","Outages":23,"county":"KNOX","customers":27251,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.173664,44.080103],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:15:00 AM","Outages":20,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":27,"hamlet":"THOMASTON","incidentnumber":"0048FS","incidents":1,"level":"street","opco":"CMP","street":"PINE ST","town":"THOMASTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.194901,43.803196],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:45:00 AM","Outages":17,"cause":"","county":"CUMBERLAND","crewstatus":"DISP ","customers":19,"hamlet":"YARMOUTH","incidentnumber":"0048FW","incidents":1,"level":"street","opco":"CMP","street":"CHURCH ST","town":"YARMOUTH"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.195272,43.802825],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:45:00 AM","Outages":24,"county":"CUMBERLAND","customers":182407,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.457763,43.513578],"type":"Point"},"properties":{"EstRest":"11/29/2026 9:45:00 AM","Outages":70,"county":"YORK","customers":132723,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
