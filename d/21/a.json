@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.281408,43.71348],"type":"Point"},"properties":{"EstRest":"11/29/2026 12:45:00 AM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"DISP ","customers":18,"hamlet":"PORTLAND","incidentnumber":"0048FO","incidents":1,"level":"street","opco":"CMP","street":"OLDE BIRCH LN","town":"PORTLAND"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.281408,43.71348],"type":"Point"},"properties":{"EstRest":"11/29/2026 12:45:00 AM","Outages":1,"county":"CUMBERLAND","customers":182407,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
