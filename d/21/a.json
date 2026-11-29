@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.620935,44.57044],"type":"Point"},"properties":{"EstRest":"11/29/2026 2:00:00 PM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"CMPL ","customers":15,"hamlet":"WATERVILLE","incidentnumber":"0048H4","incidents":1,"level":"street","opco":"CMP","street":"MARSTON RD","town":"WATERVILLE"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.620935,44.57044],"type":"Point"},"properties":{"EstRest":"11/29/2026 2:00:00 PM","Outages":1,"county":"KENNEBEC","customers":75925,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.986313,44.155949],"type":"Point"},"properties":{"EstRest":"11/29/2026 2:45:00 PM","Outages":357,"county":"OXFORD","customers":44086,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.926338,44.189073],"type":"Point"},"properties":{"EstRest":"11/29/2026 4:15:00 PM","Outages":364,"county":"OXFORD","customers":44086,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.071197,44.305287],"type":"Point"},"properties":{"EstRest":"11/29/2026 3:00:00 PM","Outages":55,"county":"WALDO","customers":26703,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.075024,44.304278],"type":"Point"},"properties":{"EstRest":"11/29/2026 3:00:00 PM","Outages":26,"cause":"","county":"WALDO","crewstatus":"ONST ","customers":26,"hamlet":"LINCOLNVILLE","incidentnumber":"0048HF","incidents":1,"level":"street","opco":"CMP","street":"RICHARDS RD","town":"LINCOLNVILLE"},"type":"Feature"}
 ]}
