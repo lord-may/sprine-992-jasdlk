@@ -1,7 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.50119,41.79737],"type":"Point"},"properties":{"a":"41.79737","cty":"PROVIDENCE","hp":true,"id":20261077164,"mun":"JOHNSTON","nc":353,"ne":{"a":"41.80449","o":"-71.4942"},"o":"-71.50119","sw":{"a":"41.79025","o":"-71.50818"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.350164,41.744078],"type":"Point"},"properties":{"a":"41.744078","cty":"BRISTOL","id":20261077278,"mun":"BARRINGTON","nc":1,"o":"-71.350164"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.373366,41.874387],"type":"Point"},"properties":{"a":"41.874387","cty":"PROVIDENCE","id":20261077292,"mun":"PAWTUCKET","nc":1,"o":"-71.373366"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.534278,41.574715],"type":"Point"},"properties":{"a":"41.574715","cty":"WASHINGTON","id":20261077302,"mun":"EXETER","nc":1,"o":"-71.534278"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.457934,41.808677],"type":"Point"},"properties":{"a":"41.808677","cty":"PROVIDENCE","id":20261077304,"mun":"PROVIDENCE","nc":1,"o":"-71.457934"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.56581,41.96752],"type":"Point"},"properties":{"a":"41.96752","cty":"PROVIDENCE","hp":true,"id":20261077305,"mun":"NORTH SMITHFIELD","nc":19,"ne":{"a":"41.97077","o":"-71.56331"},"o":"-71.56581","sw":{"a":"41.96428","o":"-71.56831"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.564552,41.963389],"type":"Point"},"properties":{"a":"41.963389","cty":"PROVIDENCE","id":20261077307,"mun":"NORTH SMITHFIELD","nc":1,"o":"-71.564552"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.458616,42.014385],"type":"Point"},"properties":{"a":"42.014385","cty":"PROVIDENCE","id":20261077308,"mun":"WOONSOCKET","nc":1,"o":"-71.458616"},"type":"Feature"}
 ]}
