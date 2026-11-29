@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.134581,42.025245],"type":"Point"},"properties":{"EstRest":"11/28/2026 11:00:00 PM","Outages":7,"county":"ALLEGANY","customers":11032,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.149056,42.014313],"type":"Point"},"properties":{"EstRest":"11/28/2026 11:00:00 PM","Outages":1,"cause":"","county":"ALLEGANY","crewstatus":"ONST ","customers":2,"hamlet":"BOLIVAR","incidentnumber":"011L33","incidents":1,"level":"street","opco":"RGE","street":"SCOTT HOLLOW RD","town":"BOLIVAR"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.149056,42.014313],"type":"Point"},"properties":{"EstRest":"11/28/2026 11:00:00 PM","Outages":1,"county":"ALLEGANY","customers":11032,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.493825,43.17388],"type":"Point"},"properties":{"EstRest":"11/28/2026 10:30:00 PM","Outages":15,"county":"MONROE","customers":304665,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.493825,43.17388],"type":"Point"},"properties":{"EstRest":"11/28/2026 10:30:00 PM","Outages":8,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":65,"hamlet":"ROCHESTER","incidentnumber":"011MS3","incidents":1,"level":"street","opco":"RGE","street":"RODNEY LA","town":"PENFIELD"},"type":"Feature"}
 ]}
