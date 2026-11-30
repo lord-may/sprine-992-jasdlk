@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":85,"hamlet":"PARIS","incidentnumber":"0048I9","incidents":1,"level":"street","opco":"CMP","street":"ELM HILL RD","town":"PARIS"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:00:00 AM","Outages":1,"county":"OXFORD","customers":44086,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.720499,43.671773],"type":"Point"},"properties":{"EstRest":"11/30/2026 4:00:00 AM","Outages":21,"county":"YORK","customers":132723,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.727948,43.67591],"type":"Point"},"properties":{"EstRest":"11/30/2026 4:00:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"     ","customers":34,"hamlet":"LIMERICK","incidentnumber":"0048IJ","incidents":1,"level":"street","opco":"CMP","street":"DOLES RIDGE RD","town":"LIMERICK"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.727948,43.67591],"type":"Point"},"properties":{"EstRest":"11/30/2026 4:00:00 AM","Outages":1,"county":"YORK","customers":132723,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}

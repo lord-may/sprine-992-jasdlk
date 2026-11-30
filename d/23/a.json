@@ -63,14 +63,12 @@
 {"geometry":{"coordinates":[-75.696015,40.995903],"type":"Point"},"properties":{"a":"40.995903","cty":"CARBON","id":8860547,"mun":"KIDDER TWP","nc":2,"o":"-75.696015"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.223362,40.084444],"type":"Point"},"properties":{"a":"40.084444","cty":"LANCASTER","id":8860556,"mun":"UPPER LEACOCK TWP","nc":1,"o":"-76.223362"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.826173,40.108305],"type":"Point"},"properties":{"a":"40.108305","cty":"CHESTER","id":8860602,"mun":"WEST NANTMEAL TWP","nc":3,"o":"-75.826173"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.54024,40.88034],"type":"Point"},"properties":{"a":"40.88034","cty":"CARBON","hp":true,"id":8860652,"mun":"TOWAMENSING TWP","nc":29,"ne":{"a":"40.88407","o":"-75.53526"},"o":"-75.54024","sw":{"a":"40.87661","o":"-75.54521"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.06748,40.69267],"type":"Point"},"properties":{"a":"40.69267","cty":"SCHUYLKILL","hp":true,"id":8860768,"mun":"WEST BRUNSWICK TWP","nc":14,"ne":{"a":"40.69773","o":"-76.06411"},"o":"-76.06748","sw":{"a":"40.68761","o":"-76.07084"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.19002,41.3038],"type":"Point"},"properties":{"a":"41.3038","cty":"PIKE","hp":true,"id":8860793,"mun":"GREENE TWP","nc":28,"ne":{"a":"41.31107","o":"-75.18505"},"o":"-75.19002","sw":{"a":"41.29653","o":"-75.195"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.036976,40.603145],"type":"Point"},"properties":{"a":"40.603145","cty":"SCHUYLKILL","id":8860804,"mun":"WEST BRUNSWICK TWP","nc":5,"o":"-76.036976"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.596074,40.912767],"type":"Point"},"properties":{"a":"40.912767","cty":"CARBON","id":8860889,"mun":"PENN FOREST TWP","nc":2,"o":"-75.596074"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.331799,41.641898],"type":"Point"},"properties":{"a":"41.641898","cty":"WAYNE","id":8860939,"mun":"DYBERRY TWP","nc":1,"o":"-75.331799"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.323222,41.285523],"type":"Point"},"properties":{"a":"41.285523","cty":"PIKE","id":8860985,"mun":"GREENE TWP","nc":1,"o":"-75.323222"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.375021,40.762528],"type":"Point"},"properties":{"a":"40.762528","cty":"SCHUYLKILL","id":8861026,"mun":"BUTLER TWP","nc":7,"o":"-76.375021"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.326016,39.894899],"type":"Point"},"properties":{"a":"39.894899","cty":"LANCASTER","id":8861038,"mun":"MARTIC TWP","nc":3,"o":"-76.326016"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.264519,40.774913],"type":"Point"},"properties":{"a":"40.774913","cty":"SCHUYLKILL","id":8861045,"mun":"BUTLER TWP","nc":1,"o":"-76.264519"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.766958,41.472231],"type":"Point"},"properties":{"a":"41.472231","cty":"LACKAWANNA","id":8861046,"mun":"NEWTON TWP","nc":6,"o":"-75.766958"},"type":"Feature"},
@@ -82,7 +80,6 @@
 {"geometry":{"coordinates":[-75.22415,41.657937],"type":"Point"},"properties":{"a":"41.657937","cty":"WAYNE","id":8861103,"mun":"OREGON TWP","nc":1,"o":"-75.22415"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.774004,40.758884],"type":"Point"},"properties":{"a":"40.758884","cty":"CARBON","id":8861112,"mun":"EAST PENN TWP","nc":1,"o":"-75.774004"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.339092,40.647293],"type":"Point"},"properties":{"a":"40.647293","cty":"NORTHAMPTON","id":8861118,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.339092"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.194236,40.156052],"type":"Point"},"properties":{"a":"40.156052","cty":"LANCASTER","id":8861119,"mun":"AKRON BORO","nc":7,"o":"-76.194236"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.32856,40.15226],"type":"Point"},"properties":{"a":"40.15226","cty":"LANCASTER","hp":true,"id":8861129,"mun":"WARWICK TWP","nc":33,"ne":{"a":"40.1538","o":"-76.3273"},"o":"-76.32856","sw":{"a":"40.15073","o":"-76.32982"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.22546,40.68104],"type":"Point"},"properties":{"a":"40.68104","cty":"SCHUYLKILL","hp":true,"id":8861146,"mun":"NORWEGIAN TWP","nc":137,"ne":{"a":"40.68355","o":"-76.21908"},"o":"-76.22546","sw":{"a":"40.67852","o":"-76.23184"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.614817,40.725664],"type":"Point"},"properties":{"a":"40.725664","cty":"NORTHUMBERLAND","id":8861148,"mun":"UPPER MAHANOY TWP","nc":1,"o":"-76.614817"},"type":"Feature"},
@@ -93,5 +90,6 @@
 {"geometry":{"coordinates":[-75.342394,40.917436],"type":"Point"},"properties":{"a":"40.917436","cty":"MONROE","id":8861165,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.342394"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.74977,40.98481],"type":"Point"},"properties":{"a":"40.98481","cty":"CARBON","hp":true,"id":8861166,"mun":"LEHIGH TWP","nc":23,"ne":{"a":"40.99594","o":"-75.73848"},"o":"-75.74977","sw":{"a":"40.97367","o":"-75.76105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.055792,41.216849],"type":"Point"},"properties":{"a":"41.216849","cty":"PIKE","id":8861169,"mun":"PORTER TWP","nc":6,"o":"-75.055792"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.01022,40.68568],"type":"Point"},"properties":{"a":"40.68568","cty":"SCHUYLKILL","hp":true,"id":8861178,"mun":"ORWIGSBURG BORO","nc":1060,"ne":{"a":"40.71474","o":"-75.92209"},"o":"-76.01022","sw":{"a":"40.65662","o":"-76.09834"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.01022,40.68568],"type":"Point"},"properties":{"a":"40.68568","cty":"SCHUYLKILL","hp":true,"id":8861178,"mun":"ORWIGSBURG BORO","nc":1060,"ne":{"a":"40.71474","o":"-75.92209"},"o":"-76.01022","sw":{"a":"40.65662","o":"-76.09834"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.85658,40.965617],"type":"Point"},"properties":{"a":"40.965617","cty":"NORTHUMBERLAND","id":8861185,"mun":"WEST CHILLISQUAQUE TWP","nc":12,"o":"-76.85658"},"type":"Feature"}
 ]}
