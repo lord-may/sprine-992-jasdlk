@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.043583,44.305379],"type":"Point"},"properties":{"EstRest":"11/30/2026 2:45:00 AM","Outages":214,"county":"KENNEBEC","customers":75925,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.043984,44.296666],"type":"Point"},"properties":{"EstRest":"11/30/2026 2:45:00 AM","Outages":17,"cause":"","county":"KENNEBEC","crewstatus":"DISP ","customers":17,"hamlet":"WINTHROP","incidentnumber":"0048IE","incidents":1,"level":"street","opco":"CMP","street":"TAPPAN FARM RD","town":"WINTHROP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.043984,44.296666],"type":"Point"},"properties":{"EstRest":"11/30/2026 2:45:00 AM","Outages":17,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":17,"hamlet":"WINTHROP","incidentnumber":"0048IE","incidents":1,"level":"street","opco":"CMP","street":"TAPPAN FARM RD","town":"WINTHROP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 1:45:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":85,"hamlet":"PARIS","incidentnumber":"0048I9","incidents":1,"level":"street","opco":"CMP","street":"ELM HILL RD","town":"PARIS"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 1:45:00 AM","Outages":1,"county":"OXFORD","customers":44086,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
