@@ -91,5 +91,8 @@
 {"geometry":{"coordinates":[-75.74977,40.98481],"type":"Point"},"properties":{"a":"40.98481","cty":"CARBON","hp":true,"id":8861166,"mun":"LEHIGH TWP","nc":23,"ne":{"a":"40.99594","o":"-75.73848"},"o":"-75.74977","sw":{"a":"40.97367","o":"-75.76105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.055792,41.216849],"type":"Point"},"properties":{"a":"41.216849","cty":"PIKE","id":8861169,"mun":"PORTER TWP","nc":6,"o":"-75.055792"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.01022,40.68568],"type":"Point"},"properties":{"a":"40.68568","cty":"SCHUYLKILL","hp":true,"id":8861178,"mun":"ORWIGSBURG BORO","nc":1060,"ne":{"a":"40.71474","o":"-75.92209"},"o":"-76.01022","sw":{"a":"40.65662","o":"-76.09834"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.85658,40.965617],"type":"Point"},"properties":{"a":"40.965617","cty":"NORTHUMBERLAND","id":8861185,"mun":"WEST CHILLISQUAQUE TWP","nc":12,"o":"-76.85658"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.85658,40.965617],"type":"Point"},"properties":{"a":"40.965617","cty":"NORTHUMBERLAND","id":8861185,"mun":"WEST CHILLISQUAQUE TWP","nc":12,"o":"-76.85658"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.53612,40.994466],"type":"Point"},"properties":{"a":"40.994466","cty":"CARBON","id":8861186,"mun":"PENN FOREST TWP","nc":1,"o":"-75.53612"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.32223,41.54098],"type":"Point"},"properties":{"a":"41.54098","cty":"WAYNE","hp":true,"id":8861188,"mun":"CHERRY RIDGE TWP","nc":41,"ne":{"a":"41.54717","o":"-75.30957"},"o":"-75.32223","sw":{"a":"41.5348","o":"-75.3349"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.31824,41.523563],"type":"Point"},"properties":{"a":"41.523563","cty":"WAYNE","id":8861189,"mun":"CHERRY RIDGE TWP","nc":2,"o":"-75.31824"},"type":"Feature"}
 ]}
