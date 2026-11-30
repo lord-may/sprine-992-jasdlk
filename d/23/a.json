@@ -90,8 +90,9 @@
 {"geometry":{"coordinates":[-76.01022,40.68568],"type":"Point"},"properties":{"a":"40.68568","cty":"SCHUYLKILL","hp":true,"id":8861178,"mun":"ORWIGSBURG BORO","nc":1060,"ne":{"a":"40.71474","o":"-75.92209"},"o":"-76.01022","sw":{"a":"40.65662","o":"-76.09834"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.32223,41.54098],"type":"Point"},"properties":{"a":"41.54098","cty":"WAYNE","hp":true,"id":8861188,"mun":"CHERRY RIDGE TWP","nc":41,"ne":{"a":"41.54717","o":"-75.30957"},"o":"-75.32223","sw":{"a":"41.5348","o":"-75.3349"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.31824,41.523563],"type":"Point"},"properties":{"a":"41.523563","cty":"WAYNE","id":8861189,"mun":"CHERRY RIDGE TWP","nc":2,"o":"-75.31824"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.42512,40.85083],"type":"Point"},"properties":{"a":"40.85083","cty":"COLUMBIA","hp":true,"id":8861190,"mun":"CLEVELAND TWP","nc":6,"ne":{"a":"40.85266","o":"-76.424"},"o":"-76.42512","sw":{"a":"40.849","o":"-76.42624"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.570662,40.782826],"type":"Point"},"properties":{"a":"40.782826","cty":"NORTHUMBERLAND","id":8861193,"mun":"COAL TWP","nc":14,"o":"-76.570662"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.49696,40.77446],"type":"Point"},"properties":{"a":"40.77446","cty":"NORTHAMPTON","hp":true,"id":8861199,"mun":"LEHIGH TWP","nc":48,"ne":{"a":"40.77786","o":"-75.48946"},"o":"-75.49696","sw":{"a":"40.77106","o":"-75.50446"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.559612,41.178972],"type":"Point"},"properties":{"a":"41.178972","cty":"MONROE","id":8861201,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.559612"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.559612,41.178972],"type":"Point"},"properties":{"a":"41.178972","cty":"MONROE","id":8861201,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.559612"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.87964,40.32202],"type":"Point"},"properties":{"a":"40.32202","cty":"DAUPHIN","hp":true,"id":8861206,"mun":"SUSQUEHANNA TWP","nc":48,"ne":{"a":"40.3232","o":"-76.87556"},"o":"-76.87964","sw":{"a":"40.32084","o":"-76.88372"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.070724,40.659075],"type":"Point"},"properties":{"a":"40.659075","cty":"SCHUYLKILL","id":8861207,"mun":"WEST BRUNSWICK TWP","nc":2,"o":"-76.070724"},"type":"Feature"}
 ]}
