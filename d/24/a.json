@@ -1,10 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.494475,41.864435],"type":"Point"},"properties":{"a":"41.864435","cty":"PROVIDENCE","id":20261077481,"mun":"JOHNSTON","nc":1,"o":"-71.494475"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.441304,41.848534],"type":"Point"},"properties":{"a":"41.848534","cty":"PROVIDENCE","id":20261077486,"mun":"PROVIDENCE","nc":1,"o":"-71.441304"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.69584,41.41693],"type":"Point"},"properties":{"a":"41.41693","cty":"WASHINGTON","hp":true,"id":20261077499,"mun":"CHARLESTOWN","nc":148,"ne":{"a":"41.4267","o":"-71.67799"},"o":"-71.69584","sw":{"a":"41.40716","o":"-71.71368"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.637289,41.436],"type":"Point"},"properties":{"a":"41.436","cty":"WASHINGTON","id":20261077500,"mun":"CHARLESTOWN","nc":4,"o":"-71.637289"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.69994,41.544153],"type":"Point"},"properties":{"a":"41.544153","cty":"WASHINGTON","id":20261077526,"mun":"HOPKINTON","nc":1,"o":"-71.69994"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.365036,41.88622],"type":"Point"},"properties":{"a":"41.88622","cty":"PROVIDENCE","id":20261077528,"mun":"PAWTUCKET","nc":1,"o":"-71.365036"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.39056,41.824514],"type":"Point"},"properties":{"a":"41.824514","cty":"PROVIDENCE","id":20261077529,"mun":"PROVIDENCE","nc":70,"o":"-71.39056"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.57581,41.90087],"type":"Point"},"properties":{"a":"41.90087","cty":"PROVIDENCE","id":20261077535,"mun":"SMITHFIELD","nc":1,"o":"-71.57581"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.57581,41.90087],"type":"Point"},"properties":{"a":"41.90087","cty":"PROVIDENCE","id":20261077535,"mun":"SMITHFIELD","nc":1,"o":"-71.57581"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.463398,41.927052],"type":"Point"},"properties":{"a":"41.927052","cty":"PROVIDENCE","id":20261077540,"mun":"LINCOLN","nc":1,"o":"-71.463398"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.301137,41.482771],"type":"Point"},"properties":{"a":"41.482771","cty":"NEWPORT","id":20261077543,"mun":"NEWPORT","nc":1,"o":"-71.301137"},"type":"Feature"}
 ]}
