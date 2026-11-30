@@ -86,9 +86,7 @@
 {"geometry":{"coordinates":[-75.975877,40.958965],"type":"Point"},"properties":{"a":"40.958965","cty":"LUZERNE","id":8860862,"mun":"HAZLETON","nc":17,"o":"-75.975877"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.596074,40.912767],"type":"Point"},"properties":{"a":"40.912767","cty":"CARBON","id":8860889,"mun":"PENN FOREST TWP","nc":2,"o":"-75.596074"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.880704,40.831674],"type":"Point"},"properties":{"a":"40.831674","cty":"CARBON","id":8860914,"mun":"LANSFORD BORO","nc":1,"o":"-75.880704"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.735088,40.316728],"type":"Point"},"properties":{"a":"40.316728","cty":"DAUPHIN","id":8860915,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.735088"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.331799,41.641898],"type":"Point"},"properties":{"a":"41.641898","cty":"WAYNE","id":8860939,"mun":"DYBERRY TWP","nc":2,"o":"-75.331799"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.11675,40.93429],"type":"Point"},"properties":{"a":"40.93429","cty":"LUZERNE","hp":true,"id":8860949,"mun":"BLACK CREEK TWP","nc":13,"ne":{"a":"40.9352","o":"-76.11297"},"o":"-76.11675","sw":{"a":"40.93339","o":"-76.12053"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.50748,41.781243],"type":"Point"},"properties":{"a":"41.781243","cty":"SUSQUEHANNA","id":8860966,"mun":"ARARAT TWP","nc":1,"o":"-75.50748"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.633369,41.426156],"type":"Point"},"properties":{"a":"41.426156","cty":"LACKAWANNA","id":8860967,"mun":"DUNMORE BORO","nc":2,"o":"-75.633369"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.318582,41.457222],"type":"Point"},"properties":{"a":"41.457222","cty":"WAYNE","id":8860979,"mun":"LAKE TWP","nc":4,"o":"-75.318582"},"type":"Feature"},
@@ -123,8 +121,9 @@
 {"geometry":{"coordinates":[-76.05238,40.615687],"type":"Point"},"properties":{"a":"40.615687","cty":"SCHUYLKILL","id":8861085,"mun":"WEST BRUNSWICK TWP","nc":8,"o":"-76.05238"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.947408,40.229531],"type":"Point"},"properties":{"a":"40.229531","cty":"CUMBERLAND","id":8861086,"mun":"HAMPDEN TWP","nc":1,"o":"-76.947408"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.10513,41.043417],"type":"Point"},"properties":{"a":"41.043417","cty":"LUZERNE","id":8861096,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.10513"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.612303,41.024154],"type":"Point"},"properties":{"a":"41.024154","cty":"CARBON","id":8861097,"mun":"KIDDER TWP","nc":3,"o":"-75.612303"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.003119,40.682088],"type":"Point"},"properties":{"a":"40.682088","cty":"SCHUYLKILL","id":8861098,"mun":"EAST BRUNSWICK TWP","nc":1,"o":"-76.003119"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.80009,40.35767],"type":"Point"},"properties":{"a":"40.35767","cty":"DAUPHIN","hp":true,"id":8861101,"mun":"LOWER PAXTON TWP","nc":138,"ne":{"a":"40.36417","o":"-76.79332"},"o":"-76.80009","sw":{"a":"40.35117","o":"-76.80686"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.22415,41.657937],"type":"Point"},"properties":{"a":"41.657937","cty":"WAYNE","id":8861103,"mun":"OREGON TWP","nc":1,"o":"-75.22415"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.22415,41.657937],"type":"Point"},"properties":{"a":"41.657937","cty":"WAYNE","id":8861103,"mun":"OREGON TWP","nc":1,"o":"-75.22415"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.059836,40.020269],"type":"Point"},"properties":{"a":"40.020269","cty":"LANCASTER","id":8861107,"mun":"LEACOCK TWP","nc":1,"o":"-76.059836"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.882244,40.359916],"type":"Point"},"properties":{"a":"40.359916","cty":"DAUPHIN","id":8861109,"mun":"MIDDLE PAXTON TWP","nc":4,"o":"-76.882244"},"type":"Feature"}
 ]}
