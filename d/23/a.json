@@ -81,7 +81,7 @@
 {"geometry":{"coordinates":[-75.774004,40.758884],"type":"Point"},"properties":{"a":"40.758884","cty":"CARBON","id":8861112,"mun":"EAST PENN TWP","nc":1,"o":"-75.774004"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.339092,40.647293],"type":"Point"},"properties":{"a":"40.647293","cty":"NORTHAMPTON","id":8861118,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.339092"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.32856,40.15226],"type":"Point"},"properties":{"a":"40.15226","cty":"LANCASTER","hp":true,"id":8861129,"mun":"WARWICK TWP","nc":33,"ne":{"a":"40.1538","o":"-76.3273"},"o":"-76.32856","sw":{"a":"40.15073","o":"-76.32982"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.22546,40.68104],"type":"Point"},"properties":{"a":"40.68104","cty":"SCHUYLKILL","hp":true,"id":8861146,"mun":"NORWEGIAN TWP","nc":137,"ne":{"a":"40.68355","o":"-76.21908"},"o":"-76.22546","sw":{"a":"40.67852","o":"-76.23184"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.2223,40.68197],"type":"Point"},"properties":{"a":"40.68197","cty":"NA","hp":true,"id":8861146,"mun":"NA","nc":12,"ne":{"a":"40.68355","o":"-76.21908"},"o":"-76.2223","sw":{"a":"40.68038","o":"-76.22551"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.614817,40.725664],"type":"Point"},"properties":{"a":"40.725664","cty":"NORTHUMBERLAND","id":8861148,"mun":"UPPER MAHANOY TWP","nc":1,"o":"-76.614817"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982491,39.937967],"type":"Point"},"properties":{"a":"39.937967","cty":"CHESTER","id":8861153,"mun":"WEST FALLOWFIELD TWP","nc":1,"o":"-75.982491"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.873657,40.194865],"type":"Point"},"properties":{"a":"40.194865","cty":"YORK","id":8861157,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.873657"},"type":"Feature"},
@@ -91,8 +91,9 @@
 {"geometry":{"coordinates":[-75.74977,40.98481],"type":"Point"},"properties":{"a":"40.98481","cty":"CARBON","hp":true,"id":8861166,"mun":"LEHIGH TWP","nc":23,"ne":{"a":"40.99594","o":"-75.73848"},"o":"-75.74977","sw":{"a":"40.97367","o":"-75.76105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.055792,41.216849],"type":"Point"},"properties":{"a":"41.216849","cty":"PIKE","id":8861169,"mun":"PORTER TWP","nc":6,"o":"-75.055792"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.01022,40.68568],"type":"Point"},"properties":{"a":"40.68568","cty":"SCHUYLKILL","hp":true,"id":8861178,"mun":"ORWIGSBURG BORO","nc":1060,"ne":{"a":"40.71474","o":"-75.92209"},"o":"-76.01022","sw":{"a":"40.65662","o":"-76.09834"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.85658,40.965617],"type":"Point"},"properties":{"a":"40.965617","cty":"NORTHUMBERLAND","id":8861185,"mun":"WEST CHILLISQUAQUE TWP","nc":12,"o":"-76.85658"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.53612,40.994466],"type":"Point"},"properties":{"a":"40.994466","cty":"CARBON","id":8861186,"mun":"PENN FOREST TWP","nc":1,"o":"-75.53612"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.32223,41.54098],"type":"Point"},"properties":{"a":"41.54098","cty":"WAYNE","hp":true,"id":8861188,"mun":"CHERRY RIDGE TWP","nc":41,"ne":{"a":"41.54717","o":"-75.30957"},"o":"-75.32223","sw":{"a":"41.5348","o":"-75.3349"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.31824,41.523563],"type":"Point"},"properties":{"a":"41.523563","cty":"WAYNE","id":8861189,"mun":"CHERRY RIDGE TWP","nc":2,"o":"-75.31824"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.31824,41.523563],"type":"Point"},"properties":{"a":"41.523563","cty":"WAYNE","id":8861189,"mun":"CHERRY RIDGE TWP","nc":2,"o":"-75.31824"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.425868,40.85102],"type":"Point"},"properties":{"a":"40.85102","cty":"COLUMBIA","id":8861190,"mun":"CLEVELAND TWP","nc":2,"o":"-76.425868"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.570662,40.782826],"type":"Point"},"properties":{"a":"40.782826","cty":"NORTHUMBERLAND","id":8861193,"mun":"COAL TWP","nc":14,"o":"-76.570662"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.488562,40.215678],"type":"Point"},"properties":{"a":"40.215678","cty":"LANCASTER","id":8861194,"mun":"MOUNT JOY TWP","nc":1,"o":"-76.488562"},"type":"Feature"}
 ]}
