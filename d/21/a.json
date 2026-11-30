@@ -1,8 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.03929,44.307036],"type":"Point"},"properties":{"EstRest":"11/30/2026 2:45:00 AM","Outages":47,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":47,"hamlet":"WINTHROP","incidentnumber":"0048IE","incidents":1,"level":"street","opco":"CMP","street":"MT PISGAH RD","town":"WINTHROP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.043108,44.308319],"type":"Point"},"properties":{"EstRest":"11/30/2026 2:45:00 AM","Outages":214,"county":"KENNEBEC","customers":75925,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":85,"hamlet":"PARIS","incidentnumber":"0048I9","incidents":1,"level":"street","opco":"CMP","street":"ELM HILL RD","town":"PARIS"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.542104,44.269965],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:00:00 AM","Outages":1,"county":"OXFORD","customers":44086,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.720499,43.671773],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:30:00 AM","Outages":20,"county":"YORK","customers":132723,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.728142,43.678211],"type":"Point"},"properties":{"EstRest":"11/30/2026 3:30:00 AM","Outages":2,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":2,"hamlet":"LIMINGTON","incidentnumber":"0048II","incidents":1,"level":"street","opco":"CMP","street":"TUFTS RD","town":"LIMINGTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.720499,43.671773],"type":"Point"},"properties":{"EstRest":"11/30/2026 4:00:00 AM","Outages":21,"county":"YORK","customers":132723,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}

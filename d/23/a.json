@@ -24,6 +24,7 @@
 {"geometry":{"coordinates":[-75.335955,41.59538],"type":"Point"},"properties":{"a":"41.59538","cty":"WAYNE","id":8851037,"mun":"PROMPTON BORO","nc":2,"o":"-75.335955"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.113139,41.304787],"type":"Point"},"properties":{"a":"41.304787","cty":"PIKE","id":8851224,"mun":"BLOOMING GROVE TWP","nc":1,"o":"-75.113139"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.63329,41.71408],"type":"Point"},"properties":{"a":"41.71408","cty":"SUSQUEHANNA","hp":true,"id":8851441,"mun":"LENOX TWP","nc":5,"ne":{"a":"41.71583","o":"-75.63214"},"o":"-75.63329","sw":{"a":"41.71233","o":"-75.63444"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.76902,41.031532],"type":"Point"},"properties":{"a":"41.031532","cty":"LUZERNE","id":8851616,"mun":"FOSTER TWP","nc":2,"o":"-75.76902"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.330498,41.706099],"type":"Point"},"properties":{"a":"41.706099","cty":"WAYNE","id":8851966,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.330498"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.80163,41.068879],"type":"Point"},"properties":{"a":"41.068879","cty":"LUZERNE","id":8852353,"mun":"DENNISON TWP","nc":1,"o":"-75.80163"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.58024,41.15682],"type":"Point"},"properties":{"a":"41.15682","cty":"MONROE","hp":true,"id":8852747,"mun":"TOBYHANNA TWP","nc":20,"ne":{"a":"41.158","o":"-75.57808"},"o":"-75.58024","sw":{"a":"41.15563","o":"-75.58239"}},"type":"Feature"},
@@ -105,5 +106,7 @@
 {"geometry":{"coordinates":[-76.873657,40.194865],"type":"Point"},"properties":{"a":"40.194865","cty":"YORK","id":8861157,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.873657"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.848042,40.317463],"type":"Point"},"properties":{"a":"40.317463","cty":"DAUPHIN","id":8861159,"mun":"SUSQUEHANNA TWP","nc":4,"o":"-76.848042"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.685114,41.397888],"type":"Point"},"properties":{"a":"41.397888","cty":"LACKAWANNA","id":8861160,"mun":"SCRANTON","nc":1,"o":"-75.685114"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.80739,40.71667],"type":"Point"},"properties":{"a":"40.71667","cty":"NORTHUMBERLAND","hp":true,"id":8861162,"mun":"JACKSON TWP","nc":14,"ne":{"a":"40.71993","o":"-76.80248"},"o":"-76.80739","sw":{"a":"40.7134","o":"-76.81229"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.80739,40.71667],"type":"Point"},"properties":{"a":"40.71667","cty":"NORTHUMBERLAND","hp":true,"id":8861162,"mun":"JACKSON TWP","nc":14,"ne":{"a":"40.71993","o":"-76.80248"},"o":"-76.80739","sw":{"a":"40.7134","o":"-76.81229"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.33371,40.64144],"type":"Point"},"properties":{"a":"40.64144","cty":"NORTHAMPTON","id":8861164,"mun":"BETHLEHEM TWP","nc":9,"o":"-75.33371"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.342394,40.917436],"type":"Point"},"properties":{"a":"40.917436","cty":"MONROE","id":8861165,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.342394"},"type":"Feature"}
 ]}
