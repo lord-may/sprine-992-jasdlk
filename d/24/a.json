@@ -1,5 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.494475,41.864435],"type":"Point"},"properties":{"a":"41.864435","cty":"PROVIDENCE","id":20261077481,"mun":"JOHNSTON","nc":1,"o":"-71.494475"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.441304,41.848534],"type":"Point"},"properties":{"a":"41.848534","cty":"PROVIDENCE","id":20261077486,"mun":"PROVIDENCE","nc":1,"o":"-71.441304"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.368561,41.71595],"type":"Point"},"properties":{"a":"41.71595","cty":"KENT","id":20261077495,"mun":"WARWICK","nc":1,"o":"-71.368561"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.368561,41.71595],"type":"Point"},"properties":{"a":"41.71595","cty":"KENT","id":20261077495,"mun":"WARWICK","nc":1,"o":"-71.368561"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.69584,41.41693],"type":"Point"},"properties":{"a":"41.41693","cty":"WASHINGTON","hp":true,"id":20261077499,"mun":"CHARLESTOWN","nc":148,"ne":{"a":"41.4267","o":"-71.67799"},"o":"-71.69584","sw":{"a":"41.40716","o":"-71.71368"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.637289,41.436],"type":"Point"},"properties":{"a":"41.436","cty":"WASHINGTON","id":20261077500,"mun":"CHARLESTOWN","nc":4,"o":"-71.637289"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.694636,41.433545],"type":"Point"},"properties":{"a":"41.433545","cty":"WASHINGTON","id":20261077505,"mun":"RICHMOND","nc":1,"o":"-71.694636"},"type":"Feature"}
 ]}
