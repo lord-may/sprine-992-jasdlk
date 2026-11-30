@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.767233,42.781855],"type":"Point"},"properties":{"EstRest":"11/29/2026 8:30:00 PM","Outages":1,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":149,"hamlet":"ORCHARD PARK","incidentnumber":"011N5D","incidents":1,"level":"street","opco":"NYSEG","street":"WEBSTER RD","town":"ORCHARD PAR T"},"type":"Feature"},
 {"geometry":{"coordinates":[-78.767233,42.781855],"type":"Point"},"properties":{"EstRest":"11/29/2026 8:30:00 PM","Outages":1,"county":"ERIE","customers":157841,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.858263,41.72299],"type":"Point"},"properties":{"EstRest":"11/29/2026 11:00:00 PM","Outages":2,"county":"SULLIVAN","customers":49068,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.858263,41.72299],"type":"Point"},"properties":{"EstRest":"11/29/2026 11:00:00 PM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":7,"hamlet":"SWAN LAKE","incidentnumber":"011N5R","incidents":1,"level":"street","opco":"NYSEG","street":"RANGER RD","town":"BETHEL T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.858263,41.72299],"type":"Point"},"properties":{"EstRest":"11/29/2026 11:00:00 PM","Outages":1,"county":"SULLIVAN","customers":49068,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
