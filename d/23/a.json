@@ -83,7 +83,6 @@
 {"geometry":{"coordinates":[-76.334092,40.564695],"type":"Point"},"properties":{"a":"40.564695","cty":"SCHUYLKILL","id":8861213,"mun":"WASHINGTON TWP","nc":1,"o":"-76.334092"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.358608,41.425079],"type":"Point"},"properties":{"a":"41.425079","cty":"WAYNE","id":8861216,"mun":"SALEM TWP","nc":3,"o":"-75.358608"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.327641,40.295162],"type":"Point"},"properties":{"a":"40.295162","cty":"MONTGOMERY","id":8861224,"mun":"FRANCONIA TWP","nc":2,"o":"-75.327641"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.935181,40.686613],"type":"Point"},"properties":{"a":"40.686613","cty":"SCHUYLKILL","id":8861227,"mun":"EAST BRUNSWICK TWP","nc":2,"o":"-75.935181"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.44284,40.51764],"type":"Point"},"properties":{"a":"40.51764","cty":"LEHIGH","hp":true,"id":8861230,"mun":"UPPER SAUCON TWP","nc":27,"ne":{"a":"40.52125","o":"-75.4383"},"o":"-75.44284","sw":{"a":"40.51404","o":"-75.44737"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27896,40.48006],"type":"Point"},"properties":{"a":"40.48006","cty":"BUCKS","hp":true,"id":8861234,"mun":"HAYCOCK TWP","nc":26,"ne":{"a":"40.4834","o":"-75.27475"},"o":"-75.27896","sw":{"a":"40.47673","o":"-75.28317"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.415488,40.493148],"type":"Point"},"properties":{"a":"40.493148","cty":"LEHIGH","id":8861237,"mun":"UPPER SAUCON TWP","nc":8,"o":"-75.415488"},"type":"Feature"},
@@ -112,5 +111,6 @@
 {"geometry":{"coordinates":[-76.735088,40.316728],"type":"Point"},"properties":{"a":"40.316728","cty":"DAUPHIN","id":8861272,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.735088"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.597238,40.501268],"type":"Point"},"properties":{"a":"40.501268","cty":"LEHIGH","id":8861275,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.597238"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.989675,40.687104],"type":"Point"},"properties":{"a":"40.687104","cty":"SCHUYLKILL","id":8861276,"mun":"EAST BRUNSWICK TWP","nc":1,"o":"-75.989675"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.282792,41.613266],"type":"Point"},"properties":{"a":"41.613266","cty":"WAYNE","id":8861279,"mun":"DYBERRY TWP","nc":2,"o":"-75.282792"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.207061,41.113012],"type":"Point"},"properties":{"a":"41.113012","cty":"MONROE","id":8861294,"mun":"PRICE TWP","nc":1,"o":"-75.207061"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.395944,41.137226],"type":"Point"},"properties":{"a":"41.137226","cty":"MONROE","id":8861295,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.395944"},"type":"Feature"}
 ]}
