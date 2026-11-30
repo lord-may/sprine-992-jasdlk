@@ -5,5 +5,9 @@
 {"geometry":{"coordinates":[-71.42549,41.845221],"type":"Point"},"properties":{"a":"41.845221","cty":"PROVIDENCE","id":20261077589,"mun":"PROVIDENCE","nc":1,"o":"-71.42549"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.371526,41.86546],"type":"Point"},"properties":{"a":"41.86546","cty":"PROVIDENCE","id":20261077606,"mun":"PAWTUCKET","nc":1,"o":"-71.371526"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.406048,41.952425],"type":"Point"},"properties":{"a":"41.952425","cty":"PROVIDENCE","id":20261077612,"mun":"CUMBERLAND","nc":9,"o":"-71.406048"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.499162,41.868032],"type":"Point"},"properties":{"a":"41.868032","cty":"PROVIDENCE","id":20261077618,"mun":"JOHNSTON","nc":1,"o":"-71.499162"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.499162,41.868032],"type":"Point"},"properties":{"a":"41.868032","cty":"PROVIDENCE","id":20261077618,"mun":"JOHNSTON","nc":1,"o":"-71.499162"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.66744,42.00202],"type":"Point"},"properties":{"a":"42.00202","cty":"PROVIDENCE","hp":true,"id":20261077621,"mun":"BURRILLVILLE","nc":23,"ne":{"a":"42.00518","o":"-71.66466"},"o":"-71.66744","sw":{"a":"41.99886","o":"-71.67022"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.370412,41.871428],"type":"Point"},"properties":{"a":"41.871428","cty":"PROVIDENCE","id":20261077623,"mun":"PAWTUCKET","nc":1,"o":"-71.370412"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.182928,41.659967],"type":"Point"},"properties":{"a":"41.659967","cty":"NEWPORT","id":20261077626,"mun":"TIVERTON","nc":1,"o":"-71.182928"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.6259,41.84201],"type":"Point"},"properties":{"a":"41.84201","cty":"PROVIDENCE","hp":true,"id":20261077627,"mun":"SCITUATE","nc":149,"ne":{"a":"41.8459","o":"-71.61425"},"o":"-71.6259","sw":{"a":"41.83813","o":"-71.63754"}},"type":"Feature"}
 ]}
