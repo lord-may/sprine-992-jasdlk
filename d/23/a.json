@@ -67,7 +67,6 @@
 {"geometry":{"coordinates":[-75.497998,41.257883],"type":"Point"},"properties":{"a":"41.257883","cty":"LACKAWANNA","id":8861077,"mun":"CLIFTON TWP","nc":1,"o":"-75.497998"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.774004,40.758884],"type":"Point"},"properties":{"a":"40.758884","cty":"CARBON","id":8861112,"mun":"EAST PENN TWP","nc":1,"o":"-75.774004"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.339092,40.647293],"type":"Point"},"properties":{"a":"40.647293","cty":"NORTHAMPTON","id":8861118,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.339092"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.32856,40.15226],"type":"Point"},"properties":{"a":"40.15226","cty":"LANCASTER","hp":true,"id":8861129,"mun":"WARWICK TWP","nc":33,"ne":{"a":"40.1538","o":"-76.3273"},"o":"-76.32856","sw":{"a":"40.15073","o":"-76.32982"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.2223,40.68197],"type":"Point"},"properties":{"a":"40.68197","cty":"NA","hp":true,"id":8861146,"mun":"NA","nc":12,"ne":{"a":"40.68355","o":"-76.21908"},"o":"-76.2223","sw":{"a":"40.68038","o":"-76.22551"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982491,39.937967],"type":"Point"},"properties":{"a":"39.937967","cty":"CHESTER","id":8861153,"mun":"WEST FALLOWFIELD TWP","nc":1,"o":"-75.982491"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.342394,40.917436],"type":"Point"},"properties":{"a":"40.917436","cty":"MONROE","id":8861165,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.342394"},"type":"Feature"},
@@ -114,10 +113,9 @@
 {"geometry":{"coordinates":[-75.596213,40.811623],"type":"Point"},"properties":{"a":"40.811623","cty":"CARBON","id":8861302,"mun":"PALMERTON BORO","nc":9,"o":"-75.596213"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.313627,40.028238],"type":"Point"},"properties":{"a":"40.028238","cty":"LANCASTER","id":8861303,"mun":"LANCASTER","nc":1,"o":"-76.313627"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.84816,40.124551],"type":"Point"},"properties":{"a":"40.124551","cty":"CHESTER","id":8861305,"mun":"WEST NANTMEAL TWP","nc":3,"o":"-75.84816"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.06578,41.31962],"type":"Point"},"properties":{"a":"41.31962","cty":"LYCOMING","id":8861310,"mun":"HEPBURN TWP","nc":1,"o":"-77.06578"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.390834,40.091308],"type":"Point"},"properties":{"a":"40.091308","cty":"LANCASTER","id":8861313,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.390834"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.82832,40.111258],"type":"Point"},"properties":{"a":"40.111258","cty":"CHESTER","id":8861314,"mun":"WEST NANTMEAL TWP","nc":2,"o":"-75.82832"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.424857,40.939372],"type":"Point"},"properties":{"a":"40.939372","cty":"COLUMBIA","id":8861315,"mun":"CATAWISSA TWP","nc":10,"o":"-76.424857"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.150686,41.576115],"type":"Point"},"properties":{"a":"41.576115","cty":"WAYNE","id":8861316,"mun":"BERLIN TWP","nc":1,"o":"-75.150686"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.954025,40.763893],"type":"Point"},"properties":{"a":"40.763893","cty":"SCHUYLKILL","id":8861317,"mun":"WEST PENN TWP","nc":3,"o":"-75.954025"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.954025,40.763893],"type":"Point"},"properties":{"a":"40.763893","cty":"SCHUYLKILL","id":8861317,"mun":"WEST PENN TWP","nc":3,"o":"-75.954025"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.060395,41.201012],"type":"Point"},"properties":{"a":"41.201012","cty":"PIKE","id":8861318,"mun":"PORTER TWP","nc":1,"o":"-75.060395"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.53612,40.994466],"type":"Point"},"properties":{"a":"40.994466","cty":"CARBON","id":8861327,"mun":"PENN FOREST TWP","nc":1,"o":"-75.53612"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.183342,40.258559],"type":"Point"},"properties":{"a":"40.258559","cty":"LANCASTER","id":8861328,"mun":"WEST COCALICO TWP","nc":7,"o":"-76.183342"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.55089,40.576581],"type":"Point"},"properties":{"a":"40.576581","cty":"SCHUYLKILL","id":8861329,"mun":"PORTER TWP","nc":1,"o":"-76.55089"},"type":"Feature"}
 ]}
