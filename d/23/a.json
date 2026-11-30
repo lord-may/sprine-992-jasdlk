@@ -53,7 +53,7 @@
 {"geometry":{"coordinates":[-74.909758,41.392398],"type":"Point"},"properties":{"a":"41.392398","cty":"PIKE","id":8859771,"mun":"SHOHOLA TWP","nc":1,"o":"-74.909758"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.89088,41.418315],"type":"Point"},"properties":{"a":"41.418315","cty":"PIKE","id":8859827,"mun":"SHOHOLA TWP","nc":8,"o":"-74.89088"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.195238,40.59307],"type":"Point"},"properties":{"a":"40.59307","cty":"SCHUYLKILL","id":8860035,"mun":"WAYNE TWP","nc":2,"o":"-76.195238"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.386047,41.702866],"type":"Point"},"properties":{"a":"41.702866","cty":"WAYNE","id":8860055,"mun":"MOUNT PLEASANT TWP","nc":4,"o":"-75.386047"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.385897,41.702665],"type":"Point"},"properties":{"a":"41.702665","cty":"NA","id":8860055,"mun":"NA","nc":3,"o":"-75.385897"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.287464,41.438913],"type":"Point"},"properties":{"a":"41.438913","cty":"WAYNE","id":8860093,"mun":"PAUPACK TWP","nc":1,"o":"-75.287464"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.238828,40.311729],"type":"Point"},"properties":{"a":"40.311729","cty":"BUCKS","id":8860197,"mun":"HILLTOWN TWP","nc":1,"o":"-75.238828"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.710016,41.0274],"type":"Point"},"properties":{"a":"41.0274","cty":"CARBON","id":8860217,"mun":"KIDDER TWP","nc":1,"o":"-75.710016"},"type":"Feature"},
@@ -83,7 +83,6 @@
 {"geometry":{"coordinates":[-75.633369,41.426156],"type":"Point"},"properties":{"a":"41.426156","cty":"LACKAWANNA","id":8860967,"mun":"DUNMORE BORO","nc":2,"o":"-75.633369"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.323222,41.285523],"type":"Point"},"properties":{"a":"41.285523","cty":"PIKE","id":8860985,"mun":"GREENE TWP","nc":1,"o":"-75.323222"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.419819,41.211744],"type":"Point"},"properties":{"a":"41.211744","cty":"COLUMBIA","id":8860996,"mun":"JACKSON TWP","nc":3,"o":"-76.419819"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.693066,41.078435],"type":"Point"},"properties":{"a":"41.078435","cty":"CARBON","id":8861021,"mun":"KIDDER TWP","nc":4,"o":"-75.693066"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.375021,40.762528],"type":"Point"},"properties":{"a":"40.762528","cty":"SCHUYLKILL","id":8861026,"mun":"BUTLER TWP","nc":7,"o":"-76.375021"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.326016,39.894899],"type":"Point"},"properties":{"a":"39.894899","cty":"LANCASTER","id":8861038,"mun":"MARTIC TWP","nc":3,"o":"-76.326016"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.75293,41.04928],"type":"Point"},"properties":{"a":"41.04928","cty":"CARBON","hp":true,"id":8861042,"mun":"KIDDER TWP","nc":29,"ne":{"a":"41.05822","o":"-75.74625"},"o":"-75.75293","sw":{"a":"41.04035","o":"-75.75962"}},"type":"Feature"},
@@ -106,5 +105,6 @@
 {"geometry":{"coordinates":[-76.194236,40.156052],"type":"Point"},"properties":{"a":"40.156052","cty":"LANCASTER","id":8861119,"mun":"AKRON BORO","nc":7,"o":"-76.194236"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.90228,41.25799],"type":"Point"},"properties":{"a":"41.25799","cty":"LYCOMING","hp":true,"id":8861122,"mun":"MONTOURSVILLE BORO","nc":24,"ne":{"a":"41.25916","o":"-76.90084"},"o":"-76.90228","sw":{"a":"41.25683","o":"-76.90372"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.48383,40.21611],"type":"Point"},"properties":{"a":"40.21611","cty":"LANCASTER","hp":true,"id":8861127,"mun":"RAPHO TWP","nc":94,"ne":{"a":"40.22378","o":"-76.47183"},"o":"-76.48383","sw":{"a":"40.20844","o":"-76.49582"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.32856,40.15226],"type":"Point"},"properties":{"a":"40.15226","cty":"LANCASTER","hp":true,"id":8861129,"mun":"WARWICK TWP","nc":33,"ne":{"a":"40.1538","o":"-76.3273"},"o":"-76.32856","sw":{"a":"40.15073","o":"-76.32982"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.32856,40.15226],"type":"Point"},"properties":{"a":"40.15226","cty":"LANCASTER","hp":true,"id":8861129,"mun":"WARWICK TWP","nc":33,"ne":{"a":"40.1538","o":"-76.3273"},"o":"-76.32856","sw":{"a":"40.15073","o":"-76.32982"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.605555,41.017918],"type":"Point"},"properties":{"a":"41.017918","cty":"CARBON","id":8861135,"mun":"KIDDER TWP","nc":7,"o":"-75.605555"},"type":"Feature"}
 ]}
