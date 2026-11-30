@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.33167,41.76801],"type":"Point"},"properties":{"a":"41.76801","cty":"PROVIDENCE","hp":true,"id":20261077406,"mun":"EAST PROVIDENCE","nc":359,"ne":{"a":"41.77345","o":"-71.3248"},"o":"-71.33167","sw":{"a":"41.76256","o":"-71.33854"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.325944,41.772572],"type":"Point"},"properties":{"a":"41.772572","cty":"PROVIDENCE","id":20261077411,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.325944"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.445022,41.752244],"type":"Point"},"properties":{"a":"41.752244","cty":"PROVIDENCE","id":20261077414,"mun":"CRANSTON","nc":1,"o":"-71.445022"},"type":"Feature"}
 ]}

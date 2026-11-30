@@ -17,7 +17,6 @@
 {"geometry":{"coordinates":[-76.63991,40.75082],"type":"Point"},"properties":{"a":"40.75082","cty":"NORTHUMBERLAND","hp":true,"id":8850311,"mun":"WEST CAMERON TWP","nc":7,"ne":{"a":"40.75374","o":"-76.63816"},"o":"-76.63991","sw":{"a":"40.74789","o":"-76.64166"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38926,41.77476],"type":"Point"},"properties":{"a":"41.77476","cty":"WAYNE","hp":true,"id":8850874,"mun":"MOUNT PLEASANT TWP","nc":26,"ne":{"a":"41.7846","o":"-75.38533"},"o":"-75.38926","sw":{"a":"41.76493","o":"-75.39319"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.388047,40.636249],"type":"Point"},"properties":{"a":"40.636249","cty":"SCHUYLKILL","id":8850908,"mun":"TREMONT BORO","nc":2,"o":"-76.388047"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.335955,41.59538],"type":"Point"},"properties":{"a":"41.59538","cty":"WAYNE","id":8851037,"mun":"PROMPTON BORO","nc":2,"o":"-75.335955"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.113139,41.304787],"type":"Point"},"properties":{"a":"41.304787","cty":"PIKE","id":8851224,"mun":"BLOOMING GROVE TWP","nc":1,"o":"-75.113139"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.63329,41.71408],"type":"Point"},"properties":{"a":"41.71408","cty":"SUSQUEHANNA","hp":true,"id":8851441,"mun":"LENOX TWP","nc":5,"ne":{"a":"41.71583","o":"-75.63214"},"o":"-75.63329","sw":{"a":"41.71233","o":"-75.63444"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.330498,41.706099],"type":"Point"},"properties":{"a":"41.706099","cty":"WAYNE","id":8851966,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.330498"},"type":"Feature"},
@@ -86,11 +85,13 @@
 {"geometry":{"coordinates":[-75.358608,41.425079],"type":"Point"},"properties":{"a":"41.425079","cty":"WAYNE","id":8861216,"mun":"SALEM TWP","nc":3,"o":"-75.358608"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.30914,40.034506],"type":"Point"},"properties":{"a":"40.034506","cty":"LANCASTER","id":8861222,"mun":"LANCASTER","nc":14,"o":"-76.30914"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.327641,40.295162],"type":"Point"},"properties":{"a":"40.295162","cty":"MONTGOMERY","id":8861224,"mun":"FRANCONIA TWP","nc":2,"o":"-75.327641"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.328952,40.29775],"type":"Point"},"properties":{"a":"40.29775","cty":"MONTGOMERY","id":8861226,"mun":"FRANCONIA TWP","nc":1,"o":"-75.328952"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.935181,40.686613],"type":"Point"},"properties":{"a":"40.686613","cty":"SCHUYLKILL","id":8861227,"mun":"EAST BRUNSWICK TWP","nc":2,"o":"-75.935181"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.44284,40.51764],"type":"Point"},"properties":{"a":"40.51764","cty":"LEHIGH","hp":true,"id":8861230,"mun":"UPPER SAUCON TWP","nc":27,"ne":{"a":"40.52125","o":"-75.4383"},"o":"-75.44284","sw":{"a":"40.51404","o":"-75.44737"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27896,40.48006],"type":"Point"},"properties":{"a":"40.48006","cty":"BUCKS","hp":true,"id":8861234,"mun":"HAYCOCK TWP","nc":26,"ne":{"a":"40.4834","o":"-75.27475"},"o":"-75.27896","sw":{"a":"40.47673","o":"-75.28317"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.065315,40.038191],"type":"Point"},"properties":{"a":"40.038191","cty":"LANCASTER","id":8861236,"mun":"LEACOCK TWP","nc":2,"o":"-76.065315"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.415488,40.493148],"type":"Point"},"properties":{"a":"40.493148","cty":"LEHIGH","id":8861237,"mun":"UPPER SAUCON TWP","nc":8,"o":"-75.415488"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.557329,40.857769],"type":"Point"},"properties":{"a":"40.857769","cty":"CARBON","id":8861238,"mun":"TOWAMENSING TWP","nc":1,"o":"-75.557329"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.55677,40.85933],"type":"Point"},"properties":{"a":"40.85933","cty":"CARBON","hp":true,"id":8861239,"mun":"TOWAMENSING TWP","nc":9,"ne":{"a":"40.86157","o":"-75.55524"},"o":"-75.55677","sw":{"a":"40.85708","o":"-75.5583"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.37978,40.38345],"type":"Point"},"properties":{"a":"40.38345","cty":"BUCKS","hp":true,"id":8861245,"mun":"WEST ROCKHILL TWP","nc":103,"ne":{"a":"40.38809","o":"-75.36547"},"o":"-75.37978","sw":{"a":"40.37881","o":"-75.39408"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.125592,40.625384],"type":"Point"},"properties":{"a":"40.625384","cty":"SCHUYLKILL","id":8861246,"mun":"LANDINGVILLE BORO","nc":2,"o":"-76.125592"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.028546,40.679345],"type":"Point"},"properties":{"a":"40.679345","cty":"SCHUYLKILL","id":8861249,"mun":"EAST BRUNSWICK TWP","nc":2,"o":"-76.028546"},"type":"Feature"}
 ]}
