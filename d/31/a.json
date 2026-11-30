@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-72.271513,44.086074],[-72.270246,44.0863],[-72.245587,44.095146],[-72.252352,44.119553],[-72.25749,44.118702],[-72.267443,44.116774],[-72.282876,44.113607],[-72.283685,44.112465],[-72.271513,44.086074]]],"type":"Polygon"},{"coordinates":[-72.263868,44.103751],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"TREES                         ","comment":"CREW ETA 40 MINUTES","crewAssigned":true,"id":"265138","nbrOut":71,"planned":false,"timeOff":1796069447562},"type":"Feature"},
-{"geometry":{"coordinates":[-72.303915,44.226823],"type":"Point"},"properties":{"crewAssigned":false,"id":"265143","nbrOut":1,"planned":false,"timeOff":1796074232060},"type":"Feature"}
+{"geometry":{"coordinates":[-72.303915,44.226823],"type":"Point"},"properties":{"crewAssigned":true,"id":"265143","nbrOut":1,"planned":false,"timeOff":1796074232060},"type":"Feature"}
 ]}
