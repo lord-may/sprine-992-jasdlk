@@ -81,7 +81,6 @@
 {"geometry":{"coordinates":[-76.223362,40.084444],"type":"Point"},"properties":{"a":"40.084444","cty":"LANCASTER","id":8860556,"mun":"UPPER LEACOCK TWP","nc":1,"o":"-76.223362"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.826173,40.108305],"type":"Point"},"properties":{"a":"40.108305","cty":"CHESTER","id":8860602,"mun":"WEST NANTMEAL TWP","nc":3,"o":"-75.826173"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.54024,40.88034],"type":"Point"},"properties":{"a":"40.88034","cty":"CARBON","hp":true,"id":8860652,"mun":"TOWAMENSING TWP","nc":29,"ne":{"a":"40.88407","o":"-75.53526"},"o":"-75.54024","sw":{"a":"40.87661","o":"-75.54521"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.616668,41.261574],"type":"Point"},"properties":{"a":"41.261574","cty":"LYCOMING","id":8860733,"mun":"PENN TWP","nc":1,"o":"-76.616668"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.06748,40.69267],"type":"Point"},"properties":{"a":"40.69267","cty":"SCHUYLKILL","hp":true,"id":8860768,"mun":"WEST BRUNSWICK TWP","nc":14,"ne":{"a":"40.69773","o":"-76.06411"},"o":"-76.06748","sw":{"a":"40.68761","o":"-76.07084"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.19002,41.3038],"type":"Point"},"properties":{"a":"41.3038","cty":"PIKE","hp":true,"id":8860793,"mun":"GREENE TWP","nc":28,"ne":{"a":"41.31107","o":"-75.18505"},"o":"-75.19002","sw":{"a":"41.29653","o":"-75.195"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.036976,40.603145],"type":"Point"},"properties":{"a":"40.603145","cty":"SCHUYLKILL","id":8860804,"mun":"WEST BRUNSWICK TWP","nc":5,"o":"-76.036976"},"type":"Feature"},
@@ -94,7 +93,6 @@
 {"geometry":{"coordinates":[-76.11675,40.93429],"type":"Point"},"properties":{"a":"40.93429","cty":"LUZERNE","hp":true,"id":8860949,"mun":"BLACK CREEK TWP","nc":13,"ne":{"a":"40.9352","o":"-76.11297"},"o":"-76.11675","sw":{"a":"40.93339","o":"-76.12053"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.50748,41.781243],"type":"Point"},"properties":{"a":"41.781243","cty":"SUSQUEHANNA","id":8860966,"mun":"ARARAT TWP","nc":1,"o":"-75.50748"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.633369,41.426156],"type":"Point"},"properties":{"a":"41.426156","cty":"LACKAWANNA","id":8860967,"mun":"DUNMORE BORO","nc":2,"o":"-75.633369"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.572959,40.681358],"type":"Point"},"properties":{"a":"40.681358","cty":"SCHUYLKILL","id":8860969,"mun":"UPPER MAHANTONGO TWP","nc":1,"o":"-76.572959"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.318582,41.457222],"type":"Point"},"properties":{"a":"41.457222","cty":"WAYNE","id":8860979,"mun":"LAKE TWP","nc":4,"o":"-75.318582"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.323222,41.285523],"type":"Point"},"properties":{"a":"41.285523","cty":"PIKE","id":8860985,"mun":"GREENE TWP","nc":1,"o":"-75.323222"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.425452,41.208395],"type":"Point"},"properties":{"a":"41.208395","cty":"COLUMBIA","id":8860996,"mun":"JACKSON TWP","nc":1,"o":"-76.425452"},"type":"Feature"},
@@ -127,6 +125,7 @@
 {"geometry":{"coordinates":[-76.05238,40.615687],"type":"Point"},"properties":{"a":"40.615687","cty":"SCHUYLKILL","id":8861085,"mun":"WEST BRUNSWICK TWP","nc":8,"o":"-76.05238"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.947408,40.229531],"type":"Point"},"properties":{"a":"40.229531","cty":"CUMBERLAND","id":8861086,"mun":"HAMPDEN TWP","nc":1,"o":"-76.947408"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.395944,41.137226],"type":"Point"},"properties":{"a":"41.137226","cty":"MONROE","id":8861089,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.395944"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.12642,41.42736],"type":"Point"},"properties":{"a":"41.42736","cty":"PIKE","hp":true,"id":8861095,"mun":"LACKAWAXEN TWP","nc":140,"ne":{"a":"41.47596","o":"-75.10948"},"o":"-75.12642","sw":{"a":"41.37876","o":"-75.14336"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.10513,41.043417],"type":"Point"},"properties":{"a":"41.043417","cty":"LUZERNE","id":8861096,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.10513"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.10513,41.043417],"type":"Point"},"properties":{"a":"41.043417","cty":"LUZERNE","id":8861096,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.10513"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.612303,41.024154],"type":"Point"},"properties":{"a":"41.024154","cty":"CARBON","id":8861097,"mun":"KIDDER TWP","nc":3,"o":"-75.612303"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.003119,40.682088],"type":"Point"},"properties":{"a":"40.682088","cty":"SCHUYLKILL","id":8861098,"mun":"EAST BRUNSWICK TWP","nc":1,"o":"-76.003119"},"type":"Feature"}
 ]}
