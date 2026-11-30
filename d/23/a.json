@@ -81,7 +81,6 @@
 {"geometry":{"coordinates":[-76.614817,40.725664],"type":"Point"},"properties":{"a":"40.725664","cty":"NORTHUMBERLAND","id":8861148,"mun":"UPPER MAHANOY TWP","nc":1,"o":"-76.614817"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982491,39.937967],"type":"Point"},"properties":{"a":"39.937967","cty":"CHESTER","id":8861153,"mun":"WEST FALLOWFIELD TWP","nc":1,"o":"-75.982491"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.873657,40.194865],"type":"Point"},"properties":{"a":"40.194865","cty":"YORK","id":8861157,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.873657"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.33371,40.64144],"type":"Point"},"properties":{"a":"40.64144","cty":"NORTHAMPTON","id":8861164,"mun":"BETHLEHEM TWP","nc":9,"o":"-75.33371"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.342394,40.917436],"type":"Point"},"properties":{"a":"40.917436","cty":"MONROE","id":8861165,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.342394"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.74977,40.98481],"type":"Point"},"properties":{"a":"40.98481","cty":"CARBON","hp":true,"id":8861166,"mun":"LEHIGH TWP","nc":23,"ne":{"a":"40.99594","o":"-75.73848"},"o":"-75.74977","sw":{"a":"40.97367","o":"-75.76105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.055792,41.216849],"type":"Point"},"properties":{"a":"41.216849","cty":"PIKE","id":8861169,"mun":"PORTER TWP","nc":6,"o":"-75.055792"},"type":"Feature"},
@@ -95,5 +94,7 @@
 {"geometry":{"coordinates":[-76.070724,40.659075],"type":"Point"},"properties":{"a":"40.659075","cty":"SCHUYLKILL","id":8861207,"mun":"WEST BRUNSWICK TWP","nc":2,"o":"-76.070724"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.20403,40.18233],"type":"Point"},"properties":{"a":"40.18233","cty":"CUMBERLAND","hp":true,"id":8861208,"mun":"SOUTH MIDDLETON TWP","nc":33,"ne":{"a":"40.18369","o":"-77.20264"},"o":"-77.20403","sw":{"a":"40.18097","o":"-77.20541"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.908092,41.240947],"type":"Point"},"properties":{"a":"41.240947","cty":"LUZERNE","id":8861212,"mun":"WILKES-BARRE","nc":4,"o":"-75.908092"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.334092,40.564695],"type":"Point"},"properties":{"a":"40.564695","cty":"SCHUYLKILL","id":8861213,"mun":"WASHINGTON TWP","nc":1,"o":"-76.334092"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.334092,40.564695],"type":"Point"},"properties":{"a":"40.564695","cty":"SCHUYLKILL","id":8861213,"mun":"WASHINGTON TWP","nc":1,"o":"-76.334092"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.951767,40.106546],"type":"Point"},"properties":{"a":"40.106546","cty":"LANCASTER","id":8861215,"mun":"SALISBURY TWP","nc":2,"o":"-75.951767"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.358608,41.425079],"type":"Point"},"properties":{"a":"41.425079","cty":"WAYNE","id":8861216,"mun":"SALEM TWP","nc":3,"o":"-75.358608"},"type":"Feature"}
 ]}
