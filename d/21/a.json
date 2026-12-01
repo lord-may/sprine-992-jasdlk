@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.532172,43.843452],"type":"Point"},"properties":{"EstRest":"","Outages":3,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.480412,45.211579],"type":"Point"},"properties":{"EstRest":"12/1/2026 8:15:00 AM","Outages":22,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.62877,44.982384],"type":"Point"},"properties":{"EstRest":"12/1/2026 8:45:00 AM","Outages":23,"county":"FRANKLIN","customers":24758,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.785472,44.499723],"type":"Point"},"properties":{"EstRest":"12/1/2026 8:15:00 AM","Outages":9,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.488701,44.084324],"type":"Point"},"properties":{"EstRest":"","Outages":4,"cause":"","county":"LINCOLN","crewstatus":"ENRT ","customers":6,"hamlet":"NOBLEBORO","incidentnumber":"00494M","incidents":1,"level":"street","opco":"CMP","street":"OYSTER CREEK LN","town":"NOBLEBORO"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.488701,44.084324],"type":"Point"},"properties":{"EstRest":"","Outages":4,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
