@@ -2,6 +2,9 @@
 {"geometry":{"coordinates":[-75.29151,41.326701],"type":"Point"},"properties":{"a":"41.326701","cty":"PIKE","id":8862596,"mun":"GREENE TWP","nc":2,"o":"-75.29151"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.45247,40.6739],"type":"Point"},"properties":{"a":"40.6739","cty":"SCHUYLKILL","hp":true,"id":8862800,"mun":"HEGINS TWP","nc":31,"ne":{"a":"40.6774","o":"-76.44502"},"o":"-76.45247","sw":{"a":"40.6704","o":"-76.45993"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.11521,41.7675],"type":"Point"},"properties":{"a":"41.7675","cty":"WAYNE","hp":true,"id":8862816,"mun":"DAMASCUS TWP","nc":76,"ne":{"a":"41.77707","o":"-75.09067"},"o":"-75.11521","sw":{"a":"41.75793","o":"-75.13976"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.815021,40.849207],"type":"Point"},"properties":{"a":"40.849207","cty":"SNYDER","id":8862838,"mun":"SHAMOKIN DAM BORO","nc":7,"o":"-76.815021"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.815861,40.290245],"type":"Point"},"properties":{"a":"40.290245","cty":"DAUPHIN","id":8862839,"mun":"LOWER PAXTON TWP","nc":8,"o":"-76.815861"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.815861,40.290245],"type":"Point"},"properties":{"a":"40.290245","cty":"DAUPHIN","id":8862839,"mun":"LOWER PAXTON TWP","nc":8,"o":"-76.815861"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.971307,40.934999],"type":"Point"},"properties":{"a":"40.934999","cty":"LUZERNE","id":8862840,"mun":"HAZLETON","nc":2,"o":"-75.971307"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.963014,40.784391],"type":"Point"},"properties":{"a":"40.784391","cty":"SCHUYLKILL","id":8862846,"mun":"WALKER TWP","nc":2,"o":"-75.963014"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.601332,40.632732],"type":"Point"},"properties":{"a":"40.632732","cty":"LEHIGH","id":8862847,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.601332"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.239996,41.42982],"type":"Point"},"properties":{"a":"41.42982","cty":"WAYNE","id":8862848,"mun":"PAUPACK TWP","nc":1,"o":"-75.239996"},"type":"Feature"}
 ]}
