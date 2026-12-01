@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.83897,38.37999],"type":"Point"},"properties":{"cause":{},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Working","orig":"W"},"cust_a":{"val":6},"etr":"ETR-NULL","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-01T00:38:58Z","title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.40981,38.37297],"type":"Point"},"properties":{"cause":{"EN-US":"CABLE FAILURE","orig":"1102"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Working","orig":"W"},"cust_a":{"val":4},"etr":"ETR-NULL","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-01T01:06:08Z","title":"Area Outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.80466,38.44845],"type":"Point"},"properties":{"cause":{"EN-US":"CONDUCTOR FAILURE","orig":"1204"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Known Outage","orig":"F"},"cust_a":{"val":1},"etr":"ETR-NULL","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-01T01:19:37Z","title":"Area Outage"},"type":"Feature"}
 ]}
