@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.45247,40.6739],"type":"Point"},"properties":{"a":"40.6739","cty":"SCHUYLKILL","hp":true,"id":8862800,"mun":"HEGINS TWP","nc":31,"ne":{"a":"40.6774","o":"-76.44502"},"o":"-76.45247","sw":{"a":"40.6704","o":"-76.45993"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.11521,41.7675],"type":"Point"},"properties":{"a":"41.7675","cty":"WAYNE","hp":true,"id":8862816,"mun":"DAMASCUS TWP","nc":76,"ne":{"a":"41.77707","o":"-75.09067"},"o":"-75.11521","sw":{"a":"41.75793","o":"-75.13976"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.963014,40.784391],"type":"Point"},"properties":{"a":"40.784391","cty":"SCHUYLKILL","id":8862846,"mun":"WALKER TWP","nc":2,"o":"-75.963014"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.347267,40.535258],"type":"Point"},"properties":{"a":"40.535258","cty":"LEHIGH","id":8862855,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.347267"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.640671,40.850607],"type":"Point"},"properties":{"a":"40.850607","cty":"CARBON","id":8862860,"mun":"FRANKLIN TWP","nc":1,"o":"-75.640671"},"type":"Feature"},
@@ -30,9 +29,14 @@
 {"geometry":{"coordinates":[-75.474218,40.588272],"type":"Point"},"properties":{"a":"40.588272","cty":"LEHIGH","id":8863047,"mun":"ALLENTOWN","nc":14,"o":"-75.474218"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.420536,40.547134],"type":"Point"},"properties":{"a":"40.547134","cty":"JUNIATA","id":8863048,"mun":"MILFORD TWP","nc":2,"o":"-77.420536"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.663238,41.395514],"type":"Point"},"properties":{"a":"41.395514","cty":"LACKAWANNA","id":8863053,"mun":"SCRANTON","nc":1,"o":"-75.663238"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.472823,40.984014],"type":"Point"},"properties":{"a":"40.984014","cty":"MONROE","id":8863054,"mun":"CHESTNUT HILL TWP","nc":3,"o":"-75.472823"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.904592,41.243981],"type":"Point"},"properties":{"a":"41.243981","cty":"LUZERNE","id":8863056,"mun":"WILKES-BARRE","nc":15,"o":"-75.904592"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.287193,40.168879],"type":"Point"},"properties":{"a":"40.168879","cty":"LANCASTER","id":8863057,"mun":"WARWICK TWP","nc":1,"o":"-76.287193"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279573,41.159133],"type":"Point"},"properties":{"a":"41.159133","cty":"MONROE","id":8863058,"mun":"BARRETT TWP","nc":11,"o":"-75.279573"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.197044,40.6291],"type":"Point"},"properties":{"a":"40.6291","cty":"SCHUYLKILL","id":8863059,"mun":"CRESSONA BORO","nc":1,"o":"-76.197044"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.197044,40.6291],"type":"Point"},"properties":{"a":"40.6291","cty":"SCHUYLKILL","id":8863059,"mun":"CRESSONA BORO","nc":1,"o":"-76.197044"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.690502,40.251573],"type":"Point"},"properties":{"a":"40.251573","cty":"DAUPHIN","id":8863062,"mun":"DERRY TWP","nc":9,"o":"-76.690502"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.313748,40.014402],"type":"Point"},"properties":{"a":"40.014402","cty":"LANCASTER","id":8863065,"mun":"LANCASTER TWP","nc":9,"o":"-76.313748"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.332179,40.637597],"type":"Point"},"properties":{"a":"40.637597","cty":"NORTHAMPTON","id":8863067,"mun":"BETHLEHEM TWP","nc":5,"o":"-75.332179"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.666098,40.157243],"type":"Point"},"properties":{"a":"40.157243","cty":"LANCASTER","id":8863070,"mun":"WEST DONEGAL TWP","nc":3,"o":"-76.666098"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.44886,41.126622],"type":"Point"},"properties":{"a":"41.126622","cty":"MONROE","id":8863071,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.44886"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.958192,40.848874],"type":"Point"},"properties":{"a":"40.848874","cty":"SNYDER","id":8863075,"mun":"JACKSON TWP","nc":1,"o":"-76.958192"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.066157,40.66465],"type":"Point"},"properties":{"a":"40.66465","cty":"SCHUYLKILL","id":8863077,"mun":"WEST BRUNSWICK TWP","nc":1,"o":"-76.066157"},"type":"Feature"}
 ]}
