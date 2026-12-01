@@ -4,8 +4,13 @@
 {"geometry":{"coordinates":[-71.5489,41.98319],"type":"Point"},"properties":{"a":"41.98319","cty":"PROVIDENCE","hp":true,"id":20261077839,"mun":"NORTH SMITHFIELD","nc":5,"ne":{"a":"41.98412","o":"-71.54833"},"o":"-71.5489","sw":{"a":"41.98226","o":"-71.54946"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.348985,41.887717],"type":"Point"},"properties":{"a":"41.887717","cty":"PROVIDENCE","id":20261077858,"mun":"PAWTUCKET","nc":33,"o":"-71.348985"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.464866,41.944198],"type":"Point"},"properties":{"a":"41.944198","cty":"PROVIDENCE","id":20261077863,"mun":"LINCOLN","nc":17,"o":"-71.464866"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.605635,41.656433],"type":"Point"},"properties":{"a":"41.656433","cty":"KENT","id":20261077869,"mun":"WEST GREENWICH","nc":1,"o":"-71.605635"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.399961,41.846532],"type":"Point"},"properties":{"a":"41.846532","cty":"PROVIDENCE","id":20261077871,"mun":"PROVIDENCE","nc":16,"o":"-71.399961"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.514845,41.634855],"type":"Point"},"properties":{"a":"41.634855","cty":"KENT","id":20261077873,"mun":"EAST GREENWICH","nc":2,"o":"-71.514845"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.616517,41.749974],"type":"Point"},"properties":{"a":"41.749974","cty":"PROVIDENCE","id":20261077882,"mun":"SCITUATE","nc":1,"o":"-71.616517"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.616517,41.749974],"type":"Point"},"properties":{"a":"41.749974","cty":"PROVIDENCE","id":20261077882,"mun":"SCITUATE","nc":1,"o":"-71.616517"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.263337,41.671798],"type":"Point"},"properties":{"a":"41.671798","cty":"BRISTOL","id":20261077891,"mun":"BRISTOL","nc":1,"o":"-71.263337"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.29196,41.50477],"type":"Point"},"properties":{"a":"41.50477","cty":"NEWPORT","id":20261077893,"mun":"MIDDLETOWN","nc":1,"o":"-71.29196"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.363054,41.828054],"type":"Point"},"properties":{"a":"41.828054","cty":"PROVIDENCE","id":20261077894,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.363054"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.530801,41.70498],"type":"Point"},"properties":{"a":"41.70498","cty":"KENT","id":20261077895,"mun":"WEST WARWICK","nc":20,"o":"-71.530801"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.494475,41.864435],"type":"Point"},"properties":{"a":"41.864435","cty":"PROVIDENCE","id":20261077896,"mun":"JOHNSTON","nc":1,"o":"-71.494475"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.318812,41.494114],"type":"Point"},"properties":{"a":"41.494114","cty":"NEWPORT","id":20261077898,"mun":"NEWPORT","nc":16,"o":"-71.318812"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.397891,41.838963],"type":"Point"},"properties":{"a":"41.838963","cty":"PROVIDENCE","id":20261077899,"mun":"PROVIDENCE","nc":1,"o":"-71.397891"},"type":"Feature"}
 ]}

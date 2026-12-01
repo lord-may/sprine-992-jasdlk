@@ -7,7 +7,6 @@
 {"geometry":{"coordinates":[-75.601332,40.632732],"type":"Point"},"properties":{"a":"40.632732","cty":"LEHIGH","id":8862847,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.601332"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.584229,40.983167],"type":"Point"},"properties":{"a":"40.983167","cty":"CARBON","id":8862850,"mun":"PENN FOREST TWP","nc":26,"o":"-75.584229"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.347267,40.535258],"type":"Point"},"properties":{"a":"40.535258","cty":"LEHIGH","id":8862855,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.347267"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.96042,40.31588],"type":"Point"},"properties":{"a":"40.31588","cty":"BERKS","hp":true,"id":8862856,"mun":"WYOMISSING BORO","nc":26,"ne":{"a":"40.31688","o":"-75.95913"},"o":"-75.96042","sw":{"a":"40.31487","o":"-75.96171"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.640671,40.850607],"type":"Point"},"properties":{"a":"40.850607","cty":"CARBON","id":8862860,"mun":"FRANKLIN TWP","nc":1,"o":"-75.640671"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27597,40.420786],"type":"Point"},"properties":{"a":"40.420786","cty":"BUCKS","id":8862870,"mun":"EAST ROCKHILL TWP","nc":1,"o":"-75.27597"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.205374,40.200053],"type":"Point"},"properties":{"a":"40.200053","cty":"CUMBERLAND","id":8862873,"mun":"CARLISLE BORO","nc":1,"o":"-77.205374"},"type":"Feature"},
@@ -17,8 +16,15 @@
 {"geometry":{"coordinates":[-75.24844,40.750027],"type":"Point"},"properties":{"a":"40.750027","cty":"NORTHAMPTON","id":8862888,"mun":"FORKS TWP","nc":18,"o":"-75.24844"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.143776,39.907178],"type":"Point"},"properties":{"a":"39.907178","cty":"LANCASTER","id":8862890,"mun":"EDEN TWP","nc":3,"o":"-76.143776"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.471492,41.384674],"type":"Point"},"properties":{"a":"41.384674","cty":"LACKAWANNA","id":8862891,"mun":"MADISON TWP","nc":1,"o":"-75.471492"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.81112,41.410656],"type":"Point"},"properties":{"a":"41.410656","cty":"LACKAWANNA","id":8862895,"mun":"RANSOM TWP","nc":16,"o":"-75.81112"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.127824,39.740598],"type":"Point"},"properties":{"a":"39.740598","cty":"LANCASTER","id":8862897,"mun":"FULTON TWP","nc":1,"o":"-76.127824"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.566982,40.782163],"type":"Point"},"properties":{"a":"40.782163","cty":"NORTHUMBERLAND","id":8862901,"mun":"COAL TWP","nc":26,"o":"-76.566982"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.969503,40.30993],"type":"Point"},"properties":{"a":"40.30993","cty":"BERKS","id":8862903,"mun":"SHILLINGTON BORO","nc":8,"o":"-75.969503"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.969503,40.30993],"type":"Point"},"properties":{"a":"40.30993","cty":"BERKS","id":8862903,"mun":"SHILLINGTON BORO","nc":8,"o":"-75.969503"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.649303,40.290508],"type":"Point"},"properties":{"a":"40.290508","cty":"DAUPHIN","id":8862912,"mun":"DERRY TWP","nc":9,"o":"-76.649303"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.099683,40.185893],"type":"Point"},"properties":{"a":"40.185893","cty":"LANCASTER","id":8862913,"mun":"EAST COCALICO TWP","nc":2,"o":"-76.099683"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.255944,41.575894],"type":"Point"},"properties":{"a":"41.575894","cty":"WAYNE","id":8862914,"mun":"HONESDALE BORO","nc":3,"o":"-75.255944"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.247052,40.748658],"type":"Point"},"properties":{"a":"40.748658","cty":"NORTHAMPTON","id":8862915,"mun":"FORKS TWP","nc":6,"o":"-75.247052"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.396414,40.16236],"type":"Point"},"properties":{"a":"40.16236","cty":"LANCASTER","id":8862916,"mun":"MANHEIM BORO","nc":13,"o":"-76.396414"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.06578,41.31962],"type":"Point"},"properties":{"a":"41.31962","cty":"LYCOMING","id":8862917,"mun":"HEPBURN TWP","nc":1,"o":"-77.06578"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.04833,41.22418],"type":"Point"},"properties":{"a":"41.22418","cty":"PIKE","hp":true,"id":8862923,"mun":"PORTER TWP","nc":855,"ne":{"a":"41.30384","o":"-74.9903"},"o":"-75.04833","sw":{"a":"41.14452","o":"-75.10636"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.769871,40.227525],"type":"Point"},"properties":{"a":"40.227525","cty":"DAUPHIN","id":8862925,"mun":"LOWER SWATARA TWP","nc":6,"o":"-76.769871"},"type":"Feature"}
 ]}
