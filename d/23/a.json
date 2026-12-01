@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.240381,41.008418],"type":"Point"},"properties":{"a":"41.008418","cty":"MONROE","id":8862884,"mun":"STROUD TWP","nc":1,"o":"-75.240381"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.297016,40.270078],"type":"Point"},"properties":{"a":"40.270078","cty":"LEBANON","id":8862989,"mun":"HEIDELBERG TWP","nc":3,"o":"-76.297016"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.280223,41.035542],"type":"Point"},"properties":{"a":"41.035542","cty":"MONROE","id":8863153,"mun":"POCONO TWP","nc":4,"o":"-75.280223"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30711,40.31988],"type":"Point"},"properties":{"a":"40.31988","cty":"MONTGOMERY","hp":true,"id":8864836,"mun":"HATFIELD TWP","nc":31,"ne":{"a":"40.32144","o":"-75.30513"},"o":"-75.30711","sw":{"a":"40.31832","o":"-75.3091"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.499502,41.255633],"type":"Point"},"properties":{"a":"41.255633","cty":"LACKAWANNA","id":8864881,"mun":"CLIFTON TWP","nc":3,"o":"-75.499502"},"type":"Feature"},
@@ -8,7 +7,5 @@
 {"geometry":{"coordinates":[-75.27256,41.060374],"type":"Point"},"properties":{"a":"41.060374","cty":"MONROE","id":8864949,"mun":"POCONO TWP","nc":1,"o":"-75.27256"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.306366,39.96779],"type":"Point"},"properties":{"a":"39.96779","cty":"LANCASTER","id":8864957,"mun":"PEQUEA TWP","nc":3,"o":"-76.306366"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.677765,41.402774],"type":"Point"},"properties":{"a":"41.402774","cty":"LACKAWANNA","id":8864965,"mun":"SCRANTON","nc":1,"o":"-75.677765"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.80265,40.288931],"type":"Point"},"properties":{"a":"40.288931","cty":"DAUPHIN","id":8864966,"mun":"LOWER PAXTON TWP","nc":12,"o":"-76.80265"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.657897,41.417257],"type":"Point"},"properties":{"a":"41.417257","cty":"LACKAWANNA","id":8864967,"mun":"SCRANTON","nc":1,"o":"-75.657897"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.354031,40.102139],"type":"Point"},"properties":{"a":"40.102139","cty":"LANCASTER","id":8864968,"mun":"EAST PETERSBURG BORO","nc":10,"o":"-76.354031"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.657897,41.417257],"type":"Point"},"properties":{"a":"41.417257","cty":"LACKAWANNA","id":8864967,"mun":"SCRANTON","nc":1,"o":"-75.657897"},"type":"Feature"}
 ]}
