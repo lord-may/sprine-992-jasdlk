@@ -6,5 +6,7 @@
 {"geometry":{"coordinates":[-75.403766,41.127068],"type":"Point"},"properties":{"a":"41.127068","cty":"MONROE","id":8862767,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.403766"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.521426,40.962779],"type":"Point"},"properties":{"a":"40.962779","cty":"MONROE","id":8862783,"mun":"POLK TWP","nc":1,"o":"-75.521426"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.225391,40.683052],"type":"Point"},"properties":{"a":"40.683052","cty":"SCHUYLKILL","id":8862788,"mun":"NORWEGIAN TWP","nc":1,"o":"-76.225391"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.44024,40.75217],"type":"Point"},"properties":{"a":"40.75217","cty":"NORTHAMPTON","hp":true,"id":8862790,"mun":"MOORE TWP","nc":44,"ne":{"a":"40.75601","o":"-75.43483"},"o":"-75.44024","sw":{"a":"40.74832","o":"-75.44565"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.44024,40.75217],"type":"Point"},"properties":{"a":"40.75217","cty":"NORTHAMPTON","hp":true,"id":8862790,"mun":"MOORE TWP","nc":44,"ne":{"a":"40.75601","o":"-75.43483"},"o":"-75.44024","sw":{"a":"40.74832","o":"-75.44565"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.22861,40.68057],"type":"Point"},"properties":{"a":"40.68057","cty":"SCHUYLKILL","hp":true,"id":8862792,"mun":"NORWEGIAN TWP","nc":125,"ne":{"a":"40.68263","o":"-76.22537"},"o":"-76.22861","sw":{"a":"40.67852","o":"-76.23184"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.86388,40.891548],"type":"Point"},"properties":{"a":"40.891548","cty":"UNION","id":8862793,"mun":"UNION TWP","nc":6,"o":"-76.86388"},"type":"Feature"}
 ]}
