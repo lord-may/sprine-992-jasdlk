@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.882089,41.730197],"type":"Point"},"properties":{"EstRest":"12/1/2026 4:45:00 PM","Outages":1,"cause":"Tree","county":"SULLIVAN","crewstatus":"CMPL ","customers":2,"hamlet":"SWAN LAKE","incidentnumber":"011OG7","incidents":1,"level":"street","opco":"NYSEG","street":"MEIHOEFER RD","town":"BETHEL T"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.882089,41.730197],"type":"Point"},"properties":{"EstRest":"12/1/2026 4:45:00 PM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.534546,41.258906],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:00:00 PM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ENRT ","customers":71,"hamlet":"SOUTH SALEM","incidentnumber":"011OFI","incidents":1,"level":"street","opco":"NYSEG","street":"ROUTE 35","town":"LEWISBORO T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.534546,41.258906],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:00:00 PM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
