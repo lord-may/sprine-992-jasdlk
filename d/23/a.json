@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.29151,41.326701],"type":"Point"},"properties":{"a":"41.326701","cty":"PIKE","id":8862596,"mun":"GREENE TWP","nc":2,"o":"-75.29151"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.45247,40.6739],"type":"Point"},"properties":{"a":"40.6739","cty":"SCHUYLKILL","hp":true,"id":8862800,"mun":"HEGINS TWP","nc":31,"ne":{"a":"40.6774","o":"-76.44502"},"o":"-76.45247","sw":{"a":"40.6704","o":"-76.45993"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.11521,41.7675],"type":"Point"},"properties":{"a":"41.7675","cty":"WAYNE","hp":true,"id":8862816,"mun":"DAMASCUS TWP","nc":76,"ne":{"a":"41.77707","o":"-75.09067"},"o":"-75.11521","sw":{"a":"41.75793","o":"-75.13976"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.11521,41.7675],"type":"Point"},"properties":{"a":"41.7675","cty":"WAYNE","hp":true,"id":8862816,"mun":"DAMASCUS TWP","nc":76,"ne":{"a":"41.77707","o":"-75.09067"},"o":"-75.11521","sw":{"a":"41.75793","o":"-75.13976"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.815021,40.849207],"type":"Point"},"properties":{"a":"40.849207","cty":"SNYDER","id":8862838,"mun":"SHAMOKIN DAM BORO","nc":7,"o":"-76.815021"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.815861,40.290245],"type":"Point"},"properties":{"a":"40.290245","cty":"DAUPHIN","id":8862839,"mun":"LOWER PAXTON TWP","nc":8,"o":"-76.815861"},"type":"Feature"}
 ]}
