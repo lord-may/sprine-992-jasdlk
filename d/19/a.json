@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.534546,41.258906],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:00:00 PM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ENRT ","customers":71,"hamlet":"SOUTH SALEM","incidentnumber":"011OFI","incidents":1,"level":"street","opco":"NYSEG","street":"ROUTE 35","town":"LEWISBORO T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.881187,42.806074],"type":"Point"},"properties":{"EstRest":"12/1/2026 8:30:00 PM","Outages":1,"cause":"","county":"OTSEGO","crewstatus":"DISP ","customers":22,"hamlet":"SPRINGFIELD CENTER","incidentnumber":"011OJ1","incidents":1,"level":"street","opco":"NYSEG","street":"PUBLIC LANDING RD","town":"SPRINGFIELD T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.881187,42.806074],"type":"Point"},"properties":{"EstRest":"12/1/2026 8:30:00 PM","Outages":1,"county":"OTSEGO","customers":25570,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.534546,41.258906],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:00:00 PM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ONST ","customers":71,"hamlet":"SOUTH SALEM","incidentnumber":"011OFI","incidents":1,"level":"street","opco":"NYSEG","street":"ROUTE 35","town":"LEWISBORO T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.534546,41.258906],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:00:00 PM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
