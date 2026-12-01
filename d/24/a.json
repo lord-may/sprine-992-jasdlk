@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.37668,41.54071],"type":"Point"},"properties":{"a":"41.54071","cty":"NEWPORT","hp":true,"id":20261077813,"mun":"JAMESTOWN","nc":4,"ne":{"a":"41.54153","o":"-71.37628"},"o":"-71.37668","sw":{"a":"41.53989","o":"-71.37707"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.37509,41.54259],"type":"Point"},"properties":{"a":"41.54259","cty":"NEWPORT","hp":true,"id":20261077838,"mun":"JAMESTOWN","nc":6,"ne":{"a":"41.54369","o":"-71.37476"},"o":"-71.37509","sw":{"a":"41.54148","o":"-71.37542"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.464866,41.944198],"type":"Point"},"properties":{"a":"41.944198","cty":"PROVIDENCE","id":20261077863,"mun":"LINCOLN","nc":17,"o":"-71.464866"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.616517,41.749974],"type":"Point"},"properties":{"a":"41.749974","cty":"PROVIDENCE","id":20261077882,"mun":"SCITUATE","nc":1,"o":"-71.616517"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.318812,41.494114],"type":"Point"},"properties":{"a":"41.494114","cty":"NEWPORT","id":20261077898,"mun":"NEWPORT","nc":16,"o":"-71.318812"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.388117,41.828472],"type":"Point"},"properties":{"a":"41.828472","cty":"PROVIDENCE","id":20261077904,"mun":"PROVIDENCE","nc":84,"o":"-71.388117"},"type":"Feature"},
@@ -9,5 +8,9 @@
 {"geometry":{"coordinates":[-71.714712,41.855867],"type":"Point"},"properties":{"a":"41.855867","cty":"PROVIDENCE","id":20261077912,"mun":"FOSTER","nc":2,"o":"-71.714712"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.431398,41.779777],"type":"Point"},"properties":{"a":"41.779777","cty":"PROVIDENCE","id":20261077935,"mun":"CRANSTON","nc":1,"o":"-71.431398"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.374644,41.501689],"type":"Point"},"properties":{"a":"41.501689","cty":"NEWPORT","id":20261077936,"mun":"JAMESTOWN","nc":3,"o":"-71.374644"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.374679,41.50133],"type":"Point"},"properties":{"a":"41.50133","cty":"NEWPORT","id":20261077940,"mun":"JAMESTOWN","nc":5,"o":"-71.374679"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.374679,41.50133],"type":"Point"},"properties":{"a":"41.50133","cty":"NEWPORT","id":20261077940,"mun":"JAMESTOWN","nc":5,"o":"-71.374679"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.375995,41.893364],"type":"Point"},"properties":{"a":"41.893364","cty":"PROVIDENCE","id":20261077944,"mun":"PAWTUCKET","nc":1,"o":"-71.375995"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.436315,41.766219],"type":"Point"},"properties":{"a":"41.766219","cty":"PROVIDENCE","id":20261077946,"mun":"CRANSTON","nc":1,"o":"-71.436315"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.494475,41.864435],"type":"Point"},"properties":{"a":"41.864435","cty":"PROVIDENCE","id":20261077948,"mun":"JOHNSTON","nc":1,"o":"-71.494475"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.395679,41.911467],"type":"Point"},"properties":{"a":"41.911467","cty":"PROVIDENCE","id":20261077949,"mun":"CUMBERLAND","nc":1,"o":"-71.395679"},"type":"Feature"}
 ]}
