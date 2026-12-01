@@ -1,9 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.29151,41.326701],"type":"Point"},"properties":{"a":"41.326701","cty":"PIKE","id":8862596,"mun":"GREENE TWP","nc":2,"o":"-75.29151"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.539839,41.099491],"type":"Point"},"properties":{"a":"41.099491","cty":"MONROE","id":8862699,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.539839"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.464039,40.655959],"type":"Point"},"properties":{"a":"40.655959","cty":"LEHIGH","id":8862794,"mun":"CATASAUQUA BORO","nc":5,"o":"-75.464039"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.36717,41.120929],"type":"Point"},"properties":{"a":"41.120929","cty":"MONROE","id":8862798,"mun":"MOUNT POCONO BORO","nc":5,"o":"-75.36717"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.45247,40.6739],"type":"Point"},"properties":{"a":"40.6739","cty":"SCHUYLKILL","hp":true,"id":8862800,"mun":"HEGINS TWP","nc":31,"ne":{"a":"40.6774","o":"-76.44502"},"o":"-76.45247","sw":{"a":"40.6704","o":"-76.45993"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.270447,40.42167],"type":"Point"},"properties":{"a":"40.42167","cty":"PERRY","id":8862806,"mun":"CENTRE TWP","nc":1,"o":"-77.270447"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.347267,40.535258],"type":"Point"},"properties":{"a":"40.535258","cty":"LEHIGH","id":8862807,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.347267"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.45247,40.6739],"type":"Point"},"properties":{"a":"40.6739","cty":"SCHUYLKILL","hp":true,"id":8862800,"mun":"HEGINS TWP","nc":31,"ne":{"a":"40.6774","o":"-76.44502"},"o":"-76.45247","sw":{"a":"40.6704","o":"-76.45993"}},"type":"Feature"}
 ]}
