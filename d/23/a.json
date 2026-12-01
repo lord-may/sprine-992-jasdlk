@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.53992,41.09361],"type":"Point"},"properties":{"a":"41.09361","cty":"MONROE","hp":true,"id":8846732,"mun":"TOBYHANNA TWP","nc":20,"ne":{"a":"41.09556","o":"-75.53857"},"o":"-75.53992","sw":{"a":"41.09167","o":"-75.54127"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.4017,41.07573],"type":"Point"},"properties":{"a":"41.07573","cty":"COLUMBIA","hp":true,"id":8861769,"mun":"ORANGE TWP","nc":13,"ne":{"a":"41.07852","o":"-76.39896"},"o":"-76.4017","sw":{"a":"41.07293","o":"-76.40444"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.616997,41.313711],"type":"Point"},"properties":{"a":"41.313711","cty":"LYCOMING","id":8861838,"mun":"PENN TWP","nc":3,"o":"-76.616997"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.36743,40.46966],"type":"Point"},"properties":{"a":"40.46966","cty":"BUCKS","hp":true,"id":8862128,"mun":"RICHLAND TWP","nc":201,"ne":{"a":"40.47353","o":"-75.36435"},"o":"-75.36743","sw":{"a":"40.4658","o":"-75.3705"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.276269,40.513992],"type":"Point"},"properties":{"a":"40.513992","cty":"BUCKS","id":8862206,"mun":"SPRINGFIELD TWP","nc":7,"o":"-75.276269"},"type":"Feature"},
@@ -14,7 +13,6 @@
 {"geometry":{"coordinates":[-76.564417,40.641789],"type":"Point"},"properties":{"a":"40.641789","cty":"SCHUYLKILL","id":8862590,"mun":"HEGINS TWP","nc":1,"o":"-76.564417"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29151,41.326701],"type":"Point"},"properties":{"a":"41.326701","cty":"PIKE","id":8862596,"mun":"GREENE TWP","nc":2,"o":"-75.29151"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.971307,40.934999],"type":"Point"},"properties":{"a":"40.934999","cty":"LUZERNE","id":8862621,"mun":"HAZLETON","nc":2,"o":"-75.971307"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.893679,40.272322],"type":"Point"},"properties":{"a":"40.272322","cty":"DAUPHIN","id":8862632,"mun":"HARRISBURG","nc":1,"o":"-76.893679"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.562518,41.727194],"type":"Point"},"properties":{"a":"41.727194","cty":"SUSQUEHANNA","id":8862640,"mun":"HERRICK TWP","nc":1,"o":"-75.562518"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.117128,41.610658],"type":"Point"},"properties":{"a":"41.610658","cty":"WAYNE","id":8862663,"mun":"DAMASCUS TWP","nc":1,"o":"-75.117128"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.403766,41.127068],"type":"Point"},"properties":{"a":"41.127068","cty":"MONROE","id":8862668,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.403766"},"type":"Feature"},
@@ -22,11 +20,15 @@
 {"geometry":{"coordinates":[-75.567497,40.570626],"type":"Point"},"properties":{"a":"40.570626","cty":"LEHIGH","id":8862680,"mun":"UPPER MACUNGIE TWP","nc":2,"o":"-75.567497"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38712,41.07241],"type":"Point"},"properties":{"a":"41.07241","cty":"MONROE","hp":true,"id":8862692,"mun":"POCONO TWP","nc":25,"ne":{"a":"41.07455","o":"-75.38451"},"o":"-75.38712","sw":{"a":"41.07026","o":"-75.38973"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.539839,41.099491],"type":"Point"},"properties":{"a":"41.099491","cty":"MONROE","id":8862699,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.539839"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.095126,39.864613],"type":"Point"},"properties":{"a":"39.864613","cty":"LANCASTER","id":8862704,"mun":"COLERAIN TWP","nc":1,"o":"-76.095126"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.428435,40.010356],"type":"Point"},"properties":{"a":"40.010356","cty":"LANCASTER","id":8862711,"mun":"MANOR TWP","nc":2,"o":"-76.428435"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.399964,40.860186],"type":"Point"},"properties":{"a":"40.860186","cty":"COLUMBIA","id":8862716,"mun":"LOCUST TWP","nc":1,"o":"-76.399964"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.276676,40.514142],"type":"Point"},"properties":{"a":"40.514142","cty":"BUCKS","id":8862717,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.276676"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.638076,40.598193],"type":"Point"},"properties":{"a":"40.598193","cty":"LEHIGH","id":8862719,"mun":"UPPER MACUNGIE TWP","nc":0,"o":"-75.638076"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.64033,41.43858],"type":"Point"},"properties":{"a":"41.43858","cty":"LACKAWANNA","id":8862725,"mun":"SCRANTON","nc":7,"o":"-75.64033"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.559981,40.470551],"type":"Point"},"properties":{"a":"40.470551","cty":"LEHIGH","id":8862726,"mun":"UPPER MILFORD TWP","nc":1,"o":"-75.559981"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.559981,40.470551],"type":"Point"},"properties":{"a":"40.470551","cty":"LEHIGH","id":8862726,"mun":"UPPER MILFORD TWP","nc":1,"o":"-75.559981"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.057927,41.731777],"type":"Point"},"properties":{"a":"41.731777","cty":"WAYNE","id":8862727,"mun":"DAMASCUS TWP","nc":2,"o":"-75.057927"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.447118,40.562484],"type":"Point"},"properties":{"a":"40.562484","cty":"LEHIGH","id":8862730,"mun":"UPPER SAUCON TWP","nc":7,"o":"-75.447118"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.27984,40.587886],"type":"Point"},"properties":{"a":"40.587886","cty":"NORTHAMPTON","id":8862731,"mun":"LOWER SAUCON TWP","nc":2,"o":"-75.27984"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.448646,40.557438],"type":"Point"},"properties":{"a":"40.557438","cty":"LEHIGH","id":8862732,"mun":"UPPER SAUCON TWP","nc":6,"o":"-75.448646"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.835992,40.285051],"type":"Point"},"properties":{"a":"40.285051","cty":"DAUPHIN","id":8862733,"mun":"SUSQUEHANNA TWP","nc":16,"o":"-76.835992"},"type":"Feature"}
 ]}
