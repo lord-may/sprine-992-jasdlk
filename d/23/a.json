@@ -6,5 +6,9 @@
 {"geometry":{"coordinates":[-75.971307,40.934999],"type":"Point"},"properties":{"a":"40.934999","cty":"LUZERNE","id":8862840,"mun":"HAZLETON","nc":2,"o":"-75.971307"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.963014,40.784391],"type":"Point"},"properties":{"a":"40.784391","cty":"SCHUYLKILL","id":8862846,"mun":"WALKER TWP","nc":2,"o":"-75.963014"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.601332,40.632732],"type":"Point"},"properties":{"a":"40.632732","cty":"LEHIGH","id":8862847,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.601332"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.239996,41.42982],"type":"Point"},"properties":{"a":"41.42982","cty":"WAYNE","id":8862848,"mun":"PAUPACK TWP","nc":1,"o":"-75.239996"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.239996,41.42982],"type":"Point"},"properties":{"a":"41.42982","cty":"WAYNE","id":8862848,"mun":"PAUPACK TWP","nc":1,"o":"-75.239996"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.584229,40.983167],"type":"Point"},"properties":{"a":"40.983167","cty":"CARBON","id":8862850,"mun":"PENN FOREST TWP","nc":26,"o":"-75.584229"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.099683,40.185893],"type":"Point"},"properties":{"a":"40.185893","cty":"LANCASTER","id":8862851,"mun":"EAST COCALICO TWP","nc":2,"o":"-76.099683"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.347267,40.535258],"type":"Point"},"properties":{"a":"40.535258","cty":"LEHIGH","id":8862855,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.347267"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.96042,40.31588],"type":"Point"},"properties":{"a":"40.31588","cty":"BERKS","hp":true,"id":8862856,"mun":"WYOMISSING BORO","nc":26,"ne":{"a":"40.31688","o":"-75.95913"},"o":"-75.96042","sw":{"a":"40.31487","o":"-75.96171"}},"type":"Feature"}
 ]}
