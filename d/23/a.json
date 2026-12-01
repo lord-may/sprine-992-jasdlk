@@ -9,9 +9,7 @@
 {"geometry":{"coordinates":[-75.508681,41.002748],"type":"Point"},"properties":{"a":"41.002748","cty":"MONROE","id":8862544,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.508681"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.564417,40.641789],"type":"Point"},"properties":{"a":"40.641789","cty":"SCHUYLKILL","id":8862590,"mun":"HEGINS TWP","nc":1,"o":"-76.564417"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29151,41.326701],"type":"Point"},"properties":{"a":"41.326701","cty":"PIKE","id":8862596,"mun":"GREENE TWP","nc":2,"o":"-75.29151"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.971307,40.934999],"type":"Point"},"properties":{"a":"40.934999","cty":"LUZERNE","id":8862621,"mun":"HAZLETON","nc":2,"o":"-75.971307"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.562518,41.727194],"type":"Point"},"properties":{"a":"41.727194","cty":"SUSQUEHANNA","id":8862640,"mun":"HERRICK TWP","nc":1,"o":"-75.562518"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.579206,41.169678],"type":"Point"},"properties":{"a":"41.169678","cty":"MONROE","id":8862675,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.579206"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38712,41.07241],"type":"Point"},"properties":{"a":"41.07241","cty":"MONROE","hp":true,"id":8862692,"mun":"POCONO TWP","nc":25,"ne":{"a":"41.07455","o":"-75.38451"},"o":"-75.38712","sw":{"a":"41.07026","o":"-75.38973"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.539839,41.099491],"type":"Point"},"properties":{"a":"41.099491","cty":"MONROE","id":8862699,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.539839"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.428435,40.010356],"type":"Point"},"properties":{"a":"40.010356","cty":"LANCASTER","id":8862711,"mun":"MANOR TWP","nc":2,"o":"-76.428435"},"type":"Feature"},
@@ -23,6 +21,7 @@
 {"geometry":{"coordinates":[-75.447118,40.562484],"type":"Point"},"properties":{"a":"40.562484","cty":"LEHIGH","id":8862730,"mun":"UPPER SAUCON TWP","nc":7,"o":"-75.447118"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27984,40.587886],"type":"Point"},"properties":{"a":"40.587886","cty":"NORTHAMPTON","id":8862731,"mun":"LOWER SAUCON TWP","nc":2,"o":"-75.27984"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.835992,40.285051],"type":"Point"},"properties":{"a":"40.285051","cty":"DAUPHIN","id":8862733,"mun":"SUSQUEHANNA TWP","nc":16,"o":"-76.835992"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.243337,41.378937],"type":"Point"},"properties":{"a":"41.378937","cty":"PIKE","id":8862739,"mun":"PALMYRA TWP","nc":2,"o":"-75.243337"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.573534,40.153459],"type":"Point"},"properties":{"a":"40.153459","cty":"LANCASTER","id":8862741,"mun":"MOUNT JOY TWP","nc":1,"o":"-76.573534"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.573534,40.153459],"type":"Point"},"properties":{"a":"40.153459","cty":"LANCASTER","id":8862741,"mun":"MOUNT JOY TWP","nc":1,"o":"-76.573534"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.893679,40.272322],"type":"Point"},"properties":{"a":"40.272322","cty":"DAUPHIN","id":8862743,"mun":"HARRISBURG","nc":1,"o":"-76.893679"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.347267,40.535258],"type":"Point"},"properties":{"a":"40.535258","cty":"LEHIGH","id":8862746,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.347267"},"type":"Feature"}
 ]}
