@@ -15,7 +15,6 @@
 {"geometry":{"coordinates":[-76.649303,40.290508],"type":"Point"},"properties":{"a":"40.290508","cty":"DAUPHIN","id":8862912,"mun":"DERRY TWP","nc":9,"o":"-76.649303"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.247052,40.748658],"type":"Point"},"properties":{"a":"40.748658","cty":"NORTHAMPTON","id":8862915,"mun":"FORKS TWP","nc":6,"o":"-75.247052"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.396414,40.16236],"type":"Point"},"properties":{"a":"40.16236","cty":"LANCASTER","id":8862916,"mun":"MANHEIM BORO","nc":1,"o":"-76.396414"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.06578,41.31962],"type":"Point"},"properties":{"a":"41.31962","cty":"LYCOMING","id":8862917,"mun":"HEPBURN TWP","nc":1,"o":"-77.06578"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.04833,41.22418],"type":"Point"},"properties":{"a":"41.22418","cty":"PIKE","hp":true,"id":8862923,"mun":"PORTER TWP","nc":855,"ne":{"a":"41.30384","o":"-74.9903"},"o":"-75.04833","sw":{"a":"41.14452","o":"-75.10636"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.393805,40.60599],"type":"Point"},"properties":{"a":"40.60599","cty":"LEHIGH","id":8862929,"mun":"FOUNTAIN HILL BORO","nc":11,"o":"-75.393805"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.895161,41.236744],"type":"Point"},"properties":{"a":"41.236744","cty":"LUZERNE","id":8862938,"mun":"WILKES-BARRE","nc":1,"o":"-75.895161"},"type":"Feature"},
@@ -26,9 +25,9 @@
 {"geometry":{"coordinates":[-75.756312,41.065833],"type":"Point"},"properties":{"a":"41.065833","cty":"CARBON","id":8862955,"mun":"EAST SIDE BORO","nc":8,"o":"-75.756312"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.922744,40.709718],"type":"Point"},"properties":{"a":"40.709718","cty":"SNYDER","id":8862972,"mun":"UNION TWP","nc":1,"o":"-76.922744"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.761382,40.912662],"type":"Point"},"properties":{"a":"40.912662","cty":"NORTHUMBERLAND","id":8862975,"mun":"POINT TWP","nc":3,"o":"-76.761382"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.499502,41.255633],"type":"Point"},"properties":{"a":"41.255633","cty":"LACKAWANNA","id":8862976,"mun":"CLIFTON TWP","nc":3,"o":"-75.499502"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.29741,40.2689],"type":"Point"},"properties":{"a":"40.2689","cty":"LEBANON","hp":true,"id":8862989,"mun":"HEIDELBERG TWP","nc":10,"ne":{"a":"40.27121","o":"-76.2955"},"o":"-76.29741","sw":{"a":"40.26659","o":"-76.29931"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.411076,40.947538],"type":"Point"},"properties":{"a":"40.947538","cty":"MONROE","id":8862995,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.411076"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.304052,41.32093],"type":"Point"},"properties":{"a":"41.32093","cty":"PIKE","id":8862996,"mun":"GREENE TWP","nc":1,"o":"-75.304052"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.957099,40.944999],"type":"Point"},"properties":{"a":"40.944999","cty":"LUZERNE","id":8862999,"mun":"HAZLETON","nc":7,"o":"-75.957099"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.295494,41.319215],"type":"Point"},"properties":{"a":"41.319215","cty":"PIKE","id":8862996,"mun":"GREENE TWP","nc":4,"o":"-75.295494"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.214068,41.529996],"type":"Point"},"properties":{"a":"41.529996","cty":"WAYNE","id":8863001,"mun":"TEXAS TWP","nc":7,"o":"-75.214068"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.290118,41.617312],"type":"Point"},"properties":{"a":"41.617312","cty":"WAYNE","id":8863004,"mun":"DYBERRY TWP","nc":1,"o":"-75.290118"},"type":"Feature"}
 ]}
