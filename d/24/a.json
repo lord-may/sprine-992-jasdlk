@@ -14,6 +14,7 @@
 {"geometry":{"coordinates":[-71.745874,41.74125],"type":"Point"},"properties":{"a":"41.74125","cty":"PROVIDENCE","id":20261077746,"mun":"FOSTER","nc":1,"o":"-71.745874"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.51241,41.51623],"type":"Point"},"properties":{"a":"41.51623","cty":"WASHINGTON","hp":true,"id":20261077748,"mun":"NORTH KINGSTOWN","nc":10,"ne":{"a":"41.51717","o":"-71.51189"},"o":"-71.51241","sw":{"a":"41.51529","o":"-71.51293"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.520715,41.476017],"type":"Point"},"properties":{"a":"41.476017","cty":"WASHINGTON","id":20261077751,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.520715"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.74113,41.78771],"type":"Point"},"properties":{"a":"41.78771","cty":"PROVIDENCE","hp":true,"id":20261077757,"mun":"FOSTER","nc":6,"ne":{"a":"41.79033","o":"-71.73982"},"o":"-71.74113","sw":{"a":"41.78509","o":"-71.74244"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.431398,41.779777],"type":"Point"},"properties":{"a":"41.779777","cty":"PROVIDENCE","id":20261077758,"mun":"CRANSTON","nc":1,"o":"-71.431398"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.476062,41.845797],"type":"Point"},"properties":{"a":"41.845797","cty":"PROVIDENCE","id":20261077759,"mun":"NORTH PROVIDENCE","nc":1,"o":"-71.476062"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.431398,41.779777],"type":"Point"},"properties":{"a":"41.779777","cty":"PROVIDENCE","id":20261077761,"mun":"CRANSTON","nc":1,"o":"-71.431398"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261077762,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"}
 ]}
