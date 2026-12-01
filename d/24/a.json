@@ -1,14 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.68178,41.85088],"type":"Point"},"properties":{"a":"41.85088","cty":"PROVIDENCE","hp":true,"id":20261077631,"mun":"SCITUATE","nc":46,"ne":{"a":"41.85543","o":"-71.67802"},"o":"-71.68178","sw":{"a":"41.84634","o":"-71.68555"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.752663,41.571276],"type":"Point"},"properties":{"a":"41.571276","cty":"WASHINGTON","id":20261077648,"mun":"EXETER","nc":1,"o":"-71.752663"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.56431,41.79288],"type":"Point"},"properties":{"a":"41.79288","cty":"PROVIDENCE","hp":true,"id":20261077650,"mun":"SCITUATE","nc":9,"ne":{"a":"41.79525","o":"-71.56286"},"o":"-71.56431","sw":{"a":"41.79052","o":"-71.56576"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.23793,41.67756],"type":"Point"},"properties":{"a":"41.67756","cty":"BRISTOL","hp":true,"id":20261077689,"mun":"BRISTOL","nc":8,"ne":{"a":"41.67914","o":"-71.2369"},"o":"-71.23793","sw":{"a":"41.67597","o":"-71.23895"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.73054,41.774358],"type":"Point"},"properties":{"a":"41.774358","cty":"PROVIDENCE","id":20261077700,"mun":"FOSTER","nc":1,"o":"-71.73054"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.388392,41.896649],"type":"Point"},"properties":{"a":"41.896649","cty":"PROVIDENCE","id":20261077727,"mun":"CENTRAL FALLS","nc":1,"o":"-71.388392"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.745874,41.74125],"type":"Point"},"properties":{"a":"41.74125","cty":"PROVIDENCE","id":20261077746,"mun":"FOSTER","nc":1,"o":"-71.745874"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.51241,41.51623],"type":"Point"},"properties":{"a":"41.51623","cty":"WASHINGTON","hp":true,"id":20261077748,"mun":"NORTH KINGSTOWN","nc":10,"ne":{"a":"41.51717","o":"-71.51189"},"o":"-71.51241","sw":{"a":"41.51529","o":"-71.51293"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.520715,41.476017],"type":"Point"},"properties":{"a":"41.476017","cty":"WASHINGTON","id":20261077751,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.520715"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.476062,41.845797],"type":"Point"},"properties":{"a":"41.845797","cty":"PROVIDENCE","id":20261077759,"mun":"NORTH PROVIDENCE","nc":1,"o":"-71.476062"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.380847,41.876973],"type":"Point"},"properties":{"a":"41.876973","cty":"PROVIDENCE","id":20261077766,"mun":"PAWTUCKET","nc":1,"o":"-71.380847"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261077768,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261077771,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"}
 ]}
