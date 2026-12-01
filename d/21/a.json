@@ -1,10 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.89744,43.786526],"type":"Point"},"properties":{"EstRest":"","Outages":42,"county":"CUMBERLAND","customers":182704,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.754304,44.96079],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:00:00 AM","Outages":38,"county":"FRANKLIN","customers":24758,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.31008,43.8398],"type":"Point"},"properties":{"EstRest":"","Outages":3,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.62877,44.982384],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:00:00 AM","Outages":38,"county":"FRANKLIN","customers":24758,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.930275,44.372825],"type":"Point"},"properties":{"EstRest":"","Outages":2,"cause":"Tree","county":"KENNEBEC","crewstatus":"DISP ","customers":182,"hamlet":"READFIELD","incidentnumber":"00490I","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"READFIELD"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.930275,44.372825],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.631676,43.885204],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:15:00 AM","Outages":5,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.929105,44.919974],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:00:00 AM","Outages":88,"county":"OXFORD","customers":44093,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.805392,45.732558],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:15:00 AM","Outages":12,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.488701,44.084324],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:15:00 AM","Outages":5,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.963815,44.931932],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:00:00 AM","Outages":89,"county":"OXFORD","customers":44093,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.811826,45.736789],"type":"Point"},"properties":{"EstRest":"12/1/2026 7:15:00 AM","Outages":178,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.803702,43.216308],"type":"Point"},"properties":{"EstRest":"","Outages":124,"county":"YORK","customers":132849,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
