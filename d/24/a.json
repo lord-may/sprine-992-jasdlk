@@ -1,20 +1,18 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.68178,41.85088],"type":"Point"},"properties":{"a":"41.85088","cty":"PROVIDENCE","hp":true,"id":20261077631,"mun":"SCITUATE","nc":46,"ne":{"a":"41.85543","o":"-71.67802"},"o":"-71.68178","sw":{"a":"41.84634","o":"-71.68555"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.79129,41.81448],"type":"Point"},"properties":{"a":"41.81448","cty":"PROVIDENCE","hp":true,"id":20261077633,"mun":"FOSTER","nc":11,"ne":{"a":"41.8197","o":"-71.78968"},"o":"-71.79129","sw":{"a":"41.80926","o":"-71.7929"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.726552,41.824483],"type":"Point"},"properties":{"a":"41.824483","cty":"PROVIDENCE","id":20261077638,"mun":"FOSTER","nc":1,"o":"-71.726552"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.752663,41.571276],"type":"Point"},"properties":{"a":"41.571276","cty":"WASHINGTON","id":20261077648,"mun":"EXETER","nc":1,"o":"-71.752663"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.56431,41.79288],"type":"Point"},"properties":{"a":"41.79288","cty":"PROVIDENCE","hp":true,"id":20261077650,"mun":"SCITUATE","nc":9,"ne":{"a":"41.79525","o":"-71.56286"},"o":"-71.56431","sw":{"a":"41.79052","o":"-71.56576"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.642219,41.845535],"type":"Point"},"properties":{"a":"41.845535","cty":"PROVIDENCE","id":20261077683,"mun":"SCITUATE","nc":1,"o":"-71.642219"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.23793,41.67756],"type":"Point"},"properties":{"a":"41.67756","cty":"BRISTOL","hp":true,"id":20261077689,"mun":"BRISTOL","nc":8,"ne":{"a":"41.67914","o":"-71.2369"},"o":"-71.23793","sw":{"a":"41.67597","o":"-71.23895"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.387816,41.829883],"type":"Point"},"properties":{"a":"41.829883","cty":"PROVIDENCE","id":20261077692,"mun":"PROVIDENCE","nc":1,"o":"-71.387816"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.73054,41.774358],"type":"Point"},"properties":{"a":"41.774358","cty":"PROVIDENCE","id":20261077700,"mun":"FOSTER","nc":1,"o":"-71.73054"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.68913,41.72055],"type":"Point"},"properties":{"a":"41.72055","cty":"KENT","hp":true,"id":20261077702,"mun":"COVENTRY","nc":64,"ne":{"a":"41.72702","o":"-71.67847"},"o":"-71.68913","sw":{"a":"41.71409","o":"-71.6998"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.682943,41.749326],"type":"Point"},"properties":{"a":"41.749326","cty":"PROVIDENCE","id":20261077719,"mun":"FOSTER","nc":1,"o":"-71.682943"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.388392,41.896649],"type":"Point"},"properties":{"a":"41.896649","cty":"PROVIDENCE","id":20261077727,"mun":"CENTRAL FALLS","nc":1,"o":"-71.388392"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.745874,41.74125],"type":"Point"},"properties":{"a":"41.74125","cty":"PROVIDENCE","id":20261077746,"mun":"FOSTER","nc":1,"o":"-71.745874"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.51241,41.51623],"type":"Point"},"properties":{"a":"41.51623","cty":"WASHINGTON","hp":true,"id":20261077748,"mun":"NORTH KINGSTOWN","nc":10,"ne":{"a":"41.51717","o":"-71.51189"},"o":"-71.51241","sw":{"a":"41.51529","o":"-71.51293"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.520715,41.476017],"type":"Point"},"properties":{"a":"41.476017","cty":"WASHINGTON","id":20261077751,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.520715"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.476062,41.845797],"type":"Point"},"properties":{"a":"41.845797","cty":"PROVIDENCE","id":20261077759,"mun":"NORTH PROVIDENCE","nc":1,"o":"-71.476062"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.431398,41.779777],"type":"Point"},"properties":{"a":"41.779777","cty":"PROVIDENCE","id":20261077761,"mun":"CRANSTON","nc":1,"o":"-71.431398"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261077762,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.52861,41.704957],"type":"Point"},"properties":{"a":"41.704957","cty":"KENT","id":20261077763,"mun":"WEST WARWICK","nc":34,"o":"-71.52861"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.380847,41.876973],"type":"Point"},"properties":{"a":"41.876973","cty":"PROVIDENCE","id":20261077766,"mun":"PAWTUCKET","nc":1,"o":"-71.380847"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261077768,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"}
 ]}
