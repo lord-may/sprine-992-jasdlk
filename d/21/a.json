@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.532172,43.843452],"type":"Point"},"properties":{"EstRest":"","Outages":42,"county":"CUMBERLAND","customers":182704,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.754304,44.96079],"type":"Point"},"properties":{"EstRest":"12/1/2026 5:15:00 AM","Outages":155,"county":"FRANKLIN","customers":24758,"incidents":7,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.754304,44.96079],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:15:00 AM","Outages":152,"county":"FRANKLIN","customers":24758,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.930275,44.372825],"type":"Point"},"properties":{"EstRest":"","Outages":2,"cause":"Tree","county":"KENNEBEC","crewstatus":"DISP ","customers":182,"hamlet":"READFIELD","incidentnumber":"00490I","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"READFIELD"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.930275,44.372825],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.488701,44.084324],"type":"Point"},"properties":{"EstRest":"12/1/2026 6:15:00 AM","Outages":5,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
