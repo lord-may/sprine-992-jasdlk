@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.721548,42.158084],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:00:00 AM","Outages":1,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":1,"hamlet":"ERIN","incidentnumber":"011OK2","incidents":1,"level":"street","opco":"NYSEG","street":"MOTISKA RD","town":"ERIN T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.721548,42.158084],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:00:00 AM","Outages":1,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.650563,41.740959],"type":"Point"},"properties":{"EstRest":"12/2/2026 4:45:00 AM","Outages":27,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.651446,41.742447],"type":"Point"},"properties":{"EstRest":"12/2/2026 4:45:00 AM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":1,"hamlet":"HURLEYVILLE","incidentnumber":"011OL0","incidents":1,"level":"street","opco":"NYSEG","street":"BROPHY RD & BRICKMAN RD","town":"FALLSBURG T"},"type":"Feature"}
 ]}
