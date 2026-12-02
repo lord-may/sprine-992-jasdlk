@@ -15,9 +15,7 @@
 {"geometry":{"coordinates":[-76.854841,40.168336],"type":"Point"},"properties":{"a":"40.168336","cty":"YORK","id":8866442,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.854841"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.021951,40.171859],"type":"Point"},"properties":{"a":"40.171859","cty":"LANCASTER","id":8866445,"mun":"BRECKNOCK TWP","nc":2,"o":"-76.021951"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968958,40.797964],"type":"Point"},"properties":{"a":"40.797964","cty":"SCHUYLKILL","id":8866446,"mun":"TAMAQUA BORO","nc":26,"o":"-75.968958"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.926676,41.413318],"type":"Point"},"properties":{"a":"41.413318","cty":"PIKE","id":8866451,"mun":"SHOHOLA TWP","nc":2,"o":"-74.926676"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.225584,39.749645],"type":"Point"},"properties":{"a":"39.749645","cty":"LANCASTER","id":8866453,"mun":"FULTON TWP","nc":6,"o":"-76.225584"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.232175,40.03402],"type":"Point"},"properties":{"a":"40.03402","cty":"LANCASTER","id":8866454,"mun":"EAST LAMPETER TWP","nc":25,"o":"-76.232175"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.9692,40.797682],"type":"Point"},"properties":{"a":"40.797682","cty":"SCHUYLKILL","id":8866458,"mun":"TAMAQUA BORO","nc":22,"o":"-75.9692"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.404732,41.083148],"type":"Point"},"properties":{"a":"41.083148","cty":"MONROE","id":8866459,"mun":"TOBYHANNA TWP","nc":6,"o":"-75.404732"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.474544,40.642739],"type":"Point"},"properties":{"a":"40.642739","cty":"LEHIGH","id":8866460,"mun":"WHITEHALL TWP","nc":6,"o":"-75.474544"},"type":"Feature"},
@@ -28,5 +26,13 @@
 {"geometry":{"coordinates":[-75.401337,40.625057],"type":"Point"},"properties":{"a":"40.625057","cty":"LEHIGH","id":8866473,"mun":"BETHLEHEM","nc":9,"o":"-75.401337"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.895161,41.236744],"type":"Point"},"properties":{"a":"41.236744","cty":"LUZERNE","id":8866475,"mun":"WILKES-BARRE","nc":1,"o":"-75.895161"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.388051,40.649717],"type":"Point"},"properties":{"a":"40.649717","cty":"NORTHAMPTON","id":8866484,"mun":"HANOVER TWP","nc":2,"o":"-75.388051"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.055719,41.315185],"type":"Point"},"properties":{"a":"41.315185","cty":"LYCOMING","id":8866486,"mun":"HEPBURN TWP","nc":6,"o":"-77.055719"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.055719,41.315185],"type":"Point"},"properties":{"a":"41.315185","cty":"LYCOMING","id":8866486,"mun":"HEPBURN TWP","nc":6,"o":"-77.055719"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.900834,40.695827],"type":"Point"},"properties":{"a":"40.695827","cty":"SCHUYLKILL","id":8866492,"mun":"WEST PENN TWP","nc":1,"o":"-75.900834"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.725051,41.250425],"type":"Point"},"properties":{"a":"41.250425","cty":"LUZERNE","id":8866493,"mun":"BEAR CREEK TWP","nc":3,"o":"-75.725051"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.237563,40.516402],"type":"Point"},"properties":{"a":"40.516402","cty":"PERRY","id":8866496,"mun":"TUSCARORA TWP","nc":4,"o":"-77.237563"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.479832,41.120284],"type":"Point"},"properties":{"a":"41.120284","cty":"MONROE","id":8866497,"mun":"TOBYHANNA TWP","nc":1,"o":"-75.479832"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.60817,41.416925],"type":"Point"},"properties":{"a":"41.416925","cty":"LACKAWANNA","id":8866499,"mun":"DUNMORE BORO","nc":13,"o":"-75.60817"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.424451,40.629267],"type":"Point"},"properties":{"a":"40.629267","cty":"LEHIGH","id":8866500,"mun":"ALLENTOWN","nc":13,"o":"-75.424451"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.676324,41.428578],"type":"Point"},"properties":{"a":"41.428578","cty":"LACKAWANNA","id":8866501,"mun":"SCRANTON","nc":1,"o":"-75.676324"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.693322,41.496698],"type":"Point"},"properties":{"a":"41.496698","cty":"LACKAWANNA","id":8866502,"mun":"CLARKS GREEN BORO","nc":8,"o":"-75.693322"},"type":"Feature"}
 ]}
