@@ -1,11 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.316246,41.494296],"type":"Point"},"properties":{"a":"41.494296","cty":"NEWPORT","id":20261078172,"mun":"NEWPORT","nc":22,"o":"-71.316246"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.310208,41.494109],"type":"Point"},"properties":{"a":"41.494109","cty":"NEWPORT","id":20261078181,"mun":"NEWPORT","nc":17,"o":"-71.310208"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.301656,41.503154],"type":"Point"},"properties":{"a":"41.503154","cty":"NEWPORT","id":20261078188,"mun":"NEWPORT","nc":14,"o":"-71.301656"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.406143,41.838609],"type":"Point"},"properties":{"a":"41.838609","cty":"PROVIDENCE","id":20261078196,"mun":"PROVIDENCE","nc":16,"o":"-71.406143"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.39056,41.824514],"type":"Point"},"properties":{"a":"41.824514","cty":"PROVIDENCE","id":20261078231,"mun":"PROVIDENCE","nc":70,"o":"-71.39056"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.696051,41.691625],"type":"Point"},"properties":{"a":"41.691625","cty":"KENT","id":20261078232,"mun":"COVENTRY","nc":10,"o":"-71.696051"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.693006,41.520248],"type":"Point"},"properties":{"a":"41.520248","cty":"WASHINGTON","id":20261078254,"mun":"RICHMOND","nc":1,"o":"-71.693006"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.507761,41.727189],"type":"Point"},"properties":{"a":"41.727189","cty":"KENT","id":20261078271,"mun":"WEST WARWICK","nc":1,"o":"-71.507761"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.399073,41.938315],"type":"Point"},"properties":{"a":"41.938315","cty":"PROVIDENCE","id":20261078293,"mun":"CUMBERLAND","nc":1,"o":"-71.399073"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.438119,41.779028],"type":"Point"},"properties":{"a":"41.779028","cty":"PROVIDENCE","id":20261078315,"mun":"CRANSTON","nc":1,"o":"-71.438119"},"type":"Feature"},
@@ -15,5 +12,8 @@
 {"geometry":{"coordinates":[-71.317001,41.493586],"type":"Point"},"properties":{"a":"41.493586","cty":"NEWPORT","id":20261078354,"mun":"NEWPORT","nc":1,"o":"-71.317001"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.769798,41.415711],"type":"Point"},"properties":{"a":"41.415711","cty":"WASHINGTON","id":20261078355,"mun":"HOPKINTON","nc":1,"o":"-71.769798"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.741805,41.398004],"type":"Point"},"properties":{"a":"41.398004","cty":"WASHINGTON","id":20261078357,"mun":"WESTERLY","nc":1,"o":"-71.741805"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.461683,41.434143],"type":"Point"},"properties":{"a":"41.434143","cty":"WASHINGTON","id":20261078361,"mun":"NARRAGANSETT","nc":1,"o":"-71.461683"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.461683,41.434143],"type":"Point"},"properties":{"a":"41.434143","cty":"WASHINGTON","id":20261078361,"mun":"NARRAGANSETT","nc":1,"o":"-71.461683"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.427752,41.840917],"type":"Point"},"properties":{"a":"41.840917","cty":"PROVIDENCE","id":20261078364,"mun":"PROVIDENCE","nc":1,"o":"-71.427752"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.267523,41.614072],"type":"Point"},"properties":{"a":"41.614072","cty":"NEWPORT","id":20261078365,"mun":"PORTSMOUTH","nc":1,"o":"-71.267523"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.4021,41.695695],"type":"Point"},"properties":{"a":"41.695695","cty":"KENT","id":20261078366,"mun":"WARWICK","nc":1,"o":"-71.4021"},"type":"Feature"}
 ]}
