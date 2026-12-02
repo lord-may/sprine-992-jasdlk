@@ -1,11 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.811067,41.383035],"type":"Point"},"properties":{"a":"41.383035","cty":"WASHINGTON","id":20261078155,"mun":"WESTERLY","nc":1,"o":"-71.811067"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.458616,42.014385],"type":"Point"},"properties":{"a":"42.014385","cty":"PROVIDENCE","id":20261078162,"mun":"WOONSOCKET","nc":1,"o":"-71.458616"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.474286,41.828838],"type":"Point"},"properties":{"a":"41.828838","cty":"PROVIDENCE","id":20261078163,"mun":"JOHNSTON","nc":1,"o":"-71.474286"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.353064,41.778879],"type":"Point"},"properties":{"a":"41.778879","cty":"PROVIDENCE","id":20261078164,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.353064"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.59003,41.87298],"type":"Point"},"properties":{"a":"41.87298","cty":"PROVIDENCE","hp":true,"id":20261078165,"mun":"GLOCESTER","nc":59,"ne":{"a":"41.87832","o":"-71.58521"},"o":"-71.59003","sw":{"a":"41.86764","o":"-71.59484"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.662195,41.901677],"type":"Point"},"properties":{"a":"41.901677","cty":"PROVIDENCE","id":20261078167,"mun":"GLOCESTER","nc":1,"o":"-71.662195"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.768525,41.341355],"type":"Point"},"properties":{"a":"41.341355","cty":"WASHINGTON","id":20261078168,"mun":"WESTERLY","nc":1,"o":"-71.768525"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.613634,41.386662],"type":"Point"},"properties":{"a":"41.386662","cty":"WASHINGTON","id":20261078169,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.613634"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.440221,41.97408],"type":"Point"},"properties":{"a":"41.97408","cty":"PROVIDENCE","id":20261078170,"mun":"CUMBERLAND","nc":1,"o":"-71.440221"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.451546,41.828963],"type":"Point"},"properties":{"a":"41.828963","cty":"PROVIDENCE","id":20261078171,"mun":"PROVIDENCE","nc":1,"o":"-71.451546"},"type":"Feature"},
@@ -15,5 +13,11 @@
 {"geometry":{"coordinates":[-71.44263,42.014313],"type":"Point"},"properties":{"a":"42.014313","cty":"PROVIDENCE","id":20261078177,"mun":"CUMBERLAND","nc":1,"o":"-71.44263"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.317165,41.75287],"type":"Point"},"properties":{"a":"41.75287","cty":"BRISTOL","id":20261078178,"mun":"BARRINGTON","nc":1,"o":"-71.317165"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.410882,41.734151],"type":"Point"},"properties":{"a":"41.734151","cty":"KENT","id":20261078180,"mun":"WARWICK","nc":1,"o":"-71.410882"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.310208,41.494109],"type":"Point"},"properties":{"a":"41.494109","cty":"NEWPORT","id":20261078181,"mun":"NEWPORT","nc":17,"o":"-71.310208"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.310208,41.494109],"type":"Point"},"properties":{"a":"41.494109","cty":"NEWPORT","id":20261078181,"mun":"NEWPORT","nc":17,"o":"-71.310208"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.791616,41.423598],"type":"Point"},"properties":{"a":"41.423598","cty":"WASHINGTON","id":20261078184,"mun":"HOPKINTON","nc":8,"o":"-71.791616"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.490506,41.779313],"type":"Point"},"properties":{"a":"41.779313","cty":"PROVIDENCE","id":20261078185,"mun":"CRANSTON","nc":1,"o":"-71.490506"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.820864,41.365612],"type":"Point"},"properties":{"a":"41.365612","cty":"WASHINGTON","id":20261078187,"mun":"WESTERLY","nc":1,"o":"-71.820864"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.301656,41.503154],"type":"Point"},"properties":{"a":"41.503154","cty":"NEWPORT","id":20261078188,"mun":"NEWPORT","nc":14,"o":"-71.301656"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.241659,41.618919],"type":"Point"},"properties":{"a":"41.618919","cty":"NEWPORT","id":20261078189,"mun":"PORTSMOUTH","nc":1,"o":"-71.241659"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.488479,42.003427],"type":"Point"},"properties":{"a":"42.003427","cty":"PROVIDENCE","id":20261078190,"mun":"WOONSOCKET","nc":1,"o":"-71.488479"},"type":"Feature"}
 ]}

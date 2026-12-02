@@ -4,7 +4,6 @@
 {"geometry":{"coordinates":[-76.932632,40.352471],"type":"Point"},"properties":{"a":"40.352471","cty":"PERRY","id":8865047,"mun":"MARYSVILLE BORO","nc":1,"o":"-76.932632"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.551529,41.156495],"type":"Point"},"properties":{"a":"41.156495","cty":"COLUMBIA","id":8865051,"mun":"PINE TWP","nc":1,"o":"-76.551529"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.37846,40.73848],"type":"Point"},"properties":{"a":"40.73848","cty":"NORTHAMPTON","hp":true,"id":8865223,"mun":"MOORE TWP","nc":47,"ne":{"a":"40.74448","o":"-75.36656"},"o":"-75.37846","sw":{"a":"40.73248","o":"-75.39035"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.31443,41.054704],"type":"Point"},"properties":{"a":"41.054704","cty":"MONROE","id":8865786,"mun":"POCONO TWP","nc":4,"o":"-75.31443"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.474613,40.565327],"type":"Point"},"properties":{"a":"40.565327","cty":"LEHIGH","id":8866413,"mun":"ALLENTOWN","nc":14,"o":"-75.474613"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.848047,40.185931],"type":"Point"},"properties":{"a":"40.185931","cty":"YORK","id":8866420,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.848047"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.251214,40.753079],"type":"Point"},"properties":{"a":"40.753079","cty":"NORTHAMPTON","id":8866422,"mun":"FORKS TWP","nc":2,"o":"-75.251214"},"type":"Feature"},
@@ -14,9 +13,14 @@
 {"geometry":{"coordinates":[-76.92491,40.24694],"type":"Point"},"properties":{"a":"40.24694","cty":"CUMBERLAND","hp":true,"id":8866433,"mun":"CAMP HILL BORO","nc":33,"ne":{"a":"40.24838","o":"-76.92451"},"o":"-76.92491","sw":{"a":"40.2455","o":"-76.92531"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.589273,40.163337],"type":"Point"},"properties":{"a":"40.163337","cty":"LANCASTER","id":8866437,"mun":"MOUNT JOY TWP","nc":6,"o":"-76.589273"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.9253,41.41337],"type":"Point"},"properties":{"a":"41.41337","cty":"PIKE","hp":true,"id":8866438,"mun":"SHOHOLA TWP","nc":12,"ne":{"a":"41.41532","o":"-74.92442"},"o":"-74.9253","sw":{"a":"41.41143","o":"-74.92617"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.835992,40.285051],"type":"Point"},"properties":{"a":"40.285051","cty":"DAUPHIN","id":8866441,"mun":"SUSQUEHANNA TWP","nc":16,"o":"-76.835992"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.854841,40.168336],"type":"Point"},"properties":{"a":"40.168336","cty":"YORK","id":8866442,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.854841"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.021951,40.171859],"type":"Point"},"properties":{"a":"40.171859","cty":"LANCASTER","id":8866445,"mun":"BRECKNOCK TWP","nc":2,"o":"-76.021951"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968958,40.797964],"type":"Point"},"properties":{"a":"40.797964","cty":"SCHUYLKILL","id":8866446,"mun":"TAMAQUA BORO","nc":26,"o":"-75.968958"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.40197,40.569933],"type":"Point"},"properties":{"a":"40.569933","cty":"JUNIATA","id":8866448,"mun":"MILFORD TWP","nc":16,"o":"-77.40197"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.40197,40.569933],"type":"Point"},"properties":{"a":"40.569933","cty":"JUNIATA","id":8866448,"mun":"MILFORD TWP","nc":16,"o":"-77.40197"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.926676,41.413318],"type":"Point"},"properties":{"a":"41.413318","cty":"PIKE","id":8866451,"mun":"SHOHOLA TWP","nc":2,"o":"-74.926676"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.225584,39.749645],"type":"Point"},"properties":{"a":"39.749645","cty":"LANCASTER","id":8866453,"mun":"FULTON TWP","nc":6,"o":"-76.225584"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.232175,40.03402],"type":"Point"},"properties":{"a":"40.03402","cty":"LANCASTER","id":8866454,"mun":"EAST LAMPETER TWP","nc":25,"o":"-76.232175"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.9692,40.797682],"type":"Point"},"properties":{"a":"40.797682","cty":"SCHUYLKILL","id":8866458,"mun":"TAMAQUA BORO","nc":22,"o":"-75.9692"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.404732,41.083148],"type":"Point"},"properties":{"a":"41.083148","cty":"MONROE","id":8866459,"mun":"TOBYHANNA TWP","nc":6,"o":"-75.404732"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.474544,40.642739],"type":"Point"},"properties":{"a":"40.642739","cty":"LEHIGH","id":8866460,"mun":"WHITEHALL TWP","nc":6,"o":"-75.474544"},"type":"Feature"}
 ]}
