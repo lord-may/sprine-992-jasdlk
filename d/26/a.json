@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-71.389682,43.638633],[-71.373269,43.645842],[-71.378156,43.648969],[-71.380627,43.649515],[-71.399365,43.644386],[-71.398782,43.644002],[-71.389682,43.638633]]],"type":"Polygon"},{"coordinates":[-71.386106,43.644444],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Planned for Tree Removal. ETR is:4 pm","estimateTime":1796245200000,"id":"596560","nbrOut":36,"timeOff":1796218496149},"type":"Feature"},
-{"geometry":{"coordinates":[-71.064375,43.592489],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"596561","nbrOut":1,"timeOff":1796224306174},"type":"Feature"}
+{"geometry":{"coordinates":[-71.064375,43.592489],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"596561","nbrOut":1,"timeOff":1796224306174},"type":"Feature"},
+{"geometry":{"coordinates":[-71.120654,44.054661],"type":"Point"},"properties":{"id":"596563","nbrOut":1,"timeOff":1796227399341},"type":"Feature"}
 ]}
