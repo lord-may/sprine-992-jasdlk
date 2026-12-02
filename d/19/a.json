@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.613942,41.566307],"type":"Point"},"properties":{"EstRest":"12/2/2026 7:30:00 PM","Outages":1,"cause":"","county":"DUTCHESS","crewstatus":"     ","customers":6,"hamlet":"PAWLING","incidentnumber":"011OT2","incidents":1,"level":"street","opco":"NYSEG","street":"STANLEY DR","town":"PAWLING T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.613942,41.566307],"type":"Point"},"properties":{"EstRest":"12/2/2026 7:30:00 PM","Outages":1,"county":"DUTCHESS","customers":16310,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.736382,41.846311],"type":"Point"},"properties":{"EstRest":"12/2/2026 6:30:00 PM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"ONST ","customers":38,"hamlet":"PARKSVILLE","incidentnumber":"011OTF","incidents":1,"level":"street","opco":"NYSEG","street":"TANZMAN RD","town":"LIBERTY T"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.736382,41.846311],"type":"Point"},"properties":{"EstRest":"12/2/2026 6:30:00 PM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.759573,42.855333],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 PM","Outages":3,"cause":"","county":"OTSEGO","crewstatus":"     ","customers":33,"hamlet":"CHERRY VALLEY","incidentnumber":"011OU7","incidents":1,"level":"street","opco":"NYSEG","street":"COUNTY HIGHWAY 31","town":"SPRINGFIELD T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.766469,42.854652],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 PM","Outages":5,"county":"OTSEGO","customers":25570,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
