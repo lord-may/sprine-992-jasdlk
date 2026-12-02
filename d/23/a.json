@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.307,40.31884],"type":"Point"},"properties":{"a":"40.31884","cty":"BUCKS","hp":true,"id":8864836,"mun":"HILLTOWN TWP","nc":55,"ne":{"a":"40.32144","o":"-75.30491"},"o":"-75.307","sw":{"a":"40.31624","o":"-75.3091"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.865541,41.239822],"type":"Point"},"properties":{"a":"41.239822","cty":"LUZERNE","id":8864982,"mun":"WILKES-BARRE","nc":32,"o":"-75.865541"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.611585,41.032497],"type":"Point"},"properties":{"a":"41.032497","cty":"CARBON","id":8864986,"mun":"KIDDER TWP","nc":2,"o":"-75.611585"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.183342,40.258559],"type":"Point"},"properties":{"a":"40.258559","cty":"LANCASTER","id":8864995,"mun":"WEST COCALICO TWP","nc":7,"o":"-76.183342"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.054966,41.324252],"type":"Point"},"properties":{"a":"41.324252","cty":"PIKE","id":8864998,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.054966"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.611585,41.032497],"type":"Point"},"properties":{"a":"41.032497","cty":"CARBON","id":8864986,"mun":"KIDDER TWP","nc":2,"o":"-75.611585"},"type":"Feature"}
 ]}
