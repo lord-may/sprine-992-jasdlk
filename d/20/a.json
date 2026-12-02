@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.358118,42.715701],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:00:00 AM","Outages":1,"cause":"","county":"ONTARIO","crewstatus":"DISP ","customers":23,"hamlet":"NAPLES","incidentnumber":"011OJY","incidents":1,"level":"street","opco":"RGE","street":"HAWKS RD","town":"SOUTH BRISTOL"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.358118,42.715701],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:00:00 AM","Outages":1,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.270007,43.221046],"type":"Point"},"properties":{"EstRest":"12/2/2026 1:30:00 AM","Outages":4,"cause":"","county":"WAYNE","crewstatus":"     ","customers":37,"hamlet":"ONTARIO","incidentnumber":"011OKO","incidents":1,"level":"street","opco":"RGE","street":"MACINTOSH RD","town":"ONTARIO"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.270007,43.221046],"type":"Point"},"properties":{"EstRest":"12/2/2026 1:30:00 AM","Outages":4,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.358118,42.715701],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:00:00 AM","Outages":1,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}

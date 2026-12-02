@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.629103,43.807699],"type":"Point"},"properties":{"EstRest":"","Outages":3,"cause":"","county":"LINCOLN","crewstatus":"     ","customers":3,"hamlet":"SQUIRREL ISLAND","incidentnumber":"0049ED","incidents":1,"level":"street","opco":"CMP","street":"E SIDE LN","town":"SQUIRREL ISLAND"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.631259,43.807709],"type":"Point"},"properties":{"EstRest":"","Outages":97,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.524276,44.420732],"type":"Point"},"properties":{"EstRest":"12/2/2026 1:30:00 AM","Outages":153,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.529715,44.42614],"type":"Point"},"properties":{"EstRest":"12/2/2026 1:30:00 AM","Outages":3,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":3,"hamlet":"WOODSTOCK","incidentnumber":"0049HO","incidents":1,"level":"street","opco":"CMP","street":"N SHORE LN","town":"WOODSTOCK"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.524276,44.420732],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:30:00 AM","Outages":153,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.529715,44.42614],"type":"Point"},"properties":{"EstRest":"12/2/2026 3:30:00 AM","Outages":3,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":3,"hamlet":"WOODSTOCK","incidentnumber":"0049HO","incidents":1,"level":"street","opco":"CMP","street":"N SHORE LN","town":"WOODSTOCK"},"type":"Feature"}
 ]}
