@@ -12,7 +12,6 @@
 {"geometry":{"coordinates":[-76.170732,40.260331],"type":"Point"},"properties":{"a":"40.260331","cty":"LANCASTER","id":8866431,"mun":"WEST COCALICO TWP","nc":1,"o":"-76.170732"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.92491,40.24694],"type":"Point"},"properties":{"a":"40.24694","cty":"CUMBERLAND","hp":true,"id":8866433,"mun":"CAMP HILL BORO","nc":33,"ne":{"a":"40.24838","o":"-76.92451"},"o":"-76.92491","sw":{"a":"40.2455","o":"-76.92531"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.589273,40.163337],"type":"Point"},"properties":{"a":"40.163337","cty":"LANCASTER","id":8866437,"mun":"MOUNT JOY TWP","nc":6,"o":"-76.589273"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.9253,41.41337],"type":"Point"},"properties":{"a":"41.41337","cty":"PIKE","hp":true,"id":8866438,"mun":"SHOHOLA TWP","nc":12,"ne":{"a":"41.41532","o":"-74.92442"},"o":"-74.9253","sw":{"a":"41.41143","o":"-74.92617"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.854841,40.168336],"type":"Point"},"properties":{"a":"40.168336","cty":"YORK","id":8866442,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.854841"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.021951,40.171859],"type":"Point"},"properties":{"a":"40.171859","cty":"LANCASTER","id":8866445,"mun":"BRECKNOCK TWP","nc":2,"o":"-76.021951"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968958,40.797964],"type":"Point"},"properties":{"a":"40.797964","cty":"SCHUYLKILL","id":8866446,"mun":"TAMAQUA BORO","nc":26,"o":"-75.968958"},"type":"Feature"},
@@ -25,7 +24,9 @@
 {"geometry":{"coordinates":[-76.424857,40.939372],"type":"Point"},"properties":{"a":"40.939372","cty":"COLUMBIA","id":8866463,"mun":"CATAWISSA TWP","nc":10,"o":"-76.424857"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.664824,41.064147],"type":"Point"},"properties":{"a":"41.064147","cty":"MONTOUR","id":8866465,"mun":"DERRY TWP","nc":2,"o":"-76.664824"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.986747,39.986977],"type":"Point"},"properties":{"a":"39.986977","cty":"LANCASTER","id":8866467,"mun":"SADSBURY TWP","nc":2,"o":"-75.986747"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.99296,40.26507],"type":"Point"},"properties":{"a":"40.26507","cty":"CUMBERLAND","id":8866469,"mun":"HAMPDEN TWP","nc":6,"o":"-76.99296"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.76288,40.913958],"type":"Point"},"properties":{"a":"40.913958","cty":"NORTHUMBERLAND","id":8866470,"mun":"POINT TWP","nc":3,"o":"-76.76288"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.401337,40.625057],"type":"Point"},"properties":{"a":"40.625057","cty":"LEHIGH","id":8866473,"mun":"BETHLEHEM","nc":9,"o":"-75.401337"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.401337,40.625057],"type":"Point"},"properties":{"a":"40.625057","cty":"LEHIGH","id":8866473,"mun":"BETHLEHEM","nc":9,"o":"-75.401337"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.895161,41.236744],"type":"Point"},"properties":{"a":"41.236744","cty":"LUZERNE","id":8866475,"mun":"WILKES-BARRE","nc":1,"o":"-75.895161"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.388051,40.649717],"type":"Point"},"properties":{"a":"40.649717","cty":"NORTHAMPTON","id":8866484,"mun":"HANOVER TWP","nc":2,"o":"-75.388051"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.055719,41.315185],"type":"Point"},"properties":{"a":"41.315185","cty":"LYCOMING","id":8866486,"mun":"HEPBURN TWP","nc":6,"o":"-77.055719"},"type":"Feature"}
 ]}
