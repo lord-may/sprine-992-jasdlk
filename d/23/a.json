@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.932632,40.352471],"type":"Point"},"properties":{"a":"40.352471","cty":"PERRY","id":8865047,"mun":"MARYSVILLE BORO","nc":1,"o":"-76.932632"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.551529,41.156495],"type":"Point"},"properties":{"a":"41.156495","cty":"COLUMBIA","id":8865051,"mun":"PINE TWP","nc":1,"o":"-76.551529"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.37846,40.73848],"type":"Point"},"properties":{"a":"40.73848","cty":"NORTHAMPTON","hp":true,"id":8865223,"mun":"MOORE TWP","nc":47,"ne":{"a":"40.74448","o":"-75.36656"},"o":"-75.37846","sw":{"a":"40.73248","o":"-75.39035"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968958,40.797964],"type":"Point"},"properties":{"a":"40.797964","cty":"SCHUYLKILL","id":8866446,"mun":"TAMAQUA BORO","nc":26,"o":"-75.968958"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.225584,39.749645],"type":"Point"},"properties":{"a":"39.749645","cty":"LANCASTER","id":8866453,"mun":"FULTON TWP","nc":6,"o":"-76.225584"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.895161,41.236744],"type":"Point"},"properties":{"a":"41.236744","cty":"LUZERNE","id":8866475,"mun":"WILKES-BARRE","nc":1,"o":"-75.895161"},"type":"Feature"},
@@ -35,5 +34,7 @@
 {"geometry":{"coordinates":[-76.790759,40.994206],"type":"Point"},"properties":{"a":"40.994206","cty":"NORTHUMBERLAND","id":8866644,"mun":"EAST CHILLISQUAQUE TWP","nc":16,"o":"-76.790759"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.762759,40.913266],"type":"Point"},"properties":{"a":"40.913266","cty":"NORTHUMBERLAND","id":8866652,"mun":"POINT TWP","nc":1,"o":"-76.762759"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.447177,41.118566],"type":"Point"},"properties":{"a":"41.118566","cty":"MONROE","id":8866656,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.447177"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.053461,41.233914],"type":"Point"},"properties":{"a":"41.233914","cty":"LYCOMING","id":8866672,"mun":"WILLIAMSPORT","nc":7,"o":"-77.053461"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.053461,41.233914],"type":"Point"},"properties":{"a":"41.233914","cty":"LYCOMING","id":8866672,"mun":"WILLIAMSPORT","nc":7,"o":"-77.053461"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.956636,41.325136],"type":"Point"},"properties":{"a":"41.325136","cty":"LYCOMING","id":8866680,"mun":"ELDRED TWP","nc":2,"o":"-76.956636"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.175676,40.704731],"type":"Point"},"properties":{"a":"40.704731","cty":"SCHUYLKILL","id":8866682,"mun":"EAST NORWEGIAN TWP","nc":1,"o":"-76.175676"},"type":"Feature"}
 ]}
