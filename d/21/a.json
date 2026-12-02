@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.108426,44.096542],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:00:00 AM","Outages":46,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.108596,44.096848],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:00:00 AM","Outages":10,"cause":"","county":"KNOX","crewstatus":"     ","customers":10,"hamlet":"ROCKLAND","incidentnumber":"0049HV","incidents":1,"level":"street","opco":"CMP","street":"CLARENDON ST","town":"ROCKLAND"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.108426,44.096542],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 AM","Outages":86,"county":"KNOX","customers":27260,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.629103,43.807699],"type":"Point"},"properties":{"EstRest":"","Outages":3,"cause":"","county":"LINCOLN","crewstatus":"     ","customers":3,"hamlet":"SQUIRREL ISLAND","incidentnumber":"0049ED","incidents":1,"level":"street","opco":"CMP","street":"E SIDE LN","town":"SQUIRREL ISLAND"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.631259,43.807709],"type":"Point"},"properties":{"EstRest":"","Outages":97,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
