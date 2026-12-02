@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-75.933098,42.197133],"type":"Point"},"properties":{"EstRest":"12/2/2026 11:00:00 AM","Outages":1,"cause":"","county":"BROOME","crewstatus":"     ","customers":79,"hamlet":"CASTLE CREEK","incidentnumber":"011OLP","incidents":1,"level":"street","opco":"NYSEG","street":"W CHENANGO RD","town":"CHENANGO T"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.933098,42.197133],"type":"Point"},"properties":{"EstRest":"12/2/2026 11:00:00 AM","Outages":1,"county":"BROOME","customers":91685,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
