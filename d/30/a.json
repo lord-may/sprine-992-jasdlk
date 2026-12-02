@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-72.871507,44.62893],[-72.871102,44.632516],[-72.872108,44.635329],[-72.871884,44.632618],[-72.871507,44.62893]]],"type":"Polygon"},{"coordinates":[-72.871578,44.63226],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"UNKNOWN","crewAssigned":true,"estimateTime":1796233500000,"id":"850400","nbrOut":5,"timeOff":1796222611539},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-72.871507,44.62893],[-72.871102,44.632516],[-72.872108,44.635329],[-72.871884,44.632618],[-72.871507,44.62893]]],"type":"Polygon"},{"coordinates":[-72.871578,44.63226],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"UNKNOWN","crewAssigned":true,"estimateTime":1796233500000,"id":"850400","nbrOut":5,"timeOff":1796222611539},"type":"Feature"},
+{"geometry":{"coordinates":[-72.810996,44.624595],"type":"Point"},"properties":{"cause":"COMPANY INITIATED OUTAGE","crewAssigned":true,"estimateTime":1796233500000,"id":"850401","nbrOut":2,"timeOff":1796226215130},"type":"Feature"}
 ]}
