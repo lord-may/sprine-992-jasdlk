@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.305127,40.318488],"type":"Point"},"properties":{"a":"40.318488","cty":"BUCKS","id":8864836,"mun":"HILLTOWN TWP","nc":8,"o":"-75.305127"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.865541,41.239822],"type":"Point"},"properties":{"a":"41.239822","cty":"LUZERNE","id":8864982,"mun":"WILKES-BARRE","nc":32,"o":"-75.865541"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.611585,41.032497],"type":"Point"},"properties":{"a":"41.032497","cty":"CARBON","id":8864986,"mun":"KIDDER TWP","nc":2,"o":"-75.611585"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.27476,40.83961],"type":"Point"},"properties":{"a":"40.83961","cty":"SCHUYLKILL","hp":true,"id":8865027,"mun":"UNION TWP","nc":63,"ne":{"a":"40.84928","o":"-76.25177"},"o":"-76.27476","sw":{"a":"40.82993","o":"-76.29775"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.946391,40.341123],"type":"Point"},"properties":{"a":"40.341123","cty":"PERRY","id":8865030,"mun":"RYE TWP","nc":1,"o":"-76.946391"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.946391,40.341123],"type":"Point"},"properties":{"a":"40.341123","cty":"PERRY","id":8865030,"mun":"RYE TWP","nc":1,"o":"-76.946391"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.7916,41.03108],"type":"Point"},"properties":{"a":"41.03108","cty":"NORTHUMBERLAND","hp":true,"id":8865034,"mun":"TURBOT TWP","nc":154,"ne":{"a":"41.04034","o":"-76.76948"},"o":"-76.7916","sw":{"a":"41.02182","o":"-76.81372"}},"type":"Feature"}
 ]}
