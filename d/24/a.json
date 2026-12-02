@@ -1,4 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.811067,41.383035],"type":"Point"},"properties":{"a":"41.383035","cty":"WASHINGTON","id":20261078155,"mun":"WESTERLY","nc":1,"o":"-71.811067"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.458616,42.014385],"type":"Point"},"properties":{"a":"42.014385","cty":"PROVIDENCE","id":20261078162,"mun":"WOONSOCKET","nc":1,"o":"-71.458616"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.458616,42.014385],"type":"Point"},"properties":{"a":"42.014385","cty":"PROVIDENCE","id":20261078162,"mun":"WOONSOCKET","nc":1,"o":"-71.458616"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.474286,41.828838],"type":"Point"},"properties":{"a":"41.828838","cty":"PROVIDENCE","id":20261078163,"mun":"JOHNSTON","nc":1,"o":"-71.474286"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.353064,41.778879],"type":"Point"},"properties":{"a":"41.778879","cty":"PROVIDENCE","id":20261078164,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.353064"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.59003,41.87298],"type":"Point"},"properties":{"a":"41.87298","cty":"PROVIDENCE","hp":true,"id":20261078165,"mun":"GLOCESTER","nc":59,"ne":{"a":"41.87832","o":"-71.58521"},"o":"-71.59003","sw":{"a":"41.86764","o":"-71.59484"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.662195,41.901677],"type":"Point"},"properties":{"a":"41.901677","cty":"PROVIDENCE","id":20261078167,"mun":"GLOCESTER","nc":1,"o":"-71.662195"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.768525,41.341355],"type":"Point"},"properties":{"a":"41.341355","cty":"WASHINGTON","id":20261078168,"mun":"WESTERLY","nc":1,"o":"-71.768525"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.613634,41.386662],"type":"Point"},"properties":{"a":"41.386662","cty":"WASHINGTON","id":20261078169,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.613634"},"type":"Feature"}
 ]}
