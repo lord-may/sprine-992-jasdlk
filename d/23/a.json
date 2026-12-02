@@ -1,13 +1,15 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.27476,40.83961],"type":"Point"},"properties":{"a":"40.83961","cty":"SCHUYLKILL","hp":true,"id":8865027,"mun":"UNION TWP","nc":63,"ne":{"a":"40.84928","o":"-76.25177"},"o":"-76.27476","sw":{"a":"40.82993","o":"-76.29775"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.946394,40.34104],"type":"Point"},"properties":{"a":"40.34104","cty":"PERRY","id":8865030,"mun":"RYE TWP","nc":3,"o":"-76.946394"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.7916,41.03108],"type":"Point"},"properties":{"a":"41.03108","cty":"NORTHUMBERLAND","hp":true,"id":8865034,"mun":"TURBOT TWP","nc":154,"ne":{"a":"41.04034","o":"-76.76948"},"o":"-76.7916","sw":{"a":"41.02182","o":"-76.81372"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.932632,40.352471],"type":"Point"},"properties":{"a":"40.352471","cty":"PERRY","id":8865047,"mun":"MARYSVILLE BORO","nc":1,"o":"-76.932632"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.551529,41.156495],"type":"Point"},"properties":{"a":"41.156495","cty":"COLUMBIA","id":8865051,"mun":"PINE TWP","nc":1,"o":"-76.551529"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.37846,40.73848],"type":"Point"},"properties":{"a":"40.73848","cty":"NORTHAMPTON","hp":true,"id":8865223,"mun":"MOORE TWP","nc":47,"ne":{"a":"40.74448","o":"-75.36656"},"o":"-75.37846","sw":{"a":"40.73248","o":"-75.39035"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.31443,41.054704],"type":"Point"},"properties":{"a":"41.054704","cty":"MONROE","id":8865786,"mun":"POCONO TWP","nc":4,"o":"-75.31443"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.93639,40.342378],"type":"Point"},"properties":{"a":"40.342378","cty":"PERRY","id":8866412,"mun":"MARYSVILLE BORO","nc":16,"o":"-76.93639"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.474613,40.565327],"type":"Point"},"properties":{"a":"40.565327","cty":"LEHIGH","id":8866413,"mun":"ALLENTOWN","nc":14,"o":"-75.474613"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.978291,40.334363],"type":"Point"},"properties":{"a":"40.334363","cty":"PERRY","id":8866414,"mun":"RYE TWP","nc":1,"o":"-76.978291"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.677765,41.402774],"type":"Point"},"properties":{"a":"41.402774","cty":"LACKAWANNA","id":8866415,"mun":"SCRANTON","nc":1,"o":"-75.677765"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.808203,40.285967],"type":"Point"},"properties":{"a":"40.285967","cty":"DAUPHIN","id":8866418,"mun":"LOWER PAXTON TWP","nc":4,"o":"-76.808203"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.589273,40.163337],"type":"Point"},"properties":{"a":"40.163337","cty":"LANCASTER","id":8866419,"mun":"MOUNT JOY TWP","nc":6,"o":"-76.589273"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.848047,40.185931],"type":"Point"},"properties":{"a":"40.185931","cty":"YORK","id":8866420,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.848047"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.89548,40.169698],"type":"Point"},"properties":{"a":"40.169698","cty":"YORK","id":8866421,"mun":"FAIRVIEW TWP","nc":7,"o":"-76.89548"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.251214,40.753079],"type":"Point"},"properties":{"a":"40.753079","cty":"NORTHAMPTON","id":8866422,"mun":"FORKS TWP","nc":2,"o":"-75.251214"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.294279,40.16528],"type":"Point"},"properties":{"a":"40.16528","cty":"LANCASTER","id":8866423,"mun":"WARWICK TWP","nc":12,"o":"-76.294279"},"type":"Feature"}
 ]}
