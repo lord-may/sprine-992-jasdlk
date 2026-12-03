@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.365381,41.54098],"type":"Point"},"properties":{"a":"41.54098","cty":"NEWPORT","id":20261078616,"mun":"JAMESTOWN","nc":7,"o":"-71.365381"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.522494,41.680609],"type":"Point"},"properties":{"a":"41.680609","cty":"KENT","id":20261078682,"mun":"WEST WARWICK","nc":1,"o":"-71.522494"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.522494,41.680609],"type":"Point"},"properties":{"a":"41.680609","cty":"KENT","id":20261078682,"mun":"WEST WARWICK","nc":1,"o":"-71.522494"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.51395,41.98432],"type":"Point"},"properties":{"a":"41.98432","cty":"PROVIDENCE","hp":true,"id":20261078694,"mun":"WOONSOCKET","nc":81,"ne":{"a":"41.98612","o":"-71.51242"},"o":"-71.51395","sw":{"a":"41.98251","o":"-71.51548"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.451546,41.828963],"type":"Point"},"properties":{"a":"41.828963","cty":"PROVIDENCE","id":20261078699,"mun":"PROVIDENCE","nc":1,"o":"-71.451546"},"type":"Feature"}
 ]}
