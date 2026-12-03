@@ -9,7 +9,6 @@
 {"geometry":{"coordinates":[-76.422235,40.095494],"type":"Point"},"properties":{"a":"40.095494","cty":"LANCASTER","id":8867012,"mun":"EAST HEMPFIELD TWP","nc":5,"o":"-76.422235"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.223855,40.207511],"type":"Point"},"properties":{"a":"40.207511","cty":"LANCASTER","id":8867013,"mun":"CLAY TWP","nc":3,"o":"-76.223855"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.468982,40.923506],"type":"Point"},"properties":{"a":"40.923506","cty":"MONROE","id":8867018,"mun":"POLK TWP","nc":6,"o":"-75.468982"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.230101,41.039923],"type":"Point"},"properties":{"a":"41.039923","cty":"MONROE","id":8867020,"mun":"STROUD TWP","nc":1,"o":"-75.230101"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.48952,40.66549],"type":"Point"},"properties":{"a":"40.66549","cty":"LEHIGH","hp":true,"id":8867021,"mun":"WHITEHALL TWP","nc":35,"ne":{"a":"40.66728","o":"-75.48879"},"o":"-75.48952","sw":{"a":"40.66369","o":"-75.49025"}},"type":"Feature"},
 {"geometry":{"coordinates":[-74.916177,41.47199],"type":"Point"},"properties":{"a":"41.47199","cty":"PIKE","id":8867023,"mun":"SHOHOLA TWP","nc":1,"o":"-74.916177"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46036,41.250571],"type":"Point"},"properties":{"a":"41.250571","cty":"LACKAWANNA","id":8867030,"mun":"CLIFTON TWP","nc":1,"o":"-75.46036"},"type":"Feature"},
@@ -26,5 +25,10 @@
 {"geometry":{"coordinates":[-76.958033,41.324872],"type":"Point"},"properties":{"a":"41.324872","cty":"LYCOMING","id":8867089,"mun":"ELDRED TWP","nc":1,"o":"-76.958033"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.662847,41.596033],"type":"Point"},"properties":{"a":"41.596033","cty":"LACKAWANNA","id":8867093,"mun":"BENTON TWP","nc":1,"o":"-75.662847"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46044,41.263909],"type":"Point"},"properties":{"a":"41.263909","cty":"LACKAWANNA","id":8867095,"mun":"CLIFTON TWP","nc":4,"o":"-75.46044"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.425259,40.653521],"type":"Point"},"properties":{"a":"40.653521","cty":"LEHIGH","id":8867096,"mun":"BETHLEHEM","nc":1,"o":"-75.425259"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.425259,40.653521],"type":"Point"},"properties":{"a":"40.653521","cty":"LEHIGH","id":8867096,"mun":"BETHLEHEM","nc":1,"o":"-75.425259"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.675845,41.404012],"type":"Point"},"properties":{"a":"41.404012","cty":"LACKAWANNA","id":8867099,"mun":"SCRANTON","nc":16,"o":"-75.675845"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.399719,40.417807],"type":"Point"},"properties":{"a":"40.417807","cty":"BUCKS","id":8867102,"mun":"MILFORD TWP","nc":7,"o":"-75.399719"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.450519,41.171612],"type":"Point"},"properties":{"a":"41.171612","cty":"CLINTON","id":8867108,"mun":"WOODWARD TWP","nc":1,"o":"-77.450519"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.597076,40.944083],"type":"Point"},"properties":{"a":"40.944083","cty":"MONTOUR","id":8867111,"mun":"MAHONING TWP","nc":1,"o":"-76.597076"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.554946,41.155859],"type":"Point"},"properties":{"a":"41.155859","cty":"MONROE","id":8867113,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.554946"},"type":"Feature"}
 ]}
