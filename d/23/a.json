@@ -7,5 +7,11 @@
 {"geometry":{"coordinates":[-76.130959,39.906115],"type":"Point"},"properties":{"a":"39.906115","cty":"LANCASTER","id":8866965,"mun":"EDEN TWP","nc":2,"o":"-76.130959"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.604676,40.715051],"type":"Point"},"properties":{"a":"40.715051","cty":"LEHIGH","id":8866969,"mun":"WASHINGTON TWP","nc":1,"o":"-75.604676"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.34918,40.63569],"type":"Point"},"properties":{"a":"40.63569","cty":"NORTHAMPTON","id":8866974,"mun":"BETHLEHEM","nc":19,"o":"-75.34918"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.566559,40.575045],"type":"Point"},"properties":{"a":"40.575045","cty":"LEHIGH","id":8866975,"mun":"UPPER MACUNGIE TWP","nc":9,"o":"-75.566559"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.566559,40.575045],"type":"Point"},"properties":{"a":"40.575045","cty":"LEHIGH","id":8866975,"mun":"UPPER MACUNGIE TWP","nc":9,"o":"-75.566559"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.25725,40.75479],"type":"Point"},"properties":{"a":"40.75479","cty":"NORTHAMPTON","hp":true,"id":8866976,"mun":"STOCKERTON BORO","nc":36,"ne":{"a":"40.7558","o":"-75.25418"},"o":"-75.25725","sw":{"a":"40.75378","o":"-75.26033"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.72308,41.38107],"type":"Point"},"properties":{"a":"41.38107","cty":"CLINTON","hp":true,"id":8866978,"mun":"CHAPMAN TWP","nc":24,"ne":{"a":"41.38451","o":"-77.71809"},"o":"-77.72308","sw":{"a":"41.37762","o":"-77.72806"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.068129,40.750342],"type":"Point"},"properties":{"a":"40.750342","cty":"SCHUYLKILL","id":8866980,"mun":"SCHUYLKILL TWP","nc":5,"o":"-76.068129"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.847008,40.820949],"type":"Point"},"properties":{"a":"40.820949","cty":"SNYDER","id":8866984,"mun":"MONROE TWP","nc":1,"o":"-76.847008"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.497209,41.25964],"type":"Point"},"properties":{"a":"41.25964","cty":"LACKAWANNA","id":8866986,"mun":"CLIFTON TWP","nc":2,"o":"-75.497209"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.432076,41.234519],"type":"Point"},"properties":{"a":"41.234519","cty":"COLUMBIA","id":8866987,"mun":"JACKSON TWP","nc":1,"o":"-76.432076"},"type":"Feature"}
 ]}
