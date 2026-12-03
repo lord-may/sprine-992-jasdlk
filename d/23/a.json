@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.34918,40.63569],"type":"Point"},"properties":{"a":"40.63569","cty":"NORTHAMPTON","id":8866974,"mun":"BETHLEHEM","nc":19,"o":"-75.34918"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.566559,40.575045],"type":"Point"},"properties":{"a":"40.575045","cty":"LEHIGH","id":8866975,"mun":"UPPER MACUNGIE TWP","nc":9,"o":"-75.566559"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.25725,40.75479],"type":"Point"},"properties":{"a":"40.75479","cty":"NORTHAMPTON","hp":true,"id":8866976,"mun":"STOCKERTON BORO","nc":36,"ne":{"a":"40.7558","o":"-75.25418"},"o":"-75.25725","sw":{"a":"40.75378","o":"-75.26033"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.847008,40.820949],"type":"Point"},"properties":{"a":"40.820949","cty":"SNYDER","id":8866984,"mun":"MONROE TWP","nc":1,"o":"-76.847008"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.432076,41.234519],"type":"Point"},"properties":{"a":"41.234519","cty":"COLUMBIA","id":8866987,"mun":"JACKSON TWP","nc":1,"o":"-76.432076"},"type":"Feature"},
@@ -25,5 +24,5 @@
 {"geometry":{"coordinates":[-76.694515,40.892983],"type":"Point"},"properties":{"a":"40.892983","cty":"NORTHUMBERLAND","id":8867064,"mun":"RUSH TWP","nc":1,"o":"-76.694515"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.482646,40.994204],"type":"Point"},"properties":{"a":"40.994204","cty":"COLUMBIA","id":8867068,"mun":"MONTOUR TWP","nc":1,"o":"-76.482646"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.385736,41.617012],"type":"Point"},"properties":{"a":"41.617012","cty":"WAYNE","id":8867069,"mun":"CLINTON TWP","nc":17,"o":"-75.385736"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.479826,40.613631],"type":"Point"},"properties":{"a":"40.613631","cty":"LEHIGH","id":8867074,"mun":"ALLENTOWN","nc":1,"o":"-75.479826"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.834866,40.286765],"type":"Point"},"properties":{"a":"40.286765","cty":"DAUPHIN","id":8867081,"mun":"SUSQUEHANNA TWP","nc":5,"o":"-76.834866"},"type":"Feature"}
 ]}
