@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.25874,41.364167],"type":"Point"},"properties":{"a":"41.364167","cty":"PIKE","id":8866785,"mun":"PALMYRA TWP","nc":2,"o":"-75.25874"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.498481,40.471023],"type":"Point"},"properties":{"a":"40.471023","cty":"LEHIGH","id":8866880,"mun":"LOWER MILFORD TWP","nc":1,"o":"-75.498481"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.97798,40.21489],"type":"Point"},"properties":{"a":"40.21489","cty":"CUMBERLAND","hp":true,"id":8866887,"mun":"LOWER ALLEN TWP","nc":124,"ne":{"a":"40.21655","o":"-76.97513"},"o":"-76.97798","sw":{"a":"40.21322","o":"-76.98082"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.183473,40.692749],"type":"Point"},"properties":{"a":"40.692749","cty":"SCHUYLKILL","id":8866903,"mun":"MECHANICSVILLE BORO","nc":13,"o":"-76.183473"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.97798,40.21489],"type":"Point"},"properties":{"a":"40.21489","cty":"CUMBERLAND","hp":true,"id":8866887,"mun":"LOWER ALLEN TWP","nc":124,"ne":{"a":"40.21655","o":"-76.97513"},"o":"-76.97798","sw":{"a":"40.21322","o":"-76.98082"}},"type":"Feature"}
 ]}
