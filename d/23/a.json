@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.790355,40.336838],"type":"Point"},"properties":{"a":"40.336838","cty":"DAUPHIN","id":8867313,"mun":"LOWER PAXTON TWP","nc":8,"o":"-76.790355"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.42564,40.55995],"type":"Point"},"properties":{"a":"40.55995","cty":"LEHIGH","hp":true,"id":8867315,"mun":"UPPER SAUCON TWP","nc":4,"ne":{"a":"40.56072","o":"-75.42544"},"o":"-75.42564","sw":{"a":"40.55917","o":"-75.42585"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.866387,40.827556],"type":"Point"},"properties":{"a":"40.827556","cty":"CARBON","id":8867319,"mun":"SUMMIT HILL BORO","nc":1,"o":"-75.866387"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.19532,41.62829],"type":"Point"},"properties":{"a":"41.62829","cty":"WAYNE","hp":true,"id":8867321,"mun":"OREGON TWP","nc":103,"ne":{"a":"41.64436","o":"-75.17984"},"o":"-75.19532","sw":{"a":"41.61222","o":"-75.2108"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.461999,40.615793],"type":"Point"},"properties":{"a":"40.615793","cty":"LEHIGH","id":8867325,"mun":"ALLENTOWN","nc":11,"o":"-75.461999"},"type":"Feature"}
 ]}
