@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-69.163761,44.020941],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":2,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":2,"hamlet":"ST GEORGE","incidentnumber":"0049M8","incidents":1,"level":"street","opco":"CMP","street":"CLARK DISTRICT RD","town":"ST GEORGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.173978,44.01117],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":986,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
