@@ -5,7 +5,6 @@
 {"geometry":{"coordinates":[-76.847008,40.820949],"type":"Point"},"properties":{"a":"40.820949","cty":"SNYDER","id":8866984,"mun":"MONROE TWP","nc":1,"o":"-76.847008"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.432076,41.234519],"type":"Point"},"properties":{"a":"41.234519","cty":"COLUMBIA","id":8866987,"mun":"JACKSON TWP","nc":1,"o":"-76.432076"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.881663,41.075601],"type":"Point"},"properties":{"a":"41.075601","cty":"UNION","id":8866989,"mun":"WHITE DEER TWP","nc":2,"o":"-76.881663"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.035724,40.30119],"type":"Point"},"properties":{"a":"40.30119","cty":"BERKS","id":8866991,"mun":"SPRING TWP","nc":1,"o":"-76.035724"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.606451,40.15889],"type":"Point"},"properties":{"a":"40.15889","cty":"LANCASTER","id":8866992,"mun":"ELIZABETHTOWN BORO","nc":14,"o":"-76.606451"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.54153,40.5579],"type":"Point"},"properties":{"a":"40.5579","cty":"LEHIGH","hp":true,"id":8866997,"mun":"LOWER MACUNGIE TWP","nc":56,"ne":{"a":"40.55972","o":"-75.53821"},"o":"-75.54153","sw":{"a":"40.55607","o":"-75.54484"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.447177,41.118566],"type":"Point"},"properties":{"a":"41.118566","cty":"MONROE","id":8867001,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.447177"},"type":"Feature"},
@@ -19,9 +18,12 @@
 {"geometry":{"coordinates":[-77.36718,40.53878],"type":"Point"},"properties":{"a":"40.53878","cty":"JUNIATA","hp":true,"id":8867034,"mun":"WALKER TWP","nc":7,"ne":{"a":"40.5406","o":"-77.364"},"o":"-77.36718","sw":{"a":"40.53697","o":"-77.37036"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.112898,40.73807],"type":"Point"},"properties":{"a":"40.73807","cty":"SCHUYLKILL","id":8867041,"mun":"BLYTHE TWP","nc":3,"o":"-76.112898"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.496928,41.027963],"type":"Point"},"properties":{"a":"41.027963","cty":"MONROE","id":8867048,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.496928"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.13717,41.44356],"type":"Point"},"properties":{"a":"41.44356","cty":"PIKE","hp":true,"id":8867051,"mun":"BLOOMING GROVE TWP","nc":24,"ne":{"a":"41.45878","o":"-75.13098"},"o":"-75.13717","sw":{"a":"41.42833","o":"-75.14336"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.961206,40.37044],"type":"Point"},"properties":{"a":"40.37044","cty":"DAUPHIN","id":8867053,"mun":"MIDDLE PAXTON TWP","nc":1,"o":"-76.961206"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.391754,40.624755],"type":"Point"},"properties":{"a":"40.624755","cty":"LEHIGH","id":8867054,"mun":"BETHLEHEM","nc":42,"o":"-75.391754"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.510148,41.00688],"type":"Point"},"properties":{"a":"41.00688","cty":"MONROE","id":8867058,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.510148"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.865372,41.227278],"type":"Point"},"properties":{"a":"41.227278","cty":"LUZERNE","id":8867059,"mun":"WILKES-BARRE TWP","nc":12,"o":"-75.865372"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.390965,40.624735],"type":"Point"},"properties":{"a":"40.624735","cty":"LEHIGH","id":8867061,"mun":"BETHLEHEM","nc":23,"o":"-75.390965"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.694515,40.892983],"type":"Point"},"properties":{"a":"40.892983","cty":"NORTHUMBERLAND","id":8867064,"mun":"RUSH TWP","nc":1,"o":"-76.694515"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.482646,40.994204],"type":"Point"},"properties":{"a":"40.994204","cty":"COLUMBIA","id":8867068,"mun":"MONTOUR TWP","nc":1,"o":"-76.482646"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.385736,41.617012],"type":"Point"},"properties":{"a":"41.617012","cty":"WAYNE","id":8867069,"mun":"CLINTON TWP","nc":17,"o":"-75.385736"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.479826,40.613631],"type":"Point"},"properties":{"a":"40.613631","cty":"LEHIGH","id":8867074,"mun":"ALLENTOWN","nc":1,"o":"-75.479826"},"type":"Feature"}
 ]}
