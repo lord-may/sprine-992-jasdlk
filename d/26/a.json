@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.202428,44.104616],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"596577","nbrOut":1,"timeOff":1796304910796},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-71.201296,44.104467],[-71.200865,44.10448],[-71.201197,44.104706],[-71.202913,44.105396],[-71.203605,44.10537],[-71.202428,44.104616],[-71.201296,44.104467]]],"type":"Polygon"},{"coordinates":[-71.202266,44.104906],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"There is a crew on scene making repairs to restore the outage affecting your area. Estimated time of restoration is 9:15am.","estimateTime":1796307300000,"id":"596577","nbrOut":7,"timeOff":1796304910796},"type":"Feature"}
 ]}
