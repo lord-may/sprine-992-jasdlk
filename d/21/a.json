@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-69.986846,43.991824],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:00:00 AM","Outages":5,"cause":"","county":"SAGADAHOC","crewstatus":"DISP ","customers":5,"hamlet":"TOPSHAM","incidentnumber":"0049MD","incidents":1,"level":"street","opco":"CMP","street":"SHELLENBARGER RD","town":"TOPSHAM"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.986846,43.991824],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:00:00 AM","Outages":5,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
