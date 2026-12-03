@@ -1,3 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.581625,41.083153],"type":"Point"},"properties":{"a":"41.083153","cty":"COLUMBIA","id":8867296,"mun":"MADISON TWP","nc":1,"o":"-76.581625"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.796213,40.222292],"type":"Point"},"properties":{"a":"40.222292","cty":"DAUPHIN","id":8867312,"mun":"LOWER SWATARA TWP","nc":13,"o":"-76.796213"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.790355,40.336838],"type":"Point"},"properties":{"a":"40.336838","cty":"DAUPHIN","id":8867313,"mun":"LOWER PAXTON TWP","nc":8,"o":"-76.790355"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.42564,40.55995],"type":"Point"},"properties":{"a":"40.55995","cty":"LEHIGH","hp":true,"id":8867315,"mun":"UPPER SAUCON TWP","nc":4,"ne":{"a":"40.56072","o":"-75.42544"},"o":"-75.42564","sw":{"a":"40.55917","o":"-75.42585"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.971737,41.021115],"type":"Point"},"properties":{"a":"41.021115","cty":"LUZERNE","id":8867316,"mun":"BUTLER TWP","nc":4,"o":"-75.971737"},"type":"Feature"}
 ]}
