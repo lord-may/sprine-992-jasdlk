@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.148765,44.000588],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":986,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.170256,44.000921],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":15,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":15,"hamlet":"ST GEORGE","incidentnumber":"0049M8","incidents":1,"level":"street","opco":"CMP","street":"SCRAGGLE POINT RD","town":"ST GEORGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.116123,44.03297],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":2,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":2,"hamlet":"SOUTH THOMASTON","incidentnumber":"0049M8","incidents":1,"level":"street","opco":"CMP","street":"MIDDLE RD","town":"SOUTH THOMASTON"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.120785,43.996275],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":986,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
