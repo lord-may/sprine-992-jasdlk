@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.117114,43.997314],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":986,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.171019,44.006051],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":1,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":1,"hamlet":"ST GEORGE","incidentnumber":"0049M8","incidents":1,"level":"street","opco":"CMP","street":"WIGGIN RD","town":"ST GEORGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.148765,44.000588],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":986,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.170256,44.000921],"type":"Point"},"properties":{"EstRest":"12/3/2026 2:00:00 AM","Outages":15,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":15,"hamlet":"ST GEORGE","incidentnumber":"0049M8","incidents":1,"level":"street","opco":"CMP","street":"SCRAGGLE POINT RD","town":"ST GEORGE"},"type":"Feature"}
 ]}
