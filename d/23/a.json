@@ -6,7 +6,6 @@
 {"geometry":{"coordinates":[-76.606451,40.15889],"type":"Point"},"properties":{"a":"40.15889","cty":"LANCASTER","id":8866992,"mun":"ELIZABETHTOWN BORO","nc":14,"o":"-76.606451"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.54153,40.5579],"type":"Point"},"properties":{"a":"40.5579","cty":"LEHIGH","hp":true,"id":8866997,"mun":"LOWER MACUNGIE TWP","nc":56,"ne":{"a":"40.55972","o":"-75.53821"},"o":"-75.54153","sw":{"a":"40.55607","o":"-75.54484"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.447177,41.118566],"type":"Point"},"properties":{"a":"41.118566","cty":"MONROE","id":8867001,"mun":"TOBYHANNA TWP","nc":5,"o":"-75.447177"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.422235,40.095494],"type":"Point"},"properties":{"a":"40.095494","cty":"LANCASTER","id":8867012,"mun":"EAST HEMPFIELD TWP","nc":5,"o":"-76.422235"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.223855,40.207511],"type":"Point"},"properties":{"a":"40.207511","cty":"LANCASTER","id":8867013,"mun":"CLAY TWP","nc":3,"o":"-76.223855"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.468982,40.923506],"type":"Point"},"properties":{"a":"40.923506","cty":"MONROE","id":8867018,"mun":"POLK TWP","nc":6,"o":"-75.468982"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.48952,40.66549],"type":"Point"},"properties":{"a":"40.66549","cty":"LEHIGH","hp":true,"id":8867021,"mun":"WHITEHALL TWP","nc":35,"ne":{"a":"40.66728","o":"-75.48879"},"o":"-75.48952","sw":{"a":"40.66369","o":"-75.49025"}},"type":"Feature"},
@@ -20,7 +19,6 @@
 {"geometry":{"coordinates":[-75.390965,40.624735],"type":"Point"},"properties":{"a":"40.624735","cty":"LEHIGH","id":8867061,"mun":"BETHLEHEM","nc":23,"o":"-75.390965"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.482646,40.994204],"type":"Point"},"properties":{"a":"40.994204","cty":"COLUMBIA","id":8867068,"mun":"MONTOUR TWP","nc":1,"o":"-76.482646"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.385736,41.617012],"type":"Point"},"properties":{"a":"41.617012","cty":"WAYNE","id":8867069,"mun":"CLINTON TWP","nc":17,"o":"-75.385736"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.834866,40.286765],"type":"Point"},"properties":{"a":"40.286765","cty":"DAUPHIN","id":8867081,"mun":"SUSQUEHANNA TWP","nc":5,"o":"-76.834866"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.796695,40.867139],"type":"Point"},"properties":{"a":"40.867139","cty":"CARBON","id":8867088,"mun":"NESQUEHONING BORO","nc":1,"o":"-75.796695"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.958033,41.324872],"type":"Point"},"properties":{"a":"41.324872","cty":"LYCOMING","id":8867089,"mun":"ELDRED TWP","nc":1,"o":"-76.958033"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.662847,41.596033],"type":"Point"},"properties":{"a":"41.596033","cty":"LACKAWANNA","id":8867093,"mun":"BENTON TWP","nc":1,"o":"-75.662847"},"type":"Feature"},
@@ -30,5 +28,10 @@
 {"geometry":{"coordinates":[-75.399719,40.417807],"type":"Point"},"properties":{"a":"40.417807","cty":"BUCKS","id":8867102,"mun":"MILFORD TWP","nc":7,"o":"-75.399719"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.450519,41.171612],"type":"Point"},"properties":{"a":"41.171612","cty":"CLINTON","id":8867108,"mun":"WOODWARD TWP","nc":1,"o":"-77.450519"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.597076,40.944083],"type":"Point"},"properties":{"a":"40.944083","cty":"MONTOUR","id":8867111,"mun":"MAHONING TWP","nc":1,"o":"-76.597076"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.554946,41.155859],"type":"Point"},"properties":{"a":"41.155859","cty":"MONROE","id":8867113,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.554946"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.28204,39.982955],"type":"Point"},"properties":{"a":"39.982955","cty":"LANCASTER","id":8867116,"mun":"WEST LAMPETER TWP","nc":15,"o":"-76.28204"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.514845,40.044543],"type":"Point"},"properties":{"a":"40.044543","cty":"LANCASTER","id":8867118,"mun":"WEST HEMPFIELD TWP","nc":1,"o":"-76.514845"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.869177,40.826146],"type":"Point"},"properties":{"a":"40.826146","cty":"CARBON","id":8867120,"mun":"SUMMIT HILL BORO","nc":13,"o":"-75.869177"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.287228,40.666527],"type":"Point"},"properties":{"a":"40.666527","cty":"NORTHAMPTON","id":8867122,"mun":"BETHLEHEM TWP","nc":4,"o":"-75.287228"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.035147,41.326505],"type":"Point"},"properties":{"a":"41.326505","cty":"PIKE","id":8867123,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.035147"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.189304,40.914109],"type":"Point"},"properties":{"a":"40.914109","cty":"SCHUYLKILL","id":8867124,"mun":"NORTH UNION TWP","nc":1,"o":"-76.189304"},"type":"Feature"}
 ]}
