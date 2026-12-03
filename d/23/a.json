@@ -1,8 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.25725,40.75479],"type":"Point"},"properties":{"a":"40.75479","cty":"NORTHAMPTON","hp":true,"id":8866976,"mun":"STOCKERTON BORO","nc":38,"ne":{"a":"40.7558","o":"-75.25418"},"o":"-75.25725","sw":{"a":"40.75378","o":"-75.26033"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.50957,40.960556],"type":"Point"},"properties":{"a":"40.960556","cty":"MONROE","id":8867171,"mun":"POLK TWP","nc":3,"o":"-75.50957"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8867190,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.185022,41.424376],"type":"Point"},"properties":{"a":"41.424376","cty":"PIKE","id":8867252,"mun":"PALMYRA TWP","nc":1,"o":"-75.185022"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.937316,40.339156],"type":"Point"},"properties":{"a":"40.339156","cty":"PERRY","id":8867287,"mun":"MARYSVILLE BORO","nc":2,"o":"-76.937316"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.007751,40.218272],"type":"Point"},"properties":{"a":"40.218272","cty":"CUMBERLAND","id":8867288,"mun":"MECHANICSBURG BORO","nc":10,"o":"-77.007751"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.50957,40.960556],"type":"Point"},"properties":{"a":"40.960556","cty":"MONROE","id":8867171,"mun":"POLK TWP","nc":3,"o":"-75.50957"},"type":"Feature"}
 ]}
