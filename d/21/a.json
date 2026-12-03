@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.40645,45.306137],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:30:00 PM","Outages":4,"cause":"","county":"PISCATAQUIS","crewstatus":"DISP ","customers":8,"hamlet":"WILLIMANTIC","incidentnumber":"0049OU","incidents":1,"level":"street","opco":"CMP","street":"WILSON STREAM RD","town":"WILLIMANTIC"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.40645,45.306137],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:30:00 PM","Outages":4,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.878898,45.058186],"type":"Point"},"properties":{"EstRest":"12/3/2026 4:30:00 PM","Outages":1,"cause":"","county":"SOMERSET","crewstatus":"DISP ","customers":28,"hamlet":"BINGHAM","incidentnumber":"0049P9","incidents":1,"level":"street","opco":"CMP","street":"MEADOW ST","town":"BINGHAM"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.878898,45.058186],"type":"Point"},"properties":{"EstRest":"12/3/2026 4:30:00 PM","Outages":1,"cause":"","county":"SOMERSET","crewstatus":"ONST ","customers":28,"hamlet":"BINGHAM","incidentnumber":"0049P9","incidents":1,"level":"street","opco":"CMP","street":"MEADOW ST","town":"BINGHAM"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.878898,45.058186],"type":"Point"},"properties":{"EstRest":"12/3/2026 4:30:00 PM","Outages":1,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
