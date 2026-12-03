@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.613942,41.566307],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 PM","Outages":1,"cause":"","county":"DUTCHESS","crewstatus":"     ","customers":6,"hamlet":"PAWLING","incidentnumber":"011OT2","incidents":1,"level":"street","opco":"NYSEG","street":"STANLEY DR","town":"PAWLING T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.613942,41.566307],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 PM","Outages":1,"county":"DUTCHESS","customers":16310,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.781737,42.739207],"type":"Point"},"properties":{"EstRest":"12/2/2026 9:30:00 PM","Outages":14,"county":"OTSEGO","customers":25570,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
