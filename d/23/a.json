@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.34063,40.582036],"type":"Point"},"properties":{"a":"40.582036","cty":"NORTHAMPTON","id":8866929,"mun":"HELLERTOWN BORO","nc":16,"o":"-75.34063"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.566394,40.783169],"type":"Point"},"properties":{"a":"40.783169","cty":"NORTHUMBERLAND","id":8866958,"mun":"COAL TWP","nc":12,"o":"-76.566394"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.604676,40.715051],"type":"Point"},"properties":{"a":"40.715051","cty":"LEHIGH","id":8866969,"mun":"WASHINGTON TWP","nc":1,"o":"-75.604676"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.34918,40.63569],"type":"Point"},"properties":{"a":"40.63569","cty":"NORTHAMPTON","id":8866974,"mun":"BETHLEHEM","nc":19,"o":"-75.34918"},"type":"Feature"},
@@ -21,7 +20,6 @@
 {"geometry":{"coordinates":[-75.230101,41.039923],"type":"Point"},"properties":{"a":"41.039923","cty":"MONROE","id":8867020,"mun":"STROUD TWP","nc":1,"o":"-75.230101"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.48952,40.66549],"type":"Point"},"properties":{"a":"40.66549","cty":"LEHIGH","hp":true,"id":8867021,"mun":"WHITEHALL TWP","nc":35,"ne":{"a":"40.66728","o":"-75.48879"},"o":"-75.48952","sw":{"a":"40.66369","o":"-75.49025"}},"type":"Feature"},
 {"geometry":{"coordinates":[-74.916177,41.47199],"type":"Point"},"properties":{"a":"41.47199","cty":"PIKE","id":8867023,"mun":"SHOHOLA TWP","nc":1,"o":"-74.916177"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.712834,40.342345],"type":"Point"},"properties":{"a":"40.342345","cty":"DAUPHIN","id":8867026,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.712834"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.692338,41.400658],"type":"Point"},"properties":{"a":"41.400658","cty":"LACKAWANNA","id":8867028,"mun":"SCRANTON","nc":1,"o":"-75.692338"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.606634,40.156618],"type":"Point"},"properties":{"a":"40.156618","cty":"LANCASTER","id":8867029,"mun":"ELIZABETHTOWN BORO","nc":2,"o":"-76.606634"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.46036,41.250571],"type":"Point"},"properties":{"a":"41.250571","cty":"LACKAWANNA","id":8867030,"mun":"CLIFTON TWP","nc":1,"o":"-75.46036"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.36718,40.53878],"type":"Point"},"properties":{"a":"40.53878","cty":"JUNIATA","hp":true,"id":8867034,"mun":"WALKER TWP","nc":7,"ne":{"a":"40.5406","o":"-77.364"},"o":"-77.36718","sw":{"a":"40.53697","o":"-77.37036"}},"type":"Feature"}
 ]}
