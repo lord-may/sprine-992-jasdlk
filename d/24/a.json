@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.51395,41.98432],"type":"Point"},"properties":{"a":"41.98432","cty":"PROVIDENCE","hp":true,"id":20261078694,"mun":"WOONSOCKET","nc":81,"ne":{"a":"41.98612","o":"-71.51242"},"o":"-71.51395","sw":{"a":"41.98251","o":"-71.51548"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.451546,41.828963],"type":"Point"},"properties":{"a":"41.828963","cty":"PROVIDENCE","id":20261078699,"mun":"PROVIDENCE","nc":1,"o":"-71.451546"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.256258,41.700841],"type":"Point"},"properties":{"a":"41.700841","cty":"BRISTOL","id":20261078700,"mun":"BRISTOL","nc":1,"o":"-71.256258"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.49383,42.006029],"type":"Point"},"properties":{"a":"42.006029","cty":"PROVIDENCE","id":20261078708,"mun":"WOONSOCKET","nc":1,"o":"-71.49383"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.558518,41.591817],"type":"Point"},"properties":{"a":"41.591817","cty":"WASHINGTON","id":20261078714,"mun":"EXETER","nc":1,"o":"-71.558518"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.256258,41.700841],"type":"Point"},"properties":{"a":"41.700841","cty":"BRISTOL","id":20261078700,"mun":"BRISTOL","nc":1,"o":"-71.256258"},"type":"Feature"}
 ]}
