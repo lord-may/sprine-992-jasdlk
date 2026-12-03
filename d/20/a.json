@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-78.245407,42.036615],"type":"Point"},"properties":{"EstRest":"12/3/2026 10:15:00 PM","Outages":4,"cause":"","county":"ALLEGANY","crewstatus":"DISP ","customers":39,"hamlet":"LITTLE GENESEE","incidentnumber":"011P4J","incidents":1,"level":"street","opco":"RGE","street":"SANFORD HOLLOW RD","town":"GENESEE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.245407,42.036615],"type":"Point"},"properties":{"EstRest":"12/3/2026 10:15:00 PM","Outages":4,"county":"ALLEGANY","customers":11025,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.639779,43.150858],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:45:00 PM","Outages":83,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.641863,43.149256],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:45:00 PM","Outages":13,"cause":"System Upgrade","county":"MONROE","crewstatus":"ONST ","customers":17,"hamlet":"ROCHESTER","incidentnumber":"011P2B","incidents":1,"level":"street","opco":"RGE","street":"DARIEN ST","town":"ROCHESTER"},"type":"Feature"}
 ]}
