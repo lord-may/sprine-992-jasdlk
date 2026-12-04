@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.42648,41.67599],"type":"Point"},"properties":{"a":"41.67599","cty":"WAYNE","hp":true,"id":8867366,"mun":"CLINTON TWP","nc":34,"ne":{"a":"41.68449","o":"-75.41116"},"o":"-75.42648","sw":{"a":"41.66749","o":"-75.4418"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.14611,41.045152],"type":"Point"},"properties":{"a":"41.045152","cty":"LUZERNE","id":8867378,"mun":"NESCOPECK TWP","nc":2,"o":"-76.14611"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.550346,40.589466],"type":"Point"},"properties":{"a":"40.589466","cty":"SCHUYLKILL","id":8867379,"mun":"PORTER TWP","nc":10,"o":"-76.550346"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.550346,40.589466],"type":"Point"},"properties":{"a":"40.589466","cty":"SCHUYLKILL","id":8867379,"mun":"PORTER TWP","nc":10,"o":"-76.550346"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.461999,40.615793],"type":"Point"},"properties":{"a":"40.615793","cty":"LEHIGH","id":8867380,"mun":"ALLENTOWN","nc":11,"o":"-75.461999"},"type":"Feature"}
 ]}
