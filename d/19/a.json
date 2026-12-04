@@ -1,7 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.591757,42.152494],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:00:00 AM","Outages":22,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.592676,42.154929],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:00:00 AM","Outages":12,"cause":"Lightning","county":"DELAWARE","crewstatus":"ONST ","customers":105,"hamlet":"ARKVILLE","incidentnumber":"011P6B","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 28","town":"MIDDLETOWN T"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.757707,42.918231],"type":"Point"},"properties":{"EstRest":"12/4/2026 1:00:00 PM","Outages":30,"county":"ERIE","customers":157883,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.324155,42.136533],"type":"Point"},"properties":{"EstRest":"12/4/2026 1:00:00 PM","Outages":4,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":30,"hamlet":"ADDISON","incidentnumber":"011P82","incidents":1,"level":"street","opco":"NYSEG","street":"COUNTY ROUTE 21","town":"RATHBONE T"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.324155,42.136533],"type":"Point"},"properties":{"EstRest":"12/4/2026 1:00:00 PM","Outages":4,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.757707,42.918231],"type":"Point"},"properties":{"EstRest":"12/4/2026 1:00:00 PM","Outages":30,"county":"ERIE","customers":157883,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
