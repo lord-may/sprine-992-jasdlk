@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.639779,43.150858],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:45:00 PM","Outages":3,"cause":"System Upgrade","county":"MONROE","crewstatus":"ONST ","customers":13,"hamlet":"ROCHESTER","incidentnumber":"011P2B","incidents":1,"level":"street","opco":"RGE","street":"HORTENSE ST","town":"ROCHESTER"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.639779,43.150858],"type":"Point"},"properties":{"EstRest":"12/3/2026 3:45:00 PM","Outages":6,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.229732,42.983984],"type":"Point"},"properties":{"EstRest":"12/3/2026 11:00:00 PM","Outages":1,"cause":"","county":"ONTARIO","crewstatus":"     ","customers":14,"hamlet":"SHORTSVILLE","incidentnumber":"011P52","incidents":1,"level":"street","opco":"RGE","street":"HACKETT RD","town":"MANCHESTER"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.229732,42.983984],"type":"Point"},"properties":{"EstRest":"12/3/2026 11:00:00 PM","Outages":1,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
