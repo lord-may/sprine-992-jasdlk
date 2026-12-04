@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-75.958327,42.113591],"type":"Point"},"properties":{"EstRest":"12/4/2026 8:45:00 PM","Outages":1,"cause":"","county":"BROOME","crewstatus":"     ","customers":92,"hamlet":"JOHNSON CITY","incidentnumber":"011PCA","incidents":1,"level":"street","opco":"NYSEG","street":"HARRISON ST","town":"JOHNSON CIT V"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.958327,42.113591],"type":"Point"},"properties":{"EstRest":"12/4/2026 8:45:00 PM","Outages":1,"county":"BROOME","customers":91685,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.518811,42.528945],"type":"Point"},"properties":{"EstRest":"12/4/2026 7:00:00 PM","Outages":1,"cause":"","county":"CHENANGO","crewstatus":"DISP ","customers":33,"hamlet":"NORWICH","incidentnumber":"011PBC","incidents":1,"level":"street","opco":"NYSEG","street":"CLINTON ST","town":"NORWICH C"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.518811,42.528945],"type":"Point"},"properties":{"EstRest":"12/4/2026 7:00:00 PM","Outages":1,"county":"CHENANGO","customers":23234,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
