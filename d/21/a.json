@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.203381,44.608784],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 AM","Outages":36,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.211227,44.599879],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 AM","Outages":17,"cause":"","county":"FRANKLIN","crewstatus":"ONST ","customers":17,"hamlet":"WILTON","incidentnumber":"0049QM","incidents":1,"level":"street","opco":"CMP","street":"MASTERMAN AVE","town":"WILTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.437981,44.063462],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:00:00 AM","Outages":7,"cause":"","county":"ANDROSCOGGIN","crewstatus":"DISP ","customers":7,"hamlet":"POLAND","incidentnumber":"0049QT","incidents":1,"level":"street","opco":"CMP","street":"LEVENSON LN","town":"POLAND"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.44329,44.073234],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:00:00 AM","Outages":33,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.543192,44.051069],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:00:00 AM","Outages":20,"cause":"","county":"LINCOLN","crewstatus":"DISP ","customers":22,"hamlet":"NEWCASTLE","incidentnumber":"0049QQ","incidents":1,"level":"street","opco":"CMP","street":"STONEBRIDGE CIR","town":"NEWCASTLE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.543192,44.051069],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:00:00 AM","Outages":20,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
