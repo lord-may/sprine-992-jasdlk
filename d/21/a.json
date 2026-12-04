@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.995724,43.877316],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:30:00 PM","Outages":10,"cause":"","county":"CUMBERLAND","crewstatus":"ONST ","customers":10,"hamlet":"BRUNSWICK","incidentnumber":"0049XP","incidents":1,"level":"street","opco":"CMP","street":"LARRABEE FARM RD","town":"BRUNSWICK"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.99875,43.879254],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:30:00 PM","Outages":56,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.681953,44.566064],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:45:00 PM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"DISP ","customers":1,"hamlet":"OAKLAND","incidentnumber":"0049Y0","incidents":1,"level":"street","opco":"CMP","street":"DUPERRY DR","town":"OAKLAND"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.681953,44.566064],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:45:00 PM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.682678,44.560416],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:45:00 PM","Outages":37,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}

@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.844773,42.198884],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:00:00 PM","Outages":1,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":13,"hamlet":"HORSEHEADS","incidentnumber":"011PAT","incidents":1,"level":"street","opco":"NYSEG","street":"SNAKE HILL RD","town":"HORSEHEADS T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.844773,42.198884],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:00:00 PM","Outages":1,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.518811,42.528945],"type":"Point"},"properties":{"EstRest":"12/4/2026 7:00:00 PM","Outages":1,"cause":"","county":"CHENANGO","crewstatus":"     ","customers":33,"hamlet":"NORWICH","incidentnumber":"011PBC","incidents":1,"level":"street","opco":"NYSEG","street":"CLINTON ST","town":"NORWICH C"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.518811,42.528945],"type":"Point"},"properties":{"EstRest":"12/4/2026 7:00:00 PM","Outages":1,"county":"CHENANGO","customers":23234,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.743226,42.770221],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:25:00 PM","Outages":650,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.753684,42.774404],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:25:00 PM","Outages":1,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":1,"hamlet":"ORCHARD PARK","incidentnumber":"011PBF","incidents":1,"level":"street","opco":"NYSEG","street":"BURBANK DRIVE","town":"ORCHARD PAR T"},"type":"Feature"}
 ]}
