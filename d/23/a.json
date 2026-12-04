@@ -1,4 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.357671,40.205942],"type":"Point"},"properties":{"a":"40.205942","cty":"CUMBERLAND","id":8867395,"mun":"WEST PENNSBORO TWP","nc":1,"o":"-77.357671"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.107289,41.106856],"type":"Point"},"properties":{"a":"41.106856","cty":"LYCOMING","id":8867396,"mun":"WASHINGTON TWP","nc":1,"o":"-77.107289"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.107289,41.106856],"type":"Point"},"properties":{"a":"41.106856","cty":"LYCOMING","id":8867396,"mun":"WASHINGTON TWP","nc":1,"o":"-77.107289"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.053335,41.306353],"type":"Point"},"properties":{"a":"41.306353","cty":"PIKE","id":8867398,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.053335"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.501056,40.954139],"type":"Point"},"properties":{"a":"40.954139","cty":"MONROE","id":8867400,"mun":"POLK TWP","nc":2,"o":"-75.501056"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.736394,40.724975],"type":"Point"},"properties":{"a":"40.724975","cty":"LEHIGH","id":8867401,"mun":"HEIDELBERG TWP","nc":4,"o":"-75.736394"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.550661,40.587817],"type":"Point"},"properties":{"a":"40.587817","cty":"SCHUYLKILL","id":8867402,"mun":"PORTER TWP","nc":8,"o":"-76.550661"},"type":"Feature"}
 ]}
