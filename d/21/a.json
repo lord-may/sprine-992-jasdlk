@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.483006,44.632801],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":344,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.555304,44.372852],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":345,"county":"OXFORD","customers":44093,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.183448,44.658995],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":344,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.555304,44.372852],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:00:00 AM","Outages":345,"county":"OXFORD","customers":44093,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.861633,44.995465],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:30:00 AM","Outages":18,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
