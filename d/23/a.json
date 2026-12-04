@@ -1,12 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.678431,41.401773],"type":"Point"},"properties":{"a":"41.401773","cty":"LACKAWANNA","id":8867421,"mun":"SCRANTON","nc":1,"o":"-75.678431"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.896418,40.152902],"type":"Point"},"properties":{"a":"40.152902","cty":"BERKS","id":8867461,"mun":"CAERNARVON TWP","nc":3,"o":"-75.896418"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.611496,41.151485],"type":"Point"},"properties":{"a":"41.151485","cty":"LUZERNE","id":8867463,"mun":"BUCK TWP","nc":1,"o":"-75.611496"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.210526,40.217819],"type":"Point"},"properties":{"a":"40.217819","cty":"LANCASTER","id":8867494,"mun":"CLAY TWP","nc":2,"o":"-76.210526"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.77679,41.111372],"type":"Point"},"properties":{"a":"41.111372","cty":"LUZERNE","id":8867502,"mun":"PENN LAKE PARK BORO","nc":2,"o":"-75.77679"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554961,41.489885],"type":"Point"},"properties":{"a":"41.489885","cty":"LACKAWANNA","id":8867518,"mun":"ARCHBALD BORO","nc":15,"o":"-75.554961"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.080568,40.99404],"type":"Point"},"properties":{"a":"40.99404","cty":"LUZERNE","id":8867537,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.080568"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.25852,40.451471],"type":"Point"},"properties":{"a":"40.451471","cty":"BUCKS","id":8867538,"mun":"HAYCOCK TWP","nc":2,"o":"-75.25852"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.668358,40.757178],"type":"Point"},"properties":{"a":"40.757178","cty":"LEHIGH","id":8867546,"mun":"WASHINGTON TWP","nc":2,"o":"-75.668358"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.176849,41.469742],"type":"Point"},"properties":{"a":"41.469742","cty":"WAYNE","id":8867552,"mun":"PALMYRA TWP","nc":6,"o":"-75.176849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29687,40.61604],"type":"Point"},"properties":{"a":"40.61604","cty":"NORTHAMPTON","hp":true,"id":8867557,"mun":"BETHLEHEM","nc":38,"ne":{"a":"40.6203","o":"-75.29103"},"o":"-75.29687","sw":{"a":"40.61177","o":"-75.30271"}},"type":"Feature"},
@@ -15,9 +11,10 @@
 {"geometry":{"coordinates":[-76.379935,40.557691],"type":"Point"},"properties":{"a":"40.557691","cty":"SCHUYLKILL","id":8867593,"mun":"PINE GROVE TWP","nc":2,"o":"-76.379935"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.088588,41.321319],"type":"Point"},"properties":{"a":"41.321319","cty":"LYCOMING","id":8867600,"mun":"HEPBURN TWP","nc":10,"o":"-77.088588"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.367053,41.473521],"type":"Point"},"properties":{"a":"41.473521","cty":"WAYNE","id":8867605,"mun":"LAKE TWP","nc":1,"o":"-75.367053"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.89209,40.270093],"type":"Point"},"properties":{"a":"40.270093","cty":"DAUPHIN","id":8867608,"mun":"HARRISBURG","nc":41,"o":"-76.89209"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.321189,40.635621],"type":"Point"},"properties":{"a":"40.635621","cty":"NORTHAMPTON","id":8867619,"mun":"BETHLEHEM TWP","nc":2,"o":"-75.321189"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.828126,41.201066],"type":"Point"},"properties":{"a":"41.201066","cty":"LUZERNE","id":8867630,"mun":"BEAR CREEK TWP","nc":4,"o":"-75.828126"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.388096,40.624024],"type":"Point"},"properties":{"a":"40.624024","cty":"LEHIGH","id":8867634,"mun":"BETHLEHEM","nc":18,"o":"-75.388096"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.000505,40.95988],"type":"Point"},"properties":{"a":"40.95988","cty":"LUZERNE","id":8867635,"mun":"WEST HAZLETON BORO","nc":12,"o":"-76.000505"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.000505,40.95988],"type":"Point"},"properties":{"a":"40.95988","cty":"LUZERNE","id":8867635,"mun":"WEST HAZLETON BORO","nc":12,"o":"-76.000505"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.08553,40.2712],"type":"Point"},"properties":{"a":"40.2712","cty":"CUMBERLAND","hp":true,"id":8867640,"mun":"SILVER SPRING TWP","nc":25,"ne":{"a":"40.27399","o":"-77.07953"},"o":"-77.08553","sw":{"a":"40.26841","o":"-77.09153"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.794363,40.682607],"type":"Point"},"properties":{"a":"40.682607","cty":"NORTHUMBERLAND","id":8867647,"mun":"JORDAN TWP","nc":4,"o":"-76.794363"},"type":"Feature"}
 ]}

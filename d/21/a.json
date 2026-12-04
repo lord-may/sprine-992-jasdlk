@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.700554,44.174621],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 PM","Outages":354,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.703015,44.158554],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 PM","Outages":5,"cause":"Tree","county":"OXFORD","crewstatus":"ONST ","customers":5,"hamlet":"WATERFORD","incidentnumber":"0049WX","incidents":1,"level":"street","opco":"CMP","street":"VIEW DR","town":"WATERFORD"},"type":"Feature"},
 {"geometry":{"coordinates":[-68.895234,44.521183],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:15:00 PM","Outages":1,"cause":"","county":"WALDO","crewstatus":"ENRT ","customers":6,"hamlet":"STOCKTON SPRINGS","incidentnumber":"0049X2","incidents":1,"level":"street","opco":"CMP","street":"COUNTY RD","town":"STOCKTON SPRINGS"},"type":"Feature"},
 {"geometry":{"coordinates":[-68.895234,44.521183],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:15:00 PM","Outages":1,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
