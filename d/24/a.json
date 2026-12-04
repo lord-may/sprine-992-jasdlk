@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.28274,41.732649],"type":"Point"},"properties":{"a":"41.732649","cty":"BRISTOL","id":20261078793,"mun":"WARREN","nc":1,"o":"-71.28274"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.65785,41.66356],"type":"Point"},"properties":{"a":"41.66356","cty":"KENT","hp":true,"id":20261078795,"mun":"COVENTRY","nc":28,"ne":{"a":"41.66767","o":"-71.6548"},"o":"-71.65785","sw":{"a":"41.65946","o":"-71.6609"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.448197,41.661724],"type":"Point"},"properties":{"a":"41.661724","cty":"KENT","id":20261078798,"mun":"EAST GREENWICH","nc":1,"o":"-71.448197"},"type":"Feature"}
 ]}
