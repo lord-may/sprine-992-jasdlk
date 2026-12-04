@@ -5,7 +5,6 @@
 {"geometry":{"coordinates":[-76.211321,40.085441],"type":"Point"},"properties":{"a":"40.085441","cty":"LANCASTER","id":8867406,"mun":"UPPER LEACOCK TWP","nc":14,"o":"-76.211321"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.400119,41.011779],"type":"Point"},"properties":{"a":"41.011779","cty":"COLUMBIA","id":8867409,"mun":"SCOTT TWP","nc":7,"o":"-76.400119"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.344664,40.63433],"type":"Point"},"properties":{"a":"40.63433","cty":"NORTHAMPTON","id":8867416,"mun":"BETHLEHEM","nc":19,"o":"-75.344664"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.329887,41.053199],"type":"Point"},"properties":{"a":"41.053199","cty":"MONROE","id":8867417,"mun":"POCONO TWP","nc":1,"o":"-75.329887"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.678431,41.401773],"type":"Point"},"properties":{"a":"41.401773","cty":"LACKAWANNA","id":8867421,"mun":"SCRANTON","nc":1,"o":"-75.678431"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.482734,40.676482],"type":"Point"},"properties":{"a":"40.676482","cty":"NORTHAMPTON","id":8867437,"mun":"NORTHAMPTON BORO","nc":14,"o":"-75.482734"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46996,40.628229],"type":"Point"},"properties":{"a":"40.628229","cty":"LEHIGH","id":8867443,"mun":"WHITEHALL TWP","nc":3,"o":"-75.46996"},"type":"Feature"},
@@ -23,9 +22,12 @@
 {"geometry":{"coordinates":[-76.978043,40.841139],"type":"Point"},"properties":{"a":"40.841139","cty":"SNYDER","id":8867472,"mun":"JACKSON TWP","nc":1,"o":"-76.978043"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26311,40.27161],"type":"Point"},"properties":{"a":"40.27161","cty":"LEBANON","hp":true,"id":8867475,"mun":"HEIDELBERG TWP","nc":25,"ne":{"a":"40.27844","o":"-76.25669"},"o":"-76.26311","sw":{"a":"40.26479","o":"-76.26952"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.910556,40.097292],"type":"Point"},"properties":{"a":"40.097292","cty":"CHESTER","id":8867476,"mun":"HONEYBROOK TWP","nc":7,"o":"-75.910556"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.851018,40.333198],"type":"Point"},"properties":{"a":"40.333198","cty":"DAUPHIN","id":8867481,"mun":"SUSQUEHANNA TWP","nc":4,"o":"-76.851018"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.002383,40.959561],"type":"Point"},"properties":{"a":"40.959561","cty":"LUZERNE","id":8867482,"mun":"WEST HAZLETON BORO","nc":10,"o":"-76.002383"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.364652,40.940802],"type":"Point"},"properties":{"a":"40.940802","cty":"MONROE","id":8867485,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.364652"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.430078,40.352435],"type":"Point"},"properties":{"a":"40.352435","cty":"PERRY","id":8867489,"mun":"SOUTHWEST MADISON TWP","nc":3,"o":"-77.430078"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.47376,40.58988],"type":"Point"},"properties":{"a":"40.58988","cty":"LEHIGH","id":8867490,"mun":"ALLENTOWN","nc":16,"o":"-75.47376"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.47376,40.58988],"type":"Point"},"properties":{"a":"40.58988","cty":"LEHIGH","id":8867490,"mun":"ALLENTOWN","nc":16,"o":"-75.47376"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.988621,40.326682],"type":"Point"},"properties":{"a":"40.326682","cty":"BERKS","id":8867492,"mun":"SPRING TWP","nc":11,"o":"-75.988621"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.210526,40.217819],"type":"Point"},"properties":{"a":"40.217819","cty":"LANCASTER","id":8867494,"mun":"CLAY TWP","nc":2,"o":"-76.210526"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.678431,41.401773],"type":"Point"},"properties":{"a":"41.401773","cty":"LACKAWANNA","id":8867495,"mun":"SCRANTON","nc":1,"o":"-75.678431"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.828846,40.780176],"type":"Point"},"properties":{"a":"40.780176","cty":"NORTHUMBERLAND","id":8867497,"mun":"LOWER AUGUSTA TWP","nc":3,"o":"-76.828846"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.053335,41.306353],"type":"Point"},"properties":{"a":"41.306353","cty":"PIKE","id":8867498,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.053335"},"type":"Feature"}
 ]}
