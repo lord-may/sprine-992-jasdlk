@@ -1,12 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.29687,40.61604],"type":"Point"},"properties":{"a":"40.61604","cty":"NORTHAMPTON","hp":true,"id":8867557,"mun":"BETHLEHEM","nc":38,"ne":{"a":"40.6203","o":"-75.29103"},"o":"-75.29687","sw":{"a":"40.61177","o":"-75.30271"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.378318,40.05191],"type":"Point"},"properties":{"a":"40.05191","cty":"LANCASTER","id":8867559,"mun":"EAST HEMPFIELD TWP","nc":3,"o":"-76.378318"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.913894,40.820208],"type":"Point"},"properties":{"a":"40.820208","cty":"SCHUYLKILL","id":8867660,"mun":"COALDALE BORO","nc":1,"o":"-75.913894"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.501855,40.609876],"type":"Point"},"properties":{"a":"40.609876","cty":"LEHIGH","id":8867688,"mun":"ALLENTOWN","nc":14,"o":"-75.501855"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.864806,40.269539],"type":"Point"},"properties":{"a":"40.269539","cty":"DAUPHIN","id":8867689,"mun":"HARRISBURG","nc":1,"o":"-76.864806"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.0376,39.98764],"type":"Point"},"properties":{"a":"39.98764","cty":"LANCASTER","hp":true,"id":8867691,"mun":"PARADISE TWP","nc":96,"ne":{"a":"39.99305","o":"-76.01974"},"o":"-76.0376","sw":{"a":"39.98223","o":"-76.05546"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554475,41.174121],"type":"Point"},"properties":{"a":"41.174121","cty":"MONROE","id":8867696,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.554475"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.403703,41.765834],"type":"Point"},"properties":{"a":"41.765834","cty":"WAYNE","id":8867707,"mun":"MOUNT PLEASANT TWP","nc":4,"o":"-75.403703"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.28289,41.65002],"type":"Point"},"properties":{"a":"41.65002","cty":"WAYNE","hp":true,"id":8867720,"mun":"DYBERRY TWP","nc":17,"ne":{"a":"41.6538","o":"-75.27976"},"o":"-75.28289","sw":{"a":"41.64623","o":"-75.28601"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.248647,41.361699],"type":"Point"},"properties":{"a":"41.361699","cty":"PIKE","id":8867723,"mun":"PALMYRA TWP","nc":4,"o":"-75.248647"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.248647,41.361699],"type":"Point"},"properties":{"a":"41.361699","cty":"PIKE","id":8867723,"mun":"PALMYRA TWP","nc":4,"o":"-75.248647"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.398708,40.602243],"type":"Point"},"properties":{"a":"40.602243","cty":"LEHIGH","id":8867726,"mun":"FOUNTAIN HILL BORO","nc":3,"o":"-75.398708"},"type":"Feature"}
 ]}
