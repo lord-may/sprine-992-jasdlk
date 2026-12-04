@@ -1,5 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.183448,44.658995],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":344,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.555304,44.372852],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:00:00 AM","Outages":345,"county":"OXFORD","customers":44093,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.471528,44.622075],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":3,"cause":"","county":"FRANKLIN","crewstatus":"ONST ","customers":3,"hamlet":"CARTHAGE","incidentnumber":"0049R8","incidents":1,"level":"street","opco":"CMP","street":"DIXFIELD RD","town":"CARTHAGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.487733,44.624814],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:15:00 AM","Outages":279,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.555304,44.372852],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:00:00 AM","Outages":346,"county":"OXFORD","customers":44093,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.280179,45.200031],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:00:00 AM","Outages":95,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.299067,45.207706],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:00:00 AM","Outages":38,"cause":"","county":"PISCATAQUIS","crewstatus":"     ","customers":38,"hamlet":"GUILFORD","incidentnumber":"0049RG","incidents":1,"level":"street","opco":"CMP","street":"SEBEC SHORE RD","town":"GUILFORD"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.861633,44.995465],"type":"Point"},"properties":{"EstRest":"12/4/2026 5:30:00 AM","Outages":18,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
