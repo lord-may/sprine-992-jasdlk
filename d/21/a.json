@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.203381,44.608784],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 AM","Outages":36,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.211227,44.599879],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 AM","Outages":17,"cause":"","county":"FRANKLIN","crewstatus":"DISP ","customers":17,"hamlet":"WILTON","incidentnumber":"0049QM","incidents":1,"level":"street","opco":"CMP","street":"MASTERMAN AVE","town":"WILTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.211227,44.599879],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:00:00 AM","Outages":17,"cause":"","county":"FRANKLIN","crewstatus":"ONST ","customers":17,"hamlet":"WILTON","incidentnumber":"0049QM","incidents":1,"level":"street","opco":"CMP","street":"MASTERMAN AVE","town":"WILTON"},"type":"Feature"}
 ]}
