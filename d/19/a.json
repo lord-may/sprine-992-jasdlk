@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.591757,42.152494],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:00:00 AM","Outages":22,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.592676,42.154929],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:00:00 AM","Outages":12,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":105,"hamlet":"ARKVILLE","incidentnumber":"011P6B","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 28","town":"MIDDLETOWN T"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.592676,42.154929],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:00:00 AM","Outages":12,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":105,"hamlet":"ARKVILLE","incidentnumber":"011P6B","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 28","town":"MIDDLETOWN T"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.757707,42.918231],"type":"Point"},"properties":{"EstRest":"12/4/2026 12:00:00 PM","Outages":18,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":80,"hamlet":"BUFFALO","incidentnumber":"011P6J","incidents":1,"level":"street","opco":"NYSEG","street":"FATH DR","town":"CHEEKTOWAGA T"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.757707,42.918231],"type":"Point"},"properties":{"EstRest":"12/4/2026 12:00:00 PM","Outages":18,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
