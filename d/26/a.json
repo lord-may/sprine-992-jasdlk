@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-71.407594,43.633523],[-71.406857,43.634959],[-71.407253,43.635102],[-71.408358,43.635245],[-71.409049,43.633672],[-71.407594,43.633523]]],"type":"Polygon"},{"coordinates":[-71.407953,43.634374],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Emergency Outage for Danger Tree Removal. ETR is 4:00pm","estimateTime":1796418000000,"id":"596634","nbrOut":10,"timeOff":1796393100619},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-71.407594,43.633523],[-71.406857,43.634959],[-71.407253,43.635102],[-71.408358,43.635245],[-71.409049,43.633672],[-71.407594,43.633523]]],"type":"Polygon"},{"coordinates":[-71.407953,43.634374],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Emergency Outage for Danger Tree Removal. ETR is 4:00pm","estimateTime":1796418000000,"id":"596634","nbrOut":10,"timeOff":1796393100619},"type":"Feature"},
+{"geometry":{"coordinates":[-71.512014,43.673456],"type":"Point"},"properties":{"id":"596642","nbrOut":1,"timeOff":1796405227807},"type":"Feature"},
+{"geometry":{"coordinates":[-71.515607,43.676698],"type":"Point"},"properties":{"id":"596643","nbrOut":1,"timeOff":1796405346767},"type":"Feature"}
 ]}

@@ -15,14 +15,12 @@
 {"geometry":{"coordinates":[-76.210526,40.217819],"type":"Point"},"properties":{"a":"40.217819","cty":"LANCASTER","id":8867494,"mun":"CLAY TWP","nc":2,"o":"-76.210526"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.77679,41.111372],"type":"Point"},"properties":{"a":"41.111372","cty":"LUZERNE","id":8867502,"mun":"PENN LAKE PARK BORO","nc":2,"o":"-75.77679"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.870624,40.828228],"type":"Point"},"properties":{"a":"40.828228","cty":"CARBON","id":8867504,"mun":"SUMMIT HILL BORO","nc":7,"o":"-75.870624"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.565981,41.364811],"type":"Point"},"properties":{"a":"41.364811","cty":"LACKAWANNA","id":8867505,"mun":"ROARING BROOK TWP","nc":1,"o":"-75.565981"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.21662,39.722994],"type":"Point"},"properties":{"a":"39.722994","cty":"LANCASTER","id":8867514,"mun":"FULTON TWP","nc":8,"o":"-76.21662"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554961,41.489885],"type":"Point"},"properties":{"a":"41.489885","cty":"LACKAWANNA","id":8867518,"mun":"ARCHBALD BORO","nc":15,"o":"-75.554961"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475816,40.59679],"type":"Point"},"properties":{"a":"40.59679","cty":"LEHIGH","id":8867530,"mun":"ALLENTOWN","nc":1,"o":"-75.475816"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.893659,40.120621],"type":"Point"},"properties":{"a":"40.120621","cty":"YORK","id":8867533,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.893659"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.080568,40.99404],"type":"Point"},"properties":{"a":"40.99404","cty":"LUZERNE","id":8867537,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.080568"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.25852,40.451471],"type":"Point"},"properties":{"a":"40.451471","cty":"BUCKS","id":8867538,"mun":"HAYCOCK TWP","nc":2,"o":"-75.25852"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.217746,41.550347],"type":"Point"},"properties":{"a":"41.550347","cty":"WAYNE","id":8867542,"mun":"TEXAS TWP","nc":1,"o":"-75.217746"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.668358,40.757178],"type":"Point"},"properties":{"a":"40.757178","cty":"LEHIGH","id":8867546,"mun":"WASHINGTON TWP","nc":2,"o":"-75.668358"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.176849,41.469742],"type":"Point"},"properties":{"a":"41.469742","cty":"WAYNE","id":8867552,"mun":"PALMYRA TWP","nc":6,"o":"-75.176849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29687,40.61604],"type":"Point"},"properties":{"a":"40.61604","cty":"NORTHAMPTON","hp":true,"id":8867557,"mun":"BETHLEHEM","nc":38,"ne":{"a":"40.6203","o":"-75.29103"},"o":"-75.29687","sw":{"a":"40.61177","o":"-75.30271"}},"type":"Feature"},
@@ -32,6 +30,8 @@
 {"geometry":{"coordinates":[-75.776598,41.113127],"type":"Point"},"properties":{"a":"41.113127","cty":"LUZERNE","id":8867585,"mun":"PENN LAKE PARK BORO","nc":5,"o":"-75.776598"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.131046,39.752724],"type":"Point"},"properties":{"a":"39.752724","cty":"LANCASTER","id":8867591,"mun":"LITTLE BRITAIN TWP","nc":3,"o":"-76.131046"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.379935,40.557691],"type":"Point"},"properties":{"a":"40.557691","cty":"SCHUYLKILL","id":8867593,"mun":"PINE GROVE TWP","nc":2,"o":"-76.379935"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.433052,41.673175],"type":"Point"},"properties":{"a":"41.673175","cty":"WAYNE","id":8867595,"mun":"CLINTON TWP","nc":1,"o":"-75.433052"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.398708,40.602243],"type":"Point"},"properties":{"a":"40.602243","cty":"LEHIGH","id":8867597,"mun":"FOUNTAIN HILL BORO","nc":3,"o":"-75.398708"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.398708,40.602243],"type":"Point"},"properties":{"a":"40.602243","cty":"LEHIGH","id":8867597,"mun":"FOUNTAIN HILL BORO","nc":3,"o":"-75.398708"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.088588,41.321319],"type":"Point"},"properties":{"a":"41.321319","cty":"LYCOMING","id":8867600,"mun":"HEPBURN TWP","nc":10,"o":"-77.088588"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.367053,41.473521],"type":"Point"},"properties":{"a":"41.473521","cty":"WAYNE","id":8867605,"mun":"LAKE TWP","nc":1,"o":"-75.367053"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.89209,40.270093],"type":"Point"},"properties":{"a":"40.270093","cty":"DAUPHIN","id":8867608,"mun":"HARRISBURG","nc":41,"o":"-76.89209"},"type":"Feature"}
 ]}
