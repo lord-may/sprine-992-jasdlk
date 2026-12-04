@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-73.74322,40.71902],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"ASN","cust_a":{"val":1},"etr":"2026-12-04T12:00:00-0500","outages":null,"reported_problem":"No Lights","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.81465,40.76992],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"ASN","cust_a":{"val":2},"etr":"2026-12-04T10:30:00-0500","outages":null,"reported_problem":null,"title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.87642,40.8251],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"DSP","cust_a":{"val":1},"etr":"2026-12-04T11:30:00-0500","outages":null,"reported_problem":null,"title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.93741,40.69473],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"DSP","cust_a":{"val":1},"etr":"2026-12-04T10:00:00-0500","outages":null,"reported_problem":"No Lights","title":"Outage Information"},"type":"Feature"}
