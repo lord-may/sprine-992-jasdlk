@@ -4,5 +4,6 @@
 {"geometry":{"geometries":[{"coordinates":[[[-71.181389,44.148295],[-71.181272,44.14992],[-71.181802,44.14865],[-71.181389,44.148295]]],"type":"Polygon"},{"coordinates":[-71.181488,44.148953],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"The outage affecting your area is caused by trees with wires down. Crews are on scene making repairs. Estimated time of restoration is 2:45 AM","estimateTime":1796370300000,"id":"596597","nbrOut":5,"timeOff":1796355708868},"type":"Feature"},
 {"geometry":{"coordinates":[-71.159542,44.143861],"type":"Point"},"properties":{"id":"596598","nbrOut":1,"timeOff":1796358700534},"type":"Feature"},
 {"geometry":{"coordinates":[-71.20815,44.16201],"type":"Point"},"properties":{"id":"596600","nbrOut":1,"timeOff":1796367510986},"type":"Feature"},
-{"geometry":{"coordinates":[-71.703786,44.031331],"type":"Point"},"properties":{"id":"596601","nbrOut":1,"timeOff":1796367806427},"type":"Feature"}
+{"geometry":{"coordinates":[-71.703786,44.031331],"type":"Point"},"properties":{"id":"596601","nbrOut":1,"timeOff":1796367806427},"type":"Feature"},
+{"geometry":{"coordinates":[-71.177311,44.166599],"type":"Point"},"properties":{"id":"596603","nbrOut":1,"timeOff":1796370398328},"type":"Feature"}
 ]}
