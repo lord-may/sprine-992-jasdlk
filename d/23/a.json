@@ -2,12 +2,8 @@
 {"geometry":{"coordinates":[-75.678431,41.401773],"type":"Point"},"properties":{"a":"41.401773","cty":"LACKAWANNA","id":8867421,"mun":"SCRANTON","nc":1,"o":"-75.678431"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.896418,40.152902],"type":"Point"},"properties":{"a":"40.152902","cty":"BERKS","id":8867461,"mun":"CAERNARVON TWP","nc":3,"o":"-75.896418"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.611496,41.151485],"type":"Point"},"properties":{"a":"41.151485","cty":"LUZERNE","id":8867463,"mun":"BUCK TWP","nc":1,"o":"-75.611496"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.002383,40.959561],"type":"Point"},"properties":{"a":"40.959561","cty":"LUZERNE","id":8867482,"mun":"WEST HAZLETON BORO","nc":10,"o":"-76.002383"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.364652,40.940802],"type":"Point"},"properties":{"a":"40.940802","cty":"MONROE","id":8867485,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.364652"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.988621,40.326682],"type":"Point"},"properties":{"a":"40.326682","cty":"BERKS","id":8867492,"mun":"SPRING TWP","nc":11,"o":"-75.988621"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.210526,40.217819],"type":"Point"},"properties":{"a":"40.217819","cty":"LANCASTER","id":8867494,"mun":"CLAY TWP","nc":2,"o":"-76.210526"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.77679,41.111372],"type":"Point"},"properties":{"a":"41.111372","cty":"LUZERNE","id":8867502,"mun":"PENN LAKE PARK BORO","nc":2,"o":"-75.77679"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.21662,39.722994],"type":"Point"},"properties":{"a":"39.722994","cty":"LANCASTER","id":8867514,"mun":"FULTON TWP","nc":8,"o":"-76.21662"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554961,41.489885],"type":"Point"},"properties":{"a":"41.489885","cty":"LACKAWANNA","id":8867518,"mun":"ARCHBALD BORO","nc":15,"o":"-75.554961"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.080568,40.99404],"type":"Point"},"properties":{"a":"40.99404","cty":"LUZERNE","id":8867537,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.080568"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.25852,40.451471],"type":"Point"},"properties":{"a":"40.451471","cty":"BUCKS","id":8867538,"mun":"HAYCOCK TWP","nc":2,"o":"-75.25852"},"type":"Feature"},
@@ -21,5 +17,7 @@
 {"geometry":{"coordinates":[-75.367053,41.473521],"type":"Point"},"properties":{"a":"41.473521","cty":"WAYNE","id":8867605,"mun":"LAKE TWP","nc":1,"o":"-75.367053"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89209,40.270093],"type":"Point"},"properties":{"a":"40.270093","cty":"DAUPHIN","id":8867608,"mun":"HARRISBURG","nc":41,"o":"-76.89209"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.321189,40.635621],"type":"Point"},"properties":{"a":"40.635621","cty":"NORTHAMPTON","id":8867619,"mun":"BETHLEHEM TWP","nc":2,"o":"-75.321189"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.834892,41.200975],"type":"Point"},"properties":{"a":"41.200975","cty":"LUZERNE","id":8867628,"mun":"BEAR CREEK TWP","nc":1,"o":"-75.834892"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.828126,41.201066],"type":"Point"},"properties":{"a":"41.201066","cty":"LUZERNE","id":8867630,"mun":"BEAR CREEK TWP","nc":4,"o":"-75.828126"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.388096,40.624024],"type":"Point"},"properties":{"a":"40.624024","cty":"LEHIGH","id":8867634,"mun":"BETHLEHEM","nc":18,"o":"-75.388096"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.000505,40.95988],"type":"Point"},"properties":{"a":"40.95988","cty":"LUZERNE","id":8867635,"mun":"WEST HAZLETON BORO","nc":12,"o":"-76.000505"},"type":"Feature"}
 ]}
