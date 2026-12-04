@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.511289,44.466198],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:30:00 PM","Outages":38,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.827787,43.910348],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:30:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"     ","customers":40,"hamlet":"BATH","incidentnumber":"0049YF","incidents":1,"level":"street","opco":"CMP","street":"FLORAL ST","town":"BATH"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.682678,44.560416],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:30:00 PM","Outages":47,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.827787,43.910348],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:30:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"DISP ","customers":40,"hamlet":"BATH","incidentnumber":"0049YF","incidents":1,"level":"street","opco":"CMP","street":"FLORAL ST","town":"BATH"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.827787,43.910348],"type":"Point"},"properties":{"EstRest":"12/4/2026 6:30:00 PM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}

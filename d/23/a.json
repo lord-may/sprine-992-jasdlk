@@ -6,5 +6,10 @@
 {"geometry":{"coordinates":[-75.554475,41.174121],"type":"Point"},"properties":{"a":"41.174121","cty":"MONROE","id":8867696,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.554475"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.403703,41.765834],"type":"Point"},"properties":{"a":"41.765834","cty":"WAYNE","id":8867707,"mun":"MOUNT PLEASANT TWP","nc":4,"o":"-75.403703"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.248647,41.361699],"type":"Point"},"properties":{"a":"41.361699","cty":"PIKE","id":8867723,"mun":"PALMYRA TWP","nc":4,"o":"-75.248647"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.398708,40.602243],"type":"Point"},"properties":{"a":"40.602243","cty":"LEHIGH","id":8867726,"mun":"FOUNTAIN HILL BORO","nc":3,"o":"-75.398708"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.398708,40.602243],"type":"Point"},"properties":{"a":"40.602243","cty":"LEHIGH","id":8867726,"mun":"FOUNTAIN HILL BORO","nc":3,"o":"-75.398708"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.301484,40.613554],"type":"Point"},"properties":{"a":"40.613554","cty":"NORTHAMPTON","id":8867729,"mun":"LOWER SAUCON TWP","nc":1,"o":"-75.301484"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.0094,40.35243],"type":"Point"},"properties":{"a":"40.35243","cty":"PERRY","hp":true,"id":8867732,"mun":"PENN TWP","nc":42,"ne":{"a":"40.35444","o":"-77.00686"},"o":"-77.0094","sw":{"a":"40.35043","o":"-77.01193"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.596642,41.549813],"type":"Point"},"properties":{"a":"41.549813","cty":"LACKAWANNA","id":8867735,"mun":"SCOTT TWP","nc":4,"o":"-75.596642"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.96217,40.33918],"type":"Point"},"properties":{"a":"40.33918","cty":"PERRY","hp":true,"id":8867736,"mun":"RYE TWP","nc":57,"ne":{"a":"40.34282","o":"-76.95907"},"o":"-76.96217","sw":{"a":"40.33554","o":"-76.96528"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.862005,41.268465],"type":"Point"},"properties":{"a":"41.268465","cty":"LUZERNE","id":8867737,"mun":"PLAINS TWP","nc":1,"o":"-75.862005"},"type":"Feature"}
 ]}
