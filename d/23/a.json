@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-75.678431,41.401773],"type":"Point"},"properties":{"a":"41.401773","cty":"LACKAWANNA","id":8867421,"mun":"SCRANTON","nc":1,"o":"-75.678431"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.482734,40.676482],"type":"Point"},"properties":{"a":"40.676482","cty":"NORTHAMPTON","id":8867437,"mun":"NORTHAMPTON BORO","nc":14,"o":"-75.482734"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46996,40.628229],"type":"Point"},"properties":{"a":"40.628229","cty":"LEHIGH","id":8867443,"mun":"WHITEHALL TWP","nc":3,"o":"-75.46996"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.462469,41.117356],"type":"Point"},"properties":{"a":"41.117356","cty":"MONROE","id":8867451,"mun":"TOBYHANNA TWP","nc":3,"o":"-75.462469"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.135357,40.477688],"type":"Point"},"properties":{"a":"40.477688","cty":"PERRY","id":8867458,"mun":"NEWPORT BORO","nc":10,"o":"-77.135357"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.457349,40.587311],"type":"Point"},"properties":{"a":"40.587311","cty":"LEHIGH","id":8867460,"mun":"ALLENTOWN","nc":4,"o":"-75.457349"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.896418,40.152902],"type":"Point"},"properties":{"a":"40.152902","cty":"BERKS","id":8867461,"mun":"CAERNARVON TWP","nc":3,"o":"-75.896418"},"type":"Feature"},
@@ -29,9 +28,14 @@
 {"geometry":{"coordinates":[-75.870624,40.828228],"type":"Point"},"properties":{"a":"40.828228","cty":"CARBON","id":8867504,"mun":"SUMMIT HILL BORO","nc":7,"o":"-75.870624"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.565981,41.364811],"type":"Point"},"properties":{"a":"41.364811","cty":"LACKAWANNA","id":8867505,"mun":"ROARING BROOK TWP","nc":1,"o":"-75.565981"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.85142,40.42389],"type":"Point"},"properties":{"a":"40.42389","cty":"DAUPHIN","hp":true,"id":8867511,"mun":"MIDDLE PAXTON TWP","nc":53,"ne":{"a":"40.43643","o":"-76.80624"},"o":"-76.85142","sw":{"a":"40.41134","o":"-76.89659"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.575456,41.152197],"type":"Point"},"properties":{"a":"41.152197","cty":"MONROE","id":8867512,"mun":"TOBYHANNA TWP","nc":3,"o":"-75.575456"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.21662,39.722994],"type":"Point"},"properties":{"a":"39.722994","cty":"LANCASTER","id":8867514,"mun":"FULTON TWP","nc":8,"o":"-76.21662"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554961,41.489885],"type":"Point"},"properties":{"a":"41.489885","cty":"LACKAWANNA","id":8867518,"mun":"ARCHBALD BORO","nc":15,"o":"-75.554961"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554475,41.174121],"type":"Point"},"properties":{"a":"41.174121","cty":"MONROE","id":8867520,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.554475"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.846648,40.28932],"type":"Point"},"properties":{"a":"40.28932","cty":"DAUPHIN","id":8867529,"mun":"SUSQUEHANNA TWP","nc":17,"o":"-76.846648"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.475816,40.59679],"type":"Point"},"properties":{"a":"40.59679","cty":"LEHIGH","id":8867530,"mun":"ALLENTOWN","nc":1,"o":"-75.475816"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.893659,40.120621],"type":"Point"},"properties":{"a":"40.120621","cty":"YORK","id":8867533,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.893659"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.46729,40.76648],"type":"Point"},"properties":{"a":"40.76648","cty":"NORTHAMPTON","hp":true,"id":8867535,"mun":"MOORE TWP","nc":420,"ne":{"a":"40.77956","o":"-75.43011"},"o":"-75.46729","sw":{"a":"40.7534","o":"-75.50446"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.080568,40.99404],"type":"Point"},"properties":{"a":"40.99404","cty":"LUZERNE","id":8867537,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.080568"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.25852,40.451471],"type":"Point"},"properties":{"a":"40.451471","cty":"BUCKS","id":8867538,"mun":"HAYCOCK TWP","nc":2,"o":"-75.25852"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.217746,41.550347],"type":"Point"},"properties":{"a":"41.550347","cty":"WAYNE","id":8867542,"mun":"TEXAS TWP","nc":1,"o":"-75.217746"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.668358,40.757178],"type":"Point"},"properties":{"a":"40.757178","cty":"LEHIGH","id":8867546,"mun":"WASHINGTON TWP","nc":2,"o":"-75.668358"},"type":"Feature"}
 ]}
