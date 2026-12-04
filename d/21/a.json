@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.422601,44.751426],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"     ","customers":1,"hamlet":"WELD","incidentnumber":"0049QH","incidents":1,"level":"street","opco":"CMP","street":"MASTERMAN NBRHD RD","town":"WELD"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.434911,44.690966],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":1005,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.320593,44.637431],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":16,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.322785,44.640064],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":14,"cause":"","county":"KNOX","crewstatus":"     ","customers":14,"hamlet":"WASHINGTON","incidentnumber":"0049QH","incidents":1,"level":"street","opco":"CMP","street":"WELD RD","town":"WASHINGTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.418607,44.661068],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:45:00 AM","Outages":1020,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.320593,44.637431],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":1,"cause":"","county":"KNOX","crewstatus":"     ","customers":1,"hamlet":"WASHINGTON","incidentnumber":"0049QH","incidents":1,"level":"street","opco":"CMP","street":"MARCY LN","town":"WASHINGTON"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.337475,44.657706],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 AM","Outages":16,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
