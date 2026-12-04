@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.059544,42.13702],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:45:00 PM","Outages":13,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.059544,42.13702],"type":"Point"},"properties":{"EstRest":"12/4/2026 3:45:00 PM","Outages":3,"cause":"System Upgrade","county":"STEUBEN","crewstatus":"DISP ","customers":54,"hamlet":"CORNING","incidentnumber":"011PAE","incidents":1,"level":"street","opco":"NYSEG","street":"W 6TH ST","town":"CORNING C"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.564069,41.622759],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:45:00 PM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":12,"hamlet":"ROCK HILL","incidentnumber":"011PAG","incidents":1,"level":"street","opco":"NYSEG","street":"SECOND RD","town":"THOMPSON T"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.564069,41.622759],"type":"Point"},"properties":{"EstRest":"12/4/2026 4:45:00 PM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.564069,41.622759],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":12,"hamlet":"ROCK HILL","incidentnumber":"011PAG","incidents":1,"level":"street","opco":"NYSEG","street":"SECOND RD","town":"THOMPSON T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.564069,41.622759],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}

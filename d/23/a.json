@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.554961,41.489885],"type":"Point"},"properties":{"a":"41.489885","cty":"LACKAWANNA","id":8867518,"mun":"ARCHBALD BORO","nc":15,"o":"-75.554961"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29687,40.61604],"type":"Point"},"properties":{"a":"40.61604","cty":"NORTHAMPTON","hp":true,"id":8867557,"mun":"BETHLEHEM","nc":38,"ne":{"a":"40.6203","o":"-75.29103"},"o":"-75.29687","sw":{"a":"40.61177","o":"-75.30271"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.378318,40.05191],"type":"Point"},"properties":{"a":"40.05191","cty":"LANCASTER","id":8867559,"mun":"EAST HEMPFIELD TWP","nc":3,"o":"-76.378318"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.473856,40.590518],"type":"Point"},"properties":{"a":"40.590518","cty":"LEHIGH","id":8867565,"mun":"ALLENTOWN","nc":16,"o":"-75.473856"},"type":"Feature"},
@@ -11,5 +10,8 @@
 {"geometry":{"coordinates":[-75.913894,40.820208],"type":"Point"},"properties":{"a":"40.820208","cty":"SCHUYLKILL","id":8867660,"mun":"COALDALE BORO","nc":1,"o":"-75.913894"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.241145,41.377276],"type":"Point"},"properties":{"a":"41.377276","cty":"PIKE","id":8867669,"mun":"PALMYRA TWP","nc":3,"o":"-75.241145"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.872079,40.331971],"type":"Point"},"properties":{"a":"40.331971","cty":"DAUPHIN","id":8867677,"mun":"SUSQUEHANNA TWP","nc":10,"o":"-76.872079"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.253695,41.362366],"type":"Point"},"properties":{"a":"41.362366","cty":"PIKE","id":8867680,"mun":"PALMYRA TWP","nc":5,"o":"-75.253695"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.253695,41.362366],"type":"Point"},"properties":{"a":"41.362366","cty":"PIKE","id":8867680,"mun":"PALMYRA TWP","nc":5,"o":"-75.253695"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.931359,40.342282],"type":"Point"},"properties":{"a":"40.342282","cty":"PERRY","id":8867687,"mun":"MARYSVILLE BORO","nc":51,"o":"-76.931359"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.501855,40.609876],"type":"Point"},"properties":{"a":"40.609876","cty":"LEHIGH","id":8867688,"mun":"ALLENTOWN","nc":14,"o":"-75.501855"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.864806,40.269539],"type":"Point"},"properties":{"a":"40.269539","cty":"DAUPHIN","id":8867689,"mun":"HARRISBURG","nc":1,"o":"-76.864806"},"type":"Feature"}
 ]}
