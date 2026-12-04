@@ -1,12 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.0376,39.98764],"type":"Point"},"properties":{"a":"39.98764","cty":"LANCASTER","hp":true,"id":8867691,"mun":"PARADISE TWP","nc":96,"ne":{"a":"39.99305","o":"-76.01974"},"o":"-76.0376","sw":{"a":"39.98223","o":"-76.05546"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.403703,41.765834],"type":"Point"},"properties":{"a":"41.765834","cty":"WAYNE","id":8867707,"mun":"MOUNT PLEASANT TWP","nc":4,"o":"-75.403703"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.866061,40.269231],"type":"Point"},"properties":{"a":"40.269231","cty":"DAUPHIN","id":8867749,"mun":"HARRISBURG","nc":1,"o":"-76.866061"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.03955,40.79323],"type":"Point"},"properties":{"a":"40.79323","cty":"SNYDER","hp":true,"id":8867759,"mun":"FRANKLIN TWP","nc":103,"ne":{"a":"40.79738","o":"-77.03116"},"o":"-77.03955","sw":{"a":"40.78908","o":"-77.04795"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.96375,41.25798],"type":"Point"},"properties":{"a":"41.25798","cty":"LYCOMING","hp":true,"id":8867766,"mun":"LOYALSOCK TWP","nc":106,"ne":{"a":"41.25956","o":"-76.96236"},"o":"-76.96375","sw":{"a":"41.2564","o":"-76.96514"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.779295,41.096478],"type":"Point"},"properties":{"a":"41.096478","cty":"NORTHUMBERLAND","id":8867767,"mun":"LEWIS TWP","nc":5,"o":"-76.779295"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.494277,40.777096],"type":"Point"},"properties":{"a":"40.777096","cty":"NORTHAMPTON","id":8867770,"mun":"LEHIGH TWP","nc":1,"o":"-75.494277"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.105751,40.208595],"type":"Point"},"properties":{"a":"40.208595","cty":"LANCASTER","id":8867771,"mun":"EAST COCALICO TWP","nc":1,"o":"-76.105751"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.039239,40.402867],"type":"Point"},"properties":{"a":"40.402867","cty":"PERRY","id":8867775,"mun":"PENN TWP","nc":5,"o":"-77.039239"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.46238,40.88338],"type":"Point"},"properties":{"a":"40.88338","cty":"MONROE","hp":true,"id":8867776,"mun":"POLK TWP","nc":192,"ne":{"a":"40.8973","o":"-75.44382"},"o":"-75.46238","sw":{"a":"40.86945","o":"-75.48094"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.46238,40.88338],"type":"Point"},"properties":{"a":"40.88338","cty":"MONROE","hp":true,"id":8867776,"mun":"POLK TWP","nc":192,"ne":{"a":"40.8973","o":"-75.44382"},"o":"-75.46238","sw":{"a":"40.86945","o":"-75.48094"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.420914,40.893478],"type":"Point"},"properties":{"a":"40.893478","cty":"COLUMBIA","id":8867779,"mun":"LOCUST TWP","nc":1,"o":"-76.420914"},"type":"Feature"}
 ]}
