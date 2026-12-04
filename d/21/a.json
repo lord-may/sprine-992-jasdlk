@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.509993,43.932582],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:15:00 PM","Outages":28,"county":"CUMBERLAND","customers":182704,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.469122,44.367011],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:00:00 PM","Outages":15,"cause":"Tree","county":"OXFORD","crewstatus":"ONST ","customers":17,"hamlet":"SUMNER","incidentnumber":"0049WG","incidents":1,"level":"street","opco":"CMP","street":"COTTAGE RD","town":"SUMNER"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.469122,44.367011],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:00:00 PM","Outages":18,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.137239,44.926347],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"SOMERSET","crewstatus":"DISP ","customers":29,"hamlet":"NEW PORTLAND","incidentnumber":"0049UR","incidents":1,"level":"street","opco":"CMP","street":"CARRABASSETT RD","town":"NEW PORTLAND"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.137239,44.926347],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.469122,44.367011],"type":"Point"},"properties":{"EstRest":"12/4/2026 2:00:00 PM","Outages":18,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
