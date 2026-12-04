@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.340725,43.982727],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:30:00 PM","Outages":35,"county":"CUMBERLAND","customers":182704,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.340725,43.982727],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:30:00 PM","Outages":20,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.663986,44.474615],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:15:00 PM","Outages":5,"cause":"","county":"KENNEBEC","crewstatus":"ENRT ","customers":101,"hamlet":"VASSALBORO","incidentnumber":"0049Q4","incidents":1,"level":"street","opco":"CMP","street":"OAK GROVE RD","town":"VASSALBORO"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.663986,44.474615],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:15:00 PM","Outages":5,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.697786,44.180849],"type":"Point"},"properties":{"EstRest":"12/3/2026 8:30:00 PM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":4,"hamlet":"WATERFORD","incidentnumber":"0049PT","incidents":1,"level":"street","opco":"CMP","street":"KLEPINGER TRL","town":"WATERFORD"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.697786,44.180849],"type":"Point"},"properties":{"EstRest":"12/3/2026 8:30:00 PM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.663986,44.474615],"type":"Point"},"properties":{"EstRest":"12/3/2026 9:15:00 PM","Outages":5,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
