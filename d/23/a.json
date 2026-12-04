@@ -1,7 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.501855,40.609876],"type":"Point"},"properties":{"a":"40.609876","cty":"LEHIGH","id":8867688,"mun":"ALLENTOWN","nc":14,"o":"-75.501855"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.864806,40.269539],"type":"Point"},"properties":{"a":"40.269539","cty":"DAUPHIN","id":8867689,"mun":"HARRISBURG","nc":1,"o":"-76.864806"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.0376,39.98764],"type":"Point"},"properties":{"a":"39.98764","cty":"LANCASTER","hp":true,"id":8867691,"mun":"PARADISE TWP","nc":96,"ne":{"a":"39.99305","o":"-76.01974"},"o":"-76.0376","sw":{"a":"39.98223","o":"-76.05546"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.403703,41.765834],"type":"Point"},"properties":{"a":"41.765834","cty":"WAYNE","id":8867707,"mun":"MOUNT PLEASANT TWP","nc":4,"o":"-75.403703"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.105751,40.208595],"type":"Point"},"properties":{"a":"40.208595","cty":"LANCASTER","id":8867738,"mun":"EAST COCALICO TWP","nc":1,"o":"-76.105751"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.105751,40.208595],"type":"Point"},"properties":{"a":"40.208595","cty":"LANCASTER","id":8867738,"mun":"EAST COCALICO TWP","nc":1,"o":"-76.105751"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.866061,40.269231],"type":"Point"},"properties":{"a":"40.269231","cty":"DAUPHIN","id":8867749,"mun":"HARRISBURG","nc":1,"o":"-76.866061"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.01783,40.35876],"type":"Point"},"properties":{"a":"40.35876","cty":"PERRY","hp":true,"id":8867752,"mun":"PENN TWP","nc":5,"ne":{"a":"40.35946","o":"-77.01697"},"o":"-77.01783","sw":{"a":"40.35807","o":"-77.01869"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.08056,40.78918],"type":"Point"},"properties":{"a":"40.78918","cty":"SNYDER","hp":true,"id":8867759,"mun":"FRANKLIN TWP","nc":1357,"ne":{"a":"40.81922","o":"-76.99281"},"o":"-77.08056","sw":{"a":"40.75915","o":"-77.16831"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.376946,41.173626],"type":"Point"},"properties":{"a":"41.173626","cty":"MONROE","id":8867760,"mun":"COOLBAUGH TWP","nc":5,"o":"-75.376946"},"type":"Feature"}
 ]}
