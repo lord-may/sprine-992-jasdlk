@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.107289,41.106856],"type":"Point"},"properties":{"a":"41.106856","cty":"LYCOMING","id":8867396,"mun":"WASHINGTON TWP","nc":1,"o":"-77.107289"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.736394,40.724975],"type":"Point"},"properties":{"a":"40.724975","cty":"LEHIGH","id":8867401,"mun":"HEIDELBERG TWP","nc":4,"o":"-75.736394"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.550661,40.587817],"type":"Point"},"properties":{"a":"40.587817","cty":"SCHUYLKILL","id":8867402,"mun":"PORTER TWP","nc":8,"o":"-76.550661"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.211321,40.085441],"type":"Point"},"properties":{"a":"40.085441","cty":"LANCASTER","id":8867406,"mun":"UPPER LEACOCK TWP","nc":14,"o":"-76.211321"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.400119,41.011779],"type":"Point"},"properties":{"a":"41.011779","cty":"COLUMBIA","id":8867409,"mun":"SCOTT TWP","nc":7,"o":"-76.400119"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.344664,40.63433],"type":"Point"},"properties":{"a":"40.63433","cty":"NORTHAMPTON","id":8867416,"mun":"BETHLEHEM","nc":19,"o":"-75.344664"},"type":"Feature"},
@@ -14,7 +13,6 @@
 {"geometry":{"coordinates":[-75.478932,40.5822],"type":"Point"},"properties":{"a":"40.5822","cty":"LEHIGH","id":8867462,"mun":"ALLENTOWN","nc":6,"o":"-75.478932"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.611496,41.151485],"type":"Point"},"properties":{"a":"41.151485","cty":"LUZERNE","id":8867463,"mun":"BUCK TWP","nc":1,"o":"-75.611496"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.412184,41.075107],"type":"Point"},"properties":{"a":"41.075107","cty":"MONROE","id":8867468,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.412184"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.39785,40.601761],"type":"Point"},"properties":{"a":"40.601761","cty":"LEHIGH","id":8867470,"mun":"FOUNTAIN HILL BORO","nc":9,"o":"-75.39785"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.978043,40.841139],"type":"Point"},"properties":{"a":"40.841139","cty":"SNYDER","id":8867472,"mun":"JACKSON TWP","nc":1,"o":"-76.978043"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26311,40.27161],"type":"Point"},"properties":{"a":"40.27161","cty":"LEBANON","hp":true,"id":8867475,"mun":"HEIDELBERG TWP","nc":25,"ne":{"a":"40.27844","o":"-76.25669"},"o":"-76.26311","sw":{"a":"40.26479","o":"-76.26952"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.910556,40.097292],"type":"Point"},"properties":{"a":"40.097292","cty":"CHESTER","id":8867476,"mun":"HONEYBROOK TWP","nc":7,"o":"-75.910556"},"type":"Feature"},
@@ -33,9 +31,12 @@
 {"geometry":{"coordinates":[-75.554475,41.174121],"type":"Point"},"properties":{"a":"41.174121","cty":"MONROE","id":8867520,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.554475"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475816,40.59679],"type":"Point"},"properties":{"a":"40.59679","cty":"LEHIGH","id":8867530,"mun":"ALLENTOWN","nc":1,"o":"-75.475816"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.893659,40.120621],"type":"Point"},"properties":{"a":"40.120621","cty":"YORK","id":8867533,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.893659"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.46729,40.76648],"type":"Point"},"properties":{"a":"40.76648","cty":"NORTHAMPTON","hp":true,"id":8867535,"mun":"MOORE TWP","nc":420,"ne":{"a":"40.77956","o":"-75.43011"},"o":"-75.46729","sw":{"a":"40.7534","o":"-75.50446"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.460932,40.761303],"type":"Point"},"properties":{"a":"40.761303","cty":"NORTHAMPTON","id":8867535,"mun":"MOORE TWP","nc":1,"o":"-75.460932"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.080568,40.99404],"type":"Point"},"properties":{"a":"40.99404","cty":"LUZERNE","id":8867537,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.080568"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.25852,40.451471],"type":"Point"},"properties":{"a":"40.451471","cty":"BUCKS","id":8867538,"mun":"HAYCOCK TWP","nc":2,"o":"-75.25852"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.217746,41.550347],"type":"Point"},"properties":{"a":"41.550347","cty":"WAYNE","id":8867542,"mun":"TEXAS TWP","nc":1,"o":"-75.217746"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.668358,40.757178],"type":"Point"},"properties":{"a":"40.757178","cty":"LEHIGH","id":8867546,"mun":"WASHINGTON TWP","nc":2,"o":"-75.668358"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.668358,40.757178],"type":"Point"},"properties":{"a":"40.757178","cty":"LEHIGH","id":8867546,"mun":"WASHINGTON TWP","nc":2,"o":"-75.668358"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.176849,41.469742],"type":"Point"},"properties":{"a":"41.469742","cty":"WAYNE","id":8867552,"mun":"PALMYRA TWP","nc":6,"o":"-75.176849"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.29687,40.61604],"type":"Point"},"properties":{"a":"40.61604","cty":"NORTHAMPTON","hp":true,"id":8867557,"mun":"BETHLEHEM","nc":38,"ne":{"a":"40.6203","o":"-75.29103"},"o":"-75.29687","sw":{"a":"40.61177","o":"-75.30271"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.378318,40.05191],"type":"Point"},"properties":{"a":"40.05191","cty":"LANCASTER","id":8867559,"mun":"EAST HEMPFIELD TWP","nc":3,"o":"-76.378318"},"type":"Feature"}
 ]}
