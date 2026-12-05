@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.722105,44.184525],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:00:00 PM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":37,"hamlet":"WATERFORD","incidentnumber":"004A1D","incidents":1,"level":"street","opco":"CMP","street":"PLUMMER HILL RD","town":"WATERFORD"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.722105,44.184525],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:00:00 PM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.304828,45.265574],"type":"Point"},"properties":{"EstRest":"12/5/2026 4:15:00 PM","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"ONST ","customers":31,"hamlet":"WILLIMANTIC","incidentnumber":"004A17","incidents":1,"level":"street","opco":"CMP","street":"S COVE RD","town":"WILLIMANTIC"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.304828,45.265574],"type":"Point"},"properties":{"EstRest":"12/5/2026 4:15:00 PM","Outages":1,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.704893,43.12006],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:45:00 PM","Outages":45,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.705062,43.119472],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:45:00 PM","Outages":22,"cause":"","county":"YORK","crewstatus":"DISP ","customers":32,"hamlet":"KITTERY","incidentnumber":"004A1F","incidents":1,"level":"street","opco":"CMP","street":"LEWIS RD","town":"KITTERY"},"type":"Feature"}
 ]}

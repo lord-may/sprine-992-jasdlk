@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.591459,40.513802],"type":"Point"},"properties":{"a":"40.513802","cty":"LEHIGH","id":8867928,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.591459"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.216973,40.199637],"type":"Point"},"properties":{"a":"40.199637","cty":"CUMBERLAND","id":8867942,"mun":"CARLISLE BORO","nc":2,"o":"-77.216973"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.48975,40.56134],"type":"Point"},"properties":{"a":"40.56134","cty":"LEHIGH","hp":true,"id":8867954,"mun":"ALLENTOWN","nc":28,"ne":{"a":"40.56217","o":"-75.48934"},"o":"-75.48975","sw":{"a":"40.56051","o":"-75.49016"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.23952,41.01072],"type":"Point"},"properties":{"a":"41.01072","cty":"MONROE","hp":true,"id":8868014,"mun":"STROUD TWP","nc":45,"ne":{"a":"41.01362","o":"-75.23553"},"o":"-75.23952","sw":{"a":"41.00783","o":"-75.24351"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.295449,40.006623],"type":"Point"},"properties":{"a":"40.006623","cty":"LANCASTER","id":8868022,"mun":"WEST LAMPETER TWP","nc":6,"o":"-76.295449"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.225069,39.895798],"type":"Point"},"properties":{"a":"39.895798","cty":"LANCASTER","id":8868031,"mun":"PROVIDENCE TWP","nc":1,"o":"-76.225069"},"type":"Feature"},
@@ -10,5 +9,6 @@
 {"geometry":{"coordinates":[-76.867289,40.211369],"type":"Point"},"properties":{"a":"40.211369","cty":"YORK","id":8868042,"mun":"FAIRVIEW TWP","nc":2,"o":"-76.867289"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.226991,39.895847],"type":"Point"},"properties":{"a":"39.895847","cty":"LANCASTER","id":8868043,"mun":"PROVIDENCE TWP","nc":1,"o":"-76.226991"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.375154,41.736504],"type":"Point"},"properties":{"a":"41.736504","cty":"WAYNE","id":8868054,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-75.375154"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.40375,41.73404],"type":"Point"},"properties":{"a":"41.73404","cty":"SUSQUEHANNA","hp":true,"id":8868069,"mun":"HERRICK TWP","nc":868,"ne":{"a":"41.79379","o":"-75.3305"},"o":"-75.40375","sw":{"a":"41.67429","o":"-75.47701"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.41404,41.73404],"type":"Point"},"properties":{"a":"41.73404","cty":"SUSQUEHANNA","hp":true,"id":8868069,"mun":"HERRICK TWP","nc":775,"ne":{"a":"41.79379","o":"-75.35107"},"o":"-75.41404","sw":{"a":"41.67429","o":"-75.47701"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.975877,40.958965],"type":"Point"},"properties":{"a":"40.958965","cty":"LUZERNE","id":8868073,"mun":"HAZLETON","nc":17,"o":"-75.975877"},"type":"Feature"}
 ]}
