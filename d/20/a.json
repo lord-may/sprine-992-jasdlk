@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.899968,42.573694],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:30:00 PM","Outages":1,"cause":"","county":"LIVINGSTON","crewstatus":"DISP ","customers":31,"hamlet":"NUNDA","incidentnumber":"011PI4","incidents":1,"level":"street","opco":"RGE","street":"MEYERS RD","town":"NUNDA"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.899968,42.573694],"type":"Point"},"properties":{"EstRest":"12/5/2026 5:30:00 PM","Outages":1,"county":"LIVINGSTON","customers":6494,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.586835,43.21981],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:15:00 PM","Outages":20,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
