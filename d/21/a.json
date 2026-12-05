@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.586355,44.324088],"type":"Point"},"properties":{"EstRest":"12/5/2026 12:15:00 AM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":6,"hamlet":"WINDSOR","incidentnumber":"0049YW","incidents":1,"level":"street","opco":"CMP","street":"MEADOW BROOK LN","town":"WINDSOR"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.586355,44.324088],"type":"Point"},"properties":{"EstRest":"12/5/2026 12:15:00 AM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.827797,43.910476],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:30:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":40,"hamlet":"BATH","incidentnumber":"0049YS","incidents":1,"level":"street","opco":"CMP","street":"FLORAL ST","town":"BATH"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.827797,43.910476],"type":"Point"},"properties":{"EstRest":"12/4/2026 11:30:00 PM","Outages":2,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
