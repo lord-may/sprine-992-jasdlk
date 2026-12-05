@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.881138,40.059629],"type":"Point"},"properties":{"a":"40.059629","cty":"CHESTER","id":8867795,"mun":"HONEYBROOK TWP","nc":5,"o":"-75.881138"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.564686,40.128167],"type":"Point"},"properties":{"a":"40.128167","cty":"LANCASTER","id":8867796,"mun":"WEST DONEGAL TWP","nc":1,"o":"-76.564686"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.74622,40.37844],"type":"Point"},"properties":{"a":"40.37844","cty":"DAUPHIN","hp":true,"id":8867807,"mun":"WEST HANOVER TWP","nc":45,"ne":{"a":"40.3809","o":"-76.73804"},"o":"-76.74622","sw":{"a":"40.37598","o":"-76.75439"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.94204,41.347736],"type":"Point"},"properties":{"a":"41.347736","cty":"LYCOMING","id":8867815,"mun":"GAMBLE TWP","nc":2,"o":"-76.94204"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.94204,41.347736],"type":"Point"},"properties":{"a":"41.347736","cty":"LYCOMING","id":8867815,"mun":"GAMBLE TWP","nc":2,"o":"-76.94204"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.042183,41.498252],"type":"Point"},"properties":{"a":"41.498252","cty":"PIKE","id":8867824,"mun":"LACKAWAXEN TWP","nc":3,"o":"-75.042183"},"type":"Feature"}
 ]}
