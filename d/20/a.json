@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.586835,43.21981],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:15:00 PM","Outages":20,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.549811,43.150797],"type":"Point"},"properties":{"EstRest":"","Outages":17,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.549811,43.150797],"type":"Point"},"properties":{"EstRest":"","Outages":7,"cause":"","county":"MONROE","crewstatus":"     ","customers":28,"hamlet":"ROCHESTER","incidentnumber":"011PHP","incidents":1,"level":"street","opco":"RGE","street":"WOODLAND PK","town":"ROCHESTER"},"type":"Feature"}
 ]}
