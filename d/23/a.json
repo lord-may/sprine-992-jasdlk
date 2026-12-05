@@ -10,5 +10,6 @@
 {"geometry":{"coordinates":[-75.434602,40.610515],"type":"Point"},"properties":{"a":"40.610515","cty":"LEHIGH","id":8867968,"mun":"ALLENTOWN","nc":2,"o":"-75.434602"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.28374,41.05336],"type":"Point"},"properties":{"a":"41.05336","cty":"COLUMBIA","hp":true,"id":8867970,"mun":"BRIAR CREEK BORO","nc":4,"ne":{"a":"41.05421","o":"-76.28196"},"o":"-76.28374","sw":{"a":"41.05251","o":"-76.28552"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.515753,40.689941],"type":"Point"},"properties":{"a":"40.689941","cty":"LEHIGH","id":8868001,"mun":"WHITEHALL TWP","nc":1,"o":"-75.515753"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.05628,41.50759],"type":"Point"},"properties":{"a":"41.50759","cty":"PIKE","hp":true,"id":8868008,"mun":"LACKAWAXEN TWP","nc":15,"ne":{"a":"41.50929","o":"-75.05478"},"o":"-75.05628","sw":{"a":"41.50589","o":"-75.05777"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.05628,41.50759],"type":"Point"},"properties":{"a":"41.50759","cty":"PIKE","hp":true,"id":8868008,"mun":"LACKAWAXEN TWP","nc":15,"ne":{"a":"41.50929","o":"-75.05478"},"o":"-75.05628","sw":{"a":"41.50589","o":"-75.05777"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.22988,41.00207],"type":"Point"},"properties":{"a":"41.00207","cty":"MONROE","hp":true,"id":8868014,"mun":"STROUD TWP","nc":665,"ne":{"a":"41.01362","o":"-75.2115"},"o":"-75.22988","sw":{"a":"40.99051","o":"-75.24825"}},"type":"Feature"}
 ]}
