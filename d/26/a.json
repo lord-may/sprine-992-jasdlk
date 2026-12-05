@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.2942,43.570761],"type":"Point"},"properties":{"comment":"Crew will be headed out Saturday 12/5 @ 8am","id":"596648","nbrOut":1,"timeOff":1796411997210},"type":"Feature"}
+{"geometry":{"coordinates":[-71.2942,43.570761],"type":"Point"},"properties":{"comment":"Crew will be headed out Saturday 12/5 @ 8am","id":"596648","nbrOut":1,"timeOff":1796411997210},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-71.67257,43.914743],[-71.626963,43.9679],[-71.646959,43.983939],[-71.6731,43.969516],[-71.675355,43.965288],[-71.676792,43.961447],[-71.676873,43.960639],[-71.680853,43.917487],[-71.680682,43.916963],[-71.67257,43.914743]]],"type":"Polygon"},{"coordinates":[-71.65879,43.952931],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"596662","nbrOut":193,"timeOff":1796465036307},"type":"Feature"}
 ]}
