@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.869474,42.44075],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:15:00 AM","Outages":14,"cause":"","county":"DELAWARE","crewstatus":"     ","customers":16,"hamlet":"EAST MEREDITH","incidentnumber":"011PF4","incidents":1,"level":"street","opco":"NYSEG","street":"GULF RD","town":"DAVENPORT T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.869474,42.44075],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:15:00 AM","Outages":14,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":16,"hamlet":"EAST MEREDITH","incidentnumber":"011PF4","incidents":1,"level":"street","opco":"NYSEG","street":"GULF RD","town":"DAVENPORT T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.887327,42.42879],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:15:00 AM","Outages":43,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.610435,44.296267],"type":"Point"},"properties":{"EstRest":"12/5/2026 8:00:00 AM","Outages":93,"county":"ESSEX","customers":10242,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.154827,42.405526],"type":"Point"},"properties":{"EstRest":"12/5/2026 6:45:00 AM","Outages":18,"county":"OTSEGO","customers":25570,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.692163,41.42643],"type":"Point"},"properties":{"EstRest":"12/5/2026 7:00:00 AM","Outages":252,"county":"PUTNAM","customers":39595,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
