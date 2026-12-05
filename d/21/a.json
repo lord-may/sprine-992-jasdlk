@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.879678,43.936866],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:15:00 PM","Outages":75,"cause":"","county":"CUMBERLAND","crewstatus":"ONST ","customers":77,"hamlet":"BRUNSWICK","incidentnumber":"004A0Y","incidents":1,"level":"street","opco":"CMP","street":"THEODORE DR","town":"BRUNSWICK"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.882553,43.936466],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:15:00 PM","Outages":103,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.56742,43.997799],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:45:00 PM","Outages":104,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.042578,44.460159],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:15:00 PM","Outages":38,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.04707,44.46316],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:15:00 PM","Outages":35,"cause":"Tree","county":"KENNEBEC","crewstatus":"ONST ","customers":36,"hamlet":"FAYETTE","incidentnumber":"0049ZW","incidents":1,"level":"street","opco":"CMP","street":"SHORE RD","town":"FAYETTE"},"type":"Feature"}
 ]}
