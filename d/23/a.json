@@ -9,5 +9,6 @@
 {"geometry":{"coordinates":[-76.226093,40.988904],"type":"Point"},"properties":{"a":"40.988904","cty":"COLUMBIA","id":8868040,"mun":"BEAVER TWP","nc":4,"o":"-76.226093"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.867289,40.211369],"type":"Point"},"properties":{"a":"40.211369","cty":"YORK","id":8868042,"mun":"FAIRVIEW TWP","nc":2,"o":"-76.867289"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.226991,39.895847],"type":"Point"},"properties":{"a":"39.895847","cty":"LANCASTER","id":8868043,"mun":"PROVIDENCE TWP","nc":1,"o":"-76.226991"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.213458,41.309426],"type":"Point"},"properties":{"a":"41.309426","cty":"PIKE","id":8868045,"mun":"GREENE TWP","nc":9,"o":"-75.213458"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.375154,41.736504],"type":"Point"},"properties":{"a":"41.736504","cty":"WAYNE","id":8868054,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-75.375154"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.40375,41.73404],"type":"Point"},"properties":{"a":"41.73404","cty":"SUSQUEHANNA","hp":true,"id":8868069,"mun":"HERRICK TWP","nc":868,"ne":{"a":"41.79379","o":"-75.3305"},"o":"-75.40375","sw":{"a":"41.67429","o":"-75.47701"}},"type":"Feature"}
 ]}
