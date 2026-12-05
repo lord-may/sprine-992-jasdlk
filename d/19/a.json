@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.837541,41.338348],"type":"Point"},"properties":{"EstRest":"12/5/2026 3:25:00 AM","Outages":4,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":8,"hamlet":"PUTNAM VALLEY","incidentnumber":"011PEP","incidents":1,"level":"street","opco":"NYSEG","street":"MILL POND RD","town":"PUTNAM VALL T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.839932,41.340259],"type":"Point"},"properties":{"EstRest":"12/5/2026 3:25:00 AM","Outages":44,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.594032,41.461073],"type":"Point"},"properties":{"EstRest":"12/5/2026 3:40:00 AM","Outages":46,"county":"PUTNAM","customers":39595,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.07331,42.122453],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:00:00 AM","Outages":1,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":58,"hamlet":"CORNING","incidentnumber":"011PE1","incidents":1,"level":"street","opco":"NYSEG","street":"SPENCER HILL RD","town":"CORNING T"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.07331,42.122453],"type":"Point"},"properties":{"EstRest":"12/5/2026 2:00:00 AM","Outages":1,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
