@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.58854,41.02822],"type":"Point"},"properties":{"a":"41.02822","cty":"CARBON","hp":true,"id":8867881,"mun":"KIDDER TWP","nc":30,"ne":{"a":"41.02993","o":"-75.58524"},"o":"-75.58854","sw":{"a":"41.0265","o":"-75.59184"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.12563,40.11222],"type":"Point"},"properties":{"a":"40.11222","cty":"LANCASTER","hp":true,"id":8867915,"mun":"WEST EARL TWP","nc":149,"ne":{"a":"40.12095","o":"-76.08961"},"o":"-76.12563","sw":{"a":"40.10348","o":"-76.16165"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.591459,40.513802],"type":"Point"},"properties":{"a":"40.513802","cty":"LEHIGH","id":8867928,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.591459"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.216973,40.199637],"type":"Point"},"properties":{"a":"40.199637","cty":"CUMBERLAND","id":8867942,"mun":"CARLISLE BORO","nc":2,"o":"-77.216973"},"type":"Feature"},
@@ -9,5 +8,5 @@
 {"geometry":{"coordinates":[-75.22988,41.00207],"type":"Point"},"properties":{"a":"41.00207","cty":"MONROE","hp":true,"id":8868014,"mun":"STROUD TWP","nc":665,"ne":{"a":"41.01362","o":"-75.2115"},"o":"-75.22988","sw":{"a":"40.99051","o":"-75.24825"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47476,40.00453],"type":"Point"},"properties":{"a":"40.00453","cty":"LANCASTER","hp":true,"id":8868019,"mun":"MANOR TWP","nc":44,"ne":{"a":"40.00755","o":"-76.47195"},"o":"-76.47476","sw":{"a":"40.00151","o":"-76.47757"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.295449,40.006623],"type":"Point"},"properties":{"a":"40.006623","cty":"LANCASTER","id":8868022,"mun":"WEST LAMPETER TWP","nc":6,"o":"-76.295449"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.046513,40.792309],"type":"Point"},"properties":{"a":"40.792309","cty":"SNYDER","id":8868024,"mun":"FRANKLIN TWP","nc":17,"o":"-77.046513"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.054347,40.184388],"type":"Point"},"properties":{"a":"40.184388","cty":"LANCASTER","id":8868025,"mun":"BRECKNOCK TWP","nc":3,"o":"-76.054347"},"type":"Feature"}
 ]}
