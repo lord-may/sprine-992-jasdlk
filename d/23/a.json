@@ -1,11 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.591459,40.513802],"type":"Point"},"properties":{"a":"40.513802","cty":"LEHIGH","id":8867928,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.591459"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.23952,41.01072],"type":"Point"},"properties":{"a":"41.01072","cty":"MONROE","hp":true,"id":8868014,"mun":"STROUD TWP","nc":45,"ne":{"a":"41.01362","o":"-75.23553"},"o":"-75.23952","sw":{"a":"41.00783","o":"-75.24351"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.24099,41.01072],"type":"Point"},"properties":{"a":"41.01072","cty":"MONROE","hp":true,"id":8868014,"mun":"STROUD TWP","nc":22,"ne":{"a":"41.01362","o":"-75.23848"},"o":"-75.24099","sw":{"a":"41.00783","o":"-75.24351"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.22759,40.98892],"type":"Point"},"properties":{"a":"40.98892","cty":"COLUMBIA","hp":true,"id":8868040,"mun":"BEAVER TWP","nc":13,"ne":{"a":"40.99051","o":"-76.22007"},"o":"-76.22759","sw":{"a":"40.98732","o":"-76.2351"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.867289,40.211369],"type":"Point"},"properties":{"a":"40.211369","cty":"YORK","id":8868042,"mun":"FAIRVIEW TWP","nc":2,"o":"-76.867289"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.375154,41.736504],"type":"Point"},"properties":{"a":"41.736504","cty":"WAYNE","id":8868054,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-75.375154"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.41404,41.73404],"type":"Point"},"properties":{"a":"41.73404","cty":"SUSQUEHANNA","hp":true,"id":8868069,"mun":"HERRICK TWP","nc":775,"ne":{"a":"41.79379","o":"-75.35107"},"o":"-75.41404","sw":{"a":"41.67429","o":"-75.47701"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.182341,41.393115],"type":"Point"},"properties":{"a":"41.393115","cty":"PIKE","id":8868083,"mun":"PALMYRA TWP","nc":3,"o":"-75.182341"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.81456,40.75947],"type":"Point"},"properties":{"a":"40.75947","cty":"SCHUYLKILL","hp":true,"id":8868105,"mun":"WEST PENN TWP","nc":150,"ne":{"a":"40.7787","o":"-75.78847"},"o":"-75.81456","sw":{"a":"40.74025","o":"-75.84066"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.600113,41.031679],"type":"Point"},"properties":{"a":"41.031679","cty":"CARBON","id":8868108,"mun":"KIDDER TWP","nc":2,"o":"-75.600113"},"type":"Feature"}
 ]}
