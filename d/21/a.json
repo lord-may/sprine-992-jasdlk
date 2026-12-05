@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.827787,43.910348],"type":"Point"},"properties":{"EstRest":"12/4/2026 8:30:00 PM","Outages":3,"county":"SAGADAHOC","customers":23167,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.827797,43.910476],"type":"Point"},"properties":{"EstRest":"12/4/2026 8:30:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":40,"hamlet":"BATH","incidentnumber":"0049YS","incidents":1,"level":"street","opco":"CMP","street":"FLORAL ST","town":"BATH"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.827797,43.910476],"type":"Point"},"properties":{"EstRest":"12/4/2026 8:30:00 PM","Outages":2,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
