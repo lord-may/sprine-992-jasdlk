@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.062793,44.131795],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:00:00 PM","Outages":93,"county":"ANDROSCOGGIN","customers":59791,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.418076,44.03206],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:00:00 AM","Outages":8,"cause":"","county":"LINCOLN","crewstatus":"ONST ","customers":41,"hamlet":"BREMEN","incidentnumber":"004A40","incidents":1,"level":"street","opco":"CMP","street":"TURNER RD","town":"BREMEN"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.421728,44.032626],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:00:00 AM","Outages":11,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.60711,44.250851],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:45:00 AM","Outages":4,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":4,"hamlet":"NORWAY","incidentnumber":"004A4H","incidents":1,"level":"street","opco":"CMP","street":"LEDGEBROOK LN","town":"NORWAY"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.607586,44.25232],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:45:00 AM","Outages":30,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
