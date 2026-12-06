@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.099968,44.218555],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:00:00 PM","Outages":29,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ENRT ","customers":29,"hamlet":"LEEDS","incidentnumber":"004A4V","incidents":1,"level":"street","opco":"CMP","street":"LINE RD","town":"LEEDS"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.127794,44.234275],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:00:00 PM","Outages":92,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.60711,44.250851],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:45:00 AM","Outages":4,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":4,"hamlet":"NORWAY","incidentnumber":"004A4H","incidents":1,"level":"street","opco":"CMP","street":"LEDGEBROOK LN","town":"NORWAY"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.607586,44.25232],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:45:00 AM","Outages":30,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.683001,43.21262],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:45:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":110,"hamlet":"YORK","incidentnumber":"004A4Y","incidents":1,"level":"street","opco":"CMP","street":"MOUNTAIN RD","town":"YORK"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.683001,43.21262],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:45:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
