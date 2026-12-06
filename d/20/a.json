@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.549811,43.150797],"type":"Point"},"properties":{"EstRest":"","Outages":17,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.549811,43.150797],"type":"Point"},"properties":{"EstRest":"","Outages":7,"cause":"","county":"MONROE","crewstatus":"     ","customers":28,"hamlet":"ROCHESTER","incidentnumber":"011PHP","incidents":1,"level":"street","opco":"RGE","street":"WOODLAND PK","town":"ROCHESTER"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.549811,43.150797],"type":"Point"},"properties":{"EstRest":"","Outages":5,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":24,"hamlet":"ROCHESTER","incidentnumber":"011PHP","incidents":1,"level":"street","opco":"RGE","street":"BALSAM ST","town":"ROCHESTER"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.333652,43.139453],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:30:00 AM","Outages":1,"cause":"","county":"WAYNE","crewstatus":"     ","customers":69,"hamlet":"MACEDON","incidentnumber":"011PK8","incidents":1,"level":"street","opco":"RGE","street":"WALWORTH PENFLD RD","town":"WALWORTH"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.333652,43.139453],"type":"Point"},"properties":{"EstRest":"12/6/2026 12:30:00 AM","Outages":1,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
