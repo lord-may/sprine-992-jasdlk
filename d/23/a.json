@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.438076,41.440291],"type":"Point"},"properties":{"a":"41.440291","cty":"WAYNE","id":8868318,"mun":"LAKE TWP","nc":4,"o":"-75.438076"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.14348,40.91391],"type":"Point"},"properties":{"a":"40.91391","cty":"SCHUYLKILL","hp":true,"id":8868335,"mun":"NORTH UNION TWP","nc":5,"ne":{"a":"40.91931","o":"-76.14019"},"o":"-76.14348","sw":{"a":"40.90852","o":"-76.14677"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.909769,40.819615],"type":"Point"},"properties":{"a":"40.819615","cty":"SCHUYLKILL","id":8868336,"mun":"COALDALE BORO","nc":16,"o":"-75.909769"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.995439,41.037337],"type":"Point"},"properties":{"a":"41.037337","cty":"LUZERNE","id":8868337,"mun":"BUTLER TWP","nc":1,"o":"-75.995439"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.997651,41.040026],"type":"Point"},"properties":{"a":"41.040026","cty":"LUZERNE","id":8868339,"mun":"BUTLER TWP","nc":2,"o":"-75.997651"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.627396,41.527422],"type":"Point"},"properties":{"a":"41.527422","cty":"LACKAWANNA","id":8868340,"mun":"SCOTT TWP","nc":3,"o":"-75.627396"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.82887,40.28228],"type":"Point"},"properties":{"a":"40.28228","cty":"DAUPHIN","hp":true,"id":8868342,"mun":"SUSQUEHANNA TWP","nc":158,"ne":{"a":"40.28531","o":"-76.82606"},"o":"-76.82887","sw":{"a":"40.27926","o":"-76.83168"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.074074,40.995731],"type":"Point"},"properties":{"a":"40.995731","cty":"LUZERNE","id":8868343,"mun":"SUGARLOAF TWP","nc":2,"o":"-76.074074"},"type":"Feature"}
 ]}

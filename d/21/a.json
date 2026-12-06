@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.126528,44.155254],"type":"Point"},"properties":{"EstRest":"12/6/2026 8:45:00 PM","Outages":12,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.130388,44.171075],"type":"Point"},"properties":{"EstRest":"12/6/2026 8:45:00 PM","Outages":9,"cause":"Vehicle Accident","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":9,"hamlet":"GREENE","incidentnumber":"004A5K","incidents":1,"level":"street","opco":"CMP","street":"COBURN RD","town":"GREENE"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.130388,44.171075],"type":"Point"},"properties":{"EstRest":"12/6/2026 8:45:00 PM","Outages":9,"cause":"Vehicle Accident","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":9,"hamlet":"GREENE","incidentnumber":"004A5K","incidents":1,"level":"street","opco":"CMP","street":"COBURN RD","town":"GREENE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.774163,44.320102],"type":"Point"},"properties":{"EstRest":"12/6/2026 8:30:00 PM","Outages":5,"cause":"","county":"KENNEBEC","crewstatus":"DISP ","customers":273,"hamlet":"AUGUSTA","incidentnumber":"004A5O","incidents":1,"level":"street","opco":"CMP","street":"WATER ST","town":"AUGUSTA"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.774163,44.320102],"type":"Point"},"properties":{"EstRest":"12/6/2026 8:30:00 PM","Outages":8,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
