@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.955658,40.298139],"type":"Point"},"properties":{"a":"40.298139","cty":"BERKS","id":8868175,"mun":"CUMRU TWP","nc":0,"o":"-75.955658"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.95614,40.29501],"type":"Point"},"properties":{"a":"40.29501","cty":"BERKS","hp":true,"id":8868175,"mun":"CUMRU TWP","nc":19,"ne":{"a":"40.29641","o":"-75.95577"},"o":"-75.95614","sw":{"a":"40.29361","o":"-75.95652"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.272907,41.023867],"type":"Point"},"properties":{"a":"41.023867","cty":"MONROE","id":8868186,"mun":"POCONO TWP","nc":1,"o":"-75.272907"},"type":"Feature"}
 ]}
