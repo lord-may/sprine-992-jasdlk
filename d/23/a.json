@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.949884,40.261394],"type":"Point"},"properties":{"a":"40.261394","cty":"CUMBERLAND","id":8868199,"mun":"HAMPDEN TWP","nc":4,"o":"-76.949884"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.282222,40.280028],"type":"Point"},"properties":{"a":"40.280028","cty":"MONTGOMERY","id":8868200,"mun":"HATFIELD TWP","nc":4,"o":"-75.282222"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.06591,41.51348],"type":"Point"},"properties":{"a":"41.51348","cty":"PIKE","hp":true,"id":8868206,"mun":"LACKAWAXEN TWP","nc":174,"ne":{"a":"41.52039","o":"-75.05673"},"o":"-75.06591","sw":{"a":"41.50657","o":"-75.07509"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.06591,41.51348],"type":"Point"},"properties":{"a":"41.51348","cty":"PIKE","hp":true,"id":8868206,"mun":"LACKAWAXEN TWP","nc":174,"ne":{"a":"41.52039","o":"-75.05673"},"o":"-75.06591","sw":{"a":"41.50657","o":"-75.07509"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.956946,40.29851],"type":"Point"},"properties":{"a":"40.29851","cty":"BERKS","id":8868207,"mun":"CUMRU TWP","nc":1,"o":"-75.956946"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.33145,40.30152],"type":"Point"},"properties":{"a":"40.30152","cty":"MONTGOMERY","hp":true,"id":8868209,"mun":"FRANCONIA TWP","nc":56,"ne":{"a":"40.30269","o":"-75.33089"},"o":"-75.33145","sw":{"a":"40.30035","o":"-75.332"}},"type":"Feature"}
 ]}

@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.249242,41.983804],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:00:00 AM","Outages":4,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":4,"hamlet":"HANCOCK","incidentnumber":"011PKP","incidents":1,"level":"street","opco":"NYSEG","street":"SNAKE CREEK RD","town":"HANCOCK T"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.249242,41.983804],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:00:00 AM","Outages":4,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.249242,41.983804],"type":"Point"},"properties":{"EstRest":"12/6/2026 11:00:00 AM","Outages":4,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.563282,41.331071],"type":"Point"},"properties":{"EstRest":"12/6/2026 10:40:00 AM","Outages":29,"cause":"","county":"WESTCHESTER","crewstatus":"DISP ","customers":39,"hamlet":"NORTH SALEM","incidentnumber":"011PKT","incidents":1,"level":"street","opco":"NYSEG","street":"KEELER LN","town":"NORTH SALEM T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.566854,41.32871],"type":"Point"},"properties":{"EstRest":"12/6/2026 10:40:00 AM","Outages":32,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
