@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.339933,40.657964],"type":"Point"},"properties":{"a":"40.657964","cty":"NORTHAMPTON","id":8868197,"mun":"BETHLEHEM","nc":4,"o":"-75.339933"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.949884,40.261394],"type":"Point"},"properties":{"a":"40.261394","cty":"CUMBERLAND","id":8868199,"mun":"HAMPDEN TWP","nc":4,"o":"-76.949884"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.282222,40.280028],"type":"Point"},"properties":{"a":"40.280028","cty":"MONTGOMERY","id":8868200,"mun":"HATFIELD TWP","nc":4,"o":"-75.282222"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.06591,41.51348],"type":"Point"},"properties":{"a":"41.51348","cty":"PIKE","hp":true,"id":8868206,"mun":"LACKAWAXEN TWP","nc":174,"ne":{"a":"41.52039","o":"-75.05673"},"o":"-75.06591","sw":{"a":"41.50657","o":"-75.07509"}},"type":"Feature"}
 ]}
