@@ -1,3 +1,8 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.793826,43.942768],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":48,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.794182,43.924924],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":36,"cause":"Tree","county":"OXFORD","crewstatus":"ONST ","customers":53,"hamlet":"DENMARK","incidentnumber":"004A5A","incidents":1,"level":"street","opco":"CMP","street":"BULL RING RD","town":"DENMARK"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.304828,45.265574],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"DISP ","customers":31,"hamlet":"WILLIMANTIC","incidentnumber":"004A57","incidents":1,"level":"street","opco":"CMP","street":"S COVE RD","town":"WILLIMANTIC"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.304828,45.265574],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":1,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.598867,44.761152],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":140,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.598867,44.761152],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:45:00 PM","Outages":7,"cause":"","county":"SOMERSET","crewstatus":"ENRT ","customers":7,"hamlet":"SKOWHEGAN","incidentnumber":"004A59","incidents":1,"level":"street","opco":"CMP","street":"N OAK POND COTTAGE LN","town":"SKOWHEGAN"},"type":"Feature"}
 ]}
