@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.241262,41.009316],"type":"Point"},"properties":{"a":"41.009316","cty":"MONROE","id":8868146,"mun":"STROUD TWP","nc":2,"o":"-75.241262"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.242455,41.010544],"type":"Point"},"properties":{"a":"41.010544","cty":"MONROE","id":8868149,"mun":"STROUD TWP","nc":2,"o":"-75.242455"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.272907,41.023867],"type":"Point"},"properties":{"a":"41.023867","cty":"MONROE","id":8868156,"mun":"POCONO TWP","nc":1,"o":"-75.272907"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.23952,41.01072],"type":"Point"},"properties":{"a":"41.01072","cty":"MONROE","hp":true,"id":8868157,"mun":"STROUD TWP","nc":41,"ne":{"a":"41.01362","o":"-75.23553"},"o":"-75.23952","sw":{"a":"41.00783","o":"-75.24351"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.24099,41.01072],"type":"Point"},"properties":{"a":"41.01072","cty":"MONROE","hp":true,"id":8868157,"mun":"STROUD TWP","nc":22,"ne":{"a":"41.01362","o":"-75.23848"},"o":"-75.24099","sw":{"a":"41.00783","o":"-75.24351"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.15113,41.14762],"type":"Point"},"properties":{"a":"41.14762","cty":"LYCOMING","hp":true,"id":8868161,"mun":"LIMESTONE TWP","nc":585,"ne":{"a":"41.17621","o":"-77.08452"},"o":"-77.15113","sw":{"a":"41.11903","o":"-77.21773"}},"type":"Feature"}
 ]}
