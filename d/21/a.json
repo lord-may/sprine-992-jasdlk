@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.208668,44.925071],"type":"Point"},"properties":{"EstRest":"12/6/2026 4:00:00 PM","Outages":1,"cause":"Tree","county":"FRANKLIN","crewstatus":"CMPL ","customers":68,"hamlet":"FREEMAN","incidentnumber":"004A5B","incidents":1,"level":"street","opco":"CMP","street":"FOSTER HILL RD","town":"FREEMAN"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.208668,44.925071],"type":"Point"},"properties":{"EstRest":"12/6/2026 4:00:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-68.998409,44.844966],"type":"Point"},"properties":{"EstRest":"12/6/2026 4:30:00 PM","Outages":1,"cause":"","county":"PENOBSCOT","crewstatus":"DISP ","customers":11,"hamlet":"CARMEL","incidentnumber":"004A5E","incidents":1,"level":"street","opco":"CMP","street":"HASKELL RD","town":"CARMEL"},"type":"Feature"},
-{"geometry":{"coordinates":[-68.998409,44.844966],"type":"Point"},"properties":{"EstRest":"12/6/2026 4:30:00 PM","Outages":1,"county":"PENOBSCOT","customers":15475,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.629136,43.868809],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:15:00 PM","Outages":1,"cause":"","county":"LINCOLN","crewstatus":"DISP ","customers":6,"hamlet":"BOOTHBAY HARBOR","incidentnumber":"004A5G","incidents":1,"level":"street","opco":"CMP","street":"HACKMATACK RD","town":"BOOTHBAY HARBOR"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.629136,43.868809],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:15:00 PM","Outages":1,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
