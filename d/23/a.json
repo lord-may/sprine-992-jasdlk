@@ -1,9 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.282222,40.280028],"type":"Point"},"properties":{"a":"40.280028","cty":"MONTGOMERY","id":8868200,"mun":"HATFIELD TWP","nc":4,"o":"-75.282222"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.06797,41.51617],"type":"Point"},"properties":{"a":"41.51617","cty":"PIKE","hp":true,"id":8868206,"mun":"LACKAWAXEN TWP","nc":111,"ne":{"a":"41.52039","o":"-75.06084"},"o":"-75.06797","sw":{"a":"41.51194","o":"-75.07509"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.282222,40.280028],"type":"Point"},"properties":{"a":"40.280028","cty":"MONTGOMERY","id":8868200,"mun":"HATFIELD TWP","nc":1,"o":"-75.282222"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.057503,41.097938],"type":"Point"},"properties":{"a":"41.097938","cty":"LUZERNE","id":8868212,"mun":"HOLLENBACK TWP","nc":2,"o":"-76.057503"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.058985,41.518881],"type":"Point"},"properties":{"a":"41.518881","cty":"PIKE","id":8868213,"mun":"LACKAWAXEN TWP","nc":3,"o":"-75.058985"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.83982,41.368726],"type":"Point"},"properties":{"a":"41.368726","cty":"LUZERNE","id":8868218,"mun":"EXETER TWP","nc":1,"o":"-75.83982"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.472785,40.589374],"type":"Point"},"properties":{"a":"40.589374","cty":"LEHIGH","id":8868219,"mun":"ALLENTOWN","nc":22,"o":"-75.472785"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.007993,40.380369],"type":"Point"},"properties":{"a":"40.380369","cty":"DAUPHIN","id":8868222,"mun":"MIDDLE PAXTON TWP","nc":1,"o":"-77.007993"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.007993,40.380369],"type":"Point"},"properties":{"a":"40.380369","cty":"DAUPHIN","id":8868222,"mun":"MIDDLE PAXTON TWP","nc":1,"o":"-77.007993"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.068179,41.054985],"type":"Point"},"properties":{"a":"41.054985","cty":"LUZERNE","id":8868225,"mun":"HOLLENBACK TWP","nc":2,"o":"-76.068179"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.074198,41.002169],"type":"Point"},"properties":{"a":"41.002169","cty":"LUZERNE","id":8868227,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.074198"},"type":"Feature"}
 ]}
