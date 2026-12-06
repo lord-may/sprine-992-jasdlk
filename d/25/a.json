@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-72.241839,43.792804],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":0,"county":"Orange","crew_name":"","customers_affected":1,"customers_affected_label":"1 Customer","device":"SERVICE","has_etor":0,"incident_id":1021178,"status":"CREATED","street":"BURNHAM RD","town":"Thetford","trouble":"NO_POWER"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.26083,44.066701],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":0,"county":"Addison","crew_name":"","customers_affected":1,"customers_affected_label":"1 Customer","device":"SERVICE","has_etor":0,"incident_id":1021179,"status":"CREATED","street":"SNAKE MOUNTAIN RD","town":"Weybridge","trouble":"NO_POWER"},"type":"Feature"}
 ]}
