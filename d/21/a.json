@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.034676,44.335361],"type":"Point"},"properties":{"EstRest":"12/6/2026 1:30:00 AM","Outages":1,"cause":"","county":"WALDO","crewstatus":"ENRT ","customers":10,"hamlet":"NORTHPORT","incidentnumber":"004A36","incidents":1,"level":"street","opco":"CMP","street":"WHITEHEAD RD","town":"NORTHPORT"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.034676,44.335361],"type":"Point"},"properties":{"EstRest":"12/6/2026 1:30:00 AM","Outages":1,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.034676,44.335361],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:00:00 AM","Outages":1,"cause":"","county":"WALDO","crewstatus":"ENRT ","customers":10,"hamlet":"NORTHPORT","incidentnumber":"004A36","incidents":1,"level":"street","opco":"CMP","street":"WHITEHEAD RD","town":"NORTHPORT"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.034676,44.335361],"type":"Point"},"properties":{"EstRest":"12/6/2026 3:00:00 AM","Outages":1,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.403474,43.5585],"type":"Point"},"properties":{"EstRest":"12/6/2026 2:00:00 AM","Outages":24,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
