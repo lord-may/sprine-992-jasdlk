@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.126528,44.155254],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:45:00 PM","Outages":12,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.130388,44.171075],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:45:00 PM","Outages":9,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ENRT ","customers":9,"hamlet":"GREENE","incidentnumber":"004A5K","incidents":1,"level":"street","opco":"CMP","street":"COBURN RD","town":"GREENE"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.629136,43.868809],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:15:00 PM","Outages":1,"cause":"","county":"LINCOLN","crewstatus":"ONST ","customers":6,"hamlet":"BOOTHBAY HARBOR","incidentnumber":"004A5G","incidents":1,"level":"street","opco":"CMP","street":"HACKMATACK RD","town":"BOOTHBAY HARBOR"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.629136,43.868809],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:15:00 PM","Outages":1,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.130388,44.171075],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:45:00 PM","Outages":9,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":9,"hamlet":"GREENE","incidentnumber":"004A5K","incidents":1,"level":"street","opco":"CMP","street":"COBURN RD","town":"GREENE"},"type":"Feature"}
 ]}
