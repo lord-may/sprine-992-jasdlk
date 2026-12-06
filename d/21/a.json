@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-69.670832,43.957275],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:00:00 AM","Outages":1,"cause":"","county":"LINCOLN","crewstatus":"DISP ","customers":3,"hamlet":"WESTPORT","incidentnumber":"004A37","incidents":1,"level":"street","opco":"CMP","street":"CROOKER RD","town":"WESTPORT"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.670832,43.957275],"type":"Point"},"properties":{"EstRest":"12/6/2026 5:00:00 AM","Outages":1,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
