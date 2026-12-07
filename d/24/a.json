@@ -15,7 +15,6 @@
 {"geometry":{"coordinates":[-71.772232,41.424502],"type":"Point"},"properties":{"a":"41.424502","cty":"WASHINGTON","id":20261079996,"mun":"HOPKINTON","nc":4,"o":"-71.772232"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.494532,41.376523],"type":"Point"},"properties":{"a":"41.376523","cty":"WASHINGTON","id":20261080018,"mun":"NARRAGANSETT","nc":1,"o":"-71.494532"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.415207,41.801076],"type":"Point"},"properties":{"a":"41.801076","cty":"PROVIDENCE","id":20261080019,"mun":"PROVIDENCE","nc":5,"o":"-71.415207"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.72193,41.6744],"type":"Point"},"properties":{"a":"41.6744","cty":"KENT","hp":true,"id":20261080030,"mun":"COVENTRY","nc":108,"ne":{"a":"41.68967","o":"-71.69425"},"o":"-71.72193","sw":{"a":"41.65914","o":"-71.7496"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.628984,41.962735],"type":"Point"},"properties":{"a":"41.962735","cty":"PROVIDENCE","id":20261080033,"mun":"BURRILLVILLE","nc":1,"o":"-71.628984"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.42162,41.99958],"type":"Point"},"properties":{"a":"41.99958","cty":"PROVIDENCE","hp":true,"id":20261080049,"mun":"CUMBERLAND","nc":5,"ne":{"a":"42.00064","o":"-71.42037"},"o":"-71.42162","sw":{"a":"41.99852","o":"-71.42287"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.641758,41.969097],"type":"Point"},"properties":{"a":"41.969097","cty":"PROVIDENCE","id":20261080054,"mun":"BURRILLVILLE","nc":5,"o":"-71.641758"},"type":"Feature"},
@@ -27,7 +26,6 @@
 {"geometry":{"coordinates":[-71.501775,41.919803],"type":"Point"},"properties":{"a":"41.919803","cty":"PROVIDENCE","id":20261080092,"mun":"SMITHFIELD","nc":5,"o":"-71.501775"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.68242,41.85126],"type":"Point"},"properties":{"a":"41.85126","cty":"PROVIDENCE","hp":true,"id":20261080093,"mun":"SCITUATE","nc":27,"ne":{"a":"41.85543","o":"-71.67928"},"o":"-71.68242","sw":{"a":"41.84709","o":"-71.68555"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.606477,41.960968],"type":"Point"},"properties":{"a":"41.960968","cty":"PROVIDENCE","id":20261080098,"mun":"BURRILLVILLE","nc":1,"o":"-71.606477"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.45873,41.807044],"type":"Point"},"properties":{"a":"41.807044","cty":"PROVIDENCE","id":20261080103,"mun":"PROVIDENCE","nc":16,"o":"-71.45873"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.74482,41.33857],"type":"Point"},"properties":{"a":"41.33857","cty":"WASHINGTON","hp":true,"id":20261080105,"mun":"WESTERLY","nc":29,"ne":{"a":"41.34165","o":"-71.7398"},"o":"-71.74482","sw":{"a":"41.3355","o":"-71.74984"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.392532,41.910187],"type":"Point"},"properties":{"a":"41.910187","cty":"PROVIDENCE","id":20261080109,"mun":"CUMBERLAND","nc":1,"o":"-71.392532"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.519367,41.991922],"type":"Point"},"properties":{"a":"41.991922","cty":"PROVIDENCE","id":20261080110,"mun":"WOONSOCKET","nc":1,"o":"-71.519367"},"type":"Feature"},
@@ -57,5 +55,8 @@
 {"geometry":{"coordinates":[-71.708991,41.486939],"type":"Point"},"properties":{"a":"41.486939","cty":"WASHINGTON","id":20261080289,"mun":"RICHMOND","nc":1,"o":"-71.708991"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.597412,41.587121],"type":"Point"},"properties":{"a":"41.587121","cty":"WASHINGTON","id":20261080295,"mun":"EXETER","nc":1,"o":"-71.597412"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.751455,41.557739],"type":"Point"},"properties":{"a":"41.557739","cty":"WASHINGTON","id":20261080296,"mun":"EXETER","nc":1,"o":"-71.751455"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.516122,41.609413],"type":"Point"},"properties":{"a":"41.609413","cty":"KENT","id":20261080298,"mun":"EAST GREENWICH","nc":1,"o":"-71.516122"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.516122,41.609413],"type":"Point"},"properties":{"a":"41.609413","cty":"KENT","id":20261080298,"mun":"EAST GREENWICH","nc":1,"o":"-71.516122"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.694414,41.679374],"type":"Point"},"properties":{"a":"41.679374","cty":"KENT","id":20261080304,"mun":"COVENTRY","nc":1,"o":"-71.694414"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.42808,41.991984],"type":"Point"},"properties":{"a":"41.991984","cty":"PROVIDENCE","id":20261080307,"mun":"CUMBERLAND","nc":1,"o":"-71.42808"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.46355,41.918471],"type":"Point"},"properties":{"a":"41.918471","cty":"PROVIDENCE","id":20261080308,"mun":"LINCOLN","nc":1,"o":"-71.46355"},"type":"Feature"}
 ]}
