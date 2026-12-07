@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.997651,41.040026],"type":"Point"},"properties":{"a":"41.040026","cty":"LUZERNE","id":8868339,"mun":"BUTLER TWP","nc":2,"o":"-75.997651"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.83327,41.20588],"type":"Point"},"properties":{"a":"41.20588","cty":"LUZERNE","hp":true,"id":8868370,"mun":"LAUREL RUN BORO","nc":109,"ne":{"a":"41.21584","o":"-75.82074"},"o":"-75.83327","sw":{"a":"41.19592","o":"-75.84581"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.80386,41.23059],"type":"Point"},"properties":{"a":"41.23059","cty":"LUZERNE","hp":true,"id":8868380,"mun":"BEAR CREEK TWP","nc":36,"ne":{"a":"41.23289","o":"-75.80171"},"o":"-75.80386","sw":{"a":"41.22828","o":"-75.806"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.439569,40.93461],"type":"Point"},"properties":{"a":"40.93461","cty":"COLUMBIA","id":8868413,"mun":"CATAWISSA TWP","nc":1,"o":"-76.439569"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.808938,40.640541],"type":"Point"},"properties":{"a":"40.640541","cty":"DAUPHIN","id":8868448,"mun":"PILLOW BORO","nc":1,"o":"-76.808938"},"type":"Feature"},
@@ -24,6 +23,6 @@
 {"geometry":{"coordinates":[-76.825136,40.225501],"type":"Point"},"properties":{"a":"40.225501","cty":"DAUPHIN","id":8868541,"mun":"STEELTON BORO","nc":8,"o":"-76.825136"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.21111,41.05291],"type":"Point"},"properties":{"a":"41.05291","cty":"LUZERNE","hp":true,"id":8868547,"mun":"NESCOPECK TWP","nc":552,"ne":{"a":"41.05865","o":"-76.19802"},"o":"-76.21111","sw":{"a":"41.04718","o":"-76.22421"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.462481,41.363273],"type":"Point"},"properties":{"a":"41.363273","cty":"LACKAWANNA","id":8868556,"mun":"MADISON TWP","nc":3,"o":"-75.462481"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.226857,41.059563],"type":"Point"},"properties":{"a":"41.059563","cty":"LUZERNE","id":8868563,"mun":"SALEM TWP","nc":19,"o":"-76.226857"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.20654,40.48505],"type":"Point"},"properties":{"a":"40.48505","cty":"BUCKS","hp":true,"id":8868564,"mun":"HAYCOCK TWP","nc":9,"ne":{"a":"40.4876","o":"-75.20399"},"o":"-75.20654","sw":{"a":"40.48251","o":"-75.20909"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.20654,40.48505],"type":"Point"},"properties":{"a":"40.48505","cty":"BUCKS","hp":true,"id":8868564,"mun":"HAYCOCK TWP","nc":9,"ne":{"a":"40.4876","o":"-75.20399"},"o":"-75.20654","sw":{"a":"40.48251","o":"-75.20909"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.24158,40.51791],"type":"Point"},"properties":{"a":"40.51791","cty":"BUCKS","hp":true,"id":8868568,"mun":"HAYCOCK TWP","nc":12,"ne":{"a":"40.52255","o":"-75.23777"},"o":"-75.24158","sw":{"a":"40.51326","o":"-75.24539"}},"type":"Feature"}
 ]}
