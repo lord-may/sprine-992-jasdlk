@@ -1,5 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.79392,41.42555],"type":"Point"},"properties":{"a":"41.42555","cty":"WASHINGTON","hp":true,"id":20261079275,"mun":"HOPKINTON","nc":46,"ne":{"a":"41.42776","o":"-71.79067"},"o":"-71.79392","sw":{"a":"41.42334","o":"-71.79718"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.68913,41.72055],"type":"Point"},"properties":{"a":"41.72055","cty":"KENT","hp":true,"id":20261079283,"mun":"COVENTRY","nc":64,"ne":{"a":"41.72702","o":"-71.67847"},"o":"-71.68913","sw":{"a":"41.71409","o":"-71.6998"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.278565,41.703599],"type":"Point"},"properties":{"a":"41.703599","cty":"BRISTOL","id":20261079286,"mun":"BRISTOL","nc":1,"o":"-71.278565"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.278565,41.703599],"type":"Point"},"properties":{"a":"41.703599","cty":"BRISTOL","id":20261079286,"mun":"BRISTOL","nc":1,"o":"-71.278565"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.591415,41.968292],"type":"Point"},"properties":{"a":"41.968292","cty":"PROVIDENCE","id":20261079288,"mun":"NORTH SMITHFIELD","nc":1,"o":"-71.591415"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.57954,41.41557],"type":"Point"},"properties":{"a":"41.41557","cty":"WASHINGTON","hp":true,"id":20261079290,"mun":"SOUTH KINGSTOWN","nc":25,"ne":{"a":"41.41688","o":"-71.57246"},"o":"-71.57954","sw":{"a":"41.41426","o":"-71.58662"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.44168,41.97134],"type":"Point"},"properties":{"a":"41.97134","cty":"PROVIDENCE","hp":true,"id":20261079292,"mun":"CUMBERLAND","nc":1446,"ne":{"a":"41.98061","o":"-71.41972"},"o":"-71.44168","sw":{"a":"41.96206","o":"-71.46364"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.581585,42.002556],"type":"Point"},"properties":{"a":"42.002556","cty":"PROVIDENCE","id":20261079299,"mun":"NORTH SMITHFIELD","nc":1,"o":"-71.581585"},"type":"Feature"}
 ]}

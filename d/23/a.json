@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.80386,41.23059],"type":"Point"},"properties":{"a":"41.23059","cty":"LUZERNE","hp":true,"id":8868380,"mun":"BEAR CREEK TWP","nc":36,"ne":{"a":"41.23289","o":"-75.80171"},"o":"-75.80386","sw":{"a":"41.22828","o":"-75.806"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.01975,41.25405],"type":"Point"},"properties":{"a":"41.25405","cty":"LYCOMING","hp":true,"id":8868496,"mun":"WILLIAMSPORT","nc":21,"ne":{"a":"41.25619","o":"-77.0188"},"o":"-77.01975","sw":{"a":"41.25191","o":"-77.02069"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89082,40.43287],"type":"Point"},"properties":{"a":"40.43287","cty":"DAUPHIN","hp":true,"id":8868497,"mun":"HALIFAX TWP","nc":45,"ne":{"a":"40.43648","o":"-76.88689"},"o":"-76.89082","sw":{"a":"40.42925","o":"-76.89475"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.44287,41.33139],"type":"Point"},"properties":{"a":"41.33139","cty":"WAYNE","hp":true,"id":8868505,"mun":"STERLING TWP","nc":29,"ne":{"a":"41.33617","o":"-75.44129"},"o":"-75.44287","sw":{"a":"41.32661","o":"-75.44445"}},"type":"Feature"},
@@ -14,7 +13,6 @@
 {"geometry":{"coordinates":[-76.64794,40.94072],"type":"Point"},"properties":{"a":"40.94072","cty":"NORTHUMBERLAND","hp":true,"id":8868539,"mun":"RIVERSIDE BORO","nc":73,"ne":{"a":"40.94517","o":"-76.63868"},"o":"-76.64794","sw":{"a":"40.93627","o":"-76.65719"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.825136,40.225501],"type":"Point"},"properties":{"a":"40.225501","cty":"DAUPHIN","id":8868541,"mun":"STEELTON BORO","nc":8,"o":"-76.825136"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.21111,41.05291],"type":"Point"},"properties":{"a":"41.05291","cty":"LUZERNE","hp":true,"id":8868547,"mun":"NESCOPECK TWP","nc":552,"ne":{"a":"41.05865","o":"-76.19802"},"o":"-76.21111","sw":{"a":"41.04718","o":"-76.22421"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.20654,40.48505],"type":"Point"},"properties":{"a":"40.48505","cty":"BUCKS","hp":true,"id":8868564,"mun":"HAYCOCK TWP","nc":9,"ne":{"a":"40.4876","o":"-75.20399"},"o":"-75.20654","sw":{"a":"40.48251","o":"-75.20909"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.24158,40.51791],"type":"Point"},"properties":{"a":"40.51791","cty":"BUCKS","hp":true,"id":8868568,"mun":"HAYCOCK TWP","nc":12,"ne":{"a":"40.52255","o":"-75.23777"},"o":"-75.24158","sw":{"a":"40.51326","o":"-75.24539"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.39544,40.31297],"type":"Point"},"properties":{"a":"40.31297","cty":"MONTGOMERY","hp":true,"id":8868578,"mun":"FRANCONIA TWP","nc":466,"ne":{"a":"40.32599","o":"-75.37536"},"o":"-75.39544","sw":{"a":"40.29995","o":"-75.41551"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.501855,40.609876],"type":"Point"},"properties":{"a":"40.609876","cty":"LEHIGH","id":8868579,"mun":"ALLENTOWN","nc":14,"o":"-75.501855"},"type":"Feature"},
@@ -26,5 +24,7 @@
 {"geometry":{"coordinates":[-77.2607,41.22903],"type":"Point"},"properties":{"a":"41.22903","cty":"LYCOMING","hp":true,"id":8868605,"mun":"PORTER TWP","nc":81,"ne":{"a":"41.24334","o":"-77.24943"},"o":"-77.2607","sw":{"a":"41.21471","o":"-77.27196"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.03448,41.21448],"type":"Point"},"properties":{"a":"41.21448","cty":"LYCOMING","id":8868607,"mun":"ARMSTRONG TWP","nc":1,"o":"-77.03448"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.683131,41.413002],"type":"Point"},"properties":{"a":"41.413002","cty":"LACKAWANNA","id":8868608,"mun":"SCRANTON","nc":1,"o":"-75.683131"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.16587,40.34835],"type":"Point"},"properties":{"a":"40.34835","cty":"BERKS","hp":true,"id":8868611,"mun":"HEIDELBERG TWP","nc":7,"ne":{"a":"40.35048","o":"-76.16208"},"o":"-76.16587","sw":{"a":"40.34623","o":"-76.16966"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.16587,40.34835],"type":"Point"},"properties":{"a":"40.34835","cty":"BERKS","hp":true,"id":8868611,"mun":"HEIDELBERG TWP","nc":7,"ne":{"a":"40.35048","o":"-76.16208"},"o":"-76.16587","sw":{"a":"40.34623","o":"-76.16966"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.212443,40.207024],"type":"Point"},"properties":{"a":"40.207024","cty":"LANCASTER","id":8868613,"mun":"CLAY TWP","nc":4,"o":"-76.212443"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.155716,41.046345],"type":"Point"},"properties":{"a":"41.046345","cty":"LUZERNE","id":8868614,"mun":"NESCOPECK TWP","nc":1,"o":"-76.155716"},"type":"Feature"}
 ]}
