@@ -45,5 +45,8 @@
 {"geometry":{"coordinates":[-71.441938,41.84975],"type":"Point"},"properties":{"a":"41.84975","cty":"PROVIDENCE","id":20261080136,"mun":"PROVIDENCE","nc":1,"o":"-71.441938"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.396641,41.893352],"type":"Point"},"properties":{"a":"41.893352","cty":"PROVIDENCE","id":20261080138,"mun":"CENTRAL FALLS","nc":1,"o":"-71.396641"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.59701,41.92505],"type":"Point"},"properties":{"a":"41.92505","cty":"PROVIDENCE","hp":true,"id":20261080142,"mun":"GLOCESTER","nc":39,"ne":{"a":"41.93321","o":"-71.58082"},"o":"-71.59701","sw":{"a":"41.91689","o":"-71.6132"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.347739,41.772053],"type":"Point"},"properties":{"a":"41.772053","cty":"PROVIDENCE","id":20261080148,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.347739"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.347739,41.772053],"type":"Point"},"properties":{"a":"41.772053","cty":"PROVIDENCE","id":20261080148,"mun":"EAST PROVIDENCE","nc":1,"o":"-71.347739"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.381745,41.998371],"type":"Point"},"properties":{"a":"41.998371","cty":"PROVIDENCE","id":20261080156,"mun":"CUMBERLAND","nc":2,"o":"-71.381745"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.459168,41.907264],"type":"Point"},"properties":{"a":"41.907264","cty":"PROVIDENCE","id":20261080162,"mun":"LINCOLN","nc":1,"o":"-71.459168"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.486969,41.791044],"type":"Point"},"properties":{"a":"41.791044","cty":"PROVIDENCE","id":20261080165,"mun":"CRANSTON","nc":1,"o":"-71.486969"},"type":"Feature"}
 ]}
