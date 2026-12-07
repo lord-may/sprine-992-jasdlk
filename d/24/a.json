@@ -2,7 +2,6 @@
 {"geometry":{"coordinates":[-71.456099,41.475379],"type":"Point"},"properties":{"a":"41.475379","cty":"WASHINGTON","id":20261079305,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.456099"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.430518,41.851536],"type":"Point"},"properties":{"a":"41.851536","cty":"PROVIDENCE","id":20261079384,"mun":"PROVIDENCE","nc":47,"o":"-71.430518"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.611713,41.518449],"type":"Point"},"properties":{"a":"41.518449","cty":"WASHINGTON","id":20261079397,"mun":"RICHMOND","nc":1,"o":"-71.611713"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.76624,41.59268],"type":"Point"},"properties":{"a":"41.59268","cty":"WASHINGTON","hp":true,"id":20261079402,"mun":"EXETER","nc":76,"ne":{"a":"41.60924","o":"-71.75434"},"o":"-71.76624","sw":{"a":"41.57613","o":"-71.77814"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.542008,41.491423],"type":"Point"},"properties":{"a":"41.491423","cty":"WASHINGTON","id":20261079427,"mun":"SOUTH KINGSTOWN","nc":2,"o":"-71.542008"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.749144,41.44293],"type":"Point"},"properties":{"a":"41.44293","cty":"WASHINGTON","id":20261079447,"mun":"HOPKINTON","nc":1,"o":"-71.749144"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.768541,41.440323],"type":"Point"},"properties":{"a":"41.440323","cty":"WASHINGTON","id":20261079448,"mun":"HOPKINTON","nc":1,"o":"-71.768541"},"type":"Feature"},
@@ -22,7 +21,9 @@
 {"geometry":{"coordinates":[-71.526021,41.459533],"type":"Point"},"properties":{"a":"41.459533","cty":"WASHINGTON","id":20261079715,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.526021"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.487586,41.363176],"type":"Point"},"properties":{"a":"41.363176","cty":"WASHINGTON","id":20261079753,"mun":"NARRAGANSETT","nc":1,"o":"-71.487586"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.823348,41.345786],"type":"Point"},"properties":{"a":"41.345786","cty":"WASHINGTON","id":20261079754,"mun":"WESTERLY","nc":1,"o":"-71.823348"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.462079,41.880375],"type":"Point"},"properties":{"a":"41.880375","cty":"PROVIDENCE","id":20261079771,"mun":"LINCOLN","nc":1,"o":"-71.462079"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.45091,41.899509],"type":"Point"},"properties":{"a":"41.899509","cty":"PROVIDENCE","id":20261079776,"mun":"LINCOLN","nc":1,"o":"-71.45091"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.45699,41.9085],"type":"Point"},"properties":{"a":"41.9085","cty":"PROVIDENCE","hp":true,"id":20261079785,"mun":"LINCOLN","nc":270,"ne":{"a":"41.91567","o":"-71.44854"},"o":"-71.45699","sw":{"a":"41.90134","o":"-71.46544"}},"type":"Feature"}
+{"geometry":{"coordinates":[-71.45699,41.9085],"type":"Point"},"properties":{"a":"41.9085","cty":"PROVIDENCE","hp":true,"id":20261079785,"mun":"LINCOLN","nc":270,"ne":{"a":"41.91567","o":"-71.44854"},"o":"-71.45699","sw":{"a":"41.90134","o":"-71.46544"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.428379,41.790898],"type":"Point"},"properties":{"a":"41.790898","cty":"PROVIDENCE","id":20261079788,"mun":"PROVIDENCE","nc":1,"o":"-71.428379"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.517688,41.69596],"type":"Point"},"properties":{"a":"41.69596","cty":"KENT","id":20261079803,"mun":"WARWICK","nc":1,"o":"-71.517688"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.76351,41.60272],"type":"Point"},"properties":{"a":"41.60272","cty":"KENT","id":20261079809,"mun":"WEST GREENWICH","nc":1,"o":"-71.76351"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.756391,41.580449],"type":"Point"},"properties":{"a":"41.580449","cty":"WASHINGTON","id":20261079810,"mun":"EXETER","nc":1,"o":"-71.756391"},"type":"Feature"}
 ]}
