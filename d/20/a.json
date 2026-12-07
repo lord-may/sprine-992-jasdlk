@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.104637,42.038783],"type":"Point"},"properties":{"EstRest":"","Outages":262,"county":"ALLEGANY","customers":11025,"incidents":13,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"","Outages":200,"county":"CAYUGA","customers":6002,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"","Outages":200,"county":"CAYUGA","customers":6002,"incidents":7,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.895984,42.57024],"type":"Point"},"properties":{"EstRest":"","Outages":21,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.710223,43.201504],"type":"Point"},"properties":{"EstRest":"","Outages":3352,"county":"MONROE","customers":304787,"incidents":24,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.241715,43],"type":"Point"},"properties":{"EstRest":"","Outages":473,"county":"ONTARIO","customers":35994,"incidents":7,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.351744,43.095193],"type":"Point"},"properties":{"EstRest":"12/7/2026 3:00:00 AM","Outages":846,"county":"WAYNE","customers":26811,"incidents":23,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.469334,43.122592],"type":"Point"},"properties":{"EstRest":"","Outages":2595,"county":"MONROE","customers":304787,"incidents":23,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.241715,43],"type":"Point"},"properties":{"EstRest":"","Outages":112,"county":"ONTARIO","customers":35994,"incidents":6,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.351744,43.095193],"type":"Point"},"properties":{"EstRest":"","Outages":315,"county":"WAYNE","customers":26811,"incidents":21,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
