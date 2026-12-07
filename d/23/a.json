@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-75.44287,41.33139],"type":"Point"},"properties":{"a":"41.33139","cty":"WAYNE","hp":true,"id":8868505,"mun":"STERLING TWP","nc":29,"ne":{"a":"41.33617","o":"-75.44129"},"o":"-75.44287","sw":{"a":"41.32661","o":"-75.44445"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.18005,41.428634],"type":"Point"},"properties":{"a":"41.428634","cty":"PIKE","id":8868516,"mun":"PALMYRA TWP","nc":3,"o":"-75.18005"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.360206,40.35225],"type":"Point"},"properties":{"a":"40.35225","cty":"BUCKS","id":8868517,"mun":"WEST ROCKHILL TWP","nc":3,"o":"-75.360206"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.251178,41.040057],"type":"Point"},"properties":{"a":"41.040057","cty":"MONROE","id":8868518,"mun":"POCONO TWP","nc":5,"o":"-75.251178"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53913,40.70171],"type":"Point"},"properties":{"a":"40.70171","cty":"LEHIGH","hp":true,"id":8868523,"mun":"NORTH WHITEHALL TWP","nc":10,"ne":{"a":"40.7035","o":"-75.53773"},"o":"-75.53913","sw":{"a":"40.69991","o":"-75.54054"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.065887,41.323957],"type":"Point"},"properties":{"a":"41.323957","cty":"LYCOMING","id":8868525,"mun":"HEPBURN TWP","nc":1,"o":"-77.065887"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.373833,40.626893],"type":"Point"},"properties":{"a":"40.626893","cty":"NORTHAMPTON","id":8868528,"mun":"BETHLEHEM","nc":9,"o":"-75.373833"},"type":"Feature"},
@@ -16,7 +15,7 @@
 {"geometry":{"coordinates":[-76.82187,40.20485],"type":"Point"},"properties":{"a":"40.20485","cty":"YORK","hp":true,"id":8868536,"mun":"FAIRVIEW TWP","nc":21,"ne":{"a":"40.20719","o":"-76.81779"},"o":"-76.82187","sw":{"a":"40.20251","o":"-76.82596"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.676314,40.822702],"type":"Point"},"properties":{"a":"40.822702","cty":"CARBON","id":8868537,"mun":"PARRYVILLE BORO","nc":4,"o":"-75.676314"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.03448,41.21448],"type":"Point"},"properties":{"a":"41.21448","cty":"LYCOMING","id":8868538,"mun":"ARMSTRONG TWP","nc":1,"o":"-77.03448"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.63784,40.92777],"type":"Point"},"properties":{"a":"40.92777","cty":"NORTHUMBERLAND","hp":true,"id":8868539,"mun":"RIVERSIDE BORO","nc":114,"ne":{"a":"40.94517","o":"-76.61849"},"o":"-76.63784","sw":{"a":"40.91036","o":"-76.65719"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.64794,40.94072],"type":"Point"},"properties":{"a":"40.94072","cty":"NORTHUMBERLAND","hp":true,"id":8868539,"mun":"RIVERSIDE BORO","nc":73,"ne":{"a":"40.94517","o":"-76.63868"},"o":"-76.64794","sw":{"a":"40.93627","o":"-76.65719"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.825136,40.225501],"type":"Point"},"properties":{"a":"40.225501","cty":"DAUPHIN","id":8868541,"mun":"STEELTON BORO","nc":8,"o":"-76.825136"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.21111,41.05291],"type":"Point"},"properties":{"a":"41.05291","cty":"LUZERNE","hp":true,"id":8868547,"mun":"NESCOPECK TWP","nc":552,"ne":{"a":"41.05865","o":"-76.19802"},"o":"-76.21111","sw":{"a":"41.04718","o":"-76.22421"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.462481,41.363273],"type":"Point"},"properties":{"a":"41.363273","cty":"LACKAWANNA","id":8868556,"mun":"MADISON TWP","nc":3,"o":"-75.462481"},"type":"Feature"},
@@ -25,5 +24,8 @@
 {"geometry":{"coordinates":[-75.39544,40.31297],"type":"Point"},"properties":{"a":"40.31297","cty":"MONTGOMERY","hp":true,"id":8868578,"mun":"FRANCONIA TWP","nc":466,"ne":{"a":"40.32599","o":"-75.37536"},"o":"-75.39544","sw":{"a":"40.29995","o":"-75.41551"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.501855,40.609876],"type":"Point"},"properties":{"a":"40.609876","cty":"LEHIGH","id":8868579,"mun":"ALLENTOWN","nc":14,"o":"-75.501855"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.35116,40.60197],"type":"Point"},"properties":{"a":"40.60197","cty":"NORTHAMPTON","hp":true,"id":8868581,"mun":"BETHLEHEM","nc":117,"ne":{"a":"40.60685","o":"-75.34882"},"o":"-75.35116","sw":{"a":"40.59708","o":"-75.3535"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.310587,41.092184],"type":"Point"},"properties":{"a":"41.092184","cty":"COLUMBIA","id":8868583,"mun":"BRIAR CREEK TWP","nc":1,"o":"-76.310587"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.310587,41.092184],"type":"Point"},"properties":{"a":"41.092184","cty":"COLUMBIA","id":8868583,"mun":"BRIAR CREEK TWP","nc":1,"o":"-76.310587"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.774123,40.823452],"type":"Point"},"properties":{"a":"40.823452","cty":"NORTHUMBERLAND","id":8868584,"mun":"ROCKEFELLER TWP","nc":2,"o":"-76.774123"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.349211,40.608608],"type":"Point"},"properties":{"a":"40.608608","cty":"NORTHAMPTON","id":8868585,"mun":"BETHLEHEM","nc":14,"o":"-75.349211"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.31416,40.58345],"type":"Point"},"properties":{"a":"40.58345","cty":"NORTHAMPTON","hp":true,"id":8868587,"mun":"HELLERTOWN BORO","nc":601,"ne":{"a":"40.59367","o":"-75.29213"},"o":"-75.31416","sw":{"a":"40.57322","o":"-75.33619"}},"type":"Feature"}
 ]}
