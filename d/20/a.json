@@ -1,8 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.162751,42.201015],"type":"Point"},"properties":{"EstRest":"","Outages":214,"county":"ALLEGANY","customers":11025,"incidents":14,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.641621,43.397691],"type":"Point"},"properties":{"EstRest":"12/7/2026 10:30:00 AM","Outages":176,"county":"CAYUGA","customers":6002,"incidents":12,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.895984,42.57024],"type":"Point"},"properties":{"EstRest":"","Outages":21,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.806233,43.143158],"type":"Point"},"properties":{"EstRest":"12/7/2026 10:00:00 AM","Outages":961,"county":"MONROE","customers":304787,"incidents":32,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.550741,43.102524],"type":"Point"},"properties":{"EstRest":"12/7/2026 10:30:00 AM","Outages":177,"county":"CAYUGA","customers":6002,"incidents":13,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.895984,42.57024],"type":"Point"},"properties":{"EstRest":"12/7/2026 11:00:00 AM","Outages":21,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.713661,43.112113],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:00:00 PM","Outages":962,"county":"MONROE","customers":304787,"incidents":33,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.426226,42.74513],"type":"Point"},"properties":{"EstRest":"12/7/2026 9:00:00 AM","Outages":764,"county":"ONTARIO","customers":35994,"incidents":10,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.292583,43.158806],"type":"Point"},"properties":{"EstRest":"12/7/2026 10:30:00 AM","Outages":356,"county":"WAYNE","customers":26811,"incidents":21,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.161763,43.213588],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:00:00 PM","Outages":402,"county":"WAYNE","customers":26811,"incidents":28,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.309375,42.56513],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"WYOMING","crewstatus":"     ","customers":1,"hamlet":"BLISS","incidentnumber":"011RB2","incidents":1,"level":"street","opco":"RGE","street":"SULLIVAN RD","town":"ARCADE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.309375,42.56513],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"WYOMING","customers":1197,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
