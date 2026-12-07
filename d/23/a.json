@@ -3,8 +3,8 @@
 {"geometry":{"coordinates":[-75.909769,40.819615],"type":"Point"},"properties":{"a":"40.819615","cty":"SCHUYLKILL","id":8868336,"mun":"COALDALE BORO","nc":1,"o":"-75.909769"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.997651,41.040026],"type":"Point"},"properties":{"a":"41.040026","cty":"LUZERNE","id":8868339,"mun":"BUTLER TWP","nc":2,"o":"-75.997651"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.06889,41.32091],"type":"Point"},"properties":{"a":"41.32091","cty":"LYCOMING","hp":true,"id":8868347,"mun":"HEPBURN TWP","nc":54,"ne":{"a":"41.32761","o":"-77.06178"},"o":"-77.06889","sw":{"a":"41.31422","o":"-77.076"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.400094,40.881242],"type":"Point"},"properties":{"a":"40.881242","cty":"COLUMBIA","id":8868352,"mun":"LOCUST TWP","nc":5,"o":"-76.400094"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.40046,40.87916],"type":"Point"},"properties":{"a":"40.87916","cty":"COLUMBIA","hp":true,"id":8868352,"mun":"LOCUST TWP","nc":8,"ne":{"a":"40.88124","o":"-76.40009"},"o":"-76.40046","sw":{"a":"40.87708","o":"-76.40083"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.83327,41.20588],"type":"Point"},"properties":{"a":"41.20588","cty":"LUZERNE","hp":true,"id":8868370,"mun":"LAUREL RUN BORO","nc":109,"ne":{"a":"41.21584","o":"-75.82074"},"o":"-75.83327","sw":{"a":"41.19592","o":"-75.84581"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.400051,40.879944],"type":"Point"},"properties":{"a":"40.879944","cty":"COLUMBIA","id":8868379,"mun":"LOCUST TWP","nc":2,"o":"-76.400051"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.80386,41.23059],"type":"Point"},"properties":{"a":"41.23059","cty":"LUZERNE","hp":true,"id":8868380,"mun":"BEAR CREEK TWP","nc":36,"ne":{"a":"41.23289","o":"-75.80171"},"o":"-75.80386","sw":{"a":"41.22828","o":"-75.806"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.80386,41.23059],"type":"Point"},"properties":{"a":"41.23059","cty":"LUZERNE","hp":true,"id":8868380,"mun":"BEAR CREEK TWP","nc":36,"ne":{"a":"41.23289","o":"-75.80171"},"o":"-75.80386","sw":{"a":"41.22828","o":"-75.806"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.170287,40.975284],"type":"Point"},"properties":{"a":"40.975284","cty":"LUZERNE","id":8868384,"mun":"BLACK CREEK TWP","nc":4,"o":"-76.170287"},"type":"Feature"}
 ]}
