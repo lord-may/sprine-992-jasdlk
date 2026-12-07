@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.162751,42.201015],"type":"Point"},"properties":{"EstRest":"","Outages":110,"county":"ALLEGANY","customers":11025,"incidents":11,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"","Outages":218,"county":"CAYUGA","customers":6002,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.895984,42.57024],"type":"Point"},"properties":{"EstRest":"","Outages":21,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.112427,42.323173],"type":"Point"},"properties":{"EstRest":"","Outages":110,"county":"ALLEGANY","customers":11025,"incidents":11,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.633713,43.291115],"type":"Point"},"properties":{"EstRest":"","Outages":136,"county":"CAYUGA","customers":6002,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.939294,42.578678],"type":"Point"},"properties":{"EstRest":"","Outages":21,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.660431,43.137475],"type":"Point"},"properties":{"EstRest":"","Outages":1806,"county":"MONROE","customers":304787,"incidents":22,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.241715,43],"type":"Point"},"properties":{"EstRest":"","Outages":161,"county":"ONTARIO","customers":35994,"incidents":11,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.292583,43.158806],"type":"Point"},"properties":{"EstRest":"","Outages":370,"county":"WAYNE","customers":26811,"incidents":23,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.241715,43],"type":"Point"},"properties":{"EstRest":"","Outages":168,"county":"ONTARIO","customers":35994,"incidents":12,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.288991,43.277712],"type":"Point"},"properties":{"EstRest":"","Outages":364,"county":"WAYNE","customers":26811,"incidents":22,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}

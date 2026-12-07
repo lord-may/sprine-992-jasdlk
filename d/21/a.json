@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.999117,43.796145],"type":"Point"},"properties":{"EstRest":"12/7/2026 7:15:00 AM","Outages":68,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.587287,43.867627],"type":"Point"},"properties":{"EstRest":"12/7/2026 7:15:00 AM","Outages":382,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.545952,45.546341],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:30:00 AM","Outages":1,"cause":"Tree","county":"PISCATAQUIS","crewstatus":"ONST ","customers":1,"hamlet":"BEAVER COVE PLT","incidentnumber":"004A67","incidents":1,"level":"street","opco":"CMP","street":"NORTH RIDGE AREA","town":"BEAVER COVE PLT"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.576795,45.505313],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:30:00 AM","Outages":999,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.386858,45.666364],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:30:00 AM","Outages":999,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.58132,45.498303],"type":"Point"},"properties":{"EstRest":"12/7/2026 6:30:00 AM","Outages":4,"cause":"Tree","county":"PISCATAQUIS","crewstatus":"ONST ","customers":4,"hamlet":"GREENVILLE","incidentnumber":"004A67","incidents":1,"level":"street","opco":"CMP","street":"KELLY RD","town":"GREENVILLE"},"type":"Feature"}
 ]}
