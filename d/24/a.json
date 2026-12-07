@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-71.76624,41.59268],"type":"Point"},"properties":{"a":"41.59268","cty":"WASHINGTON","hp":true,"id":20261079402,"mun":"EXETER","nc":76,"ne":{"a":"41.60924","o":"-71.75434"},"o":"-71.76624","sw":{"a":"41.57613","o":"-71.77814"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.823348,41.345786],"type":"Point"},"properties":{"a":"41.345786","cty":"WASHINGTON","id":20261079404,"mun":"WESTERLY","nc":1,"o":"-71.823348"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.180793,41.461049],"type":"Point"},"properties":{"a":"41.461049","cty":"NEWPORT","id":20261079414,"mun":"LITTLE COMPTON","nc":1,"o":"-71.180793"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.629624,42.01136],"type":"Point"},"properties":{"a":"42.01136","cty":"PROVIDENCE","id":20261079422,"mun":"BURRILLVILLE","nc":1,"o":"-71.629624"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.542008,41.491423],"type":"Point"},"properties":{"a":"41.491423","cty":"WASHINGTON","id":20261079427,"mun":"SOUTH KINGSTOWN","nc":2,"o":"-71.542008"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.749144,41.44293],"type":"Point"},"properties":{"a":"41.44293","cty":"WASHINGTON","id":20261079447,"mun":"HOPKINTON","nc":1,"o":"-71.749144"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.768541,41.440323],"type":"Point"},"properties":{"a":"41.440323","cty":"WASHINGTON","id":20261079448,"mun":"HOPKINTON","nc":1,"o":"-71.768541"},"type":"Feature"},
@@ -17,7 +16,6 @@
 {"geometry":{"coordinates":[-71.45128,41.47724],"type":"Point"},"properties":{"a":"41.47724","cty":"WASHINGTON","hp":true,"id":20261079460,"mun":"SOUTH KINGSTOWN","nc":98,"ne":{"a":"41.4832","o":"-71.44885"},"o":"-71.45128","sw":{"a":"41.47127","o":"-71.45372"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.456709,41.47486],"type":"Point"},"properties":{"a":"41.47486","cty":"WASHINGTON","id":20261079464,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.456709"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.59271,41.393899],"type":"Point"},"properties":{"a":"41.393899","cty":"WASHINGTON","id":20261079465,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.59271"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.722854,41.772758],"type":"Point"},"properties":{"a":"41.772758","cty":"PROVIDENCE","id":20261079466,"mun":"FOSTER","nc":1,"o":"-71.722854"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.741197,41.439178],"type":"Point"},"properties":{"a":"41.439178","cty":"WASHINGTON","id":20261079475,"mun":"HOPKINTON","nc":1,"o":"-71.741197"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.43063,41.93558],"type":"Point"},"properties":{"a":"41.93558","cty":"PROVIDENCE","hp":true,"id":20261079480,"mun":"CUMBERLAND","nc":217,"ne":{"a":"41.93818","o":"-71.42793"},"o":"-71.43063","sw":{"a":"41.93299","o":"-71.43333"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.752787,41.455145],"type":"Point"},"properties":{"a":"41.455145","cty":"WASHINGTON","id":20261079493,"mun":"HOPKINTON","nc":1,"o":"-71.752787"},"type":"Feature"},
@@ -26,5 +24,6 @@
 {"geometry":{"coordinates":[-71.590404,41.431535],"type":"Point"},"properties":{"a":"41.431535","cty":"WASHINGTON","id":20261079501,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.590404"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.526021,41.459533],"type":"Point"},"properties":{"a":"41.459533","cty":"WASHINGTON","id":20261079515,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.526021"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.369379,41.540883],"type":"Point"},"properties":{"a":"41.540883","cty":"NEWPORT","id":20261079524,"mun":"JAMESTOWN","nc":1,"o":"-71.369379"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.471081,41.985549],"type":"Point"},"properties":{"a":"41.985549","cty":"PROVIDENCE","id":20261079527,"mun":"CUMBERLAND","nc":1,"o":"-71.471081"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.471081,41.985549],"type":"Point"},"properties":{"a":"41.985549","cty":"PROVIDENCE","id":20261079527,"mun":"CUMBERLAND","nc":1,"o":"-71.471081"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.64584,41.700575],"type":"Point"},"properties":{"a":"41.700575","cty":"KENT","id":20261079549,"mun":"COVENTRY","nc":1,"o":"-71.64584"},"type":"Feature"}
 ]}
