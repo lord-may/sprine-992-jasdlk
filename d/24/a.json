@@ -6,8 +6,9 @@
 {"geometry":{"coordinates":[-71.456099,41.475379],"type":"Point"},"properties":{"a":"41.475379","cty":"WASHINGTON","id":20261079305,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.456099"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.6032,41.94204],"type":"Point"},"properties":{"a":"41.94204","cty":"PROVIDENCE","hp":true,"id":20261079307,"mun":"BURRILLVILLE","nc":45,"ne":{"a":"41.94953","o":"-71.59782"},"o":"-71.6032","sw":{"a":"41.93455","o":"-71.60857"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.402906,41.87644],"type":"Point"},"properties":{"a":"41.87644","cty":"PROVIDENCE","id":20261079311,"mun":"PAWTUCKET","nc":34,"o":"-71.402906"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.462623,41.971576],"type":"Point"},"properties":{"a":"41.971576","cty":"PROVIDENCE","id":20261079313,"mun":"CUMBERLAND","nc":1,"o":"-71.462623"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.454245,41.969129],"type":"Point"},"properties":{"a":"41.969129","cty":"PROVIDENCE","id":20261079314,"mun":"CUMBERLAND","nc":1,"o":"-71.454245"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.462623,41.971576],"type":"Point"},"properties":{"a":"41.971576","cty":"PROVIDENCE","id":20261079313,"mun":"CUMBERLAND","nc":17,"o":"-71.462623"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.401297,41.876286],"type":"Point"},"properties":{"a":"41.876286","cty":"PROVIDENCE","id":20261079316,"mun":"PAWTUCKET","nc":1,"o":"-71.401297"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.454205,41.972997],"type":"Point"},"properties":{"a":"41.972997","cty":"PROVIDENCE","id":20261079317,"mun":"CUMBERLAND","nc":1,"o":"-71.454205"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.454205,41.972997],"type":"Point"},"properties":{"a":"41.972997","cty":"PROVIDENCE","id":20261079317,"mun":"CUMBERLAND","nc":1,"o":"-71.454205"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.55373,41.43634],"type":"Point"},"properties":{"a":"41.43634","cty":"WASHINGTON","hp":true,"id":20261079318,"mun":"SOUTH KINGSTOWN","nc":20,"ne":{"a":"41.43834","o":"-71.55138"},"o":"-71.55373","sw":{"a":"41.43433","o":"-71.55608"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.39218,41.96884],"type":"Point"},"properties":{"a":"41.96884","cty":"PROVIDENCE","hp":true,"id":20261079322,"mun":"CUMBERLAND","nc":328,"ne":{"a":"41.97945","o":"-71.38157"},"o":"-71.39218","sw":{"a":"41.95823","o":"-71.40279"}},"type":"Feature"}
 ]}
