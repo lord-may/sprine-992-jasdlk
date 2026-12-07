@@ -61,5 +61,7 @@
 {"geometry":{"coordinates":[-71.696875,41.684684],"type":"Point"},"properties":{"a":"41.684684","cty":"KENT","id":20261080324,"mun":"COVENTRY","nc":3,"o":"-71.696875"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.676285,41.825871],"type":"Point"},"properties":{"a":"41.825871","cty":"PROVIDENCE","id":20261080326,"mun":"SCITUATE","nc":1,"o":"-71.676285"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.4311,41.786722],"type":"Point"},"properties":{"a":"41.786722","cty":"PROVIDENCE","id":20261080339,"mun":"PROVIDENCE","nc":1,"o":"-71.4311"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.303667,41.727432],"type":"Point"},"properties":{"a":"41.727432","cty":"BRISTOL","id":20261080351,"mun":"BARRINGTON","nc":1,"o":"-71.303667"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.303667,41.727432],"type":"Point"},"properties":{"a":"41.727432","cty":"BRISTOL","id":20261080351,"mun":"BARRINGTON","nc":1,"o":"-71.303667"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.66269,41.9802],"type":"Point"},"properties":{"a":"41.9802","cty":"PROVIDENCE","hp":true,"id":20261080356,"mun":"BURRILLVILLE","nc":50,"ne":{"a":"41.98216","o":"-71.65901"},"o":"-71.66269","sw":{"a":"41.97824","o":"-71.66637"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.57771,41.80903],"type":"Point"},"properties":{"a":"41.80903","cty":"PROVIDENCE","hp":true,"id":20261080363,"mun":"SCITUATE","nc":80,"ne":{"a":"41.8148","o":"-71.56934"},"o":"-71.57771","sw":{"a":"41.80327","o":"-71.58609"}},"type":"Feature"}
 ]}

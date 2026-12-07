@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.442683,40.253357],"type":"Point"},"properties":{"comment":"Adams Electric is experiencing several outages due to current weather conditions. Crews are responding as safely and efficiently as possible. We appreciate your cooperation while repairs are made. Thank you.","crewAssigned":true,"estimateTime":1796687100000,"id":"476331","lifeCycleStatus":"Assigned","nbrOut":86,"planned":false,"timeOff":1796676037545},"type":"Feature"},
 {"geometry":{"coordinates":[-77.170637,39.797852],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796691600000,"id":"476334","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1796680089961},"type":"Feature"},
-{"geometry":{"coordinates":[-77.38723,39.771841],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796693400000,"id":"476335","lifeCycleStatus":"Acknowledged","nbrOut":1,"planned":false,"timeOff":1796682039350},"type":"Feature"}
+{"geometry":{"coordinates":[-77.38723,39.771841],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796693400000,"id":"476335","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1796682039350},"type":"Feature"}
 ]}
