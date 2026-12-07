@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.889572,39.768043],"type":"Point"},"properties":{"cause":"Tree Failure Without Ice/Snow","crewAssigned":true,"estimateTime":1796681700000,"id":"476321","nbrOut":1,"planned":false,"timeOff":1796667157528},"type":"Feature"},
-{"geometry":{"coordinates":[-77.4018,39.858968],"type":"Point"},"properties":{"cause":"Tree Failure Without Ice/Snow","crewAssigned":true,"id":"476326","lifeCycleStatus":"On-Site","nbrOut":2,"planned":false,"timeOff":1796675968281},"type":"Feature"},
 {"geometry":{"coordinates":[-77.442683,40.253357],"type":"Point"},"properties":{"comment":"Adams Electric is experiencing several outages due to current weather conditions. Crews are responding as safely and efficiently as possible. We appreciate your cooperation while repairs are made. Thank you.","crewAssigned":true,"estimateTime":1796687100000,"id":"476331","lifeCycleStatus":"Assigned","nbrOut":86,"planned":false,"timeOff":1796676037545},"type":"Feature"},
-{"geometry":{"coordinates":[-77.170637,39.797852],"type":"Point"},"properties":{"crewAssigned":false,"id":"476334","lifeCycleStatus":"Unacknowledged","nbrOut":1,"planned":false,"timeOff":1796680089961},"type":"Feature"}
+{"geometry":{"coordinates":[-77.170637,39.797852],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796691600000,"id":"476334","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1796680089961},"type":"Feature"}
 ]}
