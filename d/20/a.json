@@ -1,8 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.162751,42.201015],"type":"Point"},"properties":{"EstRest":"12/7/2026 12:30:00 AM","Outages":281,"county":"ALLEGANY","customers":11025,"incidents":14,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:45:00 AM","Outages":211,"county":"CAYUGA","customers":6002,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.861694,42.603993],"type":"Point"},"properties":{"EstRest":"","Outages":62,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.636575,43.219657],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:30:00 AM","Outages":1623,"county":"MONROE","customers":304787,"incidents":27,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.450758,42.893869],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:15:00 AM","Outages":3534,"county":"ONTARIO","customers":35994,"incidents":20,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.243255,43.134871],"type":"Point"},"properties":{"EstRest":"12/7/2026 1:45:00 AM","Outages":2100,"county":"WAYNE","customers":26811,"incidents":28,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.162751,42.201015],"type":"Point"},"properties":{"EstRest":"12/7/2026 12:30:00 AM","Outages":1836,"county":"ALLEGANY","customers":11025,"incidents":15,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.464414,42.816041],"type":"Point"},"properties":{"EstRest":"12/7/2026 3:30:00 AM","Outages":211,"county":"CAYUGA","customers":6002,"incidents":8,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.179739,42.260927],"type":"Point"},"properties":{"EstRest":"","Outages":19,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.462029,42.959654],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:30:00 AM","Outages":1622,"county":"MONROE","customers":304787,"incidents":26,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.474791,42.780316],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:30:00 AM","Outages":3895,"county":"ONTARIO","customers":35994,"incidents":21,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.350293,43.274987],"type":"Point"},"properties":{"EstRest":"12/7/2026 3:00:00 AM","Outages":1671,"county":"WAYNE","customers":26811,"incidents":27,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.105396,42.327053],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"WYOMING","crewstatus":"     ","customers":1,"hamlet":"GAINESVILLE","incidentnumber":"011QLO","incidents":1,"level":"street","opco":"RGE","street":"ROUTE 19","town":"BELFAST"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.105396,42.327053],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"WYOMING","customers":1197,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}

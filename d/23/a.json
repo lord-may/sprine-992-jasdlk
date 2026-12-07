@@ -13,8 +13,10 @@
 {"geometry":{"coordinates":[-76.89082,40.43287],"type":"Point"},"properties":{"a":"40.43287","cty":"DAUPHIN","hp":true,"id":8868497,"mun":"HALIFAX TWP","nc":45,"ne":{"a":"40.43648","o":"-76.88689"},"o":"-76.89082","sw":{"a":"40.42925","o":"-76.89475"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.798102,41.222993],"type":"Point"},"properties":{"a":"41.222993","cty":"LYCOMING","id":8868503,"mun":"MUNCY CREEK TWP","nc":4,"o":"-76.798102"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.444019,41.329686],"type":"Point"},"properties":{"a":"41.329686","cty":"WAYNE","id":8868505,"mun":"STERLING TWP","nc":1,"o":"-75.444019"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.45722,41.33129],"type":"Point"},"properties":{"a":"41.33129","cty":"LACKAWANNA","hp":true,"id":8868507,"mun":"MADISON TWP","nc":114,"ne":{"a":"41.34406","o":"-75.44559"},"o":"-75.45722","sw":{"a":"41.31852","o":"-75.46884"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.062102,41.259872],"type":"Point"},"properties":{"a":"41.259872","cty":"LYCOMING","id":8868509,"mun":"OLD LYCOMING TWP","nc":2,"o":"-77.062102"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.32565,40.67628],"type":"Point"},"properties":{"a":"40.67628","cty":"SCHUYLKILL","hp":true,"id":8868510,"mun":"REILLY TWP","nc":112,"ne":{"a":"40.68182","o":"-76.32371"},"o":"-76.32565","sw":{"a":"40.67073","o":"-76.32759"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.176305,41.154481],"type":"Point"},"properties":{"a":"41.154481","cty":"LYCOMING","id":8868515,"mun":"LIMESTONE TWP","nc":2,"o":"-77.176305"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.176305,41.154481],"type":"Point"},"properties":{"a":"41.154481","cty":"LYCOMING","id":8868515,"mun":"LIMESTONE TWP","nc":2,"o":"-77.176305"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.18005,41.428634],"type":"Point"},"properties":{"a":"41.428634","cty":"PIKE","id":8868516,"mun":"PALMYRA TWP","nc":3,"o":"-75.18005"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.360206,40.35225],"type":"Point"},"properties":{"a":"40.35225","cty":"BUCKS","id":8868517,"mun":"WEST ROCKHILL TWP","nc":3,"o":"-75.360206"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.251178,41.040057],"type":"Point"},"properties":{"a":"41.040057","cty":"MONROE","id":8868518,"mun":"POCONO TWP","nc":5,"o":"-75.251178"},"type":"Feature"}
 ]}
