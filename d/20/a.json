@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.162751,42.201015],"type":"Point"},"properties":{"EstRest":"12/7/2026 12:30:00 AM","Outages":281,"county":"ALLEGANY","customers":11025,"incidents":14,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:45:00 AM","Outages":163,"county":"CAYUGA","customers":6002,"incidents":7,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.658271,43.082295],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:45:00 AM","Outages":211,"county":"CAYUGA","customers":6002,"incidents":9,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.861694,42.603993],"type":"Point"},"properties":{"EstRest":"","Outages":62,"county":"LIVINGSTON","customers":6494,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.372426,43.097393],"type":"Point"},"properties":{"EstRest":"12/7/2026 1:00:00 AM","Outages":1551,"county":"MONROE","customers":304787,"incidents":26,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.332273,43.031808],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:15:00 AM","Outages":3534,"county":"ONTARIO","customers":35994,"incidents":20,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.365263,43.067517],"type":"Point"},"properties":{"EstRest":"12/7/2026 1:45:00 AM","Outages":2093,"county":"WAYNE","customers":26811,"incidents":26,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.636575,43.219657],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:30:00 AM","Outages":1623,"county":"MONROE","customers":304787,"incidents":27,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.450758,42.893869],"type":"Point"},"properties":{"EstRest":"12/7/2026 2:15:00 AM","Outages":3534,"county":"ONTARIO","customers":35994,"incidents":20,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.243255,43.134871],"type":"Point"},"properties":{"EstRest":"12/7/2026 1:45:00 AM","Outages":2100,"county":"WAYNE","customers":26811,"incidents":28,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
