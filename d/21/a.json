@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.400829,43.916127],"type":"Point"},"properties":{"EstRest":"12/7/2026 5:00:00 AM","Outages":3045,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-68.996527,44.772441],"type":"Point"},"properties":{"EstRest":"12/7/2026 5:30:00 AM","Outages":1,"cause":"","county":"PENOBSCOT","crewstatus":"     ","customers":1,"hamlet":"CARMEL","incidentnumber":"004A63","incidents":1,"level":"street","opco":"CMP","street":"S SLOPE RD","town":"CARMEL"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.286592,43.668836],"type":"Point"},"properties":{"EstRest":"12/7/2026 5:00:00 AM","Outages":1273,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-68.996527,44.772441],"type":"Point"},"properties":{"EstRest":"12/7/2026 5:30:00 AM","Outages":1,"cause":"","county":"PENOBSCOT","crewstatus":"DISP ","customers":1,"hamlet":"CARMEL","incidentnumber":"004A63","incidents":1,"level":"street","opco":"CMP","street":"S SLOPE RD","town":"CARMEL"},"type":"Feature"},
 {"geometry":{"coordinates":[-68.998366,44.773406],"type":"Point"},"properties":{"EstRest":"12/7/2026 5:30:00 AM","Outages":38,"county":"PENOBSCOT","customers":15475,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
