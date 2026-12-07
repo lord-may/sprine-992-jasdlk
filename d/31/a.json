@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-72.469106,44.333327],[-72.452703,44.346099],[-72.448005,44.350814],[-72.447115,44.352022],[-72.455075,44.355285],[-72.468774,44.34414],[-72.470552,44.33359],[-72.469106,44.333327]]],"type":"Polygon"},{"coordinates":[-72.460051,44.345386],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"TREES                         ","crewAssigned":true,"id":"265590","nbrOut":19,"planned":false,"timeOff":1796664540000},"type":"Feature"}
+{"geometry":{"coordinates":[-72.557779,44.129922],"type":"Point"},"properties":{"crewAssigned":false,"id":"265594","nbrOut":1,"planned":false,"timeOff":1796671794933},"type":"Feature"},
+{"geometry":{"coordinates":[-72.56996,44.133359],"type":"Point"},"properties":{"crewAssigned":false,"id":"265595","nbrOut":1,"planned":false,"timeOff":1796671852448},"type":"Feature"}
 ]}
