@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.89082,40.43287],"type":"Point"},"properties":{"a":"40.43287","cty":"DAUPHIN","hp":true,"id":8868497,"mun":"HALIFAX TWP","nc":45,"ne":{"a":"40.43648","o":"-76.88689"},"o":"-76.89082","sw":{"a":"40.42925","o":"-76.89475"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.44287,41.33139],"type":"Point"},"properties":{"a":"41.33139","cty":"WAYNE","hp":true,"id":8868505,"mun":"STERLING TWP","nc":29,"ne":{"a":"41.33617","o":"-75.44129"},"o":"-75.44287","sw":{"a":"41.32661","o":"-75.44445"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.18005,41.428634],"type":"Point"},"properties":{"a":"41.428634","cty":"PIKE","id":8868516,"mun":"PALMYRA TWP","nc":3,"o":"-75.18005"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.360206,40.35225],"type":"Point"},"properties":{"a":"40.35225","cty":"BUCKS","id":8868517,"mun":"WEST ROCKHILL TWP","nc":3,"o":"-75.360206"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.065887,41.323957],"type":"Point"},"properties":{"a":"41.323957","cty":"LYCOMING","id":8868525,"mun":"HEPBURN TWP","nc":1,"o":"-77.065887"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.97127,40.10135],"type":"Point"},"properties":{"a":"40.10135","cty":"LANCASTER","hp":true,"id":8868529,"mun":"CAERNARVON TWP","nc":29,"ne":{"a":"40.10301","o":"-75.96516"},"o":"-75.97127","sw":{"a":"40.0997","o":"-75.97738"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.82187,40.20485],"type":"Point"},"properties":{"a":"40.20485","cty":"YORK","hp":true,"id":8868536,"mun":"FAIRVIEW TWP","nc":21,"ne":{"a":"40.20719","o":"-76.81779"},"o":"-76.82187","sw":{"a":"40.20251","o":"-76.82596"}},"type":"Feature"},
@@ -39,6 +37,10 @@
 {"geometry":{"coordinates":[-77.440747,41.269172],"type":"Point"},"properties":{"a":"41.269172","cty":"CLINTON","id":8868677,"mun":"GALLAGHER TWP","nc":5,"o":"-77.440747"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.94838,41.29351],"type":"Point"},"properties":{"a":"41.29351","cty":"LYCOMING","hp":true,"id":8868679,"mun":"LOYALSOCK TWP","nc":50,"ne":{"a":"41.30184","o":"-76.93996"},"o":"-76.94838","sw":{"a":"41.28519","o":"-76.95679"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.90582,40.60346],"type":"Point"},"properties":{"a":"40.60346","cty":"DAUPHIN","hp":true,"id":8868680,"mun":"UPPER PAXTON TWP","nc":10,"ne":{"a":"40.60664","o":"-76.89596"},"o":"-76.90582","sw":{"a":"40.60027","o":"-76.91568"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.218481,41.184289],"type":"Point"},"properties":{"a":"41.184289","cty":"LYCOMING","id":8868684,"mun":"NIPPENOSE TWP","nc":2,"o":"-77.218481"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.377997,40.309407],"type":"Point"},"properties":{"a":"40.309407","cty":"MONTGOMERY","id":8868685,"mun":"FRANCONIA TWP","nc":5,"o":"-75.377997"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.377997,40.309407],"type":"Point"},"properties":{"a":"40.309407","cty":"MONTGOMERY","id":8868685,"mun":"FRANCONIA TWP","nc":5,"o":"-75.377997"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.21831,41.18415],"type":"Point"},"properties":{"a":"41.18415","cty":"LYCOMING","hp":true,"id":8868687,"mun":"NIPPENOSE TWP","nc":15,"ne":{"a":"41.18535","o":"-77.21622"},"o":"-77.21831","sw":{"a":"41.18296","o":"-77.22039"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.627396,41.527422],"type":"Point"},"properties":{"a":"41.527422","cty":"LACKAWANNA","id":8868688,"mun":"SCOTT TWP","nc":3,"o":"-75.627396"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.34123,40.47783],"type":"Point"},"properties":{"a":"40.47783","cty":"PERRY","hp":true,"id":8868690,"mun":"SAVILLE TWP","nc":76,"ne":{"a":"40.54657","o":"-77.31528"},"o":"-77.34123","sw":{"a":"40.4091","o":"-77.36718"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.59697,41.61282],"type":"Point"},"properties":{"a":"41.61282","cty":"LACKAWANNA","hp":true,"id":8868693,"mun":"GREENFIELD TWP","nc":13,"ne":{"a":"41.616","o":"-75.59202"},"o":"-75.59697","sw":{"a":"41.60965","o":"-75.60192"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.63105,40.74928],"type":"Point"},"properties":{"a":"40.74928","cty":"NORTHUMBERLAND","hp":true,"id":8868694,"mun":"WEST CAMERON TWP","nc":169,"ne":{"a":"40.75524","o":"-76.60157"},"o":"-76.63105","sw":{"a":"40.74332","o":"-76.66053"}},"type":"Feature"}
 ]}
