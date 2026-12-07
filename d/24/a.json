@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.694951,41.513184],"type":"Point"},"properties":{"a":"41.513184","cty":"WASHINGTON","id":20261079625,"mun":"RICHMOND","nc":1,"o":"-71.694951"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.589353,42.004415],"type":"Point"},"properties":{"a":"42.004415","cty":"PROVIDENCE","id":20261079877,"mun":"NORTH SMITHFIELD","nc":1,"o":"-71.589353"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.6032,41.94204],"type":"Point"},"properties":{"a":"41.94204","cty":"PROVIDENCE","hp":true,"id":20261079882,"mun":"BURRILLVILLE","nc":45,"ne":{"a":"41.94953","o":"-71.59782"},"o":"-71.6032","sw":{"a":"41.93455","o":"-71.60857"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.734774,41.846981],"type":"Point"},"properties":{"a":"41.846981","cty":"PROVIDENCE","id":20261079889,"mun":"FOSTER","nc":1,"o":"-71.734774"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.7439,41.84489],"type":"Point"},"properties":{"a":"41.84489","cty":"PROVIDENCE","hp":true,"id":20261079894,"mun":"FOSTER","nc":13,"ne":{"a":"41.84813","o":"-71.73988"},"o":"-71.7439","sw":{"a":"41.84164","o":"-71.74792"}},"type":"Feature"},
@@ -14,7 +13,6 @@
 {"geometry":{"coordinates":[-71.494532,41.376523],"type":"Point"},"properties":{"a":"41.376523","cty":"WASHINGTON","id":20261080018,"mun":"NARRAGANSETT","nc":1,"o":"-71.494532"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.415207,41.801076],"type":"Point"},"properties":{"a":"41.801076","cty":"PROVIDENCE","id":20261080019,"mun":"PROVIDENCE","nc":5,"o":"-71.415207"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.628984,41.962735],"type":"Point"},"properties":{"a":"41.962735","cty":"PROVIDENCE","id":20261080033,"mun":"BURRILLVILLE","nc":1,"o":"-71.628984"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.42162,41.99958],"type":"Point"},"properties":{"a":"41.99958","cty":"PROVIDENCE","hp":true,"id":20261080049,"mun":"CUMBERLAND","nc":5,"ne":{"a":"42.00064","o":"-71.42037"},"o":"-71.42162","sw":{"a":"41.99852","o":"-71.42287"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.641758,41.969097],"type":"Point"},"properties":{"a":"41.969097","cty":"PROVIDENCE","id":20261080054,"mun":"BURRILLVILLE","nc":5,"o":"-71.641758"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.461212,41.92701],"type":"Point"},"properties":{"a":"41.92701","cty":"PROVIDENCE","id":20261080056,"mun":"LINCOLN","nc":3,"o":"-71.461212"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.78741,41.7238],"type":"Point"},"properties":{"a":"41.7238","cty":"PROVIDENCE","hp":true,"id":20261080081,"mun":"FOSTER","nc":18,"ne":{"a":"41.73047","o":"-71.78509"},"o":"-71.78741","sw":{"a":"41.71713","o":"-71.78973"}},"type":"Feature"},
@@ -30,8 +28,6 @@
 {"geometry":{"coordinates":[-71.454656,41.809944],"type":"Point"},"properties":{"a":"41.809944","cty":"PROVIDENCE","id":20261080127,"mun":"PROVIDENCE","nc":1,"o":"-71.454656"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.55241,41.64884],"type":"Point"},"properties":{"a":"41.64884","cty":"KENT","hp":true,"id":20261080135,"mun":"WEST GREENWICH","nc":70,"ne":{"a":"41.65418","o":"-71.54521"},"o":"-71.55241","sw":{"a":"41.64349","o":"-71.55961"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.396641,41.893352],"type":"Point"},"properties":{"a":"41.893352","cty":"PROVIDENCE","id":20261080138,"mun":"CENTRAL FALLS","nc":1,"o":"-71.396641"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.59701,41.92505],"type":"Point"},"properties":{"a":"41.92505","cty":"PROVIDENCE","hp":true,"id":20261080142,"mun":"GLOCESTER","nc":39,"ne":{"a":"41.93321","o":"-71.58082"},"o":"-71.59701","sw":{"a":"41.91689","o":"-71.6132"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.381745,41.998371],"type":"Point"},"properties":{"a":"41.998371","cty":"PROVIDENCE","id":20261080156,"mun":"CUMBERLAND","nc":2,"o":"-71.381745"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.162481,41.654559],"type":"Point"},"properties":{"a":"41.654559","cty":"NEWPORT","id":20261080181,"mun":"TIVERTON","nc":1,"o":"-71.162481"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.427122,41.633802],"type":"Point"},"properties":{"a":"41.633802","cty":"WASHINGTON","id":20261080191,"mun":"NORTH KINGSTOWN","nc":1,"o":"-71.427122"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.625882,41.643798],"type":"Point"},"properties":{"a":"41.643798","cty":"KENT","id":20261080204,"mun":"WEST GREENWICH","nc":1,"o":"-71.625882"},"type":"Feature"},
@@ -53,5 +49,8 @@
 {"geometry":{"coordinates":[-71.303667,41.727432],"type":"Point"},"properties":{"a":"41.727432","cty":"BRISTOL","id":20261080351,"mun":"BARRINGTON","nc":1,"o":"-71.303667"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.66269,41.9802],"type":"Point"},"properties":{"a":"41.9802","cty":"PROVIDENCE","hp":true,"id":20261080356,"mun":"BURRILLVILLE","nc":50,"ne":{"a":"41.98216","o":"-71.65901"},"o":"-71.66269","sw":{"a":"41.97824","o":"-71.66637"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.57771,41.80903],"type":"Point"},"properties":{"a":"41.80903","cty":"PROVIDENCE","hp":true,"id":20261080363,"mun":"SCITUATE","nc":80,"ne":{"a":"41.8148","o":"-71.56934"},"o":"-71.57771","sw":{"a":"41.80327","o":"-71.58609"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.753013,41.49084],"type":"Point"},"properties":{"a":"41.49084","cty":"WASHINGTON","id":20261080378,"mun":"HOPKINTON","nc":1,"o":"-71.753013"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.753013,41.49084],"type":"Point"},"properties":{"a":"41.49084","cty":"WASHINGTON","id":20261080378,"mun":"HOPKINTON","nc":1,"o":"-71.753013"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.748271,41.681956],"type":"Point"},"properties":{"a":"41.681956","cty":"KENT","id":20261080390,"mun":"COVENTRY","nc":1,"o":"-71.748271"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.477866,41.798119],"type":"Point"},"properties":{"a":"41.798119","cty":"PROVIDENCE","id":20261080394,"mun":"JOHNSTON","nc":1,"o":"-71.477866"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.786967,41.639343],"type":"Point"},"properties":{"a":"41.639343","cty":"KENT","id":20261080396,"mun":"WEST GREENWICH","nc":1,"o":"-71.786967"},"type":"Feature"}
 ]}
