@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.799633,39.869387],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796625900000,"id":"476240","lifeCycleStatus":"Assigned","nbrOut":24,"planned":false,"timeOff":1796614565443},"type":"Feature"},
-{"geometry":{"coordinates":[-77.374788,39.74859],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796625900000,"id":"476244","lifeCycleStatus":"Assigned","nbrOut":24,"planned":false,"timeOff":1796614922912},"type":"Feature"},
-{"geometry":{"coordinates":[-76.621955,39.75723],"type":"Point"},"properties":{"crewAssigned":true,"id":"476245","lifeCycleStatus":"Assigned","nbrOut":484,"planned":false,"timeOff":1796617789000},"type":"Feature"}
+{"geometry":{"coordinates":[-76.799633,39.869387],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796625900000,"id":"476240","nbrOut":24,"planned":false,"timeOff":1796614565443},"type":"Feature"},
+{"geometry":{"coordinates":[-77.374788,39.74859],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796625900000,"id":"476244","nbrOut":24,"planned":false,"timeOff":1796614922912},"type":"Feature"},
+{"geometry":{"coordinates":[-76.628854,39.746587],"type":"Point"},"properties":{"cause":"Tree Failure Without Ice/Snow","crewAssigned":true,"id":"476249","lifeCycleStatus":"Assigned","nbrOut":468,"planned":false,"timeOff":1796623570212},"type":"Feature"}
 ]}

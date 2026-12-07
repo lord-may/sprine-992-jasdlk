@@ -5,7 +5,6 @@
 {"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8868405,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.439569,40.93461],"type":"Point"},"properties":{"a":"40.93461","cty":"COLUMBIA","id":8868413,"mun":"CATAWISSA TWP","nc":1,"o":"-76.439569"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.83354,40.63724],"type":"Point"},"properties":{"a":"40.63724","cty":"DAUPHIN","hp":true,"id":8868448,"mun":"PILLOW BORO","nc":53,"ne":{"a":"40.64739","o":"-76.81241"},"o":"-76.83354","sw":{"a":"40.6271","o":"-76.85467"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.32399,41.15408],"type":"Point"},"properties":{"a":"41.15408","cty":"COLUMBIA","hp":true,"id":8868454,"mun":"FISHING CREEK TWP","nc":851,"ne":{"a":"41.19613","o":"-76.2691"},"o":"-76.32399","sw":{"a":"41.11203","o":"-76.37888"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.710876,40.792939],"type":"Point"},"properties":{"a":"40.792939","cty":"NORTHUMBERLAND","id":8868477,"mun":"ROCKEFELLER TWP","nc":3,"o":"-76.710876"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.48731,40.04947],"type":"Point"},"properties":{"a":"40.04947","cty":"LANCASTER","hp":true,"id":8868483,"mun":"COLUMBIA BORO","nc":54,"ne":{"a":"40.05226","o":"-76.48178"},"o":"-76.48731","sw":{"a":"40.04668","o":"-76.49284"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.64681,40.88052],"type":"Point"},"properties":{"a":"40.88052","cty":"CARBON","hp":true,"id":8868487,"mun":"FRANKLIN TWP","nc":96,"ne":{"a":"40.88251","o":"-75.64516"},"o":"-75.64681","sw":{"a":"40.87853","o":"-75.64845"}},"type":"Feature"},
@@ -18,5 +17,7 @@
 {"geometry":{"coordinates":[-77.176305,41.154481],"type":"Point"},"properties":{"a":"41.154481","cty":"LYCOMING","id":8868515,"mun":"LIMESTONE TWP","nc":2,"o":"-77.176305"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.18005,41.428634],"type":"Point"},"properties":{"a":"41.428634","cty":"PIKE","id":8868516,"mun":"PALMYRA TWP","nc":3,"o":"-75.18005"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.360206,40.35225],"type":"Point"},"properties":{"a":"40.35225","cty":"BUCKS","id":8868517,"mun":"WEST ROCKHILL TWP","nc":3,"o":"-75.360206"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.251178,41.040057],"type":"Point"},"properties":{"a":"41.040057","cty":"MONROE","id":8868518,"mun":"POCONO TWP","nc":5,"o":"-75.251178"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.251178,41.040057],"type":"Point"},"properties":{"a":"41.040057","cty":"MONROE","id":8868518,"mun":"POCONO TWP","nc":5,"o":"-75.251178"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.53913,40.70171],"type":"Point"},"properties":{"a":"40.70171","cty":"LEHIGH","hp":true,"id":8868523,"mun":"NORTH WHITEHALL TWP","nc":10,"ne":{"a":"40.7035","o":"-75.53773"},"o":"-75.53913","sw":{"a":"40.69991","o":"-75.54054"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.065887,41.323957],"type":"Point"},"properties":{"a":"41.323957","cty":"LYCOMING","id":8868525,"mun":"HEPBURN TWP","nc":1,"o":"-77.065887"},"type":"Feature"}
 ]}
