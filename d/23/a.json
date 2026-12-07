@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.438076,41.440291],"type":"Point"},"properties":{"a":"41.440291","cty":"WAYNE","id":8868318,"mun":"LAKE TWP","nc":4,"o":"-75.438076"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.997651,41.040026],"type":"Point"},"properties":{"a":"41.040026","cty":"LUZERNE","id":8868339,"mun":"BUTLER TWP","nc":2,"o":"-75.997651"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.06725,41.3223],"type":"Point"},"properties":{"a":"41.3223","cty":"LYCOMING","hp":true,"id":8868347,"mun":"HEPBURN TWP","nc":18,"ne":{"a":"41.32761","o":"-77.06178"},"o":"-77.06725","sw":{"a":"41.31699","o":"-77.07271"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.83327,41.20588],"type":"Point"},"properties":{"a":"41.20588","cty":"LUZERNE","hp":true,"id":8868370,"mun":"LAUREL RUN BORO","nc":109,"ne":{"a":"41.21584","o":"-75.82074"},"o":"-75.83327","sw":{"a":"41.19592","o":"-75.84581"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.80386,41.23059],"type":"Point"},"properties":{"a":"41.23059","cty":"LUZERNE","hp":true,"id":8868380,"mun":"BEAR CREEK TWP","nc":36,"ne":{"a":"41.23289","o":"-75.80171"},"o":"-75.80386","sw":{"a":"41.22828","o":"-75.806"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8868405,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"},
@@ -15,5 +13,8 @@
 {"geometry":{"coordinates":[-77.01975,41.25405],"type":"Point"},"properties":{"a":"41.25405","cty":"LYCOMING","hp":true,"id":8868496,"mun":"WILLIAMSPORT","nc":21,"ne":{"a":"41.25619","o":"-77.0188"},"o":"-77.01975","sw":{"a":"41.25191","o":"-77.02069"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89322,40.43287],"type":"Point"},"properties":{"a":"40.43287","cty":"DAUPHIN","hp":true,"id":8868497,"mun":"HALIFAX TWP","nc":46,"ne":{"a":"40.43648","o":"-76.88689"},"o":"-76.89322","sw":{"a":"40.42925","o":"-76.89954"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.798102,41.222993],"type":"Point"},"properties":{"a":"41.222993","cty":"LYCOMING","id":8868503,"mun":"MUNCY CREEK TWP","nc":4,"o":"-76.798102"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.444019,41.329686],"type":"Point"},"properties":{"a":"41.329686","cty":"WAYNE","id":8868505,"mun":"STERLING TWP","nc":1,"o":"-75.444019"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.444019,41.329686],"type":"Point"},"properties":{"a":"41.329686","cty":"WAYNE","id":8868505,"mun":"STERLING TWP","nc":1,"o":"-75.444019"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.45722,41.33129],"type":"Point"},"properties":{"a":"41.33129","cty":"LACKAWANNA","hp":true,"id":8868507,"mun":"MADISON TWP","nc":114,"ne":{"a":"41.34406","o":"-75.44559"},"o":"-75.45722","sw":{"a":"41.31852","o":"-75.46884"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.326992,40.681445],"type":"Point"},"properties":{"a":"40.681445","cty":"SCHUYLKILL","id":8868508,"mun":"REILLY TWP","nc":18,"o":"-76.326992"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.062102,41.259872],"type":"Point"},"properties":{"a":"41.259872","cty":"LYCOMING","id":8868509,"mun":"OLD LYCOMING TWP","nc":2,"o":"-77.062102"},"type":"Feature"}
 ]}
