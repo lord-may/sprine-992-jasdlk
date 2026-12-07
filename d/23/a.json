@@ -14,5 +14,7 @@
 {"geometry":{"coordinates":[-76.710602,40.797988],"type":"Point"},"properties":{"a":"40.797988","cty":"NORTHUMBERLAND","id":8868477,"mun":"ROCKEFELLER TWP","nc":1,"o":"-76.710602"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.772,40.23373],"type":"Point"},"properties":{"a":"40.23373","cty":"DAUPHIN","id":8868479,"mun":"LOWER SWATARA TWP","nc":1,"o":"-76.772"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.41126,40.72926],"type":"Point"},"properties":{"a":"40.72926","cty":"SCHUYLKILL","hp":true,"id":8868480,"mun":"BARRY TWP","nc":17,"ne":{"a":"40.73469","o":"-76.40495"},"o":"-76.41126","sw":{"a":"40.72382","o":"-76.41758"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.48731,40.04947],"type":"Point"},"properties":{"a":"40.04947","cty":"LANCASTER","hp":true,"id":8868483,"mun":"COLUMBIA BORO","nc":54,"ne":{"a":"40.05226","o":"-76.48178"},"o":"-76.48731","sw":{"a":"40.04668","o":"-76.49284"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.48731,40.04947],"type":"Point"},"properties":{"a":"40.04947","cty":"LANCASTER","hp":true,"id":8868483,"mun":"COLUMBIA BORO","nc":54,"ne":{"a":"40.05226","o":"-76.48178"},"o":"-76.48731","sw":{"a":"40.04668","o":"-76.49284"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.64681,40.88052],"type":"Point"},"properties":{"a":"40.88052","cty":"CARBON","hp":true,"id":8868487,"mun":"FRANKLIN TWP","nc":96,"ne":{"a":"40.88251","o":"-75.64516"},"o":"-75.64681","sw":{"a":"40.87853","o":"-75.64845"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.23683,41.10611],"type":"Point"},"properties":{"a":"41.10611","cty":"COLUMBIA","hp":true,"id":8868491,"mun":"BERWICK BORO","nc":1473,"ne":{"a":"41.15094","o":"-76.15769"},"o":"-76.23683","sw":{"a":"41.06128","o":"-76.31598"}},"type":"Feature"}
 ]}
