@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.68913,41.72055],"type":"Point"},"properties":{"a":"41.72055","cty":"KENT","hp":true,"id":20261079283,"mun":"COVENTRY","nc":64,"ne":{"a":"41.72702","o":"-71.67847"},"o":"-71.68913","sw":{"a":"41.71409","o":"-71.6998"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.456099,41.475379],"type":"Point"},"properties":{"a":"41.475379","cty":"WASHINGTON","id":20261079305,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.456099"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.430518,41.851536],"type":"Point"},"properties":{"a":"41.851536","cty":"PROVIDENCE","id":20261079384,"mun":"PROVIDENCE","nc":47,"o":"-71.430518"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.611713,41.518449],"type":"Point"},"properties":{"a":"41.518449","cty":"WASHINGTON","id":20261079397,"mun":"RICHMOND","nc":1,"o":"-71.611713"},"type":"Feature"},
@@ -19,7 +18,6 @@
 {"geometry":{"coordinates":[-71.590404,41.431535],"type":"Point"},"properties":{"a":"41.431535","cty":"WASHINGTON","id":20261079501,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.590404"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.526021,41.459533],"type":"Point"},"properties":{"a":"41.459533","cty":"WASHINGTON","id":20261079515,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.526021"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.64584,41.700575],"type":"Point"},"properties":{"a":"41.700575","cty":"KENT","id":20261079549,"mun":"COVENTRY","nc":1,"o":"-71.64584"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.521258,41.870733],"type":"Point"},"properties":{"a":"41.870733","cty":"PROVIDENCE","id":20261079575,"mun":"SMITHFIELD","nc":1,"o":"-71.521258"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.582462,41.383363],"type":"Point"},"properties":{"a":"41.383363","cty":"WASHINGTON","id":20261079596,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.582462"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.563962,41.674373],"type":"Point"},"properties":{"a":"41.674373","cty":"KENT","id":20261079604,"mun":"COVENTRY","nc":1,"o":"-71.563962"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.577263,41.389467],"type":"Point"},"properties":{"a":"41.389467","cty":"WASHINGTON","id":20261079606,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.577263"},"type":"Feature"},
@@ -28,5 +26,6 @@
 {"geometry":{"coordinates":[-71.694951,41.513184],"type":"Point"},"properties":{"a":"41.513184","cty":"WASHINGTON","id":20261079625,"mun":"RICHMOND","nc":1,"o":"-71.694951"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.69886,41.49019],"type":"Point"},"properties":{"a":"41.49019","cty":"WASHINGTON","hp":true,"id":20261079630,"mun":"RICHMOND","nc":9,"ne":{"a":"41.49274","o":"-71.69221"},"o":"-71.69886","sw":{"a":"41.48763","o":"-71.7055"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.451548,41.467094],"type":"Point"},"properties":{"a":"41.467094","cty":"WASHINGTON","id":20261079640,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.451548"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.572584,41.385421],"type":"Point"},"properties":{"a":"41.385421","cty":"WASHINGTON","id":20261079643,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.572584"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.572584,41.385421],"type":"Point"},"properties":{"a":"41.385421","cty":"WASHINGTON","id":20261079643,"mun":"SOUTH KINGSTOWN","nc":1,"o":"-71.572584"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.400031,41.976386],"type":"Point"},"properties":{"a":"41.976386","cty":"PROVIDENCE","id":20261079674,"mun":"CUMBERLAND","nc":1,"o":"-71.400031"},"type":"Feature"}
 ]}
