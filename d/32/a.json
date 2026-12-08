@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.909501,41.546483],"type":"Point"},"properties":{"cause":"MAJOR STORM","crewAssigned":true,"id":"375010","nbrOut":1,"planned":false,"timeOff":1796604042000},"type":"Feature"},
-{"geometry":{"coordinates":[-77.990898,41.829925],"type":"Point"},"properties":{"cause":"PLANNED","crewAssigned":true,"estimateTime":1796749200000,"id":"375443","nbrOut":35,"planned":true,"timeOff":1796742000000},"type":"Feature"},
 {"geometry":{"coordinates":[-76.761472,41.744036],"type":"Point"},"properties":{"cause":"PLANNED","crewAssigned":true,"estimateTime":1796749200000,"id":"375444","nbrOut":4,"planned":true,"timeOff":1796738400000},"type":"Feature"},
-{"geometry":{"coordinates":[-77.386134,41.869552],"type":"Point"},"properties":{"crewAssigned":true,"id":"375508","nbrOut":7,"planned":false,"timeOff":1796758916000},"type":"Feature"},
-{"geometry":{"coordinates":[-77.294299,41.564135],"type":"Point"},"properties":{"crewAssigned":false,"id":"375509","nbrOut":1,"planned":false,"timeOff":1796760083000},"type":"Feature"}
+{"geometry":{"coordinates":[-77.386134,41.869552],"type":"Point"},"properties":{"crewAssigned":true,"id":"375508","nbrOut":7,"planned":false,"timeOff":1796758916000},"type":"Feature"}
 ]}
