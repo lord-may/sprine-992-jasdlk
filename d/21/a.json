@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.22267,44.362728],"type":"Point"},"properties":{"EstRest":"12/8/2026 3:30:00 AM","Outages":285,"county":"ANDROSCOGGIN","customers":59791,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.63256,43.882962],"type":"Point"},"properties":{"EstRest":"12/8/2026 3:00:00 AM","Outages":434,"county":"CUMBERLAND","customers":182704,"incidents":22,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.7778,44.975435],"type":"Point"},"properties":{"EstRest":"12/8/2026 2:00:00 AM","Outages":671,"county":"FRANKLIN","customers":24758,"incidents":21,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.63256,43.882962],"type":"Point"},"properties":{"EstRest":"12/8/2026 3:00:00 AM","Outages":437,"county":"CUMBERLAND","customers":182704,"incidents":23,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.247604,44.600917],"type":"Point"},"properties":{"EstRest":"12/8/2026 2:00:00 AM","Outages":671,"county":"FRANKLIN","customers":24758,"incidents":21,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-68.720325,44.692831],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"HANCOCK","customers":6523,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.816082,44.534771],"type":"Point"},"properties":{"EstRest":"12/8/2026 3:00:00 AM","Outages":78,"county":"KENNEBEC","customers":76032,"incidents":9,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.044888,44.092073],"type":"Point"},"properties":{"EstRest":"12/8/2026 2:50:00 AM","Outages":1,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":25,"hamlet":"OWLS HEAD","incidentnumber":"004BP3","incidents":1,"level":"street","opco":"CMP","street":"LIGHTHOUSE RD","town":"OWLS HEAD"},"type":"Feature"},
