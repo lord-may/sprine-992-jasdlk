@@ -87,7 +87,6 @@
 {"geometry":{"coordinates":[-75.25938,41.42598],"type":"Point"},"properties":{"a":"41.42598","cty":"WAYNE","hp":true,"id":8870428,"mun":"PAUPACK TWP","nc":112,"ne":{"a":"41.43017","o":"-75.25607"},"o":"-75.25938","sw":{"a":"41.42179","o":"-75.26268"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.34745,41.28447],"type":"Point"},"properties":{"a":"41.28447","cty":"WAYNE","hp":true,"id":8870429,"mun":"DREHER TWP","nc":14,"ne":{"a":"41.28564","o":"-75.34233"},"o":"-75.34745","sw":{"a":"41.28331","o":"-75.35258"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.22398,41.5249],"type":"Point"},"properties":{"a":"41.5249","cty":"WAYNE","hp":true,"id":8870436,"mun":"TEXAS TWP","nc":13,"ne":{"a":"41.52805","o":"-75.21916"},"o":"-75.22398","sw":{"a":"41.52176","o":"-75.2288"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.333967,40.588833],"type":"Point"},"properties":{"a":"40.588833","cty":"NORTHAMPTON","id":8870477,"mun":"HELLERTOWN BORO","nc":1,"o":"-75.333967"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.223614,41.153179],"type":"Point"},"properties":{"a":"41.153179","cty":"MONROE","id":8870489,"mun":"PRICE TWP","nc":1,"o":"-75.223614"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.338435,41.014979],"type":"Point"},"properties":{"a":"41.014979","cty":"MONROE","id":8870540,"mun":"JACKSON TWP","nc":7,"o":"-75.338435"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29386,41.30107],"type":"Point"},"properties":{"a":"41.30107","cty":"PIKE","hp":true,"id":8870549,"mun":"GREENE TWP","nc":78,"ne":{"a":"41.3087","o":"-75.28424"},"o":"-75.29386","sw":{"a":"41.29344","o":"-75.30349"}},"type":"Feature"},
@@ -177,6 +176,6 @@
 {"geometry":{"coordinates":[-76.91526,40.13834],"type":"Point"},"properties":{"a":"40.13834","cty":"YORK","hp":true,"id":8871996,"mun":"FAIRVIEW TWP","nc":68,"ne":{"a":"40.14979","o":"-76.90622"},"o":"-76.91526","sw":{"a":"40.1269","o":"-76.92429"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.180703,40.273815],"type":"Point"},"properties":{"a":"40.273815","cty":"LANCASTER","id":8871997,"mun":"WEST COCALICO TWP","nc":2,"o":"-76.180703"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.294867,41.614298],"type":"Point"},"properties":{"a":"41.614298","cty":"WAYNE","id":8871998,"mun":"DYBERRY TWP","nc":2,"o":"-75.294867"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.401179,41.686335],"type":"Point"},"properties":{"a":"41.686335","cty":"WAYNE","id":8871999,"mun":"CLINTON TWP","nc":3,"o":"-75.401179"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.274145,41.129613],"type":"Point"},"properties":{"a":"41.129613","cty":"MONROE","id":8872000,"mun":"PARADISE TWP","nc":1,"o":"-75.274145"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.274145,41.129613],"type":"Point"},"properties":{"a":"41.129613","cty":"MONROE","id":8872000,"mun":"PARADISE TWP","nc":1,"o":"-75.274145"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.886894,41.39341],"type":"Point"},"properties":{"a":"41.39341","cty":"PIKE","id":8872003,"mun":"SHOHOLA TWP","nc":1,"o":"-74.886894"},"type":"Feature"}
 ]}
