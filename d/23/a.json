@@ -46,7 +46,7 @@
 {"geometry":{"coordinates":[-74.934357,41.440812],"type":"Point"},"properties":{"a":"41.440812","cty":"PIKE","id":8869630,"mun":"SHOHOLA TWP","nc":1,"o":"-74.934357"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.44115,41.43096],"type":"Point"},"properties":{"a":"41.43096","cty":"WAYNE","hp":true,"id":8869631,"mun":"LAKE TWP","nc":11,"ne":{"a":"41.43196","o":"-75.4394"},"o":"-75.44115","sw":{"a":"41.42996","o":"-75.4429"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29106,41.34729],"type":"Point"},"properties":{"a":"41.34729","cty":"PIKE","hp":true,"id":8869638,"mun":"GREENE TWP","nc":51,"ne":{"a":"41.35526","o":"-75.28325"},"o":"-75.29106","sw":{"a":"41.33931","o":"-75.29887"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.297137,40.611477],"type":"Point"},"properties":{"a":"40.611477","cty":"SCHUYLKILL","id":8869642,"mun":"WASHINGTON TWP","nc":1,"o":"-76.297137"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.302912,40.610819],"type":"Point"},"properties":{"a":"40.610819","cty":"SCHUYLKILL","id":8869642,"mun":"WASHINGTON TWP","nc":2,"o":"-76.302912"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.494664,40.715798],"type":"Point"},"properties":{"a":"40.715798","cty":"NORTHAMPTON","id":8869644,"mun":"ALLEN TWP","nc":4,"o":"-75.494664"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.4925,40.95651],"type":"Point"},"properties":{"a":"40.95651","cty":"MONROE","hp":true,"id":8869669,"mun":"POLK TWP","nc":9,"ne":{"a":"40.96009","o":"-75.48918"},"o":"-75.4925","sw":{"a":"40.95293","o":"-75.49582"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.32691,41.50339],"type":"Point"},"properties":{"a":"41.50339","cty":"WAYNE","hp":true,"id":8869680,"mun":"CHERRY RIDGE TWP","nc":31,"ne":{"a":"41.50763","o":"-75.31749"},"o":"-75.32691","sw":{"a":"41.49916","o":"-75.33632"}},"type":"Feature"},
@@ -96,7 +96,6 @@
 {"geometry":{"coordinates":[-75.333967,40.588833],"type":"Point"},"properties":{"a":"40.588833","cty":"NORTHAMPTON","id":8870477,"mun":"HELLERTOWN BORO","nc":1,"o":"-75.333967"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.223614,41.153179],"type":"Point"},"properties":{"a":"41.153179","cty":"MONROE","id":8870489,"mun":"PRICE TWP","nc":1,"o":"-75.223614"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.338435,41.014979],"type":"Point"},"properties":{"a":"41.014979","cty":"MONROE","id":8870540,"mun":"JACKSON TWP","nc":7,"o":"-75.338435"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.103547,40.38192],"type":"Point"},"properties":{"a":"40.38192","cty":"PERRY","id":8870541,"mun":"WHEATFIELD TWP","nc":3,"o":"-77.103547"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29386,41.30107],"type":"Point"},"properties":{"a":"41.30107","cty":"PIKE","hp":true,"id":8870549,"mun":"GREENE TWP","nc":78,"ne":{"a":"41.3087","o":"-75.28424"},"o":"-75.29386","sw":{"a":"41.29344","o":"-75.30349"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.238984,41.298502],"type":"Point"},"properties":{"a":"41.298502","cty":"PIKE","id":8870553,"mun":"GREENE TWP","nc":2,"o":"-75.238984"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.82421,41.43162],"type":"Point"},"properties":{"a":"41.43162","cty":"PIKE","hp":true,"id":8870555,"mun":"WESTFALL TWP","nc":11,"ne":{"a":"41.43349","o":"-74.82365"},"o":"-74.82421","sw":{"a":"41.42974","o":"-74.82477"}},"type":"Feature"},
@@ -138,7 +137,6 @@
 {"geometry":{"coordinates":[-77.472472,40.418069],"type":"Point"},"properties":{"a":"40.418069","cty":"PERRY","id":8871356,"mun":"NORTHEAST MADISON TWP","nc":1,"o":"-77.472472"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.305194,40.569488],"type":"Point"},"properties":{"a":"40.569488","cty":"NORTHAMPTON","id":8871374,"mun":"LOWER SAUCON TWP","nc":2,"o":"-75.305194"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.79959,40.76072],"type":"Point"},"properties":{"a":"40.76072","cty":"CARBON","hp":true,"id":8871384,"mun":"EAST PENN TWP","nc":7,"ne":{"a":"40.76234","o":"-75.79797"},"o":"-75.79959","sw":{"a":"40.75911","o":"-75.80122"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.402077,40.590018],"type":"Point"},"properties":{"a":"40.590018","cty":"LEHIGH","id":8871453,"mun":"SALISBURY TWP","nc":1,"o":"-75.402077"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.160893,41.676889],"type":"Point"},"properties":{"a":"41.676889","cty":"WAYNE","id":8871498,"mun":"DAMASCUS TWP","nc":1,"o":"-75.160893"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30625,41.45621],"type":"Point"},"properties":{"a":"41.45621","cty":"WAYNE","hp":true,"id":8871511,"mun":"PAUPACK TWP","nc":526,"ne":{"a":"41.469","o":"-75.28229"},"o":"-75.30625","sw":{"a":"41.44342","o":"-75.33021"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.449488,40.566225],"type":"Point"},"properties":{"a":"40.566225","cty":"LEHIGH","id":8871520,"mun":"SALISBURY TWP","nc":10,"o":"-75.449488"},"type":"Feature"},
@@ -196,5 +194,7 @@
 {"geometry":{"coordinates":[-75.296998,41.595667],"type":"Point"},"properties":{"a":"41.595667","cty":"WAYNE","id":8871967,"mun":"DYBERRY TWP","nc":1,"o":"-75.296998"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.425597,41.715146],"type":"Point"},"properties":{"a":"41.715146","cty":"WAYNE","id":8871968,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.425597"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.456645,41.683007],"type":"Point"},"properties":{"a":"41.683007","cty":"WAYNE","id":8871969,"mun":"CLINTON TWP","nc":1,"o":"-75.456645"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.455807,41.3469],"type":"Point"},"properties":{"a":"41.3469","cty":"LACKAWANNA","id":8871971,"mun":"MADISON TWP","nc":4,"o":"-75.455807"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.455807,41.3469],"type":"Point"},"properties":{"a":"41.3469","cty":"LACKAWANNA","id":8871971,"mun":"MADISON TWP","nc":4,"o":"-75.455807"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.336579,39.94516],"type":"Point"},"properties":{"a":"39.94516","cty":"LANCASTER","id":8871972,"mun":"CONESTOGA TWP","nc":5,"o":"-76.336579"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.8971,41.38435],"type":"Point"},"properties":{"a":"41.38435","cty":"PIKE","id":8871973,"mun":"SHOHOLA TWP","nc":4,"o":"-74.8971"},"type":"Feature"}
 ]}
