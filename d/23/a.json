@@ -14,7 +14,6 @@
 {"geometry":{"coordinates":[-75.42551,41.42524],"type":"Point"},"properties":{"a":"41.42524","cty":"WAYNE","hp":true,"id":8869057,"mun":"LAKE TWP","nc":7,"ne":{"a":"41.42733","o":"-75.42505"},"o":"-75.42551","sw":{"a":"41.42316","o":"-75.42597"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.32675,41.62176],"type":"Point"},"properties":{"a":"41.62176","cty":"WAYNE","hp":true,"id":8869064,"mun":"DYBERRY TWP","nc":28,"ne":{"a":"41.62968","o":"-75.3178"},"o":"-75.32675","sw":{"a":"41.61384","o":"-75.3357"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.16311,41.65326],"type":"Point"},"properties":{"a":"41.65326","cty":"WAYNE","hp":true,"id":8869104,"mun":"DAMASCUS TWP","nc":199,"ne":{"a":"41.67245","o":"-75.12285"},"o":"-75.16311","sw":{"a":"41.63408","o":"-75.20337"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.378699,41.435711],"type":"Point"},"properties":{"a":"41.435711","cty":"WAYNE","id":8869126,"mun":"LAKE TWP","nc":4,"o":"-75.378699"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.388285,41.629995],"type":"Point"},"properties":{"a":"41.629995","cty":"WAYNE","id":8869151,"mun":"CLINTON TWP","nc":10,"o":"-75.388285"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27353,41.5522],"type":"Point"},"properties":{"a":"41.5522","cty":"WAYNE","hp":true,"id":8869152,"mun":"CHERRY RIDGE TWP","nc":14,"ne":{"a":"41.55314","o":"-75.27253"},"o":"-75.27353","sw":{"a":"41.55125","o":"-75.27453"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.36297,41.61331],"type":"Point"},"properties":{"a":"41.61331","cty":"WAYNE","hp":true,"id":8869156,"mun":"CLINTON TWP","nc":51,"ne":{"a":"41.62307","o":"-75.35339"},"o":"-75.36297","sw":{"a":"41.60355","o":"-75.37255"}},"type":"Feature"},
@@ -121,7 +120,6 @@
 {"geometry":{"coordinates":[-76.37376,39.921469],"type":"Point"},"properties":{"a":"39.921469","cty":"LANCASTER","id":8870808,"mun":"CONESTOGA TWP","nc":1,"o":"-76.37376"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.262345,41.290196],"type":"Point"},"properties":{"a":"41.290196","cty":"PIKE","id":8870867,"mun":"GREENE TWP","nc":3,"o":"-75.262345"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.45406,41.33129],"type":"Point"},"properties":{"a":"41.33129","cty":"NA","hp":true,"id":8870944,"mun":"NA","nc":120,"ne":{"a":"41.34406","o":"-75.43928"},"o":"-75.45406","sw":{"a":"41.31852","o":"-75.46884"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.347148,40.004183],"type":"Point"},"properties":{"a":"40.004183","cty":"LANCASTER","id":8870975,"mun":"MILLERSVILLE BORO","nc":1,"o":"-76.347148"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.502791,40.691816],"type":"Point"},"properties":{"a":"40.691816","cty":"NORTHAMPTON","id":8871012,"mun":"NORTHAMPTON BORO","nc":6,"o":"-75.502791"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.606504,40.499313],"type":"Point"},"properties":{"a":"40.499313","cty":"LEHIGH","id":8871030,"mun":"LOWER MACUNGIE TWP","nc":2,"o":"-75.606504"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.464234,41.125356],"type":"Point"},"properties":{"a":"41.125356","cty":"MONROE","id":8871091,"mun":"TOBYHANNA TWP","nc":3,"o":"-75.464234"},"type":"Feature"},
@@ -162,7 +160,6 @@
 {"geometry":{"coordinates":[-75.441709,41.384017],"type":"Point"},"properties":{"a":"41.384017","cty":"WAYNE","id":8871863,"mun":"SALEM TWP","nc":3,"o":"-75.441709"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.41507,41.36589],"type":"Point"},"properties":{"a":"41.36589","cty":"WAYNE","hp":true,"id":8871865,"mun":"SALEM TWP","nc":158,"ne":{"a":"41.38234","o":"-75.39476"},"o":"-75.41507","sw":{"a":"41.34943","o":"-75.43538"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.441949,41.450505],"type":"Point"},"properties":{"a":"41.450505","cty":"WAYNE","id":8871880,"mun":"LAKE TWP","nc":9,"o":"-75.441949"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.30742,41.62947],"type":"Point"},"properties":{"a":"41.62947","cty":"WAYNE","hp":true,"id":8871890,"mun":"DYBERRY TWP","nc":24,"ne":{"a":"41.63415","o":"-75.30095"},"o":"-75.30742","sw":{"a":"41.6248","o":"-75.3139"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.300019,41.597971],"type":"Point"},"properties":{"a":"41.597971","cty":"WAYNE","id":8871891,"mun":"DYBERRY TWP","nc":1,"o":"-75.300019"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38255,41.68407],"type":"Point"},"properties":{"a":"41.68407","cty":"WAYNE","hp":true,"id":8871892,"mun":"CLINTON TWP","nc":10,"ne":{"a":"41.68683","o":"-75.37546"},"o":"-75.38255","sw":{"a":"41.6813","o":"-75.38965"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.367919,40.611521],"type":"Point"},"properties":{"a":"40.611521","cty":"NORTHAMPTON","id":8871894,"mun":"BETHLEHEM","nc":43,"o":"-75.367919"},"type":"Feature"},
@@ -196,5 +193,8 @@
 {"geometry":{"coordinates":[-75.351785,41.690336],"type":"Point"},"properties":{"a":"41.690336","cty":"WAYNE","id":8871959,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-75.351785"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.296532,41.613561],"type":"Point"},"properties":{"a":"41.613561","cty":"WAYNE","id":8871960,"mun":"DYBERRY TWP","nc":1,"o":"-75.296532"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.827882,40.161618],"type":"Point"},"properties":{"a":"40.161618","cty":"CHESTER","id":8871961,"mun":"ELVERSON BORO","nc":1,"o":"-75.827882"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.296719,41.613965],"type":"Point"},"properties":{"a":"41.613965","cty":"WAYNE","id":8871962,"mun":"DYBERRY TWP","nc":1,"o":"-75.296719"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.296719,41.613965],"type":"Point"},"properties":{"a":"41.613965","cty":"WAYNE","id":8871962,"mun":"DYBERRY TWP","nc":1,"o":"-75.296719"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.354042,41.74807],"type":"Point"},"properties":{"a":"41.74807","cty":"WAYNE","id":8871963,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.354042"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.139739,40.646309],"type":"Point"},"properties":{"a":"40.646309","cty":"SCHUYLKILL","id":8871964,"mun":"NORTH MANHEIM TWP","nc":2,"o":"-76.139739"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.29928,41.613211],"type":"Point"},"properties":{"a":"41.613211","cty":"WAYNE","id":8871965,"mun":"DYBERRY TWP","nc":1,"o":"-75.29928"},"type":"Feature"}
 ]}
