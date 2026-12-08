@@ -6,5 +6,8 @@
 {"geometry":{"coordinates":[-71.46355,41.918471],"type":"Point"},"properties":{"a":"41.918471","cty":"PROVIDENCE","id":20261080420,"mun":"LINCOLN","nc":1,"o":"-71.46355"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.729844,41.529065],"type":"Point"},"properties":{"a":"41.529065","cty":"WASHINGTON","id":20261080466,"mun":"HOPKINTON","nc":1,"o":"-71.729844"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.676285,41.825871],"type":"Point"},"properties":{"a":"41.825871","cty":"PROVIDENCE","id":20261080500,"mun":"SCITUATE","nc":1,"o":"-71.676285"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.455048,41.812576],"type":"Point"},"properties":{"a":"41.812576","cty":"PROVIDENCE","id":20261080507,"mun":"PROVIDENCE","nc":1,"o":"-71.455048"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.455048,41.812576],"type":"Point"},"properties":{"a":"41.812576","cty":"PROVIDENCE","id":20261080507,"mun":"PROVIDENCE","nc":1,"o":"-71.455048"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.69717,41.60613],"type":"Point"},"properties":{"a":"41.60613","cty":"KENT","hp":true,"id":20261080511,"mun":"WEST GREENWICH","nc":2707,"ne":{"a":"41.68061","o":"-71.60449"},"o":"-71.69717","sw":{"a":"41.53164","o":"-71.78984"}},"type":"Feature"},
+{"geometry":{"coordinates":[-71.578155,41.568052],"type":"Point"},"properties":{"a":"41.568052","cty":"WASHINGTON","id":20261080526,"mun":"EXETER","nc":1,"o":"-71.578155"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.444575,41.800898],"type":"Point"},"properties":{"a":"41.800898","cty":"PROVIDENCE","id":20261080528,"mun":"CRANSTON","nc":26,"o":"-71.444575"},"type":"Feature"}
 ]}
