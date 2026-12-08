@@ -154,7 +154,6 @@
 {"geometry":{"coordinates":[-75.20382,41.61454],"type":"Point"},"properties":{"a":"41.61454","cty":"WAYNE","hp":true,"id":8871139,"mun":"TEXAS TWP","nc":184,"ne":{"a":"41.64436","o":"-75.17984"},"o":"-75.20382","sw":{"a":"41.58473","o":"-75.22781"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.265165,41.679454],"type":"Point"},"properties":{"a":"41.679454","cty":"WAYNE","id":8871160,"mun":"LEBANON TWP","nc":1,"o":"-75.265165"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.25452,40.54183],"type":"Point"},"properties":{"a":"40.54183","cty":"SCHUYLKILL","hp":true,"id":8871198,"mun":"WASHINGTON TWP","nc":4,"ne":{"a":"40.54254","o":"-76.25228"},"o":"-76.25452","sw":{"a":"40.54112","o":"-76.25677"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.97622,40.6595],"type":"Point"},"properties":{"a":"40.6595","cty":"SCHUYLKILL","hp":true,"id":8871234,"mun":"EAST BRUNSWICK TWP","nc":5,"ne":{"a":"40.66239","o":"-75.97431"},"o":"-75.97622","sw":{"a":"40.65662","o":"-75.97812"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.368825,41.441204],"type":"Point"},"properties":{"a":"41.441204","cty":"WAYNE","id":8871241,"mun":"LAKE TWP","nc":1,"o":"-75.368825"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.434282,40.652523],"type":"Point"},"properties":{"a":"40.652523","cty":"SCHUYLKILL","id":8871256,"mun":"HEGINS TWP","nc":3,"o":"-76.434282"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279021,41.45555],"type":"Point"},"properties":{"a":"41.45555","cty":"WAYNE","id":8871259,"mun":"PAUPACK TWP","nc":1,"o":"-75.279021"},"type":"Feature"},
@@ -232,5 +231,8 @@
 {"geometry":{"coordinates":[-75.976652,41.157728],"type":"Point"},"properties":{"a":"41.157728","cty":"LUZERNE","id":8871922,"mun":"NUANGOLA BORO","nc":7,"o":"-75.976652"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29651,41.25528],"type":"Point"},"properties":{"a":"41.25528","cty":"PIKE","hp":true,"id":8871923,"mun":"GREENE TWP","nc":87,"ne":{"a":"41.2678","o":"-75.28338"},"o":"-75.29651","sw":{"a":"41.24276","o":"-75.30965"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.12141,41.218308],"type":"Point"},"properties":{"a":"41.218308","cty":"LYCOMING","id":8871924,"mun":"SUSQUEHANNA TWP","nc":5,"o":"-77.12141"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.3637,41.6938],"type":"Point"},"properties":{"a":"41.6938","cty":"WAYNE","hp":true,"id":8871925,"mun":"MOUNT PLEASANT TWP","nc":8,"ne":{"a":"41.69625","o":"-75.3623"},"o":"-75.3637","sw":{"a":"41.69136","o":"-75.36511"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.3637,41.6938],"type":"Point"},"properties":{"a":"41.6938","cty":"WAYNE","hp":true,"id":8871925,"mun":"MOUNT PLEASANT TWP","nc":8,"ne":{"a":"41.69625","o":"-75.3623"},"o":"-75.3637","sw":{"a":"41.69136","o":"-75.36511"}},"type":"Feature"},
+{"geometry":{"coordinates":[-74.916297,41.356848],"type":"Point"},"properties":{"a":"41.356848","cty":"PIKE","id":8871927,"mun":"DINGMAN TWP","nc":1,"o":"-74.916297"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.078169,40.250684],"type":"Point"},"properties":{"a":"40.250684","cty":"LANCASTER","id":8871928,"mun":"EAST COCALICO TWP","nc":2,"o":"-76.078169"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.90512,41.35964],"type":"Point"},"properties":{"a":"41.35964","cty":"PIKE","id":8871930,"mun":"DINGMAN TWP","nc":1,"o":"-74.90512"},"type":"Feature"}
 ]}
