@@ -7,9 +7,7 @@
 {"geometry":{"coordinates":[-71.772232,41.424502],"type":"Point"},"properties":{"a":"41.424502","cty":"WASHINGTON","id":20261079996,"mun":"HOPKINTON","nc":4,"o":"-71.772232"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.628984,41.962735],"type":"Point"},"properties":{"a":"41.962735","cty":"PROVIDENCE","id":20261080033,"mun":"BURRILLVILLE","nc":1,"o":"-71.628984"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.461212,41.92701],"type":"Point"},"properties":{"a":"41.92701","cty":"PROVIDENCE","id":20261080056,"mun":"LINCOLN","nc":3,"o":"-71.461212"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.60746,41.85293],"type":"Point"},"properties":{"a":"41.85293","cty":"PROVIDENCE","hp":true,"id":20261080083,"mun":"GLOCESTER","nc":100,"ne":{"a":"41.85771","o":"-71.59253"},"o":"-71.60746","sw":{"a":"41.84815","o":"-71.62238"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.501775,41.919803],"type":"Point"},"properties":{"a":"41.919803","cty":"PROVIDENCE","id":20261080092,"mun":"SMITHFIELD","nc":5,"o":"-71.501775"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.68242,41.85126],"type":"Point"},"properties":{"a":"41.85126","cty":"PROVIDENCE","hp":true,"id":20261080093,"mun":"SCITUATE","nc":27,"ne":{"a":"41.85543","o":"-71.67928"},"o":"-71.68242","sw":{"a":"41.84709","o":"-71.68555"}},"type":"Feature"},
 {"geometry":{"coordinates":[-71.555396,41.735216],"type":"Point"},"properties":{"a":"41.735216","cty":"PROVIDENCE","id":20261080106,"mun":"SCITUATE","nc":1,"o":"-71.555396"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.394812,41.96968],"type":"Point"},"properties":{"a":"41.96968","cty":"PROVIDENCE","id":20261080121,"mun":"CUMBERLAND","nc":1,"o":"-71.394812"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.55241,41.64884],"type":"Point"},"properties":{"a":"41.64884","cty":"KENT","hp":true,"id":20261080135,"mun":"WEST GREENWICH","nc":70,"ne":{"a":"41.65418","o":"-71.54521"},"o":"-71.55241","sw":{"a":"41.64349","o":"-71.55961"}},"type":"Feature"},
@@ -26,5 +24,10 @@
 {"geometry":{"coordinates":[-71.46355,41.918471],"type":"Point"},"properties":{"a":"41.918471","cty":"PROVIDENCE","id":20261080420,"mun":"LINCOLN","nc":1,"o":"-71.46355"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.716065,41.50999],"type":"Point"},"properties":{"a":"41.50999","cty":"WASHINGTON","id":20261080421,"mun":"HOPKINTON","nc":1,"o":"-71.716065"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.4311,41.786722],"type":"Point"},"properties":{"a":"41.786722","cty":"PROVIDENCE","id":20261080424,"mun":"PROVIDENCE","nc":1,"o":"-71.4311"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.717478,41.516686],"type":"Point"},"properties":{"a":"41.516686","cty":"WASHINGTON","id":20261080425,"mun":"HOPKINTON","nc":1,"o":"-71.717478"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.717478,41.516686],"type":"Point"},"properties":{"a":"41.516686","cty":"WASHINGTON","id":20261080425,"mun":"HOPKINTON","nc":1,"o":"-71.717478"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.681087,41.84951],"type":"Point"},"properties":{"a":"41.84951","cty":"PROVIDENCE","id":20261080431,"mun":"SCITUATE","nc":1,"o":"-71.681087"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.593761,41.856446],"type":"Point"},"properties":{"a":"41.856446","cty":"PROVIDENCE","id":20261080433,"mun":"SCITUATE","nc":7,"o":"-71.593761"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.612875,41.856588],"type":"Point"},"properties":{"a":"41.856588","cty":"PROVIDENCE","id":20261080434,"mun":"SCITUATE","nc":1,"o":"-71.612875"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.595802,41.855721],"type":"Point"},"properties":{"a":"41.855721","cty":"PROVIDENCE","id":20261080436,"mun":"SCITUATE","nc":1,"o":"-71.595802"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.67537,41.92439],"type":"Point"},"properties":{"a":"41.92439","cty":"PROVIDENCE","hp":true,"id":20261080437,"mun":"GLOCESTER","nc":162,"ne":{"a":"41.93181","o":"-71.66955"},"o":"-71.67537","sw":{"a":"41.91698","o":"-71.68119"}},"type":"Feature"}
 ]}
