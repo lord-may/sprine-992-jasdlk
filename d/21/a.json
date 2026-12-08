@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"DISP ","customers":183,"hamlet":"AUBURN","incidentnumber":"004CAJ","incidents":1,"level":"street","opco":"CMP","street":"RIVERSIDE DR","town":"AUBURN"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.666139,44.933438],"type":"Point"},"properties":{"EstRest":"12/8/2026 6:30:00 PM","Outages":25,"county":"FRANKLIN","customers":24758,"incidents":8,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.666139,44.933438],"type":"Point"},"properties":{"EstRest":"12/8/2026 6:30:00 PM","Outages":10,"county":"FRANKLIN","customers":24758,"incidents":7,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.590093,43.833942],"type":"Point"},"properties":{"EstRest":"","Outages":24,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.932013,44.923463],"type":"Point"},"properties":{"EstRest":"12/8/2026 6:00:00 PM","Outages":11,"county":"OXFORD","customers":44093,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.286141,45.707467],"type":"Point"},"properties":{"EstRest":"","Outages":4,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
