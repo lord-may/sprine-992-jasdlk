@@ -5,5 +5,7 @@
 {"geometry":{"coordinates":[-71.38512,41.790026],"type":"Point"},"properties":{"a":"41.790026","cty":"PROVIDENCE","id":20261080587,"mun":"PROVIDENCE","nc":1,"o":"-71.38512"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.434371,41.818356],"type":"Point"},"properties":{"a":"41.818356","cty":"PROVIDENCE","id":20261080611,"mun":"PROVIDENCE","nc":1,"o":"-71.434371"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.56957,41.90251],"type":"Point"},"properties":{"a":"41.90251","cty":"PROVIDENCE","hp":true,"id":20261080643,"mun":"SMITHFIELD","nc":35,"ne":{"a":"41.90698","o":"-71.56289"},"o":"-71.56957","sw":{"a":"41.89804","o":"-71.57624"}},"type":"Feature"},
-{"geometry":{"coordinates":[-71.24899,41.691917],"type":"Point"},"properties":{"a":"41.691917","cty":"BRISTOL","id":20261080654,"mun":"BRISTOL","nc":1,"o":"-71.24899"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.474501,41.790238],"type":"Point"},"properties":{"a":"41.790238","cty":"PROVIDENCE","id":20261080659,"mun":"CRANSTON","nc":1,"o":"-71.474501"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.680262,41.925323],"type":"Point"},"properties":{"a":"41.925323","cty":"PROVIDENCE","id":20261080661,"mun":"GLOCESTER","nc":1,"o":"-71.680262"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.683525,41.691614],"type":"Point"},"properties":{"a":"41.691614","cty":"KENT","id":20261080664,"mun":"COVENTRY","nc":1,"o":"-71.683525"},"type":"Feature"}
 ]}
