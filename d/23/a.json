@@ -1,12 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.052208,41.249835],"type":"Point"},"properties":{"a":"41.249835","cty":"LYCOMING","id":8873151,"mun":"OLD LYCOMING TWP","nc":2,"o":"-77.052208"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.62985,41.01117],"type":"Point"},"properties":{"a":"41.01117","cty":"CARBON","hp":true,"id":8873177,"mun":"KIDDER TWP","nc":45,"ne":{"a":"41.0171","o":"-75.60831"},"o":"-75.62985","sw":{"a":"41.00525","o":"-75.65138"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.551257,40.529254],"type":"Point"},"properties":{"a":"40.529254","cty":"LEHIGH","id":8873237,"mun":"LOWER MACUNGIE TWP","nc":19,"o":"-75.551257"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.515127,41.408097],"type":"Point"},"properties":{"a":"41.408097","cty":"LACKAWANNA","id":8873260,"mun":"JEFFERSON TWP","nc":1,"o":"-75.515127"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.557672,40.691497],"type":"Point"},"properties":{"a":"40.691497","cty":"SCHUYLKILL","id":8873268,"mun":"ELDRED TWP","nc":1,"o":"-76.557672"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.290472,40.293179],"type":"Point"},"properties":{"a":"40.293179","cty":"PERRY","id":8873290,"mun":"TYRONE TWP","nc":2,"o":"-77.290472"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.394477,40.163132],"type":"Point"},"properties":{"a":"40.163132","cty":"LANCASTER","id":8873308,"mun":"MANHEIM BORO","nc":1,"o":"-76.394477"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.498023,40.683246],"type":"Point"},"properties":{"a":"40.683246","cty":"NORTHAMPTON","id":8873310,"mun":"NORTHAMPTON BORO","nc":17,"o":"-75.498023"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.442264,40.56044],"type":"Point"},"properties":{"a":"40.56044","cty":"LEHIGH","id":8873315,"mun":"UPPER SAUCON TWP","nc":2,"o":"-75.442264"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.26268,40.24216],"type":"Point"},"properties":{"a":"40.24216","cty":"LANCASTER","hp":true,"id":8873331,"mun":"CLAY TWP","nc":592,"ne":{"a":"40.26332","o":"-76.23478"},"o":"-76.26268","sw":{"a":"40.22101","o":"-76.29059"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.26268,40.24216],"type":"Point"},"properties":{"a":"40.24216","cty":"LANCASTER","hp":true,"id":8873331,"mun":"CLAY TWP","nc":592,"ne":{"a":"40.26332","o":"-76.23478"},"o":"-76.26268","sw":{"a":"40.22101","o":"-76.29059"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.207399,40.501569],"type":"Point"},"properties":{"a":"40.501569","cty":"BUCKS","id":8873345,"mun":"HAYCOCK TWP","nc":2,"o":"-75.207399"},"type":"Feature"}
 ]}
