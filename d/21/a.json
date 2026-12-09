@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"     ","customers":183,"hamlet":"AUBURN","incidentnumber":"004CAJ","incidents":1,"level":"street","opco":"CMP","street":"RIVERSIDE DR","town":"AUBURN"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/9/2026 1:15:00 AM","Outages":1,"cause":"Weather","county":"SAGADAHOC","crewstatus":"CMPL ","customers":105,"hamlet":"RICHMOND","incidentnumber":"004CB3","incidents":1,"level":"street","opco":"CMP","street":"ALEXANDER REED RD","town":"RICHMOND"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/9/2026 1:15:00 AM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.850388,43.488562],"type":"Point"},"properties":{"EstRest":"12/9/2026 1:30:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":35,"hamlet":"SHAPLEIGH","incidentnumber":"004CB4","incidents":1,"level":"street","opco":"CMP","street":"DEERING RIDGE RD","town":"SHAPLEIGH"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.850388,43.488562],"type":"Point"},"properties":{"EstRest":"12/9/2026 1:30:00 AM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
