@@ -11,10 +11,18 @@
 {"geometry":{"coordinates":[-75.347758,40.506335],"type":"Point"},"properties":{"a":"40.506335","cty":"BUCKS","id":8872848,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.347758"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.255849,41.405665],"type":"Point"},"properties":{"a":"41.405665","cty":"WAYNE","id":8872849,"mun":"PAUPACK TWP","nc":2,"o":"-75.255849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.4138,40.62179],"type":"Point"},"properties":{"a":"40.62179","cty":"LEHIGH","hp":true,"id":8872852,"mun":"BETHLEHEM","nc":188,"ne":{"a":"40.62269","o":"-75.41157"},"o":"-75.4138","sw":{"a":"40.62089","o":"-75.41604"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.353241,41.437927],"type":"Point"},"properties":{"a":"41.437927","cty":"WAYNE","id":8872860,"mun":"LAKE TWP","nc":3,"o":"-75.353241"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.353241,41.437927],"type":"Point"},"properties":{"a":"41.437927","cty":"WAYNE","id":8872860,"mun":"LAKE TWP","nc":1,"o":"-75.353241"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.994788,41.088346],"type":"Point"},"properties":{"a":"41.088346","cty":"LUZERNE","id":8872865,"mun":"DORRANCE TWP","nc":3,"o":"-75.994788"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.5322,40.54056],"type":"Point"},"properties":{"a":"40.54056","cty":"LEHIGH","hp":true,"id":8872866,"mun":"LOWER MACUNGIE TWP","nc":16,"ne":{"a":"40.5415","o":"-75.53063"},"o":"-75.5322","sw":{"a":"40.53962","o":"-75.53378"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.346854,41.449734],"type":"Point"},"properties":{"a":"41.449734","cty":"WAYNE","id":8872867,"mun":"LAKE TWP","nc":2,"o":"-75.346854"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.419753,40.639755],"type":"Point"},"properties":{"a":"40.639755","cty":"LEHIGH","id":8872870,"mun":"BETHLEHEM","nc":14,"o":"-75.419753"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.340339,41.460138],"type":"Point"},"properties":{"a":"41.460138","cty":"WAYNE","id":8872872,"mun":"LAKE TWP","nc":4,"o":"-75.340339"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.340339,41.460138],"type":"Point"},"properties":{"a":"41.460138","cty":"WAYNE","id":8872872,"mun":"LAKE TWP","nc":4,"o":"-75.340339"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.298665,40.773209],"type":"Point"},"properties":{"a":"40.773209","cty":"SCHUYLKILL","id":8872874,"mun":"BUTLER TWP","nc":1,"o":"-76.298665"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.350195,40.668378],"type":"Point"},"properties":{"a":"40.668378","cty":"NORTHAMPTON","id":8872876,"mun":"BETHLEHEM","nc":1,"o":"-75.350195"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.89515,40.23325],"type":"Point"},"properties":{"a":"40.23325","cty":"CUMBERLAND","hp":true,"id":8872879,"mun":"LOWER ALLEN TWP","nc":60,"ne":{"a":"40.23417","o":"-76.89317"},"o":"-76.89515","sw":{"a":"40.23234","o":"-76.89714"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.188333,40.416779],"type":"Point"},"properties":{"a":"40.416779","cty":"PERRY","id":8872880,"mun":"CENTRE TWP","nc":6,"o":"-77.188333"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.418779,40.639859],"type":"Point"},"properties":{"a":"40.639859","cty":"LEHIGH","id":8872881,"mun":"BETHLEHEM","nc":12,"o":"-75.418779"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.34948,40.667457],"type":"Point"},"properties":{"a":"40.667457","cty":"NORTHAMPTON","id":8872886,"mun":"BETHLEHEM","nc":7,"o":"-75.34948"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.392637,40.427289],"type":"Point"},"properties":{"a":"40.427289","cty":"BUCKS","id":8872887,"mun":"MILFORD TWP","nc":7,"o":"-75.392637"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.607359,40.169074],"type":"Point"},"properties":{"a":"40.169074","cty":"LANCASTER","id":8872888,"mun":"MOUNT JOY TWP","nc":7,"o":"-76.607359"},"type":"Feature"}
 ]}
