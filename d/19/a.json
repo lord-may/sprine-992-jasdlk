@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-77.210195,42.090515],"type":"Point"},"properties":{"EstRest":"12/9/2026 10:15:00 AM","Outages":17,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.217732,42.090764],"type":"Point"},"properties":{"EstRest":"12/9/2026 10:15:00 AM","Outages":13,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":13,"hamlet":"ADDISON","incidentnumber":"011URQ","incidents":1,"level":"street","opco":"NYSEG","street":"ACKERSON RD","town":"ADDISON T"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.311952,42.00354],"type":"Point"},"properties":{"EstRest":"","Outages":11,"county":"TIOGA","customers":20252,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.326112,42.001535],"type":"Point"},"properties":{"EstRest":"","Outages":9,"cause":"","county":"TIOGA","crewstatus":"ENRT ","customers":23,"hamlet":"NICHOLS","incidentnumber":"011URF","incidents":1,"level":"street","opco":"NYSEG","street":"STATE LINE RD","town":"NICHOLS T"},"type":"Feature"}
 ]}
