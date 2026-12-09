@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.836087,40.402623],"type":"Point"},"properties":{"a":"40.402623","cty":"DAUPHIN","id":8872756,"mun":"MIDDLE PAXTON TWP","nc":1,"o":"-76.836087"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.27186,41.18866],"type":"Point"},"properties":{"a":"41.18866","cty":"MONROE","hp":true,"id":8872760,"mun":"BARRETT TWP","nc":66,"ne":{"a":"41.1907","o":"-75.268"},"o":"-75.27186","sw":{"a":"41.18661","o":"-75.27571"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.27186,41.18866],"type":"Point"},"properties":{"a":"41.18866","cty":"MONROE","hp":true,"id":8872760,"mun":"BARRETT TWP","nc":66,"ne":{"a":"41.1907","o":"-75.268"},"o":"-75.27186","sw":{"a":"41.18661","o":"-75.27571"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.805967,40.300653],"type":"Point"},"properties":{"a":"40.300653","cty":"DAUPHIN","id":8872776,"mun":"LOWER PAXTON TWP","nc":7,"o":"-76.805967"},"type":"Feature"}
 ]}
