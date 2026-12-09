@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.27193,41.30341],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569153","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.36452,41.43667],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569125","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.36452,41.43667],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-09T18:15:56-0500","inc_id":"569125","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.5387,41.46497],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-09T18:00:00-0500","inc_id":"569154","title":"Outage Information"},"type":"Feature"}
 ]}
