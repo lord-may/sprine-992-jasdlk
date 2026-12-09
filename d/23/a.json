@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.486714,40.928192],"type":"Point"},"properties":{"a":"40.928192","cty":"MONROE","id":8872835,"mun":"POLK TWP","nc":1,"o":"-75.486714"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.347758,40.506335],"type":"Point"},"properties":{"a":"40.506335","cty":"BUCKS","id":8872848,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.347758"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.255849,41.405665],"type":"Point"},"properties":{"a":"41.405665","cty":"WAYNE","id":8872849,"mun":"PAUPACK TWP","nc":2,"o":"-75.255849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.5322,40.54056],"type":"Point"},"properties":{"a":"40.54056","cty":"LEHIGH","hp":true,"id":8872866,"mun":"LOWER MACUNGIE TWP","nc":16,"ne":{"a":"40.5415","o":"-75.53063"},"o":"-75.5322","sw":{"a":"40.53962","o":"-75.53378"}},"type":"Feature"},
@@ -25,10 +24,8 @@
 {"geometry":{"coordinates":[-75.473976,40.591283],"type":"Point"},"properties":{"a":"40.591283","cty":"LEHIGH","id":8872938,"mun":"ALLENTOWN","nc":6,"o":"-75.473976"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.543844,41.490193],"type":"Point"},"properties":{"a":"41.490193","cty":"LACKAWANNA","id":8872947,"mun":"ARCHBALD BORO","nc":2,"o":"-75.543844"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475099,40.863112],"type":"Point"},"properties":{"a":"40.863112","cty":"MONROE","id":8872950,"mun":"ELDRED TWP","nc":1,"o":"-75.475099"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.525987,41.242346],"type":"Point"},"properties":{"a":"41.242346","cty":"LACKAWANNA","id":8872954,"mun":"CLIFTON TWP","nc":1,"o":"-75.525987"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.508554,40.914888],"type":"Point"},"properties":{"a":"40.914888","cty":"MONROE","id":8872956,"mun":"POLK TWP","nc":2,"o":"-75.508554"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47503,40.593916],"type":"Point"},"properties":{"a":"40.593916","cty":"LEHIGH","id":8872959,"mun":"ALLENTOWN","nc":0,"o":"-75.47503"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.070078,41.058457],"type":"Point"},"properties":{"a":"41.058457","cty":"LUZERNE","id":8872964,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.070078"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.465207,40.695832],"type":"Point"},"properties":{"a":"40.695832","cty":"NORTHAMPTON","id":8872967,"mun":"ALLEN TWP","nc":5,"o":"-75.465207"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.573352,40.783083],"type":"Point"},"properties":{"a":"40.783083","cty":"NORTHUMBERLAND","id":8872971,"mun":"COAL TWP","nc":14,"o":"-76.573352"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.964721,41.32507],"type":"Point"},"properties":{"a":"41.32507","cty":"LYCOMING","id":8872975,"mun":"ELDRED TWP","nc":3,"o":"-76.964721"},"type":"Feature"},
@@ -41,5 +38,8 @@
 {"geometry":{"coordinates":[-75.61429,41.211466],"type":"Point"},"properties":{"a":"41.211466","cty":"LACKAWANNA","id":8873024,"mun":"THORNHURST TWP","nc":2,"o":"-75.61429"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.09259,40.324325],"type":"Point"},"properties":{"a":"40.324325","cty":"BERKS","id":8873025,"mun":"SOUTH HEIDELBERG TWP","nc":2,"o":"-76.09259"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.868521,41.237583],"type":"Point"},"properties":{"a":"41.237583","cty":"LUZERNE","id":8873029,"mun":"WILKES-BARRE","nc":7,"o":"-75.868521"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.896391,40.316979],"type":"Point"},"properties":{"a":"40.316979","cty":"DAUPHIN","id":8873031,"mun":"SUSQUEHANNA TWP","nc":15,"o":"-76.896391"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.51622,41.55311],"type":"Point"},"properties":{"a":"41.55311","cty":"LACKAWANNA","hp":true,"id":8873036,"mun":"CARBONDALE TWP","nc":92,"ne":{"a":"41.55827","o":"-75.51443"},"o":"-75.51622","sw":{"a":"41.54796","o":"-75.51802"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.571529,40.555618],"type":"Point"},"properties":{"a":"40.555618","cty":"DAUPHIN","id":8873048,"mun":"RUSH TWP","nc":1,"o":"-76.571529"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.071048,41.06366],"type":"Point"},"properties":{"a":"41.06366","cty":"LUZERNE","id":8873052,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.071048"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.957832,41.31828],"type":"Point"},"properties":{"a":"41.31828","cty":"LYCOMING","id":8873058,"mun":"ELDRED TWP","nc":1,"o":"-76.957832"},"type":"Feature"}
 ]}
