@@ -12,7 +12,6 @@
 {"geometry":{"coordinates":[-75.264487,41.689588],"type":"Point"},"properties":{"a":"41.689588","cty":"WAYNE","id":8872899,"mun":"LEBANON TWP","nc":3,"o":"-75.264487"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.656378,41.409869],"type":"Point"},"properties":{"a":"41.409869","cty":"LACKAWANNA","id":8872919,"mun":"SCRANTON","nc":3,"o":"-75.656378"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.389777,40.623513],"type":"Point"},"properties":{"a":"40.623513","cty":"LEHIGH","id":8872922,"mun":"BETHLEHEM","nc":20,"o":"-75.389777"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.94684,41.136337],"type":"Point"},"properties":{"a":"41.136337","cty":"LUZERNE","id":8872927,"mun":"RICE TWP","nc":2,"o":"-75.94684"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.601104,41.551596],"type":"Point"},"properties":{"a":"41.551596","cty":"LACKAWANNA","id":8872930,"mun":"SCOTT TWP","nc":7,"o":"-75.601104"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.543844,41.490193],"type":"Point"},"properties":{"a":"41.490193","cty":"LACKAWANNA","id":8872947,"mun":"ARCHBALD BORO","nc":2,"o":"-75.543844"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47503,40.593916],"type":"Point"},"properties":{"a":"40.593916","cty":"LEHIGH","id":8872959,"mun":"ALLENTOWN","nc":0,"o":"-75.47503"},"type":"Feature"},
@@ -36,6 +35,7 @@
 {"geometry":{"coordinates":[-76.360338,40.042183],"type":"Point"},"properties":{"a":"40.042183","cty":"LANCASTER","id":8873087,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.360338"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.756033,40.914289],"type":"Point"},"properties":{"a":"40.914289","cty":"NORTHUMBERLAND","id":8873088,"mun":"POINT TWP","nc":7,"o":"-76.756033"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.16687,41.4189],"type":"Point"},"properties":{"a":"41.4189","cty":"PIKE","hp":true,"id":8873091,"mun":"PALMYRA TWP","nc":14,"ne":{"a":"41.42085","o":"-75.16452"},"o":"-75.16687","sw":{"a":"41.41695","o":"-75.16922"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.86619,40.270274],"type":"Point"},"properties":{"a":"40.270274","cty":"DAUPHIN","id":8873096,"mun":"HARRISBURG","nc":19,"o":"-76.86619"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.474029,40.591643],"type":"Point"},"properties":{"a":"40.591643","cty":"LEHIGH","id":8873099,"mun":"ALLENTOWN","nc":7,"o":"-75.474029"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.474029,40.591643],"type":"Point"},"properties":{"a":"40.591643","cty":"LEHIGH","id":8873099,"mun":"ALLENTOWN","nc":7,"o":"-75.474029"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.102968,41.305531],"type":"Point"},"properties":{"a":"41.305531","cty":"PIKE","id":8873111,"mun":"BLOOMING GROVE TWP","nc":2,"o":"-75.102968"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.665479,41.598631],"type":"Point"},"properties":{"a":"41.598631","cty":"LACKAWANNA","id":8873116,"mun":"BENTON TWP","nc":1,"o":"-75.665479"},"type":"Feature"}
 ]}
