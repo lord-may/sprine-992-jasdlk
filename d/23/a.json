@@ -1,9 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.347291,40.503514],"type":"Point"},"properties":{"a":"40.503514","cty":"BUCKS","id":8872848,"mun":"SPRINGFIELD TWP","nc":3,"o":"-75.347291"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.5322,40.54056],"type":"Point"},"properties":{"a":"40.54056","cty":"LEHIGH","hp":true,"id":8872866,"mun":"LOWER MACUNGIE TWP","nc":16,"ne":{"a":"40.5415","o":"-75.53063"},"o":"-75.5322","sw":{"a":"40.53962","o":"-75.53378"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89515,40.23325],"type":"Point"},"properties":{"a":"40.23325","cty":"CUMBERLAND","hp":true,"id":8872879,"mun":"LOWER ALLEN TWP","nc":60,"ne":{"a":"40.23417","o":"-76.89317"},"o":"-76.89515","sw":{"a":"40.23234","o":"-76.89714"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.656378,41.409869],"type":"Point"},"properties":{"a":"41.409869","cty":"LACKAWANNA","id":8872919,"mun":"SCRANTON","nc":3,"o":"-75.656378"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.601104,41.551596],"type":"Point"},"properties":{"a":"41.551596","cty":"LACKAWANNA","id":8872930,"mun":"SCOTT TWP","nc":7,"o":"-75.601104"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.543844,41.490193],"type":"Point"},"properties":{"a":"41.490193","cty":"LACKAWANNA","id":8872947,"mun":"ARCHBALD BORO","nc":2,"o":"-75.543844"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47503,40.593916],"type":"Point"},"properties":{"a":"40.593916","cty":"LEHIGH","id":8872959,"mun":"ALLENTOWN","nc":0,"o":"-75.47503"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.478524,40.992772],"type":"Point"},"properties":{"a":"40.992772","cty":"COLUMBIA","id":8873005,"mun":"MONTOUR TWP","nc":2,"o":"-76.478524"},"type":"Feature"},
@@ -18,6 +15,5 @@
 {"geometry":{"coordinates":[-75.469411,41.114507],"type":"Point"},"properties":{"a":"41.114507","cty":"MONROE","id":8873201,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.469411"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.353241,41.437927],"type":"Point"},"properties":{"a":"41.437927","cty":"WAYNE","id":8873204,"mun":"LAKE TWP","nc":3,"o":"-75.353241"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.9654,41.3262],"type":"Point"},"properties":{"a":"41.3262","cty":"LYCOMING","hp":true,"id":8873211,"mun":"ELDRED TWP","nc":667,"ne":{"a":"41.35266","o":"-76.92007"},"o":"-76.9654","sw":{"a":"41.29975","o":"-77.01072"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.534809,40.979707],"type":"Point"},"properties":{"a":"40.979707","cty":"CARBON","id":8873227,"mun":"PENN FOREST TWP","nc":2,"o":"-75.534809"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.595453,41.163494],"type":"Point"},"properties":{"a":"41.163494","cty":"MONROE","id":8873228,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.595453"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.653857,41.411753],"type":"Point"},"properties":{"a":"41.411753","cty":"LACKAWANNA","id":8873233,"mun":"SCRANTON","nc":12,"o":"-75.653857"},"type":"Feature"}
 ]}
