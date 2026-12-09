@@ -14,11 +14,9 @@
 {"geometry":{"coordinates":[-76.389033,40.192684],"type":"Point"},"properties":{"a":"40.192684","cty":"LANCASTER","id":8872984,"mun":"PENN TWP","nc":1,"o":"-76.389033"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.99471,41.081643],"type":"Point"},"properties":{"a":"41.081643","cty":"LUZERNE","id":8872996,"mun":"DORRANCE TWP","nc":2,"o":"-75.99471"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.478524,40.992772],"type":"Point"},"properties":{"a":"40.992772","cty":"COLUMBIA","id":8873005,"mun":"MONTOUR TWP","nc":2,"o":"-76.478524"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.09259,40.324325],"type":"Point"},"properties":{"a":"40.324325","cty":"BERKS","id":8873025,"mun":"SOUTH HEIDELBERG TWP","nc":2,"o":"-76.09259"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.868521,41.237583],"type":"Point"},"properties":{"a":"41.237583","cty":"LUZERNE","id":8873029,"mun":"WILKES-BARRE","nc":7,"o":"-75.868521"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.194449,41.054954],"type":"Point"},"properties":{"a":"41.054954","cty":"LUZERNE","id":8873062,"mun":"NESCOPECK TWP","nc":1,"o":"-76.194449"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.997304,41.250182],"type":"Point"},"properties":{"a":"41.250182","cty":"LYCOMING","id":8873077,"mun":"WILLIAMSPORT","nc":22,"o":"-76.997304"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.30524,40.08975],"type":"Point"},"properties":{"a":"40.08975","cty":"LANCASTER","hp":true,"id":8873084,"mun":"MANHEIM TWP","nc":6,"ne":{"a":"40.09049","o":"-76.30487"},"o":"-76.30524","sw":{"a":"40.08902","o":"-76.3056"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.756033,40.914289],"type":"Point"},"properties":{"a":"40.914289","cty":"NORTHUMBERLAND","id":8873088,"mun":"POINT TWP","nc":7,"o":"-76.756033"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.474029,40.591643],"type":"Point"},"properties":{"a":"40.591643","cty":"LEHIGH","id":8873099,"mun":"ALLENTOWN","nc":7,"o":"-75.474029"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.10582,41.30969],"type":"Point"},"properties":{"a":"41.30969","cty":"PIKE","hp":true,"id":8873111,"mun":"BLOOMING GROVE TWP","nc":8,"ne":{"a":"41.31463","o":"-75.10283"},"o":"-75.10582","sw":{"a":"41.30474","o":"-75.1088"}},"type":"Feature"},
@@ -32,5 +30,7 @@
 {"geometry":{"coordinates":[-76.212508,40.116727],"type":"Point"},"properties":{"a":"40.116727","cty":"LANCASTER","id":8873147,"mun":"WEST EARL TWP","nc":4,"o":"-76.212508"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.505515,41.719799],"type":"Point"},"properties":{"a":"41.719799","cty":"SUSQUEHANNA","id":8873150,"mun":"HERRICK TWP","nc":1,"o":"-75.505515"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.052208,41.249835],"type":"Point"},"properties":{"a":"41.249835","cty":"LYCOMING","id":8873151,"mun":"OLD LYCOMING TWP","nc":2,"o":"-77.052208"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.143541,40.746065],"type":"Point"},"properties":{"a":"40.746065","cty":"SNYDER","id":8873152,"mun":"BEAVER TWP","nc":2,"o":"-77.143541"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.143541,40.746065],"type":"Point"},"properties":{"a":"40.746065","cty":"SNYDER","id":8873152,"mun":"BEAVER TWP","nc":2,"o":"-77.143541"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.353241,41.437927],"type":"Point"},"properties":{"a":"41.437927","cty":"WAYNE","id":8873158,"mun":"LAKE TWP","nc":3,"o":"-75.353241"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.412516,40.622233],"type":"Point"},"properties":{"a":"40.622233","cty":"LEHIGH","id":8873163,"mun":"BETHLEHEM","nc":13,"o":"-75.412516"},"type":"Feature"}
 ]}
