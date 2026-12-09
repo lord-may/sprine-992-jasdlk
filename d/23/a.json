@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.89515,40.23325],"type":"Point"},"properties":{"a":"40.23325","cty":"CUMBERLAND","hp":true,"id":8872879,"mun":"LOWER ALLEN TWP","nc":60,"ne":{"a":"40.23417","o":"-76.89317"},"o":"-76.89515","sw":{"a":"40.23234","o":"-76.89714"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.543844,41.490193],"type":"Point"},"properties":{"a":"41.490193","cty":"LACKAWANNA","id":8872947,"mun":"ARCHBALD BORO","nc":2,"o":"-75.543844"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.194449,41.054954],"type":"Point"},"properties":{"a":"41.054954","cty":"LUZERNE","id":8873062,"mun":"NESCOPECK TWP","nc":1,"o":"-76.194449"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.052208,41.249835],"type":"Point"},"properties":{"a":"41.249835","cty":"LYCOMING","id":8873151,"mun":"OLD LYCOMING TWP","nc":2,"o":"-77.052208"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.62985,41.01117],"type":"Point"},"properties":{"a":"41.01117","cty":"CARBON","hp":true,"id":8873177,"mun":"KIDDER TWP","nc":45,"ne":{"a":"41.0171","o":"-75.60831"},"o":"-75.62985","sw":{"a":"41.00525","o":"-75.65138"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.551257,40.529254],"type":"Point"},"properties":{"a":"40.529254","cty":"LEHIGH","id":8873237,"mun":"LOWER MACUNGIE TWP","nc":19,"o":"-75.551257"},"type":"Feature"},
@@ -9,9 +7,10 @@
 {"geometry":{"coordinates":[-75.515127,41.408097],"type":"Point"},"properties":{"a":"41.408097","cty":"LACKAWANNA","id":8873260,"mun":"JEFFERSON TWP","nc":1,"o":"-75.515127"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.93464,41.31388],"type":"Point"},"properties":{"a":"41.31388","cty":"LYCOMING","hp":true,"id":8873262,"mun":"ELDRED TWP","nc":71,"ne":{"a":"41.32389","o":"-76.92007"},"o":"-76.93464","sw":{"a":"41.30387","o":"-76.94921"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.557672,40.691497],"type":"Point"},"properties":{"a":"40.691497","cty":"SCHUYLKILL","id":8873268,"mun":"ELDRED TWP","nc":1,"o":"-76.557672"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.27938,40.416928],"type":"Point"},"properties":{"a":"40.416928","cty":"BUCKS","id":8873276,"mun":"EAST ROCKHILL TWP","nc":1,"o":"-75.27938"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.264639,40.41101],"type":"Point"},"properties":{"a":"40.41101","cty":"BUCKS","id":8873277,"mun":"EAST ROCKHILL TWP","nc":8,"o":"-75.264639"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.180839,39.908819],"type":"Point"},"properties":{"a":"39.908819","cty":"LANCASTER","id":8873286,"mun":"PROVIDENCE TWP","nc":12,"o":"-76.180839"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.792741,40.864705],"type":"Point"},"properties":{"a":"40.864705","cty":"NORTHUMBERLAND","id":8873288,"mun":"UPPER AUGUSTA TWP","nc":14,"o":"-76.792741"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.290472,40.293179],"type":"Point"},"properties":{"a":"40.293179","cty":"PERRY","id":8873290,"mun":"TYRONE TWP","nc":2,"o":"-77.290472"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.290472,40.293179],"type":"Point"},"properties":{"a":"40.293179","cty":"PERRY","id":8873290,"mun":"TYRONE TWP","nc":2,"o":"-77.290472"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.870006,41.228951],"type":"Point"},"properties":{"a":"41.228951","cty":"LUZERNE","id":8873295,"mun":"WILKES-BARRE TWP","nc":17,"o":"-75.870006"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.276496,40.41574],"type":"Point"},"properties":{"a":"40.41574","cty":"BUCKS","id":8873296,"mun":"EAST ROCKHILL TWP","nc":2,"o":"-75.276496"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.186342,40.229681],"type":"Point"},"properties":{"a":"40.229681","cty":"CUMBERLAND","id":8873297,"mun":"NORTH MIDDLETON TWP","nc":11,"o":"-77.186342"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.86841,41.227433],"type":"Point"},"properties":{"a":"41.227433","cty":"LUZERNE","id":8873299,"mun":"WILKES-BARRE TWP","nc":18,"o":"-75.86841"},"type":"Feature"}
 ]}
