@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.515127,41.408097],"type":"Point"},"properties":{"a":"41.408097","cty":"LACKAWANNA","id":8873260,"mun":"JEFFERSON TWP","nc":1,"o":"-75.515127"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.557672,40.691497],"type":"Point"},"properties":{"a":"40.691497","cty":"SCHUYLKILL","id":8873268,"mun":"ELDRED TWP","nc":1,"o":"-76.557672"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.290472,40.293179],"type":"Point"},"properties":{"a":"40.293179","cty":"PERRY","id":8873290,"mun":"TYRONE TWP","nc":2,"o":"-77.290472"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.498023,40.683246],"type":"Point"},"properties":{"a":"40.683246","cty":"NORTHAMPTON","id":8873310,"mun":"NORTHAMPTON BORO","nc":17,"o":"-75.498023"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.61162,40.83399],"type":"Point"},"properties":{"a":"40.83399","cty":"NORTHUMBERLAND","hp":true,"id":8873366,"mun":"SHAMOKIN TWP","nc":10,"ne":{"a":"40.838","o":"-76.60345"},"o":"-76.61162","sw":{"a":"40.82998","o":"-76.61978"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.676395,40.797777],"type":"Point"},"properties":{"a":"40.797777","cty":"CARBON","id":8873372,"mun":"EAST PENN TWP","nc":5,"o":"-75.676395"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.950461,40.300768],"type":"Point"},"properties":{"a":"40.300768","cty":"CUMBERLAND","id":8873377,"mun":"EAST PENNSBORO TWP","nc":5,"o":"-76.950461"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.792741,40.864705],"type":"Point"},"properties":{"a":"40.864705","cty":"NORTHUMBERLAND","id":8873378,"mun":"UPPER AUGUSTA TWP","nc":14,"o":"-76.792741"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.676395,40.797777],"type":"Point"},"properties":{"a":"40.797777","cty":"CARBON","id":8873382,"mun":"EAST PENN TWP","nc":5,"o":"-75.676395"},"type":"Feature"}
 ]}
