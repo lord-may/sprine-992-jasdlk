@@ -1,3 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.18771,40.33265],"type":"Point"},"properties":{"a":"40.33265","cty":"PERRY","hp":true,"id":8872809,"mun":"CENTRE TWP","nc":1248,"ne":{"a":"40.46386","o":"-77.12812"},"o":"-77.18771","sw":{"a":"40.20145","o":"-77.24729"}},"type":"Feature"}
+{"geometry":{"coordinates":[-77.18771,40.33265],"type":"Point"},"properties":{"a":"40.33265","cty":"PERRY","hp":true,"id":8872809,"mun":"CENTRE TWP","nc":1248,"ne":{"a":"40.46386","o":"-77.12812"},"o":"-77.18771","sw":{"a":"40.20145","o":"-77.24729"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.300783,41.395471],"type":"Point"},"properties":{"a":"41.395471","cty":"WAYNE","id":8872812,"mun":"SALEM TWP","nc":1,"o":"-75.300783"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.040848,41.319398],"type":"Point"},"properties":{"a":"41.319398","cty":"PIKE","id":8872814,"mun":"BLOOMING GROVE TWP","nc":1,"o":"-75.040848"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.148077,41.452906],"type":"Point"},"properties":{"a":"41.452906","cty":"PIKE","id":8872815,"mun":"PALMYRA TWP","nc":1,"o":"-75.148077"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.116984,41.504706],"type":"Point"},"properties":{"a":"41.504706","cty":"PIKE","id":8872816,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.116984"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.339698,41.603048],"type":"Point"},"properties":{"a":"41.603048","cty":"WAYNE","id":8872817,"mun":"CLINTON TWP","nc":1,"o":"-75.339698"},"type":"Feature"}
 ]}
