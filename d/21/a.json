@@ -1,8 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"     ","customers":183,"hamlet":"AUBURN","incidentnumber":"004CAJ","incidents":1,"level":"street","opco":"CMP","street":"RIVERSIDE DR","town":"AUBURN"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.692422,44.056089],"type":"Point"},"properties":{"EstRest":"12/8/2026 10:15:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ONST ","customers":12,"hamlet":"BRIDGTON","incidentnumber":"004CAY","incidents":1,"level":"street","opco":"CMP","street":"FOREST AVE","town":"BRIDGTON"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.692422,44.056089],"type":"Point"},"properties":{"EstRest":"12/8/2026 10:15:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.590093,43.833942],"type":"Point"},"properties":{"EstRest":"12/8/2026 9:30:00 PM","Outages":4,"cause":"","county":"LINCOLN","crewstatus":"ENRT ","customers":230,"hamlet":"BOOTHBAY","incidentnumber":"004C9M","incidents":1,"level":"street","opco":"CMP","street":"OCEAN POINT RD","town":"BOOTHBAY"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.590093,43.833942],"type":"Point"},"properties":{"EstRest":"12/8/2026 9:30:00 PM","Outages":4,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.21404,44.083591],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
