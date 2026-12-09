@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.476768,43.102305],"type":"Point"},"properties":{"EstRest":"12/8/2026 10:15:00 PM","Outages":2,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.605722,43.18904],"type":"Point"},"properties":{"EstRest":"12/8/2026 10:15:00 PM","Outages":1,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":66,"hamlet":"ROCHESTER","incidentnumber":"011UPU","incidents":1,"level":"street","opco":"RGE","street":"TOWNSEND ST","town":"ROCHESTER"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.605722,43.18904],"type":"Point"},"properties":{"EstRest":"12/8/2026 10:15:00 PM","Outages":1,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
