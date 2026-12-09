@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-77.986349,42.221914],"type":"Point"},"properties":{"EstRest":"12/9/2026 8:00:00 PM","Outages":10,"cause":"","county":"ALLEGANY","crewstatus":"DISP ","customers":10,"hamlet":"BELMONT","incidentnumber":"011V2R","incidents":1,"level":"street","opco":"RGE","street":"SAUNDERS HILL RD","town":"AMITY"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.032703,42.229244],"type":"Point"},"properties":{"EstRest":"12/9/2026 8:00:00 PM","Outages":489,"county":"ALLEGANY","customers":11025,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
