@@ -7,5 +7,8 @@
 {"geometry":{"coordinates":[-75.339698,41.603048],"type":"Point"},"properties":{"a":"41.603048","cty":"WAYNE","id":8872817,"mun":"CLINTON TWP","nc":1,"o":"-75.339698"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.252356,41.171823],"type":"Point"},"properties":{"a":"41.171823","cty":"MONROE","id":8872829,"mun":"BARRETT TWP","nc":1,"o":"-75.252356"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.207932,41.575771],"type":"Point"},"properties":{"a":"41.575771","cty":"WAYNE","id":8872831,"mun":"BERLIN TWP","nc":1,"o":"-75.207932"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.41285,40.66362],"type":"Point"},"properties":{"a":"40.66362","cty":"NORTHAMPTON","hp":true,"id":8872832,"mun":"HANOVER TWP","nc":23,"ne":{"a":"40.66482","o":"-75.41034"},"o":"-75.41285","sw":{"a":"40.66241","o":"-75.41535"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.9967,41.08826],"type":"Point"},"properties":{"a":"41.08826","cty":"LUZERNE","hp":true,"id":8872833,"mun":"DORRANCE TWP","nc":6,"ne":{"a":"41.08953","o":"-75.99605"},"o":"-75.9967","sw":{"a":"41.08698","o":"-75.99735"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.486714,40.928192],"type":"Point"},"properties":{"a":"40.928192","cty":"MONROE","id":8872835,"mun":"POLK TWP","nc":1,"o":"-75.486714"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.595453,41.163494],"type":"Point"},"properties":{"a":"41.163494","cty":"MONROE","id":8872836,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.595453"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.894927,41.240201],"type":"Point"},"properties":{"a":"41.240201","cty":"LUZERNE","id":8872838,"mun":"WILKES-BARRE","nc":15,"o":"-75.894927"},"type":"Feature"}
 ]}
