@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.339698,41.603048],"type":"Point"},"properties":{"a":"41.603048","cty":"WAYNE","id":8872817,"mun":"CLINTON TWP","nc":1,"o":"-75.339698"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.252356,41.171823],"type":"Point"},"properties":{"a":"41.171823","cty":"MONROE","id":8872829,"mun":"BARRETT TWP","nc":1,"o":"-75.252356"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.9967,41.08826],"type":"Point"},"properties":{"a":"41.08826","cty":"LUZERNE","hp":true,"id":8872833,"mun":"DORRANCE TWP","nc":6,"ne":{"a":"41.08953","o":"-75.99605"},"o":"-75.9967","sw":{"a":"41.08698","o":"-75.99735"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.486714,40.928192],"type":"Point"},"properties":{"a":"40.928192","cty":"MONROE","id":8872835,"mun":"POLK TWP","nc":1,"o":"-75.486714"},"type":"Feature"},
@@ -34,5 +33,14 @@
 {"geometry":{"coordinates":[-75.389708,40.624667],"type":"Point"},"properties":{"a":"40.624667","cty":"LEHIGH","id":8872926,"mun":"BETHLEHEM","nc":29,"o":"-75.389708"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.94684,41.136337],"type":"Point"},"properties":{"a":"41.136337","cty":"LUZERNE","id":8872927,"mun":"RICE TWP","nc":2,"o":"-75.94684"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.601104,41.551596],"type":"Point"},"properties":{"a":"41.551596","cty":"LACKAWANNA","id":8872930,"mun":"SCOTT TWP","nc":7,"o":"-75.601104"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.356871,41.418864],"type":"Point"},"properties":{"a":"41.418864","cty":"WAYNE","id":8872932,"mun":"SALEM TWP","nc":2,"o":"-75.356871"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.837672,40.287705],"type":"Point"},"properties":{"a":"40.287705","cty":"DAUPHIN","id":8872934,"mun":"SUSQUEHANNA TWP","nc":6,"o":"-76.837672"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.319292,41.462231],"type":"Point"},"properties":{"a":"41.462231","cty":"WAYNE","id":8872935,"mun":"LAKE TWP","nc":4,"o":"-75.319292"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.188333,40.416779],"type":"Point"},"properties":{"a":"40.416779","cty":"PERRY","id":8872936,"mun":"CENTRE TWP","nc":6,"o":"-77.188333"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.473976,40.591283],"type":"Point"},"properties":{"a":"40.591283","cty":"LEHIGH","id":8872938,"mun":"ALLENTOWN","nc":6,"o":"-75.473976"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.344349,41.463469],"type":"Point"},"properties":{"a":"41.463469","cty":"WAYNE","id":8872940,"mun":"LAKE TWP","nc":5,"o":"-75.344349"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.074041,41.310519],"type":"Point"},"properties":{"a":"41.310519","cty":"LYCOMING","id":8872942,"mun":"HEPBURN TWP","nc":2,"o":"-77.074041"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.581781,40.165801],"type":"Point"},"properties":{"a":"40.165801","cty":"LANCASTER","id":8872944,"mun":"MOUNT JOY TWP","nc":4,"o":"-76.581781"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.543844,41.490193],"type":"Point"},"properties":{"a":"41.490193","cty":"LACKAWANNA","id":8872947,"mun":"ARCHBALD BORO","nc":2,"o":"-75.543844"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.475099,40.863112],"type":"Point"},"properties":{"a":"40.863112","cty":"MONROE","id":8872950,"mun":"ELDRED TWP","nc":1,"o":"-75.475099"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.525987,41.242346],"type":"Point"},"properties":{"a":"41.242346","cty":"LACKAWANNA","id":8872954,"mun":"CLIFTON TWP","nc":1,"o":"-75.525987"},"type":"Feature"}
 ]}

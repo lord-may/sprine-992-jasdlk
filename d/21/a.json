@@ -1,8 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.737295,45.097497],"type":"Point"},"properties":{"EstRest":"12/9/2026 11:30:00 AM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"     ","customers":2,"hamlet":"DAVIS","incidentnumber":"004CBX","incidents":1,"level":"street","opco":"CMP","street":"GRANTS CAMP RD","town":"DAVIS"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.737295,45.097497],"type":"Point"},"properties":{"EstRest":"12/9/2026 11:30:00 AM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.944789,43.922587],"type":"Point"},"properties":{"EstRest":"12/9/2026 11:15:00 AM","Outages":14,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":45,"hamlet":"TOPSHAM","incidentnumber":"004CBW","incidents":1,"level":"street","opco":"CMP","street":"PINEWOOD DR","town":"TOPSHAM"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.946464,43.923169],"type":"Point"},"properties":{"EstRest":"12/9/2026 11:15:00 AM","Outages":21,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.775761,43.156568],"type":"Point"},"properties":{"EstRest":"12/9/2026 10:45:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"ONST ","customers":221,"hamlet":"ELIOT","incidentnumber":"004CBM","incidents":1,"level":"street","opco":"CMP","street":"GOODWIN RD","town":"ELIOT"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.775761,43.156568],"type":"Point"},"properties":{"EstRest":"12/9/2026 10:45:00 AM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.737295,45.097497],"type":"Point"},"properties":{"EstRest":"12/9/2026 11:30:00 AM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
