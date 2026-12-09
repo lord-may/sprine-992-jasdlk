@@ -1,3 +1,13 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-74.538151,42.416004],"type":"Point"},"properties":{"id":"460261","nbrOut":1,"planned":false,"timeOff":1796841041160},"type":"Feature"},
+{"geometry":{"coordinates":[-74.710762,42.485641],"type":"Point"},"properties":{"id":"460262","nbrOut":1,"planned":false,"timeOff":1796841050550},"type":"Feature"},
+{"geometry":{"coordinates":[-74.8857,42.36884],"type":"Point"},"properties":{"id":"460264","nbrOut":1,"planned":false,"timeOff":1796841056276},"type":"Feature"},
+{"geometry":{"coordinates":[-74.777687,42.457845],"type":"Point"},"properties":{"id":"460265","nbrOut":1,"planned":false,"timeOff":1796841058774},"type":"Feature"},
+{"geometry":{"coordinates":[-74.893057,42.255292],"type":"Point"},"properties":{"id":"460267","nbrOut":1,"planned":false,"timeOff":1796840934000},"type":"Feature"},
+{"geometry":{"coordinates":[-74.667383,42.482912],"type":"Point"},"properties":{"id":"460270","nbrOut":1,"planned":false,"timeOff":1796841132186},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-74.861778,42.356142],[-74.860592,42.364353],[-74.86132,42.365986],[-74.883122,42.398261],[-74.909344,42.379936],[-74.863853,42.35668],[-74.861778,42.356142]]],"type":"Polygon"},{"coordinates":[-74.882457,42.377248],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"460275","nbrOut":46,"planned":false,"timeOff":1796840937000},"type":"Feature"},
+{"geometry":{"coordinates":[-74.878002,42.397598],"type":"Point"},"properties":{"id":"460277","nbrOut":1,"planned":false,"timeOff":1796840933000},"type":"Feature"},
+{"geometry":{"coordinates":[-74.896192,42.378629],"type":"Point"},"properties":{"id":"460278","nbrOut":1,"planned":false,"timeOff":1796840938000},"type":"Feature"},
+{"geometry":{"coordinates":[-74.891638,42.403256],"type":"Point"},"properties":{"id":"460279","nbrOut":1,"planned":false,"timeOff":1796840936000},"type":"Feature"},
+{"geometry":{"coordinates":[-74.846677,42.405021],"type":"Point"},"properties":{"id":"460286","nbrOut":1,"planned":false,"timeOff":1796840938000},"type":"Feature"}
 ]}
