@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.506759,41.720737],"type":"Point"},"properties":{"a":"41.720737","cty":"SUSQUEHANNA","id":8868997,"mun":"HERRICK TWP","nc":10,"o":"-75.506759"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.047043,41.476242],"type":"Point"},"properties":{"a":"41.476242","cty":"PIKE","id":8870061,"mun":"LACKAWAXEN TWP","nc":2,"o":"-75.047043"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.305194,40.569488],"type":"Point"},"properties":{"a":"40.569488","cty":"NORTHAMPTON","id":8871374,"mun":"LOWER SAUCON TWP","nc":2,"o":"-75.305194"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.079095,40.648321],"type":"Point"},"properties":{"a":"40.648321","cty":"SCHUYLKILL","id":8872156,"mun":"WEST BRUNSWICK TWP","nc":13,"o":"-76.079095"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.750586,40.47817],"type":"Point"},"properties":{"a":"40.47817","cty":"DAUPHIN","id":8872619,"mun":"JEFFERSON TWP","nc":1,"o":"-76.750586"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.283961,40.289098],"type":"Point"},"properties":{"a":"40.289098","cty":"MONTGOMERY","id":8872689,"mun":"HATFIELD TWP","nc":2,"o":"-75.283961"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.877977,40.326767],"type":"Point"},"properties":{"a":"40.326767","cty":"DAUPHIN","id":8872701,"mun":"SUSQUEHANNA TWP","nc":1,"o":"-76.877977"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.47839,40.15497],"type":"Point"},"properties":{"a":"40.15497","cty":"CUMBERLAND","hp":true,"id":8872736,"mun":"NORTH NEWTON TWP","nc":15,"ne":{"a":"40.15808","o":"-77.47058"},"o":"-77.47839","sw":{"a":"40.15186","o":"-77.4862"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.877977,40.326767],"type":"Point"},"properties":{"a":"40.326767","cty":"DAUPHIN","id":8872701,"mun":"SUSQUEHANNA TWP","nc":1,"o":"-76.877977"},"type":"Feature"}
 ]}
