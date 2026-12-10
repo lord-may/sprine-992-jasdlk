@@ -1,9 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.600891,41.550196],"type":"Point"},"properties":{"a":"41.550196","cty":"LACKAWANNA","id":8873451,"mun":"SCOTT TWP","nc":2,"o":"-75.600891"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279923,41.575937],"type":"Point"},"properties":{"a":"41.575937","cty":"WAYNE","id":8873504,"mun":"TEXAS TWP","nc":3,"o":"-75.279923"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.348752,40.988],"type":"Point"},"properties":{"a":"40.988","cty":"COLUMBIA","id":8873541,"mun":"MAIN TWP","nc":2,"o":"-76.348752"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.185472,40.644156],"type":"Point"},"properties":{"a":"40.644156","cty":"SCHUYLKILL","id":8873570,"mun":"NORTH MANHEIM TWP","nc":1,"o":"-76.185472"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.981199,41.252426],"type":"Point"},"properties":{"a":"41.252426","cty":"LYCOMING","id":8873580,"mun":"LOYALSOCK TWP","nc":4,"o":"-76.981199"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.66751,41.599682],"type":"Point"},"properties":{"a":"41.599682","cty":"LACKAWANNA","id":8873589,"mun":"BENTON TWP","nc":2,"o":"-75.66751"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.86198,40.921511],"type":"Point"},"properties":{"a":"40.921511","cty":"CARBON","id":8873597,"mun":"PACKER TWP","nc":5,"o":"-75.86198"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47426,40.593151],"type":"Point"},"properties":{"a":"40.593151","cty":"LEHIGH","id":8873647,"mun":"ALLENTOWN","nc":16,"o":"-75.47426"},"type":"Feature"},
@@ -12,7 +10,5 @@
 {"geometry":{"coordinates":[-75.631778,40.544615],"type":"Point"},"properties":{"a":"40.544615","cty":"LEHIGH","id":8873709,"mun":"UPPER MACUNGIE TWP","nc":7,"o":"-75.631778"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.473864,40.631214],"type":"Point"},"properties":{"a":"40.631214","cty":"LEHIGH","id":8873715,"mun":"WHITEHALL TWP","nc":6,"o":"-75.473864"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.466525,40.98415],"type":"Point"},"properties":{"a":"40.98415","cty":"MONROE","id":8873727,"mun":"CHESTNUT HILL TWP","nc":3,"o":"-75.466525"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.707143,41.488515],"type":"Point"},"properties":{"a":"41.488515","cty":"LACKAWANNA","id":8873737,"mun":"CLARKS SUMMIT BORO","nc":14,"o":"-75.707143"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.28032,40.44028],"type":"Point"},"properties":{"a":"40.44028","cty":"PERRY","hp":true,"id":8873741,"mun":"SAVILLE TWP","nc":119,"ne":{"a":"40.45389","o":"-77.25972"},"o":"-77.28032","sw":{"a":"40.42667","o":"-77.30092"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.178298,40.250809],"type":"Point"},"properties":{"a":"40.250809","cty":"CUMBERLAND","id":8873752,"mun":"NORTH MIDDLETON TWP","nc":6,"o":"-77.178298"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.502175,40.413245],"type":"Point"},"properties":{"a":"40.413245","cty":"MONTGOMERY","id":8873762,"mun":"UPPER HANOVER TWP","nc":4,"o":"-75.502175"},"type":"Feature"}
 ]}
