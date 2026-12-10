@@ -14,7 +14,6 @@
 {"geometry":{"coordinates":[-75.66751,41.599682],"type":"Point"},"properties":{"a":"41.599682","cty":"LACKAWANNA","id":8873589,"mun":"BENTON TWP","nc":2,"o":"-75.66751"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.333124,40.638198],"type":"Point"},"properties":{"a":"40.638198","cty":"NORTHAMPTON","id":8873596,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.333124"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.86198,40.921511],"type":"Point"},"properties":{"a":"40.921511","cty":"CARBON","id":8873597,"mun":"PACKER TWP","nc":5,"o":"-75.86198"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.3121,41.120223],"type":"Point"},"properties":{"a":"41.120223","cty":"MONROE","id":8873608,"mun":"PARADISE TWP","nc":7,"o":"-75.3121"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.563253,41.111024],"type":"Point"},"properties":{"a":"41.111024","cty":"MONROE","id":8873612,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.563253"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.058367,40.341726],"type":"Point"},"properties":{"a":"40.341726","cty":"BERKS","id":8873639,"mun":"LOWER HEIDELBERG TWP","nc":1,"o":"-76.058367"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47426,40.593151],"type":"Point"},"properties":{"a":"40.593151","cty":"LEHIGH","id":8873647,"mun":"ALLENTOWN","nc":16,"o":"-75.47426"},"type":"Feature"},
@@ -29,5 +28,7 @@
 {"geometry":{"coordinates":[-75.399907,41.464181],"type":"Point"},"properties":{"a":"41.464181","cty":"WAYNE","id":8873707,"mun":"LAKE TWP","nc":3,"o":"-75.399907"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.631778,40.544615],"type":"Point"},"properties":{"a":"40.544615","cty":"LEHIGH","id":8873709,"mun":"UPPER MACUNGIE TWP","nc":7,"o":"-75.631778"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.473864,40.631214],"type":"Point"},"properties":{"a":"40.631214","cty":"LEHIGH","id":8873715,"mun":"WHITEHALL TWP","nc":6,"o":"-75.473864"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.04654,41.320329],"type":"Point"},"properties":{"a":"41.320329","cty":"PIKE","id":8873716,"mun":"BLOOMING GROVE TWP","nc":6,"o":"-75.04654"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.859693,41.247837],"type":"Point"},"properties":{"a":"41.247837","cty":"LUZERNE","id":8873721,"mun":"WILKES-BARRE","nc":1,"o":"-75.859693"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.403726,40.534054],"type":"Point"},"properties":{"a":"40.534054","cty":"LEHIGH","id":8873722,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.403726"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.0624,41.511869],"type":"Point"},"properties":{"a":"41.511869","cty":"PIKE","id":8873724,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.0624"},"type":"Feature"}
 ]}
