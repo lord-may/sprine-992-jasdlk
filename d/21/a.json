@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.047735,43.878084],"type":"Point"},"properties":{"EstRest":"12/10/2026 6:30:00 PM","Outages":1,"cause":"Tree","county":"CUMBERLAND","crewstatus":"ONST ","customers":77,"hamlet":"FREEPORT","incidentnumber":"004CJ4","incidents":1,"level":"street","opco":"CMP","street":"PLEASANT HILL RD","town":"FREEPORT"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.047735,43.878084],"type":"Point"},"properties":{"EstRest":"12/10/2026 6:30:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.908175,44.313673],"type":"Point"},"properties":{"EstRest":"12/10/2026 6:15:00 PM","Outages":21,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.908987,44.314833],"type":"Point"},"properties":{"EstRest":"12/10/2026 6:15:00 PM","Outages":14,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":16,"hamlet":"WINTHROP","incidentnumber":"004CJP","incidents":1,"level":"street","opco":"CMP","street":"HERITAGE WOODS LN","town":"WINTHROP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.75654,44.028202],"type":"Point"},"properties":{"EstRest":"12/10/2026 6:30:00 PM","Outages":5,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
