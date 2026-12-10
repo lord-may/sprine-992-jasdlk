@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.887006,44.32372],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:30:00 AM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"ENRT ","customers":6,"hamlet":"WINTHROP","incidentnumber":"004CGV","incidents":1,"level":"street","opco":"CMP","street":"TOBEY ST","town":"WINTHROP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.887006,44.32372],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:30:00 AM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.408499,44.518507],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ENRT ","customers":145,"hamlet":"DIXFIELD","incidentnumber":"004CGK","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"DIXFIELD"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.887006,44.32372],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:45:00 AM","Outages":13,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.408499,44.518507],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":145,"hamlet":"DIXFIELD","incidentnumber":"004CGK","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"DIXFIELD"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.408499,44.518507],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:00:00 AM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}

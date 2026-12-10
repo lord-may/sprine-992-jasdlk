@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.625816,43.030344],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:45:00 AM","Outages":1,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":102,"hamlet":"CLARENCE CENTER","incidentnumber":"011V5W","incidents":1,"level":"street","opco":"NYSEG","street":"COUNTY RD","town":"CLARENCE T"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.625816,43.030344],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:45:00 AM","Outages":1,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.625816,43.030344],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:45:00 AM","Outages":1,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.687329,41.687069],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:30:00 AM","Outages":2,"cause":"System Upgrade","county":"SULLIVAN","crewstatus":"DISP ","customers":29,"hamlet":"MONTICELLO","incidentnumber":"011V6Q","incidents":1,"level":"street","opco":"NYSEG","street":"FRASER RD","town":"THOMPSON T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.687329,41.687069],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:30:00 AM","Outages":3,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
