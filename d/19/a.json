@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.575243,42.743233],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"MADISON","crewstatus":"DISP ","customers":20,"hamlet":"EARLVILLE","incidentnumber":"011V4V","incidents":1,"level":"street","opco":"NYSEG","street":"VOSBURG RD","town":"LEBANON T"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.575243,42.743233],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"MADISON","customers":6346,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.737317,42.396284],"type":"Point"},"properties":{"EstRest":"12/10/2026 1:30:00 AM","Outages":29,"cause":"","county":"SCHUYLER","crewstatus":"DISP ","customers":36,"hamlet":"ALPINE","incidentnumber":"011V4X","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 228","town":"HECTOR T"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.744504,42.388441],"type":"Point"},"properties":{"EstRest":"12/10/2026 1:30:00 AM","Outages":88,"county":"SCHUYLER","customers":9945,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
