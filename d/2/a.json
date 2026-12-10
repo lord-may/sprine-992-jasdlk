@@ -1,8 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.93629,40.93259],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-10T11:56:01-0500","inc_id":"569197","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.97526,41.22651],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-10T12:25:38-0500","inc_id":"569210","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.17832,40.99597],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"569215","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.19179,40.99912],"type":"Point"},"properties":{"cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"569205","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.36104,41.2488],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-10T11:23:06-0500","inc_id":"569186","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.36104,41.2488],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"569186","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.44267,41.63561],"type":"Point"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":3},"etr":"2026-12-10T12:30:11-0500","inc_id":"569204","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-73.97114,41.05556],[-73.97111,41.0563],[-73.9718,41.05614],[-73.97114,41.05556]]],"type":"Polygon"},{"coordinates":[-73.97135,41.05599],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":6},"etr":"2026-12-10T12:31:51-0500","inc_id":"569212","title":"Outage Information"},"type":"Feature"}
 ]}
