@@ -3,5 +3,7 @@
 {"geometry":{"coordinates":[-76.185472,40.644156],"type":"Point"},"properties":{"a":"40.644156","cty":"SCHUYLKILL","id":8873570,"mun":"NORTH MANHEIM TWP","nc":1,"o":"-76.185472"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.466525,40.98415],"type":"Point"},"properties":{"a":"40.98415","cty":"MONROE","id":8873727,"mun":"CHESTNUT HILL TWP","nc":3,"o":"-75.466525"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.156877,39.835236],"type":"Point"},"properties":{"a":"39.835236","cty":"LANCASTER","id":8873785,"mun":"EAST DRUMORE TWP","nc":1,"o":"-76.156877"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.556143,41.155652],"type":"Point"},"properties":{"a":"41.155652","cty":"MONROE","id":8873804,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.556143"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.556143,41.155652],"type":"Point"},"properties":{"a":"41.155652","cty":"MONROE","id":8873804,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.556143"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.46329,41.12365],"type":"Point"},"properties":{"a":"41.12365","cty":"MONROE","hp":true,"id":8873813,"mun":"TOBYHANNA TWP","nc":759,"ne":{"a":"41.1366","o":"-75.4456"},"o":"-75.46329","sw":{"a":"41.1107","o":"-75.48098"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.72159,41.44426],"type":"Point"},"properties":{"a":"41.44426","cty":"LACKAWANNA","hp":true,"id":8873815,"mun":"NEWTON TWP","nc":50,"ne":{"a":"41.45295","o":"-75.71504"},"o":"-75.72159","sw":{"a":"41.43557","o":"-75.72814"}},"type":"Feature"}
 ]}
