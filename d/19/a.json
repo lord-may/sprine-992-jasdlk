@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-76.887001,42.038872],"type":"Point"},"properties":{"EstRest":"12/10/2026 3:45:00 AM","Outages":317,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.960709,42.061739],"type":"Point"},"properties":{"EstRest":"12/10/2026 3:45:00 AM","Outages":14,"cause":"","county":"CHEMUNG","crewstatus":"     ","customers":29,"hamlet":"PINE CITY","incidentnumber":"011V58","incidents":1,"level":"street","opco":"NYSEG","street":"DUTCH HILL RD","town":"SOUTHPORT T"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.737317,42.396284],"type":"Point"},"properties":{"EstRest":"12/10/2026 1:30:00 AM","Outages":29,"cause":"","county":"SCHUYLER","crewstatus":"DISP ","customers":36,"hamlet":"ALPINE","incidentnumber":"011V4X","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 228","town":"HECTOR T"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.744504,42.388441],"type":"Point"},"properties":{"EstRest":"12/10/2026 1:30:00 AM","Outages":88,"county":"SCHUYLER","customers":9945,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
