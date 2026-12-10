@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.21034,44.097092],"type":"Point"},"properties":{"EstRest":"12/10/2026 4:15:00 PM","Outages":2,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.821961,44.196498],"type":"Point"},"properties":{"EstRest":"12/10/2026 4:00:00 PM","Outages":15,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.825145,44.19475],"type":"Point"},"properties":{"EstRest":"12/10/2026 4:00:00 PM","Outages":6,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":6,"hamlet":"WEST GARDINER","incidentnumber":"004CJ3","incidents":1,"level":"street","opco":"CMP","street":"OVERLOOK DR","town":"WEST GARDINER"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.115683,44.033729],"type":"Point"},"properties":{"EstRest":"12/10/2026 4:45:00 PM","Outages":4,"cause":"Tree","county":"KNOX","crewstatus":"ONST ","customers":5,"hamlet":"SOUTH THOMASTON","incidentnumber":"004CIH","incidents":1,"level":"street","opco":"CMP","street":"BLACKBERRY LN","town":"SOUTH THOMASTON"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.115683,44.033729],"type":"Point"},"properties":{"EstRest":"12/10/2026 4:45:00 PM","Outages":5,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
