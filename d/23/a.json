@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.534154,40.537985],"type":"Point"},"properties":{"a":"40.537985","cty":"LEHIGH","id":8873448,"mun":"LOWER MACUNGIE TWP","nc":10,"o":"-75.534154"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.600891,41.550196],"type":"Point"},"properties":{"a":"41.550196","cty":"LACKAWANNA","id":8873451,"mun":"SCOTT TWP","nc":2,"o":"-75.600891"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.473317,40.641739],"type":"Point"},"properties":{"a":"40.641739","cty":"LEHIGH","id":8873492,"mun":"WHITEHALL TWP","nc":1,"o":"-75.473317"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279923,41.575937],"type":"Point"},"properties":{"a":"41.575937","cty":"WAYNE","id":8873504,"mun":"TEXAS TWP","nc":3,"o":"-75.279923"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.99965,41.247045],"type":"Point"},"properties":{"a":"41.247045","cty":"LYCOMING","id":8873515,"mun":"WILLIAMSPORT","nc":8,"o":"-76.99965"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.653683,41.408977],"type":"Point"},"properties":{"a":"41.408977","cty":"LACKAWANNA","id":8873538,"mun":"SCRANTON","nc":23,"o":"-75.653683"},"type":"Feature"},
@@ -30,5 +29,7 @@
 {"geometry":{"coordinates":[-75.473864,40.631214],"type":"Point"},"properties":{"a":"40.631214","cty":"LEHIGH","id":8873715,"mun":"WHITEHALL TWP","nc":6,"o":"-75.473864"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.859693,41.247837],"type":"Point"},"properties":{"a":"41.247837","cty":"LUZERNE","id":8873721,"mun":"WILKES-BARRE","nc":1,"o":"-75.859693"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.403726,40.534054],"type":"Point"},"properties":{"a":"40.534054","cty":"LEHIGH","id":8873722,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.403726"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.0624,41.511869],"type":"Point"},"properties":{"a":"41.511869","cty":"PIKE","id":8873724,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.0624"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.466525,40.98415],"type":"Point"},"properties":{"a":"40.98415","cty":"MONROE","id":8873727,"mun":"CHESTNUT HILL TWP","nc":3,"o":"-75.466525"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.311839,40.381815],"type":"Point"},"properties":{"a":"40.381815","cty":"BUCKS","id":8873731,"mun":"EAST ROCKHILL TWP","nc":4,"o":"-75.311839"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.336443,40.668297],"type":"Point"},"properties":{"a":"40.668297","cty":"NORTHAMPTON","id":8873735,"mun":"BETHLEHEM TWP","nc":1,"o":"-75.336443"},"type":"Feature"}
 ]}
