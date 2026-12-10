@@ -1,5 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.259786,40.061679],"type":"Point"},"properties":{"a":"40.061679","cty":"LANCASTER","id":8873429,"mun":"EAST LAMPETER TWP","nc":1,"o":"-76.259786"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.377209,40.164438],"type":"Point"},"properties":{"a":"40.164438","cty":"LANCASTER","id":8873438,"mun":"PENN TWP","nc":2,"o":"-76.377209"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.31974,41.37345],"type":"Point"},"properties":{"a":"41.37345","cty":"WAYNE","hp":true,"id":8873441,"mun":"SALEM TWP","nc":17,"ne":{"a":"41.37431","o":"-75.31805"},"o":"-75.31974","sw":{"a":"41.37259","o":"-75.32143"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.31974,41.37345],"type":"Point"},"properties":{"a":"41.37345","cty":"WAYNE","hp":true,"id":8873441,"mun":"SALEM TWP","nc":17,"ne":{"a":"41.37431","o":"-75.31805"},"o":"-75.31974","sw":{"a":"41.37259","o":"-75.32143"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.534154,40.537985],"type":"Point"},"properties":{"a":"40.537985","cty":"LEHIGH","id":8873448,"mun":"LOWER MACUNGIE TWP","nc":10,"o":"-75.534154"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.815867,40.262464],"type":"Point"},"properties":{"a":"40.262464","cty":"DAUPHIN","id":8873449,"mun":"SWATARA TWP","nc":4,"o":"-76.815867"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.501769,40.650015],"type":"Point"},"properties":{"a":"40.650015","cty":"SCHUYLKILL","id":8873450,"mun":"HEGINS TWP","nc":10,"o":"-76.501769"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.600891,41.550196],"type":"Point"},"properties":{"a":"41.550196","cty":"LACKAWANNA","id":8873451,"mun":"SCOTT TWP","nc":2,"o":"-75.600891"},"type":"Feature"}
 ]}
