@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-77.856112,43.22241],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:45:00 AM","Outages":2,"cause":"","county":"MONROE","crewstatus":"     ","customers":329,"hamlet":"SPENCERPORT","incidentnumber":"011V6N","incidents":1,"level":"street","opco":"RGE","street":"RIDGE RD W","town":"PARMA"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.856112,43.22241],"type":"Point"},"properties":{"EstRest":"12/10/2026 10:45:00 AM","Outages":2,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
