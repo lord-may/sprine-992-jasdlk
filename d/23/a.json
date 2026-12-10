@@ -1,10 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.279923,41.575937],"type":"Point"},"properties":{"a":"41.575937","cty":"WAYNE","id":8873504,"mun":"TEXAS TWP","nc":3,"o":"-75.279923"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.185472,40.644156],"type":"Point"},"properties":{"a":"40.644156","cty":"SCHUYLKILL","id":8873570,"mun":"NORTH MANHEIM TWP","nc":1,"o":"-76.185472"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.47426,40.593151],"type":"Point"},"properties":{"a":"40.593151","cty":"LEHIGH","id":8873647,"mun":"ALLENTOWN","nc":16,"o":"-75.47426"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.631778,40.544615],"type":"Point"},"properties":{"a":"40.544615","cty":"LEHIGH","id":8873709,"mun":"UPPER MACUNGIE TWP","nc":7,"o":"-75.631778"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.466525,40.98415],"type":"Point"},"properties":{"a":"40.98415","cty":"MONROE","id":8873727,"mun":"CHESTNUT HILL TWP","nc":3,"o":"-75.466525"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.492023,40.534695],"type":"Point"},"properties":{"a":"40.534695","cty":"LEHIGH","id":8873774,"mun":"EMMAUS BORO","nc":20,"o":"-75.492023"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.156877,39.835236],"type":"Point"},"properties":{"a":"39.835236","cty":"LANCASTER","id":8873785,"mun":"EAST DRUMORE TWP","nc":1,"o":"-76.156877"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.364402,41.781467],"type":"Point"},"properties":{"a":"41.781467","cty":"WAYNE","id":8873793,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.364402"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.19295,40.198445],"type":"Point"},"properties":{"a":"40.198445","cty":"CUMBERLAND","id":8873799,"mun":"CARLISLE BORO","nc":1,"o":"-77.19295"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.681241,41.41283],"type":"Point"},"properties":{"a":"41.41283","cty":"LACKAWANNA","id":8873800,"mun":"SCRANTON","nc":1,"o":"-75.681241"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.42483,41.38985],"type":"Point"},"properties":{"a":"41.38985","cty":"WAYNE","hp":true,"id":8873802,"mun":"SALEM TWP","nc":12,"ne":{"a":"41.39197","o":"-75.42306"},"o":"-75.42483","sw":{"a":"41.38773","o":"-75.4266"}},"type":"Feature"}
 ]}
