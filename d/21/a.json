@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.563333,44.289594],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:30:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":22,"hamlet":"WEST PARIS","incidentnumber":"004CGI","incidents":1,"level":"street","opco":"CMP","street":"PORTER RD","town":"WEST PARIS"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.563333,44.289594],"type":"Point"},"properties":{"EstRest":"12/10/2026 9:30:00 AM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
