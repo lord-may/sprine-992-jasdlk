@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.61162,40.83399],"type":"Point"},"properties":{"a":"40.83399","cty":"NORTHUMBERLAND","hp":true,"id":8873366,"mun":"SHAMOKIN TWP","nc":10,"ne":{"a":"40.838","o":"-76.60345"},"o":"-76.61162","sw":{"a":"40.82998","o":"-76.61978"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.792741,40.864705],"type":"Point"},"properties":{"a":"40.864705","cty":"NORTHUMBERLAND","id":8873378,"mun":"UPPER AUGUSTA TWP","nc":14,"o":"-76.792741"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.713919,40.785357],"type":"Point"},"properties":{"a":"40.785357","cty":"CARBON","id":8873395,"mun":"EAST PENN TWP","nc":15,"o":"-75.713919"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.433847,41.006761],"type":"Point"},"properties":{"a":"41.006761","cty":"COLUMBIA","id":8873406,"mun":"SCOTT TWP","nc":1,"o":"-76.433847"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.434454,41.008096],"type":"Point"},"properties":{"a":"41.008096","cty":"COLUMBIA","id":8873407,"mun":"SCOTT TWP","nc":2,"o":"-76.434454"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.219566,40.084755],"type":"Point"},"properties":{"a":"40.084755","cty":"LANCASTER","id":8873409,"mun":"UPPER LEACOCK TWP","nc":6,"o":"-76.219566"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.434454,41.008096],"type":"Point"},"properties":{"a":"41.008096","cty":"COLUMBIA","id":8873407,"mun":"SCOTT TWP","nc":2,"o":"-76.434454"},"type":"Feature"}
 ]}
