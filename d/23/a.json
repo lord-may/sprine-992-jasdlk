@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.870885,40.253775],"type":"Point"},"properties":{"a":"40.253775","cty":"DAUPHIN","id":8873932,"mun":"HARRISBURG","nc":1,"o":"-76.870885"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.332412,41.070622],"type":"Point"},"properties":{"a":"41.070622","cty":"CLINTON","id":8873935,"mun":"GREENE TWP","nc":1,"o":"-77.332412"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.35694,40.58775],"type":"Point"},"properties":{"a":"40.58775","cty":"NORTHAMPTON","hp":true,"id":8873950,"mun":"LOWER SAUCON TWP","nc":343,"ne":{"a":"40.59619","o":"-75.33953"},"o":"-75.35694","sw":{"a":"40.5793","o":"-75.37435"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.068702,41.065489],"type":"Point"},"properties":{"a":"41.065489","cty":"LUZERNE","id":8873972,"mun":"HOLLENBACK TWP","nc":2,"o":"-76.068702"},"type":"Feature"},
@@ -19,6 +18,9 @@
 {"geometry":{"coordinates":[-76.303819,40.028285],"type":"Point"},"properties":{"a":"40.028285","cty":"LANCASTER","id":8874010,"mun":"LANCASTER","nc":1,"o":"-76.303819"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.563013,40.783517],"type":"Point"},"properties":{"a":"40.783517","cty":"NORTHUMBERLAND","id":8874011,"mun":"COAL TWP","nc":17,"o":"-76.563013"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.367486,40.153894],"type":"Point"},"properties":{"a":"40.153894","cty":"LANCASTER","id":8874013,"mun":"PENN TWP","nc":1,"o":"-76.367486"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.49758,40.030619],"type":"Point"},"properties":{"a":"40.030619","cty":"LANCASTER","id":8874015,"mun":"COLUMBIA BORO","nc":43,"o":"-76.49758"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.633298,40.544512],"type":"Point"},"properties":{"a":"40.544512","cty":"LEHIGH","id":8874016,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.633298"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.633298,40.544512],"type":"Point"},"properties":{"a":"40.544512","cty":"LEHIGH","id":8874016,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.633298"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.079052,40.32734],"type":"Point"},"properties":{"a":"40.32734","cty":"BERKS","id":8874017,"mun":"WERNERSVILLE BORO","nc":9,"o":"-76.079052"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.575013,40.779432],"type":"Point"},"properties":{"a":"40.779432","cty":"NORTHUMBERLAND","id":8874019,"mun":"COAL TWP","nc":5,"o":"-76.575013"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.682528,40.272179],"type":"Point"},"properties":{"a":"40.272179","cty":"DAUPHIN","id":8874021,"mun":"DERRY TWP","nc":12,"o":"-76.682528"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.280476,41.57738],"type":"Point"},"properties":{"a":"41.57738","cty":"WAYNE","id":8874027,"mun":"TEXAS TWP","nc":1,"o":"-75.280476"},"type":"Feature"}
 ]}
