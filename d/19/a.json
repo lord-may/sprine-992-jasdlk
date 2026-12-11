@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.66026,42.653642],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":2,"county":"CAYUGA","customers":32371,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.508527,42.800432],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":1,"cause":"","county":"CAYUGA","crewstatus":"     ","customers":2,"hamlet":"MORAVIA","incidentnumber":"011VLT","incidents":1,"level":"street","opco":"NYSEG","street":"SHALE PT","town":"SCIPIO T"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.508527,42.800432],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":1,"county":"CAYUGA","customers":32371,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
