@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.185472,40.644156],"type":"Point"},"properties":{"a":"40.644156","cty":"SCHUYLKILL","id":8873570,"mun":"NORTH MANHEIM TWP","nc":1,"o":"-76.185472"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.67336,41.00868],"type":"Point"},"properties":{"a":"41.00868","cty":"MONTOUR","hp":true,"id":8873870,"mun":"DANVILLE BORO","nc":2416,"ne":{"a":"41.06322","o":"-76.56883"},"o":"-76.67336","sw":{"a":"40.95414","o":"-76.77789"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.520166,40.119404],"type":"Point"},"properties":{"a":"40.119404","cty":"LANCASTER","id":8873875,"mun":"MOUNT JOY BORO","nc":4,"o":"-76.520166"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.964642,40.321239],"type":"Point"},"properties":{"a":"40.321239","cty":"BERKS","id":8873876,"mun":"WYOMISSING BORO","nc":3,"o":"-75.964642"},"type":"Feature"}
 ]}
