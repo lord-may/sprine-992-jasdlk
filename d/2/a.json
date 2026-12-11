@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-74.48775,41.27505],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"569349","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-74.07957,41.14596],[-74.07928,41.14637],[-74.08029,41.14645],[-74.07993,41.14607],[-74.07957,41.14596]]],"type":"Polygon"},{"coordinates":[-74.07976,41.14624],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":4},"etr":"2026-12-11T13:35:11-0500","inc_id":"569343","title":"Outage Information"},"type":"Feature"}
 ]}
