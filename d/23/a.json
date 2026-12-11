@@ -4,12 +4,9 @@
 {"geometry":{"coordinates":[-75.475362,40.642147],"type":"Point"},"properties":{"a":"40.642147","cty":"LEHIGH","id":8873984,"mun":"WHITEHALL TWP","nc":9,"o":"-75.475362"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.425931,40.622732],"type":"Point"},"properties":{"a":"40.622732","cty":"LEHIGH","id":8873988,"mun":"ALLENTOWN","nc":11,"o":"-75.425931"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982442,40.964079],"type":"Point"},"properties":{"a":"40.964079","cty":"LUZERNE","id":8873991,"mun":"HAZLETON","nc":17,"o":"-75.982442"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.030066,40.303514],"type":"Point"},"properties":{"a":"40.303514","cty":"BERKS","id":8873992,"mun":"SPRING TWP","nc":1,"o":"-76.030066"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.676543,41.416586],"type":"Point"},"properties":{"a":"41.416586","cty":"LACKAWANNA","id":8873996,"mun":"SCRANTON","nc":16,"o":"-75.676543"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.461539,40.643645],"type":"Point"},"properties":{"a":"40.643645","cty":"LEHIGH","id":8874001,"mun":"CATASAUQUA BORO","nc":2,"o":"-75.461539"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.147312,40.922187],"type":"Point"},"properties":{"a":"40.922187","cty":"SCHUYLKILL","id":8874002,"mun":"NORTH UNION TWP","nc":1,"o":"-76.147312"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.040926,41.146325],"type":"Point"},"properties":{"a":"41.146325","cty":"LUZERNE","id":8874005,"mun":"SLOCUM TWP","nc":5,"o":"-76.040926"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.473644,40.474922],"type":"Point"},"properties":{"a":"40.474922","cty":"LEHIGH","id":8874006,"mun":"LOWER MILFORD TWP","nc":1,"o":"-75.473644"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.783114,41.563439],"type":"Point"},"properties":{"a":"41.563439","cty":"WYOMING","id":8874009,"mun":"FACTORYVILLE BORO","nc":19,"o":"-75.783114"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.563013,40.783517],"type":"Point"},"properties":{"a":"40.783517","cty":"NORTHUMBERLAND","id":8874011,"mun":"COAL TWP","nc":17,"o":"-76.563013"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.633298,40.544512],"type":"Point"},"properties":{"a":"40.544512","cty":"LEHIGH","id":8874016,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.633298"},"type":"Feature"},
@@ -20,9 +17,9 @@
 {"geometry":{"coordinates":[-75.869618,41.238395],"type":"Point"},"properties":{"a":"41.238395","cty":"LUZERNE","id":8874033,"mun":"WILKES-BARRE","nc":21,"o":"-75.869618"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.60691,40.960059],"type":"Point"},"properties":{"a":"40.960059","cty":"MONTOUR","id":8874036,"mun":"DANVILLE BORO","nc":2,"o":"-76.60691"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.025304,41.221051],"type":"Point"},"properties":{"a":"41.221051","cty":"LYCOMING","id":8874041,"mun":"SOUTH WILLIAMSPORT BORO","nc":3,"o":"-77.025304"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.321799,41.077701],"type":"Point"},"properties":{"a":"41.077701","cty":"COLUMBIA","id":8874045,"mun":"NORTH CENTRE TWP","nc":4,"o":"-76.321799"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.98617,40.82528],"type":"Point"},"properties":{"a":"40.82528","cty":"SNYDER","hp":true,"id":8874047,"mun":"MIDDLECREEK TWP","nc":25,"ne":{"a":"40.82876","o":"-76.97684"},"o":"-76.98617","sw":{"a":"40.8218","o":"-76.99549"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.63262,40.544772],"type":"Point"},"properties":{"a":"40.544772","cty":"LEHIGH","id":8874048,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.63262"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.967332,40.82747],"type":"Point"},"properties":{"a":"40.82747","cty":"SNYDER","id":8874051,"mun":"MIDDLECREEK TWP","nc":2,"o":"-76.967332"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.793438,40.887006],"type":"Point"},"properties":{"a":"40.887006","cty":"NORTHUMBERLAND","id":8874059,"mun":"POINT TWP","nc":20,"o":"-76.793438"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.793438,40.887006],"type":"Point"},"properties":{"a":"40.887006","cty":"NORTHUMBERLAND","id":8874059,"mun":"POINT TWP","nc":20,"o":"-76.793438"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.321799,41.077701],"type":"Point"},"properties":{"a":"41.077701","cty":"COLUMBIA","id":8874062,"mun":"NORTH CENTRE TWP","nc":4,"o":"-76.321799"},"type":"Feature"}
 ]}
