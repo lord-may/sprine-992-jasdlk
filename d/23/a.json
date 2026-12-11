@@ -13,7 +13,6 @@
 {"geometry":{"coordinates":[-76.079052,40.32734],"type":"Point"},"properties":{"a":"40.32734","cty":"BERKS","id":8874017,"mun":"WERNERSVILLE BORO","nc":9,"o":"-76.079052"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.575013,40.779432],"type":"Point"},"properties":{"a":"40.779432","cty":"NORTHUMBERLAND","id":8874019,"mun":"COAL TWP","nc":5,"o":"-76.575013"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27942,41.57723],"type":"Point"},"properties":{"a":"41.57723","cty":"WAYNE","hp":true,"id":8874027,"mun":"TEXAS TWP","nc":35,"ne":{"a":"41.57834","o":"-75.27828"},"o":"-75.27942","sw":{"a":"41.57611","o":"-75.28056"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.149168,41.039473],"type":"Point"},"properties":{"a":"41.039473","cty":"LUZERNE","id":8874030,"mun":"NESCOPECK TWP","nc":1,"o":"-76.149168"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.869618,41.238395],"type":"Point"},"properties":{"a":"41.238395","cty":"LUZERNE","id":8874033,"mun":"WILKES-BARRE","nc":21,"o":"-75.869618"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.60691,40.960059],"type":"Point"},"properties":{"a":"40.960059","cty":"MONTOUR","id":8874036,"mun":"DANVILLE BORO","nc":2,"o":"-76.60691"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.025304,41.221051],"type":"Point"},"properties":{"a":"41.221051","cty":"LYCOMING","id":8874041,"mun":"SOUTH WILLIAMSPORT BORO","nc":3,"o":"-77.025304"},"type":"Feature"},
@@ -21,5 +20,8 @@
 {"geometry":{"coordinates":[-75.63262,40.544772],"type":"Point"},"properties":{"a":"40.544772","cty":"LEHIGH","id":8874048,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.63262"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.967332,40.82747],"type":"Point"},"properties":{"a":"40.82747","cty":"SNYDER","id":8874051,"mun":"MIDDLECREEK TWP","nc":2,"o":"-76.967332"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.793438,40.887006],"type":"Point"},"properties":{"a":"40.887006","cty":"NORTHUMBERLAND","id":8874059,"mun":"POINT TWP","nc":20,"o":"-76.793438"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.321799,41.077701],"type":"Point"},"properties":{"a":"41.077701","cty":"COLUMBIA","id":8874062,"mun":"NORTH CENTRE TWP","nc":4,"o":"-76.321799"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.321799,41.077701],"type":"Point"},"properties":{"a":"41.077701","cty":"COLUMBIA","id":8874062,"mun":"NORTH CENTRE TWP","nc":4,"o":"-76.321799"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.874237,40.253676],"type":"Point"},"properties":{"a":"40.253676","cty":"DAUPHIN","id":8874072,"mun":"HARRISBURG","nc":13,"o":"-76.874237"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.67507,41.416244],"type":"Point"},"properties":{"a":"41.416244","cty":"LACKAWANNA","id":8874074,"mun":"SCRANTON","nc":14,"o":"-75.67507"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.126601,39.93167],"type":"Point"},"properties":{"a":"39.93167","cty":"LANCASTER","id":8874075,"mun":"EDEN TWP","nc":1,"o":"-76.126601"},"type":"Feature"}
 ]}
