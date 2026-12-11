@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.305679,44.242327],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:15:00 PM","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":57,"hamlet":"TURNER","incidentnumber":"004CM0","incidents":1,"level":"street","opco":"CMP","street":"E HEBRON RD","town":"TURNER"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.305679,44.242327],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:15:00 PM","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.709176,43.887987],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":2,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.321038,43.605319],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":24,"hamlet":"SCARBOROUGH","incidentnumber":"004CM1","incidents":1,"level":"street","opco":"CMP","street":"ELMWOOD AVE","town":"SCARBOROUGH"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.321038,43.605319],"type":"Point"},"properties":{"EstRest":"12/11/2026 5:00:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
