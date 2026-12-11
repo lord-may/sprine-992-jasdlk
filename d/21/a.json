@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.718685,43.611919],"type":"Point"},"properties":{"EstRest":"12/11/2026 9:15:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":199,"hamlet":"WATERBORO","incidentnumber":"004CK7","incidents":1,"level":"street","opco":"CMP","street":"SOKOKIS TRL","town":"WATERBORO"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.718685,43.611919],"type":"Point"},"properties":{"EstRest":"12/11/2026 9:15:00 AM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
