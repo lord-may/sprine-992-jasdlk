@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-78.027874,42.494281],"type":"Point"},"properties":{"EstRest":"12/11/2026 9:00:00 AM","Outages":4,"county":"ALLEGANY","customers":11025,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.036486,42.486992],"type":"Point"},"properties":{"EstRest":"12/11/2026 9:00:00 AM","Outages":3,"cause":"Tree","county":"ALLEGANY","crewstatus":"DISP ","customers":6,"hamlet":"FILLMORE","incidentnumber":"011VFP","incidents":1,"level":"street","opco":"RGE","street":"SONNLEITNER RD","town":"GRANGER (HUME)"},"type":"Feature"}
 ]}
