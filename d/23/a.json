@@ -2,7 +2,6 @@
 {"geometry":{"coordinates":[-76.870885,40.253775],"type":"Point"},"properties":{"a":"40.253775","cty":"DAUPHIN","id":8873932,"mun":"HARRISBURG","nc":1,"o":"-76.870885"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.332412,41.070622],"type":"Point"},"properties":{"a":"41.070622","cty":"CLINTON","id":8873935,"mun":"GREENE TWP","nc":1,"o":"-77.332412"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.35694,40.58775],"type":"Point"},"properties":{"a":"40.58775","cty":"NORTHAMPTON","hp":true,"id":8873950,"mun":"LOWER SAUCON TWP","nc":343,"ne":{"a":"40.59619","o":"-75.33953"},"o":"-75.35694","sw":{"a":"40.5793","o":"-75.37435"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.146653,41.496708],"type":"Point"},"properties":{"a":"41.496708","cty":"PIKE","id":8873969,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.146653"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.068702,41.065489],"type":"Point"},"properties":{"a":"41.065489","cty":"LUZERNE","id":8873972,"mun":"HOLLENBACK TWP","nc":2,"o":"-76.068702"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475362,40.642147],"type":"Point"},"properties":{"a":"40.642147","cty":"LEHIGH","id":8873984,"mun":"WHITEHALL TWP","nc":9,"o":"-75.475362"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.425931,40.622732],"type":"Point"},"properties":{"a":"40.622732","cty":"LEHIGH","id":8873988,"mun":"ALLENTOWN","nc":11,"o":"-75.425931"},"type":"Feature"},
@@ -12,5 +11,14 @@
 {"geometry":{"coordinates":[-75.676543,41.416586],"type":"Point"},"properties":{"a":"41.416586","cty":"LACKAWANNA","id":8873996,"mun":"SCRANTON","nc":16,"o":"-75.676543"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.391998,41.129469],"type":"Point"},"properties":{"a":"41.129469","cty":"MONROE","id":8873997,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.391998"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.461539,40.643645],"type":"Point"},"properties":{"a":"40.643645","cty":"LEHIGH","id":8874001,"mun":"CATASAUQUA BORO","nc":2,"o":"-75.461539"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.147312,40.922187],"type":"Point"},"properties":{"a":"40.922187","cty":"SCHUYLKILL","id":8874002,"mun":"NORTH UNION TWP","nc":1,"o":"-76.147312"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.147312,40.922187],"type":"Point"},"properties":{"a":"40.922187","cty":"SCHUYLKILL","id":8874002,"mun":"NORTH UNION TWP","nc":1,"o":"-76.147312"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.040926,41.146325],"type":"Point"},"properties":{"a":"41.146325","cty":"LUZERNE","id":8874005,"mun":"SLOCUM TWP","nc":5,"o":"-76.040926"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.473644,40.474922],"type":"Point"},"properties":{"a":"40.474922","cty":"LEHIGH","id":8874006,"mun":"LOWER MILFORD TWP","nc":1,"o":"-75.473644"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.786305,40.34246],"type":"Point"},"properties":{"a":"40.34246","cty":"DAUPHIN","id":8874007,"mun":"LOWER PAXTON TWP","nc":5,"o":"-76.786305"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.783114,41.563439],"type":"Point"},"properties":{"a":"41.563439","cty":"WYOMING","id":8874009,"mun":"FACTORYVILLE BORO","nc":19,"o":"-75.783114"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.303819,40.028285],"type":"Point"},"properties":{"a":"40.028285","cty":"LANCASTER","id":8874010,"mun":"LANCASTER","nc":1,"o":"-76.303819"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.563013,40.783517],"type":"Point"},"properties":{"a":"40.783517","cty":"NORTHUMBERLAND","id":8874011,"mun":"COAL TWP","nc":17,"o":"-76.563013"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.367486,40.153894],"type":"Point"},"properties":{"a":"40.153894","cty":"LANCASTER","id":8874013,"mun":"PENN TWP","nc":1,"o":"-76.367486"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.49758,40.030619],"type":"Point"},"properties":{"a":"40.030619","cty":"LANCASTER","id":8874015,"mun":"COLUMBIA BORO","nc":43,"o":"-76.49758"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.633298,40.544512],"type":"Point"},"properties":{"a":"40.544512","cty":"LEHIGH","id":8874016,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.633298"},"type":"Feature"}
 ]}
