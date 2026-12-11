@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.783114,41.563439],"type":"Point"},"properties":{"a":"41.563439","cty":"WYOMING","id":8874009,"mun":"FACTORYVILLE BORO","nc":19,"o":"-75.783114"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.633298,40.544512],"type":"Point"},"properties":{"a":"40.544512","cty":"LEHIGH","id":8874016,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.633298"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.67507,41.416244],"type":"Point"},"properties":{"a":"41.416244","cty":"LACKAWANNA","id":8874074,"mun":"SCRANTON","nc":14,"o":"-75.67507"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.308422,40.158804],"type":"Point"},"properties":{"a":"40.158804","cty":"LANCASTER","id":8874131,"mun":"WARWICK TWP","nc":4,"o":"-76.308422"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.28187,40.02487],"type":"Point"},"properties":{"a":"40.02487","cty":"LANCASTER","hp":true,"id":8874136,"mun":"LANCASTER","nc":52,"ne":{"a":"40.02845","o":"-76.27928"},"o":"-76.28187","sw":{"a":"40.0213","o":"-76.28446"}},"type":"Feature"},
@@ -9,7 +8,6 @@
 {"geometry":{"coordinates":[-75.469011,40.480832],"type":"Point"},"properties":{"a":"40.480832","cty":"LEHIGH","id":8874179,"mun":"LOWER MILFORD TWP","nc":1,"o":"-75.469011"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.318911,41.046079],"type":"Point"},"properties":{"a":"41.046079","cty":"CLINTON","id":8874203,"mun":"GREENE TWP","nc":2,"o":"-77.318911"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.313564,40.034125],"type":"Point"},"properties":{"a":"40.034125","cty":"LANCASTER","id":8874214,"mun":"LANCASTER","nc":14,"o":"-76.313564"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.327116,41.458035],"type":"Point"},"properties":{"a":"41.458035","cty":"WAYNE","id":8874215,"mun":"LAKE TWP","nc":2,"o":"-75.327116"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.352312,41.414337],"type":"Point"},"properties":{"a":"41.414337","cty":"WAYNE","id":8874220,"mun":"SALEM TWP","nc":2,"o":"-75.352312"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.900565,40.195534],"type":"Point"},"properties":{"a":"40.195534","cty":"YORK","id":8874224,"mun":"FAIRVIEW TWP","nc":3,"o":"-76.900565"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.122935,40.627265],"type":"Point"},"properties":{"a":"40.627265","cty":"SCHUYLKILL","id":8874238,"mun":"LANDINGVILLE BORO","nc":5,"o":"-76.122935"},"type":"Feature"}
 ]}
