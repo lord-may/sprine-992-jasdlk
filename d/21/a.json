@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.106338,44.220688],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:30:00 AM","Outages":92,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.126505,44.23378],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:30:00 AM","Outages":8,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ENRT ","customers":8,"hamlet":"LEEDS","incidentnumber":"004CKE","incidents":1,"level":"street","opco":"CMP","street":"MATEUSE ST","town":"LEEDS"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.122182,44.230289],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:30:00 AM","Outages":92,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.127794,44.234275],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:30:00 AM","Outages":2,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":81,"hamlet":"LEEDS","incidentnumber":"004CKE","incidents":1,"level":"street","opco":"CMP","street":"QUAKER RIDGE RD","town":"LEEDS"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.957378,43.93398],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:00:00 AM","Outages":12,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":12,"hamlet":"TOPSHAM","incidentnumber":"004CKC","incidents":1,"level":"street","opco":"CMP","street":"SEWALL LN","town":"TOPSHAM"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.960466,43.935625],"type":"Point"},"properties":{"EstRest":"12/11/2026 10:00:00 AM","Outages":273,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
