@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.33659,41.96196],"type":"Point"},"properties":{"additionalProperties":[{"property":"event_server_id","value":"4498"}],"cause":"","id":2136697,"identifier":"2200004822","lastUpdatedTime":1797003013000,"latitude":41.96196,"longitude":-71.33659,"numPeople":1,"startTime":1797002733000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.33669,41.96237],"type":"Point"},"properties":{"additionalProperties":[{"property":"event_server_id","value":"4626"}],"cause":"","id":2136848,"identifier":"2200004820","lastUpdatedTime":1797003013000,"latitude":41.96237,"longitude":-71.33669,"numPeople":1,"startTime":1797002733000,"status":"","title":"Outage"},"type":"Feature"}
 ]}

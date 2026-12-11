@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.240018,44.021271],"type":"Point"},"properties":{"EstRest":"12/11/2026 11:30:00 AM","Outages":1,"cause":"","county":"KNOX","crewstatus":"ONST ","customers":34,"hamlet":"CUSHING","incidentnumber":"004CKJ","incidents":1,"level":"street","opco":"CMP","street":"KILLERAN LN","town":"CUSHING"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.240018,44.021271],"type":"Point"},"properties":{"EstRest":"12/11/2026 11:30:00 AM","Outages":1,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.240018,44.021271],"type":"Point"},"properties":{"EstRest":"12/11/2026 11:30:00 AM","Outages":1,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.819657,43.165254],"type":"Point"},"properties":{"EstRest":"12/11/2026 12:30:00 PM","Outages":15,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.821922,43.164462],"type":"Point"},"properties":{"EstRest":"12/11/2026 12:30:00 PM","Outages":13,"cause":"","county":"YORK","crewstatus":"     ","customers":28,"hamlet":"ELIOT","incidentnumber":"004CKQ","incidents":1,"level":"street","opco":"CMP","street":"STACY LN","town":"ELIOT"},"type":"Feature"}
 ]}
