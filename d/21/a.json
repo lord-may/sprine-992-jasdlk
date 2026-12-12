@@ -1,8 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.321038,43.605319],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"DISP ","customers":24,"hamlet":"SCARBOROUGH","incidentnumber":"004CM1","incidents":1,"level":"street","opco":"CMP","street":"ELMWOOD AVE","town":"SCARBOROUGH"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.321038,43.605319],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.709375,44.030088],"type":"Point"},"properties":{"EstRest":"12/12/2026 9:30:00 AM","Outages":26,"cause":"","county":"LINCOLN","crewstatus":"ENRT ","customers":47,"hamlet":"WISCASSET","incidentnumber":"004CMM","incidents":1,"level":"street","opco":"CMP","street":"WILLOW LN","town":"WISCASSET"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.710722,44.029558],"type":"Point"},"properties":{"EstRest":"12/12/2026 9:30:00 AM","Outages":30,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.710722,44.029558],"type":"Point"},"properties":{"EstRest":"12/12/2026 10:15:00 AM","Outages":51,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.714402,43.731084],"type":"Point"},"properties":{"EstRest":"12/12/2026 10:00:00 AM","Outages":41,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.73115,43.726388],"type":"Point"},"properties":{"EstRest":"12/12/2026 10:00:00 AM","Outages":7,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":7,"hamlet":"LIMINGTON","incidentnumber":"004CMP","incidents":1,"level":"street","opco":"CMP","street":"PUTNAM RDG","town":"LIMINGTON"},"type":"Feature"}
 ]}

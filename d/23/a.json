@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.07069,40.77057],"type":"Point"},"properties":{"a":"40.77057","cty":"SNYDER","hp":true,"id":8874317,"mun":"FRANKLIN TWP","nc":238,"ne":{"a":"40.7801","o":"-77.04673"},"o":"-77.07069","sw":{"a":"40.76104","o":"-77.09465"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.49151,40.532804],"type":"Point"},"properties":{"a":"40.532804","cty":"LEHIGH","id":8874363,"mun":"EMMAUS BORO","nc":18,"o":"-75.49151"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.864962,40.214994],"type":"Point"},"properties":{"a":"40.214994","cty":"YORK","id":8874364,"mun":"FAIRVIEW TWP","nc":6,"o":"-76.864962"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.864962,40.214994],"type":"Point"},"properties":{"a":"40.214994","cty":"YORK","id":8874364,"mun":"FAIRVIEW TWP","nc":6,"o":"-76.864962"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.785055,40.859682],"type":"Point"},"properties":{"a":"40.859682","cty":"NORTHUMBERLAND","id":8874365,"mun":"UPPER AUGUSTA TWP","nc":1,"o":"-76.785055"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.357236,40.646526],"type":"Point"},"properties":{"a":"40.646526","cty":"NORTHAMPTON","id":8874366,"mun":"BETHLEHEM","nc":19,"o":"-75.357236"},"type":"Feature"}
 ]}
