@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.204295,44.535428],"type":"Point"},"properties":{"EstRest":"12/12/2026 8:30:00 PM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"DISP ","customers":77,"hamlet":"JAY","incidentnumber":"004COK","incidents":1,"level":"street","opco":"CMP","street":"MACOMBER HILL RD","town":"JAY"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.204295,44.535428],"type":"Point"},"properties":{"EstRest":"12/12/2026 8:30:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
