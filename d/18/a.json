@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-68.521,44.4175],"type":"Point"},"properties":{"cause":{"EN-US":"Under Investigation","orig":"Under Investigation"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"val":1},"etr":"ETR-NULL","etr_confidence":null,"inc_id":"579411-1","n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-68.7114,44.1703],"type":"Point"},"properties":{"cause":{"EN-US":"Tree Fell Out Of ROW","orig":"Tree Fell Out Of ROW"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"val":1},"etr":"2026-12-12T15:00:00Z","etr_confidence":null,"inc_id":"579401-1","n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"}
 ]}
