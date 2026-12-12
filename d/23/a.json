@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.086823,40.767751],"type":"Point"},"properties":{"a":"40.767751","cty":"SNYDER","id":8874317,"mun":"FRANKLIN TWP","nc":5,"o":"-77.086823"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.54734,41.12786],"type":"Point"},"properties":{"a":"41.12786","cty":"COLUMBIA","hp":true,"id":8874324,"mun":"MADISON TWP","nc":10,"ne":{"a":"41.13074","o":"-76.54489"},"o":"-76.54734","sw":{"a":"41.12497","o":"-76.54979"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.25251,41.61026],"type":"Point"},"properties":{"a":"41.61026","cty":"WAYNE","hp":true,"id":8874331,"mun":"OREGON TWP","nc":65,"ne":{"a":"41.62378","o":"-75.24118"},"o":"-75.25251","sw":{"a":"41.59675","o":"-75.26383"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.25251,41.61026],"type":"Point"},"properties":{"a":"41.61026","cty":"WAYNE","hp":true,"id":8874331,"mun":"OREGON TWP","nc":65,"ne":{"a":"41.62378","o":"-75.24118"},"o":"-75.25251","sw":{"a":"41.59675","o":"-75.26383"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.341557,40.780076],"type":"Point"},"properties":{"a":"40.780076","cty":"SCHUYLKILL","id":8874332,"mun":"ASHLAND BORO","nc":19,"o":"-76.341557"},"type":"Feature"}
 ]}
