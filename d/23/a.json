@@ -1,5 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.606466,40.131772],"type":"Point"},"properties":{"a":"40.131772","cty":"LANCASTER","id":8874454,"mun":"WEST DONEGAL TWP","nc":1,"o":"-76.606466"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.74395,40.63632],"type":"Point"},"properties":{"a":"40.63632","cty":"DAUPHIN","hp":true,"id":8874463,"mun":"LYKENS TWP","nc":17,"ne":{"a":"40.64108","o":"-76.73175"},"o":"-76.74395","sw":{"a":"40.63157","o":"-76.75616"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.19587,40.48533],"type":"Point"},"properties":{"a":"40.48533","cty":"PERRY","hp":true,"id":8874479,"mun":"JUNIATA TWP","nc":5,"ne":{"a":"40.48879","o":"-77.19177"},"o":"-77.19587","sw":{"a":"40.48187","o":"-77.19998"}},"type":"Feature"}
+{"geometry":{"coordinates":[-77.19587,40.48533],"type":"Point"},"properties":{"a":"40.48533","cty":"PERRY","hp":true,"id":8874479,"mun":"JUNIATA TWP","nc":5,"ne":{"a":"40.48879","o":"-77.19177"},"o":"-77.19587","sw":{"a":"40.48187","o":"-77.19998"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.904244,40.847296],"type":"Point"},"properties":{"a":"40.847296","cty":"CARBON","id":8874482,"mun":"NESQUEHONING BORO","nc":5,"o":"-75.904244"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.510925,40.615522],"type":"Point"},"properties":{"a":"40.615522","cty":"LEHIGH","id":8874483,"mun":"SOUTH WHITEHALL TWP","nc":6,"o":"-75.510925"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.013013,41.341037],"type":"Point"},"properties":{"a":"41.341037","cty":"LYCOMING","id":8874484,"mun":"HEPBURN TWP","nc":5,"o":"-77.013013"},"type":"Feature"}
 ]}
