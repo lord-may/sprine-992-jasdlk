@@ -1,9 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.07069,40.77057],"type":"Point"},"properties":{"a":"40.77057","cty":"SNYDER","hp":true,"id":8874317,"mun":"FRANKLIN TWP","nc":238,"ne":{"a":"40.7801","o":"-77.04673"},"o":"-77.07069","sw":{"a":"40.76104","o":"-77.09465"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.784747,40.859841],"type":"Point"},"properties":{"a":"40.859841","cty":"NORTHUMBERLAND","id":8874365,"mun":"UPPER AUGUSTA TWP","nc":10,"o":"-76.784747"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.242298,40.852791],"type":"Point"},"properties":{"a":"40.852791","cty":"SCHUYLKILL","id":8874367,"mun":"UNION TWP","nc":1,"o":"-76.242298"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.910344,41.235866],"type":"Point"},"properties":{"a":"41.235866","cty":"LUZERNE","id":8874369,"mun":"WILKES-BARRE","nc":1,"o":"-75.910344"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.632394,40.543347],"type":"Point"},"properties":{"a":"40.543347","cty":"LEHIGH","id":8874372,"mun":"UPPER MACUNGIE TWP","nc":7,"o":"-75.632394"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.227666,40.195784],"type":"Point"},"properties":{"a":"40.195784","cty":"CUMBERLAND","id":8874373,"mun":"CARLISLE BORO","nc":2,"o":"-77.227666"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.513452,41.436336],"type":"Point"},"properties":{"a":"41.436336","cty":"LACKAWANNA","id":8874374,"mun":"JEFFERSON TWP","nc":3,"o":"-75.513452"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.983062,40.966229],"type":"Point"},"properties":{"a":"40.966229","cty":"LUZERNE","id":8874379,"mun":"HAZLETON","nc":25,"o":"-75.983062"},"type":"Feature"},
@@ -11,11 +8,10 @@
 {"geometry":{"coordinates":[-75.65158,41.416207],"type":"Point"},"properties":{"a":"41.416207","cty":"LACKAWANNA","id":8874385,"mun":"SCRANTON","nc":2,"o":"-75.65158"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.308965,40.131919],"type":"Point"},"properties":{"a":"40.131919","cty":"LANCASTER","id":8874388,"mun":"WARWICK TWP","nc":14,"o":"-76.308965"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.321189,40.635621],"type":"Point"},"properties":{"a":"40.635621","cty":"NORTHAMPTON","id":8874389,"mun":"BETHLEHEM TWP","nc":2,"o":"-75.321189"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.056513,41.064355],"type":"Point"},"properties":{"a":"41.064355","cty":"LUZERNE","id":8874394,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.056513"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.4749,40.593964],"type":"Point"},"properties":{"a":"40.593964","cty":"LEHIGH","id":8874396,"mun":"ALLENTOWN","nc":7,"o":"-75.4749"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.230435,41.199372],"type":"Point"},"properties":{"a":"41.199372","cty":"MONROE","id":8874401,"mun":"BARRETT TWP","nc":1,"o":"-75.230435"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.340268,40.585904],"type":"Point"},"properties":{"a":"40.585904","cty":"NORTHAMPTON","id":8874413,"mun":"HELLERTOWN BORO","nc":11,"o":"-75.340268"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.331271,40.634832],"type":"Point"},"properties":{"a":"40.634832","cty":"NORTHAMPTON","id":8874415,"mun":"BETHLEHEM TWP","nc":1,"o":"-75.331271"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.431959,40.678222],"type":"Point"},"properties":{"a":"40.678222","cty":"NORTHAMPTON","id":8874427,"mun":"EAST ALLEN TWP","nc":4,"o":"-75.431959"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.895507,41.121063],"type":"Point"},"properties":{"a":"41.121063","cty":"LUZERNE","id":8874433,"mun":"WRIGHT TWP","nc":1,"o":"-75.895507"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.895507,41.121063],"type":"Point"},"properties":{"a":"41.121063","cty":"LUZERNE","id":8874433,"mun":"WRIGHT TWP","nc":1,"o":"-75.895507"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.245398,40.306725],"type":"Point"},"properties":{"a":"40.306725","cty":"LEBANON","id":8874438,"mun":"HEIDELBERG TWP","nc":2,"o":"-76.245398"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.199377,40.9882],"type":"Point"},"properties":{"a":"40.9882","cty":"MONROE","id":8874439,"mun":"STROUDSBURG BORO","nc":1,"o":"-75.199377"},"type":"Feature"}
 ]}
