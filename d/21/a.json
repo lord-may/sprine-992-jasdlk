@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.969656,43.609951],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:30:00 PM","Outages":19,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.97093,43.612197],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:30:00 PM","Outages":18,"cause":"","county":"YORK","crewstatus":"     ","customers":18,"hamlet":"ACTON","incidentnumber":"004CO2","incidents":1,"level":"street","opco":"CMP","street":"ISLAND VIEW RD","town":"ACTON"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.921032,44.155541],"type":"Point"},"properties":{"EstRest":"12/12/2026 5:30:00 PM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":15,"hamlet":"LOVELL","incidentnumber":"004CO7","incidents":1,"level":"street","opco":"CMP","street":"MOUNTAIN VIEW PINES RD","town":"LOVELL"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.921032,44.155541],"type":"Point"},"properties":{"EstRest":"12/12/2026 5:30:00 PM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
