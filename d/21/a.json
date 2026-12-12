@@ -1,5 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.321038,43.605319],"type":"Point"},"properties":{"EstRest":"12/12/2026 3:15:00 PM","Outages":2,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.866305,44.521431],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:00:00 PM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"     ","customers":23,"hamlet":"BELGRADE","incidentnumber":"004CNW","incidents":1,"level":"street","opco":"CMP","street":"SAHAGIAN RD","town":"BELGRADE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.866305,44.521431],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:00:00 PM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.195897,43.960229],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:00:00 PM","Outages":1,"cause":"","county":"KNOX","crewstatus":"DISP ","customers":2,"hamlet":"ST GEORGE","incidentnumber":"004CNX","incidents":1,"level":"street","opco":"CMP","street":"GULL ROCK RD","town":"ST GEORGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.195897,43.960229],"type":"Point"},"properties":{"EstRest":"12/12/2026 4:00:00 PM","Outages":1,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.419218,43.514122],"type":"Point"},"properties":{"EstRest":"12/12/2026 3:30:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"ONST ","customers":35,"hamlet":"SACO","incidentnumber":"004CNS","incidents":1,"level":"street","opco":"CMP","street":"ROSS RD","town":"SACO"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.419218,43.514122],"type":"Point"},"properties":{"EstRest":"12/12/2026 3:30:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
