@@ -1,8 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.606466,40.131772],"type":"Point"},"properties":{"a":"40.131772","cty":"LANCASTER","id":8874454,"mun":"WEST DONEGAL TWP","nc":1,"o":"-76.606466"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.74395,40.63632],"type":"Point"},"properties":{"a":"40.63632","cty":"DAUPHIN","hp":true,"id":8874463,"mun":"LYKENS TWP","nc":17,"ne":{"a":"40.64108","o":"-76.73175"},"o":"-76.74395","sw":{"a":"40.63157","o":"-76.75616"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.36416,41.44072],"type":"Point"},"properties":{"a":"41.44072","cty":"WAYNE","id":8874474,"mun":"LAKE TWP","nc":3,"o":"-75.36416"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.591069,41.186058],"type":"Point"},"properties":{"a":"41.186058","cty":"LACKAWANNA","id":8874475,"mun":"THORNHURST TWP","nc":1,"o":"-75.591069"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.098725,39.758973],"type":"Point"},"properties":{"a":"39.758973","cty":"LANCASTER","id":8874476,"mun":"LITTLE BRITAIN TWP","nc":1,"o":"-76.098725"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.199978,40.488622],"type":"Point"},"properties":{"a":"40.488622","cty":"PERRY","id":8874477,"mun":"JUNIATA TWP","nc":1,"o":"-77.199978"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.19587,40.48533],"type":"Point"},"properties":{"a":"40.48533","cty":"PERRY","hp":true,"id":8874479,"mun":"JUNIATA TWP","nc":5,"ne":{"a":"40.48879","o":"-77.19177"},"o":"-77.19587","sw":{"a":"40.48187","o":"-77.19998"}},"type":"Feature"}
 ]}
