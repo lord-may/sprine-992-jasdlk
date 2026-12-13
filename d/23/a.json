@@ -1,9 +1,11 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.960464,40.534206],"type":"Point"},"properties":{"a":"40.534206","cty":"DAUPHIN","id":8874552,"mun":"UPPER PAXTON TWP","nc":3,"o":"-76.960464"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.127222,40.532067],"type":"Point"},"properties":{"a":"40.532067","cty":"PERRY","id":8874562,"mun":"GREENWOOD TWP","nc":1,"o":"-77.127222"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.54431,40.602882],"type":"Point"},"properties":{"a":"40.602882","cty":"LEHIGH","id":8874564,"mun":"SOUTH WHITEHALL TWP","nc":5,"o":"-75.54431"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.454866,40.795643],"type":"Point"},"properties":{"a":"40.795643","cty":"NORTHUMBERLAND","id":8874565,"mun":"MOUNT CARMEL TWP","nc":4,"o":"-76.454866"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.279109,40.798577],"type":"Point"},"properties":{"a":"40.798577","cty":"SCHUYLKILL","id":8874567,"mun":"BUTLER TWP","nc":2,"o":"-76.279109"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.13284,40.330875],"type":"Point"},"properties":{"a":"40.330875","cty":"BERKS","id":8874568,"mun":"SOUTH HEIDELBERG TWP","nc":3,"o":"-76.13284"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.271119,40.160667],"type":"Point"},"properties":{"a":"40.160667","cty":"LANCASTER","id":8874571,"mun":"WARWICK TWP","nc":2,"o":"-76.271119"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.271119,40.160667],"type":"Point"},"properties":{"a":"40.160667","cty":"LANCASTER","id":8874571,"mun":"WARWICK TWP","nc":2,"o":"-76.271119"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.339447,40.033568],"type":"Point"},"properties":{"a":"40.033568","cty":"LANCASTER","id":8874574,"mun":"LANCASTER TWP","nc":8,"o":"-76.339447"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.36971,41.151875],"type":"Point"},"properties":{"a":"41.151875","cty":"MONROE","id":8874575,"mun":"COOLBAUGH TWP","nc":4,"o":"-75.36971"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.36416,41.44072],"type":"Point"},"properties":{"a":"41.44072","cty":"WAYNE","id":8874576,"mun":"LAKE TWP","nc":3,"o":"-75.36416"},"type":"Feature"}
 ]}
