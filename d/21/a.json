@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":7,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":84,"hamlet":"WESTBROOK","incidentnumber":"004CPS","incidents":1,"level":"street","opco":"CMP","street":"PROSPECT ST","town":"WESTBROOK"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":8,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.858287,44.352613],"type":"Point"},"properties":{"EstRest":"12/13/2026 1:30:00 PM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":1,"hamlet":"MANCHESTER","incidentnumber":"004CPU","incidents":1,"level":"street","opco":"CMP","street":"HODGKIN LN","town":"MANCHESTER"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.858287,44.352613],"type":"Point"},"properties":{"EstRest":"12/13/2026 1:30:00 PM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
