@@ -1,7 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.38468,41.30454],"type":"Point"},"properties":{"a":"41.30454","cty":"WAYNE","hp":true,"id":8874605,"mun":"DREHER TWP","nc":9,"ne":{"a":"41.3105","o":"-75.38035"},"o":"-75.38468","sw":{"a":"41.29858","o":"-75.38901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.363741,40.544519],"type":"Point"},"properties":{"a":"40.544519","cty":"LEHIGH","id":8874655,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.363741"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.909456,40.845838],"type":"Point"},"properties":{"a":"40.845838","cty":"CARBON","id":8874663,"mun":"NESQUEHONING BORO","nc":2,"o":"-75.909456"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.178129,40.255179],"type":"Point"},"properties":{"a":"40.255179","cty":"LANCASTER","id":8874664,"mun":"WEST COCALICO TWP","nc":2,"o":"-76.178129"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.261055,40.06202],"type":"Point"},"properties":{"a":"40.06202","cty":"LANCASTER","id":8874667,"mun":"EAST LAMPETER TWP","nc":4,"o":"-76.261055"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.261055,40.06202],"type":"Point"},"properties":{"a":"40.06202","cty":"LANCASTER","id":8874667,"mun":"EAST LAMPETER TWP","nc":4,"o":"-76.261055"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.350555,40.600411],"type":"Point"},"properties":{"a":"40.600411","cty":"NORTHAMPTON","id":8874673,"mun":"BETHLEHEM","nc":3,"o":"-75.350555"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.188752,40.588888],"type":"Point"},"properties":{"a":"40.588888","cty":"SCHUYLKILL","id":8874675,"mun":"WAYNE TWP","nc":2,"o":"-76.188752"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.304503,41.165376],"type":"Point"},"properties":{"a":"41.165376","cty":"COLUMBIA","id":8874676,"mun":"FISHING CREEK TWP","nc":1,"o":"-76.304503"},"type":"Feature"}
 ]}
