@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.77255,42.339767],"type":"Point"},"properties":{"EstRest":"12/13/2026 1:00:00 AM","Outages":2,"county":"CHENANGO","customers":23234,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.654295,42.328286],"type":"Point"},"properties":{"EstRest":"12/13/2026 2:30:00 AM","Outages":1,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":1,"hamlet":"HOBART","incidentnumber":"011VSQ","incidents":1,"level":"street","opco":"NYSEG","street":"WEST HIGHLAND RD","town":"STAMFORD T"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.654295,42.328286],"type":"Point"},"properties":{"EstRest":"12/13/2026 2:30:00 AM","Outages":1,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.719248,41.339417],"type":"Point"},"properties":{"EstRest":"12/13/2026 3:30:00 AM","Outages":19,"cause":"","county":"WESTCHESTER","crewstatus":"DISP ","customers":2793,"hamlet":"SOMERS","incidentnumber":"011VT3","incidents":1,"level":"street","opco":"NYSEG","street":"HERITAGE HLS","town":"SOMERS T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.719248,41.339417],"type":"Point"},"properties":{"EstRest":"12/13/2026 3:30:00 AM","Outages":19,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
