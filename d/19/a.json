@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.807538,42.303847],"type":"Point"},"properties":{"EstRest":"12/12/2026 7:15:00 PM","Outages":2,"county":"CHENANGO","customers":23234,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.807538,42.303847],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:00:00 AM","Outages":2,"county":"CHENANGO","customers":23234,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.654295,42.328286],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:30:00 AM","Outages":1,"cause":"","county":"DELAWARE","crewstatus":"     ","customers":1,"hamlet":"HOBART","incidentnumber":"011VSQ","incidents":1,"level":"street","opco":"NYSEG","street":"WEST HIGHLAND RD","town":"STAMFORD T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.654295,42.328286],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:30:00 AM","Outages":1,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.357558,42.114723],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:00:00 AM","Outages":1,"cause":"","county":"ULSTER","crewstatus":"DISP ","customers":33,"hamlet":"SHANDAKEN","incidentnumber":"011VS6","incidents":1,"level":"street","opco":"NYSEG","street":"BROADSTREET HOLLOW RD","town":"SHANDAKEN T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.357558,42.114723],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:00:00 AM","Outages":1,"county":"ULSTER","customers":5399,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
