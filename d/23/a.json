@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.127222,40.532067],"type":"Point"},"properties":{"a":"40.532067","cty":"PERRY","id":8874562,"mun":"GREENWOOD TWP","nc":1,"o":"-77.127222"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.454866,40.795643],"type":"Point"},"properties":{"a":"40.795643","cty":"NORTHUMBERLAND","id":8874565,"mun":"MOUNT CARMEL TWP","nc":4,"o":"-76.454866"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.279109,40.798577],"type":"Point"},"properties":{"a":"40.798577","cty":"SCHUYLKILL","id":8874567,"mun":"BUTLER TWP","nc":2,"o":"-76.279109"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.271119,40.160667],"type":"Point"},"properties":{"a":"40.160667","cty":"LANCASTER","id":8874571,"mun":"WARWICK TWP","nc":2,"o":"-76.271119"},"type":"Feature"},
@@ -11,5 +10,6 @@
 {"geometry":{"coordinates":[-76.894456,41.102093],"type":"Point"},"properties":{"a":"41.102093","cty":"UNION","id":8874580,"mun":"GREGG TWP","nc":2,"o":"-76.894456"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.133384,41.419569],"type":"Point"},"properties":{"a":"41.419569","cty":"PIKE","id":8874583,"mun":"BLOOMING GROVE TWP","nc":1,"o":"-75.133384"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.788323,41.321675],"type":"Point"},"properties":{"a":"41.321675","cty":"LUZERNE","id":8874585,"mun":"PITTSTON","nc":1,"o":"-75.788323"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.359938,41.220192],"type":"Point"},"properties":{"a":"41.220192","cty":"MONROE","id":8874586,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.359938"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.359938,41.220192],"type":"Point"},"properties":{"a":"41.220192","cty":"MONROE","id":8874586,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.359938"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.865026,40.274317],"type":"Point"},"properties":{"a":"40.274317","cty":"DAUPHIN","id":8874590,"mun":"HARRISBURG","nc":1,"o":"-76.865026"},"type":"Feature"}
 ]}
