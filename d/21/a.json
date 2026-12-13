@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":7,"cause":"","county":"CUMBERLAND","crewstatus":"DISP ","customers":84,"hamlet":"WESTBROOK","incidentnumber":"004CPS","incidents":1,"level":"street","opco":"CMP","street":"PROSPECT ST","town":"WESTBROOK"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":8,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.491556,43.6389],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:45:00 AM","Outages":10,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":10,"hamlet":"BUXTON","incidentnumber":"004CPK","incidents":1,"level":"street","opco":"CMP","street":"JUSTIN MERRILL RD","town":"BUXTON"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.492556,43.640389],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:45:00 AM","Outages":12,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":7,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":84,"hamlet":"WESTBROOK","incidentnumber":"004CPS","incidents":1,"level":"street","opco":"CMP","street":"PROSPECT ST","town":"WESTBROOK"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.374561,43.670606],"type":"Point"},"properties":{"EstRest":"12/13/2026 12:45:00 PM","Outages":8,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
