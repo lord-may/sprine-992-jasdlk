@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8874816,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.15803,41.10008],"type":"Point"},"properties":{"a":"41.10008","cty":"LUZERNE","hp":true,"id":8874871,"mun":"SALEM TWP","nc":11,"ne":{"a":"41.10185","o":"-76.15692"},"o":"-76.15803","sw":{"a":"41.09831","o":"-76.15914"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.8904,40.828052],"type":"Point"},"properties":{"a":"40.828052","cty":"CARBON","id":8874963,"mun":"LANSFORD BORO","nc":42,"o":"-75.8904"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.98939,41.0535],"type":"Point"},"properties":{"a":"41.0535","cty":"LUZERNE","hp":true,"id":8874982,"mun":"BUTLER TWP","nc":46,"ne":{"a":"41.05493","o":"-75.98783"},"o":"-75.98939","sw":{"a":"41.05206","o":"-75.99095"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.983278,41.054251],"type":"Point"},"properties":{"a":"41.054251","cty":"LUZERNE","id":8874984,"mun":"BUTLER TWP","nc":50,"o":"-75.983278"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.40219,41.28648],"type":"Point"},"properties":{"a":"41.28648","cty":"WAYNE","hp":true,"id":8874985,"mun":"LEHIGH TWP","nc":25,"ne":{"a":"41.28927","o":"-75.39869"},"o":"-75.40219","sw":{"a":"41.28368","o":"-75.40568"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.766393,41.099196],"type":"Point"},"properties":{"a":"41.099196","cty":"LUZERNE","id":8875016,"mun":"BEAR CREEK TWP","nc":1,"o":"-75.766393"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.339437,41.584181],"type":"Point"},"properties":{"a":"41.584181","cty":"WAYNE","id":8875017,"mun":"CANAAN TWP","nc":1,"o":"-75.339437"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.55503,41.25785],"type":"Point"},"properties":{"a":"41.25785","cty":"LACKAWANNA","hp":true,"id":8875022,"mun":"CLIFTON TWP","nc":7,"ne":{"a":"41.2593","o":"-75.55253"},"o":"-75.55503","sw":{"a":"41.2564","o":"-75.55753"}},"type":"Feature"},
@@ -33,5 +30,8 @@
 {"geometry":{"coordinates":[-76.25421,40.96703],"type":"Point"},"properties":{"a":"40.96703","cty":"COLUMBIA","hp":true,"id":8875255,"mun":"BEAVER TWP","nc":139,"ne":{"a":"40.98119","o":"-76.21774"},"o":"-76.25421","sw":{"a":"40.95287","o":"-76.29068"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.314582,40.041813],"type":"Point"},"properties":{"a":"40.041813","cty":"LANCASTER","id":8875261,"mun":"LANCASTER","nc":27,"o":"-76.314582"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.842581,40.255256],"type":"Point"},"properties":{"a":"40.255256","cty":"DAUPHIN","id":8875263,"mun":"SWATARA TWP","nc":9,"o":"-76.842581"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.66168,40.99706],"type":"Point"},"properties":{"a":"40.99706","cty":"MONTOUR","hp":true,"id":8875266,"mun":"VALLEY TWP","nc":9,"ne":{"a":"41.00025","o":"-76.65976"},"o":"-76.66168","sw":{"a":"40.99388","o":"-76.6636"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.66168,40.99706],"type":"Point"},"properties":{"a":"40.99706","cty":"MONTOUR","hp":true,"id":8875266,"mun":"VALLEY TWP","nc":9,"ne":{"a":"41.00025","o":"-76.65976"},"o":"-76.66168","sw":{"a":"40.99388","o":"-76.6636"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.703048,41.502042],"type":"Point"},"properties":{"a":"41.502042","cty":"LACKAWANNA","id":8875270,"mun":"CLARKS SUMMIT BORO","nc":5,"o":"-75.703048"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.26279,39.80575],"type":"Point"},"properties":{"a":"39.80575","cty":"LANCASTER","hp":true,"id":8875275,"mun":"DRUMORE TWP","nc":6,"ne":{"a":"39.80921","o":"-76.25943"},"o":"-76.26279","sw":{"a":"39.8023","o":"-76.26615"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.02668,41.50735],"type":"Point"},"properties":{"a":"41.50735","cty":"PIKE","hp":true,"id":8875284,"mun":"LACKAWAXEN TWP","nc":886,"ne":{"a":"41.51944","o":"-75.0069"},"o":"-75.02668","sw":{"a":"41.49526","o":"-75.04645"}},"type":"Feature"}
 ]}
