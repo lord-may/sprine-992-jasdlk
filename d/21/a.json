@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.366608,43.923917],"type":"Point"},"properties":{"EstRest":"12/14/2026 2:30:00 PM","Outages":24,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.676682,45.072923],"type":"Point"},"properties":{"EstRest":"12/14/2026 1:00:00 PM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"ONST ","customers":3,"hamlet":"DAVIS","incidentnumber":"004CRS","incidents":1,"level":"street","opco":"CMP","street":"BUD RUSSELL LN","town":"DAVIS"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.676682,45.072923],"type":"Point"},"properties":{"EstRest":"12/14/2026 1:00:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.456492,43.501282],"type":"Point"},"properties":{"EstRest":"12/14/2026 2:15:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"     ","customers":143,"hamlet":"SACO","incidentnumber":"004CSP","incidents":1,"level":"street","opco":"CMP","street":"LINCOLN ST","town":"SACO"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.456492,43.501282],"type":"Point"},"properties":{"EstRest":"12/14/2026 2:15:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":143,"hamlet":"SACO","incidentnumber":"004CSP","incidents":1,"level":"street","opco":"CMP","street":"LINCOLN ST","town":"SACO"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.456492,43.501282],"type":"Point"},"properties":{"EstRest":"12/14/2026 2:15:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
