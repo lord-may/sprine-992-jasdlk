@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-76.998662,42.884573],"type":"Point"},"properties":{"EstRest":"12/14/2026 4:30:00 AM","Outages":1,"cause":"","county":"ONTARIO","crewstatus":"     ","customers":1,"hamlet":"GENEVA","incidentnumber":"011VXV","incidents":1,"level":"street","opco":"NYSEG","street":"WALLACE FARM RD","town":"GENEVA T"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.998662,42.884573],"type":"Point"},"properties":{"EstRest":"12/14/2026 4:30:00 AM","Outages":1,"county":"ONTARIO","customers":18394,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
