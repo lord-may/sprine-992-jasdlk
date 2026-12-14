@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-73.9101,41.597],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{},"cust_a":{"mask":5,"val":4},"etr":"2026-12-14T04:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-14T01:29:27Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.9223,41.4582],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Pending","ES-ES":"Pendiente","orig":"dispatched"},"cust_a":{"val":5},"etr":"2026-12-14T05:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-14T01:32:52Z","title":"Area Outage"},"type":"Feature"}
 ]}
