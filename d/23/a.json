@@ -7,9 +7,13 @@
 {"geometry":{"coordinates":[-75.3227,40.339076],"type":"Point"},"properties":{"a":"40.339076","cty":"BUCKS","id":8874814,"mun":"WEST ROCKHILL TWP","nc":13,"o":"-75.3227"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.444517,40.113749],"type":"Point"},"properties":{"a":"40.113749","cty":"LANCASTER","id":8874815,"mun":"RAPHO TWP","nc":1,"o":"-76.444517"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8874816,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.887551,40.26671],"type":"Point"},"properties":{"a":"40.26671","cty":"DAUPHIN","id":8874834,"mun":"HARRISBURG","nc":1,"o":"-76.887551"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.39793,40.01986],"type":"Point"},"properties":{"a":"40.01986","cty":"LANCASTER","hp":true,"id":8874841,"mun":"MANOR TWP","nc":34,"ne":{"a":"40.02564","o":"-76.39174"},"o":"-76.39793","sw":{"a":"40.01408","o":"-76.40412"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.846027,41.405929],"type":"Point"},"properties":{"a":"41.405929","cty":"LUZERNE","id":8874843,"mun":"EXETER TWP","nc":4,"o":"-75.846027"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.369346,41.19787],"type":"Point"},"properties":{"a":"41.19787","cty":"CLINTON","id":8874844,"mun":"PINE CREEK TWP","nc":1,"o":"-77.369346"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.97548,40.09987],"type":"Point"},"properties":{"a":"40.09987","cty":"LANCASTER","hp":true,"id":8874846,"mun":"CAERNARVON TWP","nc":21,"ne":{"a":"40.10077","o":"-75.9734"},"o":"-75.97548","sw":{"a":"40.09897","o":"-75.97755"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.97548,40.09987],"type":"Point"},"properties":{"a":"40.09987","cty":"LANCASTER","hp":true,"id":8874846,"mun":"CAERNARVON TWP","nc":21,"ne":{"a":"40.10077","o":"-75.9734"},"o":"-75.97548","sw":{"a":"40.09897","o":"-75.97755"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.250291,41.556972],"type":"Point"},"properties":{"a":"41.556972","cty":"WAYNE","id":8874852,"mun":"HONESDALE BORO","nc":28,"o":"-75.250291"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.47853,40.87576],"type":"Point"},"properties":{"a":"40.87576","cty":"COLUMBIA","hp":true,"id":8874853,"mun":"CLEVELAND TWP","nc":8,"ne":{"a":"40.87855","o":"-76.47371"},"o":"-76.47853","sw":{"a":"40.87298","o":"-76.48335"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.556813,41.175022],"type":"Point"},"properties":{"a":"41.175022","cty":"MONROE","id":8874857,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.556813"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.275007,41.215925],"type":"Point"},"properties":{"a":"41.215925","cty":"LYCOMING","id":8874860,"mun":"PORTER TWP","nc":3,"o":"-77.275007"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.231956,40.785221],"type":"Point"},"properties":{"a":"40.785221","cty":"SCHUYLKILL","id":8874861,"mun":"FRACKVILLE BORO","nc":1,"o":"-76.231956"},"type":"Feature"}
 ]}
