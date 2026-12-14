@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-76.86925,42.16067],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:00:00 AM","Outages":92,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":169,"hamlet":"HORSEHEADS","incidentnumber":"011VYH","incidents":1,"level":"street","opco":"NYSEG","street":"CHAMBERS RD","town":"BIG FLATS T"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.874026,42.162273],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:00:00 AM","Outages":100,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
