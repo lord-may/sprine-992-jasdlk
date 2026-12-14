@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.819819,43.926532],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:15:00 PM","Outages":456,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.829495,43.923139],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:15:00 PM","Outages":16,"cause":"","county":"SAGADAHOC","crewstatus":"     ","customers":16,"hamlet":"BATH","incidentnumber":"004CTZ","incidents":1,"level":"street","opco":"CMP","street":"ASPEN LN","town":"BATH"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.829495,43.923139],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:15:00 PM","Outages":16,"cause":"","county":"SAGADAHOC","crewstatus":"ENRT ","customers":16,"hamlet":"BATH","incidentnumber":"004CTZ","incidents":1,"level":"street","opco":"CMP","street":"ASPEN LN","town":"BATH"},"type":"Feature"}
 ]}
