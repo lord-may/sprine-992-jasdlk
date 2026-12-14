@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.86925,42.16067],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:00:00 AM","Outages":92,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":169,"hamlet":"HORSEHEADS","incidentnumber":"011VYH","incidents":1,"level":"street","opco":"NYSEG","street":"CHAMBERS RD","town":"BIG FLATS T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.874026,42.162273],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:00:00 AM","Outages":100,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.874026,42.162273],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:00:00 AM","Outages":100,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.168631,42.421519],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:30:00 AM","Outages":19,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":19,"hamlet":"HAMMONDSPORT","incidentnumber":"011VYO","incidents":1,"level":"street","opco":"NYSEG","street":"CORYELL RD","town":"URBANA T"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.177424,42.4304],"type":"Point"},"properties":{"EstRest":"12/14/2026 8:30:00 AM","Outages":360,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
