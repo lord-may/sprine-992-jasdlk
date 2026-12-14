@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.300382,43.705566],"type":"Point"},"properties":{"EstRest":"12/14/2026 7:00:00 PM","Outages":191,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.818829,43.927784],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:45:00 PM","Outages":734,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.829495,43.923139],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:45:00 PM","Outages":16,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":16,"hamlet":"BATH","incidentnumber":"004CU3","incidents":1,"level":"street","opco":"CMP","street":"ASPEN LN","town":"BATH"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.297816,43.708651],"type":"Point"},"properties":{"EstRest":"12/14/2026 7:15:00 PM","Outages":199,"county":"CUMBERLAND","customers":182704,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.816452,43.928331],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:45:00 PM","Outages":734,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.821075,43.928002],"type":"Point"},"properties":{"EstRest":"12/14/2026 6:45:00 PM","Outages":11,"cause":"","county":"SAGADAHOC","crewstatus":"ONST ","customers":11,"hamlet":"BATH","incidentnumber":"004CU3","incidents":1,"level":"street","opco":"CMP","street":"BOWMAN ST","town":"BATH"},"type":"Feature"}
 ]}
