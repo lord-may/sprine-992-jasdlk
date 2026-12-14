@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-72.291132,44.448507],"type":"Point"},"properties":{"crewAssigned":false,"id":"266188","nbrOut":1,"planned":false,"timeOff":1797263693825},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-72.200977,44.022456],[-72.197644,44.027191],[-72.198444,44.028631],[-72.199719,44.027049],[-72.20236,44.023703],[-72.200977,44.022456]]],"type":"Polygon"},{"coordinates":[-72.199935,44.025421],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"TREES                         ","comment":"crew needs to open fuse to remove tree. ","crewAssigned":true,"id":"266189","nbrOut":5,"planned":false,"timeOff":1797263833000},"type":"Feature"}
 ]}
