@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8874816,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.39793,40.01986],"type":"Point"},"properties":{"a":"40.01986","cty":"LANCASTER","hp":true,"id":8874841,"mun":"MANOR TWP","nc":34,"ne":{"a":"40.02564","o":"-76.39174"},"o":"-76.39793","sw":{"a":"40.01408","o":"-76.40412"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47853,40.87576],"type":"Point"},"properties":{"a":"40.87576","cty":"COLUMBIA","hp":true,"id":8874853,"mun":"CLEVELAND TWP","nc":8,"ne":{"a":"40.87855","o":"-76.47371"},"o":"-76.47853","sw":{"a":"40.87298","o":"-76.48335"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.16103,41.10299],"type":"Point"},"properties":{"a":"41.10299","cty":"LUZERNE","hp":true,"id":8874871,"mun":"SALEM TWP","nc":38,"ne":{"a":"41.10768","o":"-76.1487"},"o":"-76.16103","sw":{"a":"41.09831","o":"-76.17336"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.00376,40.89454],"type":"Point"},"properties":{"a":"40.89454","cty":"SCHUYLKILL","hp":true,"id":8874917,"mun":"MCADOO BORO","nc":433,"ne":{"a":"40.89977","o":"-75.99477"},"o":"-76.00376","sw":{"a":"40.88932","o":"-76.01275"}},"type":"Feature"},
@@ -8,9 +7,15 @@
 {"geometry":{"coordinates":[-76.41171,40.97291],"type":"Point"},"properties":{"a":"40.97291","cty":"COLUMBIA","hp":true,"id":8874934,"mun":"CATAWISSA TWP","nc":10,"ne":{"a":"40.97643","o":"-76.40259"},"o":"-76.41171","sw":{"a":"40.96938","o":"-76.42084"}},"type":"Feature"},
 {"geometry":{"coordinates":[-74.901329,41.411909],"type":"Point"},"properties":{"a":"41.411909","cty":"PIKE","id":8874935,"mun":"SHOHOLA TWP","nc":2,"o":"-74.901329"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.39587,40.910053],"type":"Point"},"properties":{"a":"40.910053","cty":"COLUMBIA","id":8874938,"mun":"LOCUST TWP","nc":3,"o":"-76.39587"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.230502,41.06128],"type":"Point"},"properties":{"a":"41.06128","cty":"COLUMBIA","id":8874962,"mun":"BERWICK BORO","nc":11,"o":"-76.230502"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.8904,40.828052],"type":"Point"},"properties":{"a":"40.828052","cty":"CARBON","id":8874963,"mun":"LANSFORD BORO","nc":42,"o":"-75.8904"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.485444,40.55766],"type":"Point"},"properties":{"a":"40.55766","cty":"LEHIGH","id":8874966,"mun":"NA","nc":4,"o":"-75.485444"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.705811,41.487828],"type":"Point"},"properties":{"a":"41.487828","cty":"LACKAWANNA","id":8874968,"mun":"CLARKS SUMMIT BORO","nc":12,"o":"-75.705811"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.400831,41.284378],"type":"Point"},"properties":{"a":"41.284378","cty":"WAYNE","id":8874980,"mun":"LEHIGH TWP","nc":2,"o":"-75.400831"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.98939,41.0535],"type":"Point"},"properties":{"a":"41.0535","cty":"LUZERNE","hp":true,"id":8874982,"mun":"BUTLER TWP","nc":46,"ne":{"a":"41.05493","o":"-75.98783"},"o":"-75.98939","sw":{"a":"41.05206","o":"-75.99095"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.983278,41.054251],"type":"Point"},"properties":{"a":"41.054251","cty":"LUZERNE","id":8874984,"mun":"BUTLER TWP","nc":50,"o":"-75.983278"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.40219,41.28648],"type":"Point"},"properties":{"a":"41.28648","cty":"WAYNE","hp":true,"id":8874985,"mun":"LEHIGH TWP","nc":25,"ne":{"a":"41.28927","o":"-75.39869"},"o":"-75.40219","sw":{"a":"41.28368","o":"-75.40568"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.20742,41.11791],"type":"Point"},"properties":{"a":"41.11791","cty":"MONROE","hp":true,"id":8874990,"mun":"PRICE TWP","nc":10,"ne":{"a":"41.11941","o":"-75.20568"},"o":"-75.20742","sw":{"a":"41.1164","o":"-75.20917"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.06597,40.32221],"type":"Point"},"properties":{"a":"40.32221","cty":"PERRY","hp":true,"id":8874996,"mun":"RYE TWP","nc":279,"ne":{"a":"40.33087","o":"-77.02492"},"o":"-77.06597","sw":{"a":"40.31356","o":"-77.10702"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.488209,40.620817],"type":"Point"},"properties":{"a":"40.620817","cty":"LEHIGH","id":8875000,"mun":"WHITEHALL TWP","nc":7,"o":"-75.488209"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.227829,41.064441],"type":"Point"},"properties":{"a":"41.064441","cty":"LUZERNE","id":8875002,"mun":"SALEM TWP","nc":13,"o":"-76.227829"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.546314,41.146077],"type":"Point"},"properties":{"a":"41.146077","cty":"MONROE","id":8875004,"mun":"TOBYHANNA TWP","nc":4,"o":"-75.546314"},"type":"Feature"}
 ]}
