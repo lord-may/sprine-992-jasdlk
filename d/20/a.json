@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.102548,42.194765],"type":"Point"},"properties":{"EstRest":"12/14/2026 10:30:00 AM","Outages":4,"cause":"","county":"ALLEGANY","crewstatus":"DISP ","customers":4,"hamlet":"FRIENDSHIP","incidentnumber":"011VYU","incidents":1,"level":"street","opco":"RGE","street":"HARTIGAN RD","town":"FRIENDSHIP"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.102548,42.194765],"type":"Point"},"properties":{"EstRest":"12/14/2026 10:30:00 AM","Outages":4,"county":"ALLEGANY","customers":11025,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.548472,43.177347],"type":"Point"},"properties":{"EstRest":"12/14/2026 9:30:00 AM","Outages":230,"county":"MONROE","customers":304787,"incidents":4,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.548472,43.177347],"type":"Point"},"properties":{"EstRest":"12/14/2026 9:00:00 AM","Outages":230,"county":"MONROE","customers":304787,"incidents":4,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
