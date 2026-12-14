@@ -1,14 +1,14 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.756681,41.097856],"type":"Point"},"properties":{"a":"41.097856","cty":"LUZERNE","id":8874751,"mun":"BEAR CREEK TWP","nc":3,"o":"-75.756681"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8874816,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.39793,40.01986],"type":"Point"},"properties":{"a":"40.01986","cty":"LANCASTER","hp":true,"id":8874841,"mun":"MANOR TWP","nc":34,"ne":{"a":"40.02564","o":"-76.39174"},"o":"-76.39793","sw":{"a":"40.01408","o":"-76.40412"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47853,40.87576],"type":"Point"},"properties":{"a":"40.87576","cty":"COLUMBIA","hp":true,"id":8874853,"mun":"CLEVELAND TWP","nc":8,"ne":{"a":"40.87855","o":"-76.47371"},"o":"-76.47853","sw":{"a":"40.87298","o":"-76.48335"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.148702,41.101252],"type":"Point"},"properties":{"a":"41.101252","cty":"LUZERNE","id":8874871,"mun":"SALEM TWP","nc":1,"o":"-76.148702"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.347943,40.650469],"type":"Point"},"properties":{"a":"40.650469","cty":"SCHUYLKILL","id":8874891,"mun":"REILLY TWP","nc":13,"o":"-76.347943"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.00376,40.89454],"type":"Point"},"properties":{"a":"40.89454","cty":"SCHUYLKILL","hp":true,"id":8874917,"mun":"MCADOO BORO","nc":433,"ne":{"a":"40.89977","o":"-75.99477"},"o":"-76.00376","sw":{"a":"40.88932","o":"-76.01275"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.990834,40.893471],"type":"Point"},"properties":{"a":"40.893471","cty":"SCHUYLKILL","id":8874919,"mun":"KLINE TWP","nc":3,"o":"-75.990834"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.41171,40.97291],"type":"Point"},"properties":{"a":"40.97291","cty":"COLUMBIA","hp":true,"id":8874934,"mun":"CATAWISSA TWP","nc":10,"ne":{"a":"40.97643","o":"-76.40259"},"o":"-76.41171","sw":{"a":"40.96938","o":"-76.42084"}},"type":"Feature"},
 {"geometry":{"coordinates":[-74.901329,41.411909],"type":"Point"},"properties":{"a":"41.411909","cty":"PIKE","id":8874935,"mun":"SHOHOLA TWP","nc":2,"o":"-74.901329"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.39587,40.910053],"type":"Point"},"properties":{"a":"40.910053","cty":"COLUMBIA","id":8874938,"mun":"LOCUST TWP","nc":3,"o":"-76.39587"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.510033,41.582201],"type":"Point"},"properties":{"a":"41.582201","cty":"LACKAWANNA","id":8874943,"mun":"CARBONDALE","nc":8,"o":"-75.510033"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.510033,41.582201],"type":"Point"},"properties":{"a":"41.582201","cty":"LACKAWANNA","id":8874943,"mun":"CARBONDALE","nc":8,"o":"-75.510033"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.35976,41.073589],"type":"Point"},"properties":{"a":"41.073589","cty":"MONROE","id":8874959,"mun":"POCONO TWP","nc":5,"o":"-75.35976"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.149643,41.103501],"type":"Point"},"properties":{"a":"41.103501","cty":"LUZERNE","id":8874960,"mun":"SALEM TWP","nc":1,"o":"-76.149643"},"type":"Feature"}
 ]}
