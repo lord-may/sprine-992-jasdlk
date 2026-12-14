@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.393659,43.767212],"type":"Point"},"properties":{"EstRest":"12/14/2026 10:45:00 AM","Outages":5,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.332203,43.653498],"type":"Point"},"properties":{"EstRest":"12/14/2026 12:00:00 PM","Outages":10,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.676682,45.072923],"type":"Point"},"properties":{"EstRest":"12/14/2026 12:00:00 PM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"     ","customers":3,"hamlet":"DAVIS","incidentnumber":"004CRS","incidents":1,"level":"street","opco":"CMP","street":"BUD RUSSELL LN","town":"DAVIS"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.676682,45.072923],"type":"Point"},"properties":{"EstRest":"12/14/2026 12:00:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
