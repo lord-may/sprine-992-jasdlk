@@ -1,8 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.90228,41.25799],"type":"Point"},"properties":{"a":"41.25799","cty":"LYCOMING","hp":true,"id":8874729,"mun":"MONTOURSVILLE BORO","nc":24,"ne":{"a":"41.25916","o":"-76.90084"},"o":"-76.90228","sw":{"a":"41.25683","o":"-76.90372"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.955991,40.220697],"type":"Point"},"properties":{"a":"40.220697","cty":"CUMBERLAND","id":8874745,"mun":"LOWER ALLEN TWP","nc":5,"o":"-76.955991"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.756681,41.097856],"type":"Point"},"properties":{"a":"41.097856","cty":"LUZERNE","id":8874751,"mun":"BEAR CREEK TWP","nc":3,"o":"-75.756681"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.72741,40.73451],"type":"Point"},"properties":{"a":"40.73451","cty":"LEHIGH","hp":true,"id":8874766,"mun":"HEIDELBERG TWP","nc":7,"ne":{"a":"40.73623","o":"-75.72377"},"o":"-75.72741","sw":{"a":"40.73279","o":"-75.73106"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.29998,41.458167],"type":"Point"},"properties":{"a":"41.458167","cty":"WAYNE","id":8874767,"mun":"LAKE TWP","nc":2,"o":"-75.29998"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.572126,41.151161],"type":"Point"},"properties":{"a":"41.151161","cty":"COLUMBIA","id":8874774,"mun":"PINE TWP","nc":2,"o":"-76.572126"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.572126,41.151161],"type":"Point"},"properties":{"a":"41.151161","cty":"COLUMBIA","id":8874774,"mun":"PINE TWP","nc":2,"o":"-76.572126"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.219008,41.15657],"type":"Point"},"properties":{"a":"41.15657","cty":"MONROE","id":8874791,"mun":"PRICE TWP","nc":3,"o":"-75.219008"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.374326,41.700748],"type":"Point"},"properties":{"a":"41.700748","cty":"WAYNE","id":8874794,"mun":"MOUNT PLEASANT TWP","nc":1,"o":"-75.374326"},"type":"Feature"}
 ]}
