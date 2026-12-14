@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.699451,43.273146],"type":"Point"},"properties":{"EstRest":"12/13/2026 10:45:00 PM","Outages":43,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.699451,43.273146],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:45:00 PM","Outages":29,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":55,"hamlet":"ROCHESTER","incidentnumber":"011VWD","incidents":1,"level":"street","opco":"RGE","street":"LONG PARK DR","town":"GREECE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.699451,43.273146],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:45:00 PM","Outages":29,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
