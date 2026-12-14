@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:00:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"     ","customers":105,"hamlet":"RICHMOND","incidentnumber":"004CQR","incidents":1,"level":"street","opco":"CMP","street":"ALEXANDER REED RD","town":"RICHMOND"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:00:00 PM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
