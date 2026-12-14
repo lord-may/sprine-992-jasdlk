@@ -7,8 +7,9 @@
 {"geometry":{"coordinates":[-75.3227,40.339076],"type":"Point"},"properties":{"a":"40.339076","cty":"BUCKS","id":8874814,"mun":"WEST ROCKHILL TWP","nc":13,"o":"-75.3227"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.444517,40.113749],"type":"Point"},"properties":{"a":"40.113749","cty":"LANCASTER","id":8874815,"mun":"RAPHO TWP","nc":1,"o":"-76.444517"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.83176,40.7323],"type":"Point"},"properties":{"a":"40.7323","cty":"NORTHUMBERLAND","hp":true,"id":8874816,"mun":"JACKSON TWP","nc":21,"ne":{"a":"40.73667","o":"-76.8245"},"o":"-76.83176","sw":{"a":"40.72793","o":"-76.83901"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.53424,40.965614],"type":"Point"},"properties":{"a":"40.965614","cty":"MONROE","id":8874819,"mun":"POLK TWP","nc":6,"o":"-75.53424"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.887551,40.26671],"type":"Point"},"properties":{"a":"40.26671","cty":"DAUPHIN","id":8874834,"mun":"HARRISBURG","nc":1,"o":"-76.887551"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.231956,40.785221],"type":"Point"},"properties":{"a":"40.785221","cty":"SCHUYLKILL","id":8874835,"mun":"FRACKVILLE BORO","nc":1,"o":"-76.231956"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.089271,41.331473],"type":"Point"},"properties":{"a":"41.331473","cty":"LYCOMING","id":8874836,"mun":"HEPBURN TWP","nc":2,"o":"-77.089271"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.39793,40.01986],"type":"Point"},"properties":{"a":"40.01986","cty":"LANCASTER","hp":true,"id":8874841,"mun":"MANOR TWP","nc":34,"ne":{"a":"40.02564","o":"-76.39174"},"o":"-76.39793","sw":{"a":"40.01408","o":"-76.40412"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.846027,41.405929],"type":"Point"},"properties":{"a":"41.405929","cty":"LUZERNE","id":8874843,"mun":"EXETER TWP","nc":4,"o":"-75.846027"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.369346,41.19787],"type":"Point"},"properties":{"a":"41.19787","cty":"CLINTON","id":8874844,"mun":"PINE CREEK TWP","nc":1,"o":"-77.369346"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.97548,40.09987],"type":"Point"},"properties":{"a":"40.09987","cty":"LANCASTER","hp":true,"id":8874846,"mun":"CAERNARVON TWP","nc":21,"ne":{"a":"40.10077","o":"-75.9734"},"o":"-75.97548","sw":{"a":"40.09897","o":"-75.97755"}},"type":"Feature"}
 ]}
