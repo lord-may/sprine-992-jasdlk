@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:00:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"     ","customers":105,"hamlet":"RICHMOND","incidentnumber":"004CQR","incidents":1,"level":"street","opco":"CMP","street":"ALEXANDER REED RD","town":"RICHMOND"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.971165,43.768961],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:15:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"DISP ","customers":57,"hamlet":"HARPSWELL","incidentnumber":"004CQS","incidents":1,"level":"street","opco":"CMP","street":"ORRS ISLAND RD","town":"HARPSWELL"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.971165,43.768961],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:15:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:00:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"ENRT ","customers":105,"hamlet":"RICHMOND","incidentnumber":"004CQR","incidents":1,"level":"street","opco":"CMP","street":"ALEXANDER REED RD","town":"RICHMOND"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.857188,44.130251],"type":"Point"},"properties":{"EstRest":"12/13/2026 11:00:00 PM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
