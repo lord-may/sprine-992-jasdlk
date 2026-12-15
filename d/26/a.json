@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-71.486071,43.767263],"type":"Point"},"properties":{"comment":"Limited Access Island Outage. Restoration will be attempted when conditions permit. Estimated time of restoration is not yet available.","id":"597608","nbrOut":1,"timeOff":1797018881102},"type":"Feature"},
-{"geometry":{"coordinates":[-71.722364,43.873702],"type":"Point"},"properties":{"id":"597772","nbrOut":1,"timeOff":1797365284793},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-71.613263,43.813895],[-71.605978,43.814945],[-71.603876,43.816967],[-71.606211,43.822464],[-71.622372,43.827538],[-71.625813,43.825957],[-71.62681,43.822956],[-71.613263,43.813895]]],"type":"Polygon"},{"coordinates":[-71.614952,43.820655],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"597784","nbrOut":37,"timeOff":1797375294246},"type":"Feature"}
 ]}
