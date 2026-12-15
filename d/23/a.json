@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.593488,40.581418],"type":"Point"},"properties":{"a":"40.581418","cty":"LEHIGH","id":8875466,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.593488"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.128494,40.091661],"type":"Point"},"properties":{"a":"40.091661","cty":"LANCASTER","id":8875479,"mun":"EARL TWP","nc":5,"o":"-76.128494"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.23409,41.365998],"type":"Point"},"properties":{"a":"41.365998","cty":"PIKE","id":8875480,"mun":"PALMYRA TWP","nc":2,"o":"-75.23409"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.23409,41.365998],"type":"Point"},"properties":{"a":"41.365998","cty":"PIKE","id":8875480,"mun":"PALMYRA TWP","nc":2,"o":"-75.23409"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.352002,40.093347],"type":"Point"},"properties":{"a":"40.093347","cty":"LANCASTER","id":8875487,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.352002"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.742906,40.314344],"type":"Point"},"properties":{"a":"40.314344","cty":"DAUPHIN","id":8875488,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.742906"},"type":"Feature"}
 ]}
