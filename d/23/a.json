@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.593488,40.581418],"type":"Point"},"properties":{"a":"40.581418","cty":"LEHIGH","id":8875466,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.593488"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.128494,40.091661],"type":"Point"},"properties":{"a":"40.091661","cty":"LANCASTER","id":8875479,"mun":"EARL TWP","nc":5,"o":"-76.128494"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.23409,41.365998],"type":"Point"},"properties":{"a":"41.365998","cty":"PIKE","id":8875480,"mun":"PALMYRA TWP","nc":2,"o":"-75.23409"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.352002,40.093347],"type":"Point"},"properties":{"a":"40.093347","cty":"LANCASTER","id":8875487,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.352002"},"type":"Feature"},
@@ -12,5 +11,9 @@
 {"geometry":{"coordinates":[-77.60991,41.258944],"type":"Point"},"properties":{"a":"41.258944","cty":"CLINTON","id":8875506,"mun":"GRUGAN TWP","nc":1,"o":"-77.60991"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.324002,40.066879],"type":"Point"},"properties":{"a":"40.066879","cty":"LANCASTER","id":8875508,"mun":"LANCASTER","nc":1,"o":"-76.324002"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.10046,41.27173],"type":"Point"},"properties":{"a":"41.27173","cty":"LYCOMING","hp":true,"id":8875510,"mun":"OLD LYCOMING TWP","nc":17,"ne":{"a":"41.2758","o":"-77.09658"},"o":"-77.10046","sw":{"a":"41.26765","o":"-77.10435"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.63991,40.75082],"type":"Point"},"properties":{"a":"40.75082","cty":"NORTHUMBERLAND","hp":true,"id":8875513,"mun":"WEST CAMERON TWP","nc":7,"ne":{"a":"40.75374","o":"-76.63816"},"o":"-76.63991","sw":{"a":"40.74789","o":"-76.64166"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.63991,40.75082],"type":"Point"},"properties":{"a":"40.75082","cty":"NORTHUMBERLAND","hp":true,"id":8875513,"mun":"WEST CAMERON TWP","nc":7,"ne":{"a":"40.75374","o":"-76.63816"},"o":"-76.63991","sw":{"a":"40.74789","o":"-76.64166"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.82579,40.320672],"type":"Point"},"properties":{"a":"40.320672","cty":"DAUPHIN","id":8875517,"mun":"LOWER PAXTON TWP","nc":2,"o":"-76.82579"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.480279,41.013156],"type":"Point"},"properties":{"a":"41.013156","cty":"MONROE","id":8875519,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.480279"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.705787,40.269464],"type":"Point"},"properties":{"a":"40.269464","cty":"DAUPHIN","id":8875523,"mun":"HUMMELSTOWN BORO","nc":5,"o":"-76.705787"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.374747,40.61099],"type":"Point"},"properties":{"a":"40.61099","cty":"NORTHAMPTON","id":8875524,"mun":"BETHLEHEM","nc":0,"o":"-75.374747"},"type":"Feature"}
 ]}
