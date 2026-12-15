@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.185747,39.800481],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797359400000,"id":"476402","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1797348016229},"type":"Feature"},
-{"geometry":{"coordinates":[-77.570127,40.175676],"type":"Point"},"properties":{"comment":"Adams Electric is currently experiencing an outage due to unknown circumstances.  Crews have been dispatched and we appreciate your cooperation while this issue is resolved. Thank you.","crewAssigned":true,"estimateTime":1797360300000,"id":"476404","lifeCycleStatus":"Assigned","nbrOut":5,"planned":false,"timeOff":1797348886731},"type":"Feature"}
+{"geometry":{"coordinates":[-77.185747,39.800481],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797359400000,"id":"476402","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1797348016229},"type":"Feature"}
 ]}
