@@ -10,7 +10,9 @@
 {"geometry":{"coordinates":[-72.551068,44.161824],"type":"Point"},"properties":{"crewAssigned":true,"id":"266261","nbrOut":1,"planned":false,"timeOff":1797314400000},"type":"Feature"},
 {"geometry":{"coordinates":[-72.546209,44.139993],"type":"Point"},"properties":{"crewAssigned":true,"id":"266262","nbrOut":1,"planned":false,"timeOff":1797314580000},"type":"Feature"},
 {"geometry":{"coordinates":[-72.544178,44.164395],"type":"Point"},"properties":{"crewAssigned":true,"id":"266263","nbrOut":1,"planned":false,"timeOff":1797314705013},"type":"Feature"},
-{"geometry":{"coordinates":[-72.647,44.30227],"type":"Point"},"properties":{"crewAssigned":false,"id":"266264","nbrOut":1,"planned":false,"timeOff":1797314820000},"type":"Feature"},
+{"geometry":{"coordinates":[-72.647,44.30227],"type":"Point"},"properties":{"crewAssigned":true,"id":"266264","nbrOut":1,"planned":false,"timeOff":1797314820000},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-72.638897,44.303775],[-72.633543,44.306526],[-72.63171,44.308577],[-72.633651,44.308879],[-72.635339,44.308963],[-72.636597,44.308731],[-72.637298,44.308262],[-72.640954,44.305665],[-72.638897,44.303775]]],"type":"Polygon"},{"coordinates":[-72.636525,44.3067],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"266265","nbrOut":15,"planned":false,"timeOff":1797312853026},"type":"Feature"},
-{"geometry":{"coordinates":[-72.547403,44.172211],"type":"Point"},"properties":{"crewAssigned":false,"id":"266266","nbrOut":1,"planned":false,"timeOff":1797315420000},"type":"Feature"}
+{"geometry":{"coordinates":[-72.547403,44.172211],"type":"Point"},"properties":{"crewAssigned":true,"id":"266266","nbrOut":1,"planned":false,"timeOff":1797315420000},"type":"Feature"},
+{"geometry":{"coordinates":[-72.541474,44.16674],"type":"Point"},"properties":{"crewAssigned":true,"id":"266267","nbrOut":1,"planned":false,"timeOff":1797316209045},"type":"Feature"},
+{"geometry":{"coordinates":[-72.5454,44.163203],"type":"Point"},"properties":{"crewAssigned":true,"id":"266268","nbrOut":1,"planned":false,"timeOff":1797316382807},"type":"Feature"}
 ]}
