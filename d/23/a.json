@@ -1,15 +1,16 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.22397,40.25914],"type":"Point"},"properties":{"a":"40.25914","cty":"LANCASTER","hp":true,"id":8875754,"mun":"CLAY TWP","nc":79,"ne":{"a":"40.26202","o":"-76.21759"},"o":"-76.22397","sw":{"a":"40.25625","o":"-76.23036"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.22083,40.2593],"type":"Point"},"properties":{"a":"40.2593","cty":"LANCASTER","hp":true,"id":8875754,"mun":"CLAY TWP","nc":37,"ne":{"a":"40.26202","o":"-76.21759"},"o":"-76.22083","sw":{"a":"40.25657","o":"-76.22406"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.527352,41.22339],"type":"Point"},"properties":{"a":"41.22339","cty":"LYCOMING","id":8877250,"mun":"JORDAN TWP","nc":1,"o":"-76.527352"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.087594,41.064653],"type":"Point"},"properties":{"a":"41.064653","cty":"LUZERNE","id":8877461,"mun":"HOLLENBACK TWP","nc":3,"o":"-76.087594"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.19666,41.485408],"type":"Point"},"properties":{"a":"41.485408","cty":"WAYNE","id":8877748,"mun":"PALMYRA TWP","nc":2,"o":"-75.19666"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.528263,40.638186],"type":"Point"},"properties":{"a":"40.638186","cty":"SCHUYLKILL","id":8877757,"mun":"HEGINS TWP","nc":1,"o":"-76.528263"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.9514,40.74278],"type":"Point"},"properties":{"a":"40.74278","cty":"SNYDER","hp":true,"id":8877765,"mun":"WASHINGTON TWP","nc":62,"ne":{"a":"40.75328","o":"-76.92309"},"o":"-76.9514","sw":{"a":"40.73229","o":"-76.97972"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.78251,40.81248],"type":"Point"},"properties":{"a":"40.81248","cty":"CARBON","hp":true,"id":8877768,"mun":"MAHONING TWP","nc":30,"ne":{"a":"40.81905","o":"-75.77593"},"o":"-75.78251","sw":{"a":"40.80591","o":"-75.78909"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.169627,41.092299],"type":"Point"},"properties":{"a":"41.092299","cty":"LUZERNE","id":8877779,"mun":"SALEM TWP","nc":3,"o":"-76.169627"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38883,40.3843],"type":"Point"},"properties":{"a":"40.3843","cty":"BUCKS","hp":true,"id":8877782,"mun":"MILFORD TWP","nc":16,"ne":{"a":"40.38809","o":"-75.3856"},"o":"-75.38883","sw":{"a":"40.38051","o":"-75.39205"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.591285,40.636685],"type":"Point"},"properties":{"a":"40.636685","cty":"LEHIGH","id":8877785,"mun":"NORTH WHITEHALL TWP","nc":2,"o":"-75.591285"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.352742,40.11371],"type":"Point"},"properties":{"a":"40.11371","cty":"LANCASTER","id":8877786,"mun":"EAST HEMPFIELD TWP","nc":2,"o":"-76.352742"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.644519,41.443986],"type":"Point"},"properties":{"a":"41.443986","cty":"LACKAWANNA","id":8877788,"mun":"SCRANTON","nc":14,"o":"-75.644519"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.058651,40.156116],"type":"Point"},"properties":{"a":"40.156116","cty":"LANCASTER","id":8877789,"mun":"EAST EARL TWP","nc":1,"o":"-76.058651"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.352924,40.112607],"type":"Point"},"properties":{"a":"40.112607","cty":"LANCASTER","id":8877786,"mun":"EAST HEMPFIELD TWP","nc":3,"o":"-76.352924"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.058651,40.156116],"type":"Point"},"properties":{"a":"40.156116","cty":"LANCASTER","id":8877789,"mun":"EAST EARL TWP","nc":1,"o":"-76.058651"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.804444,40.270387],"type":"Point"},"properties":{"a":"40.270387","cty":"DAUPHIN","id":8877794,"mun":"LOWER PAXTON TWP","nc":5,"o":"-76.804444"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.644519,41.443986],"type":"Point"},"properties":{"a":"41.443986","cty":"LACKAWANNA","id":8877795,"mun":"SCRANTON","nc":14,"o":"-75.644519"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.9815,40.63021],"type":"Point"},"properties":{"a":"40.63021","cty":"JUNIATA","hp":true,"id":8877798,"mun":"SUSQUEHANNA TWP","nc":15,"ne":{"a":"40.63171","o":"-76.97281"},"o":"-76.9815","sw":{"a":"40.62871","o":"-76.99019"}},"type":"Feature"}
 ]}
