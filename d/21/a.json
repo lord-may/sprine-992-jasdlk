@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.373956,44.344448],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:00:00 PM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":26,"hamlet":"SUMNER","incidentnumber":"004CUK","incidents":1,"level":"street","opco":"CMP","street":"BUTTERFIELD RD","town":"SUMNER"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.373956,44.344448],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:00:00 PM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.030452,44.323851],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:45:00 PM","Outages":45,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.032747,44.330284],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:45:00 PM","Outages":11,"cause":"","county":"WALDO","crewstatus":"     ","customers":29,"hamlet":"LINCOLNVILLE","incidentnumber":"004CUP","incidents":1,"level":"street","opco":"CMP","street":"COBBTOWN RD","town":"LINCOLNVILLE"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.586789,43.212933],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:45:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":154,"hamlet":"YORK","incidentnumber":"004CUM","incidents":1,"level":"street","opco":"CMP","street":"SHORE RD","town":"YORK"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.586789,43.212933],"type":"Point"},"properties":{"EstRest":"12/14/2026 11:45:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
