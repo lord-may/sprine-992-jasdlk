@@ -6,9 +6,7 @@
 {"geometry":{"coordinates":[-75.965648,40.311453],"type":"Point"},"properties":{"a":"40.311453","cty":"BERKS","id":8875540,"mun":"WYOMISSING BORO","nc":3,"o":"-75.965648"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.52062,39.9855],"type":"Point"},"properties":{"a":"39.9855","cty":"YORK","hp":true,"id":8875544,"mun":"LOWER WINDSOR TWP","nc":22,"ne":{"a":"39.9907","o":"-76.50983"},"o":"-76.52062","sw":{"a":"39.9803","o":"-76.53141"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.33545,40.33281],"type":"Point"},"properties":{"a":"40.33281","cty":"BUCKS","hp":true,"id":8875549,"mun":"TELFORD BORO","nc":37,"ne":{"a":"40.33363","o":"-75.33411"},"o":"-75.33545","sw":{"a":"40.33199","o":"-75.33678"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.609633,41.458215],"type":"Point"},"properties":{"a":"41.458215","cty":"LACKAWANNA","id":8875554,"mun":"THROOP BORO","nc":5,"o":"-75.609633"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.101885,40.262748],"type":"Point"},"properties":{"a":"40.262748","cty":"LANCASTER","id":8875582,"mun":"EAST COCALICO TWP","nc":4,"o":"-76.101885"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.41396,41.11808],"type":"Point"},"properties":{"a":"41.11808","cty":"CLINTON","hp":true,"id":8875597,"mun":"CASTANEA TWP","nc":10,"ne":{"a":"41.12029","o":"-77.40536"},"o":"-77.41396","sw":{"a":"41.11587","o":"-77.42257"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.237384,40.987984],"type":"Point"},"properties":{"a":"40.987984","cty":"MONROE","id":8875608,"mun":"STROUD TWP","nc":2,"o":"-75.237384"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.327611,40.628812],"type":"Point"},"properties":{"a":"40.628812","cty":"NORTHAMPTON","id":8875614,"mun":"LOWER SAUCON TWP","nc":10,"o":"-75.327611"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.070642,41.069047],"type":"Point"},"properties":{"a":"41.069047","cty":"LUZERNE","id":8875615,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.070642"},"type":"Feature"},
@@ -21,6 +19,11 @@
 {"geometry":{"coordinates":[-76.739187,40.312819],"type":"Point"},"properties":{"a":"40.312819","cty":"DAUPHIN","id":8875695,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.739187"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.896338,40.975398],"type":"Point"},"properties":{"a":"40.975398","cty":"LUZERNE","id":8875696,"mun":"HAZLE TWP","nc":0,"o":"-75.896338"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.05107,40.77063],"type":"Point"},"properties":{"a":"40.77063","cty":"SNYDER","hp":true,"id":8875700,"mun":"FRANKLIN TWP","nc":17,"ne":{"a":"40.77531","o":"-77.04673"},"o":"-77.05107","sw":{"a":"40.76594","o":"-77.05541"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.759461,40.995886],"type":"Point"},"properties":{"a":"40.995886","cty":"CARBON","id":8875706,"mun":"LEHIGH TWP","nc":3,"o":"-75.759461"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.850699,40.118151],"type":"Point"},"properties":{"a":"40.118151","cty":"CHESTER","id":8875708,"mun":"HONEYBROOK TWP","nc":14,"o":"-75.850699"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.850699,40.118151],"type":"Point"},"properties":{"a":"40.118151","cty":"CHESTER","id":8875708,"mun":"HONEYBROOK TWP","nc":14,"o":"-75.850699"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.683905,41.273829],"type":"Point"},"properties":{"a":"41.273829","cty":"LYCOMING","id":8875710,"mun":"PENN TWP","nc":2,"o":"-76.683905"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.267713,41.390611],"type":"Point"},"properties":{"a":"41.390611","cty":"WAYNE","id":8875711,"mun":"PAUPACK TWP","nc":3,"o":"-75.267713"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.617172,41.450379],"type":"Point"},"properties":{"a":"41.450379","cty":"LACKAWANNA","id":8875712,"mun":"THROOP BORO","nc":11,"o":"-75.617172"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.817259,41.074275],"type":"Point"},"properties":{"a":"41.074275","cty":"NORTHUMBERLAND","id":8875717,"mun":"DELAWARE TWP","nc":6,"o":"-76.817259"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.616712,41.446832],"type":"Point"},"properties":{"a":"41.446832","cty":"LACKAWANNA","id":8875720,"mun":"THROOP BORO","nc":34,"o":"-75.616712"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.560412,40.790038],"type":"Point"},"properties":{"a":"40.790038","cty":"NORTHUMBERLAND","id":8875721,"mun":"COAL TWP","nc":17,"o":"-76.560412"},"type":"Feature"}
 ]}
