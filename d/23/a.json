@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.374747,40.61099],"type":"Point"},"properties":{"a":"40.61099","cty":"NORTHAMPTON","id":8875524,"mun":"BETHLEHEM","nc":0,"o":"-75.374747"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.52062,39.9855],"type":"Point"},"properties":{"a":"39.9855","cty":"YORK","hp":true,"id":8875544,"mun":"LOWER WINDSOR TWP","nc":22,"ne":{"a":"39.9907","o":"-76.50983"},"o":"-76.52062","sw":{"a":"39.9803","o":"-76.53141"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.070642,41.069047],"type":"Point"},"properties":{"a":"41.069047","cty":"LUZERNE","id":8875615,"mun":"HOLLENBACK TWP","nc":1,"o":"-76.070642"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.09762,41.0572],"type":"Point"},"properties":{"a":"41.0572","cty":"NA","hp":true,"id":8875617,"mun":"NA","nc":69,"ne":{"a":"41.06523","o":"-76.08119"},"o":"-76.09762","sw":{"a":"41.04916","o":"-76.11405"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.85365,40.11702],"type":"Point"},"properties":{"a":"40.11702","cty":"CHESTER","hp":true,"id":8875708,"mun":"HONEYBROOK TWP","nc":22,"ne":{"a":"40.11771","o":"-75.85141"},"o":"-75.85365","sw":{"a":"40.11634","o":"-75.85589"}},"type":"Feature"},
@@ -8,5 +7,6 @@
 {"geometry":{"coordinates":[-76.22397,40.25914],"type":"Point"},"properties":{"a":"40.25914","cty":"LANCASTER","hp":true,"id":8875754,"mun":"CLAY TWP","nc":79,"ne":{"a":"40.26202","o":"-76.21759"},"o":"-76.22397","sw":{"a":"40.25625","o":"-76.23036"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.049663,40.988286],"type":"Point"},"properties":{"a":"40.988286","cty":"LUZERNE","id":8875757,"mun":"SUGARLOAF TWP","nc":2,"o":"-76.049663"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.473549,40.677939],"type":"Point"},"properties":{"a":"40.677939","cty":"SCHUYLKILL","id":8875973,"mun":"HEGINS TWP","nc":1,"o":"-76.473549"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.844487,41.220106],"type":"Point"},"properties":{"a":"41.220106","cty":"LUZERNE","id":8876167,"mun":"LAUREL RUN BORO","nc":1,"o":"-75.844487"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.844487,41.220106],"type":"Point"},"properties":{"a":"41.220106","cty":"LUZERNE","id":8876167,"mun":"LAUREL RUN BORO","nc":1,"o":"-75.844487"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.077192,41.071559],"type":"Point"},"properties":{"a":"41.071559","cty":"LUZERNE","id":8876194,"mun":"HOLLENBACK TWP","nc":2,"o":"-76.077192"},"type":"Feature"}
 ]}
