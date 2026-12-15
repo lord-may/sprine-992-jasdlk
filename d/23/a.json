@@ -16,9 +16,12 @@
 {"geometry":{"coordinates":[-75.387804,40.42693],"type":"Point"},"properties":{"a":"40.42693","cty":"BUCKS","id":8875529,"mun":"MILFORD TWP","nc":2,"o":"-75.387804"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.965648,40.311453],"type":"Point"},"properties":{"a":"40.311453","cty":"BERKS","id":8875540,"mun":"WYOMISSING BORO","nc":3,"o":"-75.965648"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.52062,39.9855],"type":"Point"},"properties":{"a":"39.9855","cty":"YORK","hp":true,"id":8875544,"mun":"LOWER WINDSOR TWP","nc":22,"ne":{"a":"39.9907","o":"-76.50983"},"o":"-76.52062","sw":{"a":"39.9803","o":"-76.53141"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.455722,40.163786],"type":"Point"},"properties":{"a":"40.163786","cty":"LANCASTER","id":8875545,"mun":"RAPHO TWP","nc":3,"o":"-76.455722"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.481316,40.712658],"type":"Point"},"properties":{"a":"40.712658","cty":"NORTHAMPTON","id":8875548,"mun":"ALLEN TWP","nc":1,"o":"-75.481316"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.33545,40.33281],"type":"Point"},"properties":{"a":"40.33281","cty":"BUCKS","hp":true,"id":8875549,"mun":"TELFORD BORO","nc":37,"ne":{"a":"40.33363","o":"-75.33411"},"o":"-75.33545","sw":{"a":"40.33199","o":"-75.33678"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.239451,40.988388],"type":"Point"},"properties":{"a":"40.988388","cty":"MONROE","id":8875553,"mun":"STROUD TWP","nc":1,"o":"-75.239451"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.609633,41.458215],"type":"Point"},"properties":{"a":"41.458215","cty":"LACKAWANNA","id":8875554,"mun":"THROOP BORO","nc":5,"o":"-75.609633"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.609633,41.458215],"type":"Point"},"properties":{"a":"41.458215","cty":"LACKAWANNA","id":8875554,"mun":"THROOP BORO","nc":5,"o":"-75.609633"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.609298,41.260282],"type":"Point"},"properties":{"a":"41.260282","cty":"CLINTON","id":8875555,"mun":"GRUGAN TWP","nc":1,"o":"-77.609298"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.22557,41.48938],"type":"Point"},"properties":{"a":"41.48938","cty":"WAYNE","hp":true,"id":8875562,"mun":"PAUPACK TWP","nc":69,"ne":{"a":"41.50727","o":"-75.19248"},"o":"-75.22557","sw":{"a":"41.47149","o":"-75.25867"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.602245,41.260505],"type":"Point"},"properties":{"a":"41.260505","cty":"CLINTON","id":8875567,"mun":"GRUGAN TWP","nc":3,"o":"-77.602245"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.224743,39.75032],"type":"Point"},"properties":{"a":"39.75032","cty":"LANCASTER","id":8875569,"mun":"FULTON TWP","nc":3,"o":"-76.224743"},"type":"Feature"}
 ]}
