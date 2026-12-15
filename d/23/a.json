@@ -4,16 +4,15 @@
 {"geometry":{"coordinates":[-76.352002,40.093347],"type":"Point"},"properties":{"a":"40.093347","cty":"LANCASTER","id":8875487,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.352002"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.742906,40.314344],"type":"Point"},"properties":{"a":"40.314344","cty":"DAUPHIN","id":8875488,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.742906"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.708448,40.252793],"type":"Point"},"properties":{"a":"40.252793","cty":"DAUPHIN","id":8875490,"mun":"DERRY TWP","nc":5,"o":"-76.708448"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.23678,39.82957],"type":"Point"},"properties":{"a":"39.82957","cty":"LANCASTER","hp":true,"id":8875494,"mun":"DRUMORE TWP","nc":18,"ne":{"a":"39.83214","o":"-76.23274"},"o":"-76.23678","sw":{"a":"39.82701","o":"-76.24083"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.99166,41.26],"type":"Point"},"properties":{"a":"41.26","cty":"LYCOMING","hp":true,"id":8875496,"mun":"WILLIAMSPORT","nc":10,"ne":{"a":"41.2611","o":"-76.99012"},"o":"-76.99166","sw":{"a":"41.25891","o":"-76.9932"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.60996,41.259474],"type":"Point"},"properties":{"a":"41.259474","cty":"CLINTON","id":8875502,"mun":"GRUGAN TWP","nc":1,"o":"-77.60996"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.609247,41.259552],"type":"Point"},"properties":{"a":"41.259552","cty":"CLINTON","id":8875503,"mun":"GRUGAN TWP","nc":1,"o":"-77.609247"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.60991,41.258944],"type":"Point"},"properties":{"a":"41.258944","cty":"CLINTON","id":8875506,"mun":"GRUGAN TWP","nc":1,"o":"-77.60991"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.324002,40.066879],"type":"Point"},"properties":{"a":"40.066879","cty":"LANCASTER","id":8875508,"mun":"LANCASTER","nc":1,"o":"-76.324002"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.10046,41.27173],"type":"Point"},"properties":{"a":"41.27173","cty":"LYCOMING","hp":true,"id":8875510,"mun":"OLD LYCOMING TWP","nc":17,"ne":{"a":"41.2758","o":"-77.09658"},"o":"-77.10046","sw":{"a":"41.26765","o":"-77.10435"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.63991,40.75082],"type":"Point"},"properties":{"a":"40.75082","cty":"NORTHUMBERLAND","hp":true,"id":8875513,"mun":"WEST CAMERON TWP","nc":7,"ne":{"a":"40.75374","o":"-76.63816"},"o":"-76.63991","sw":{"a":"40.74789","o":"-76.64166"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.638384,40.747889],"type":"Point"},"properties":{"a":"40.747889","cty":"NORTHUMBERLAND","id":8875513,"mun":"WEST CAMERON TWP","nc":1,"o":"-76.638384"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.82579,40.320672],"type":"Point"},"properties":{"a":"40.320672","cty":"DAUPHIN","id":8875517,"mun":"LOWER PAXTON TWP","nc":2,"o":"-76.82579"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.480279,41.013156],"type":"Point"},"properties":{"a":"41.013156","cty":"MONROE","id":8875519,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.480279"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.705787,40.269464],"type":"Point"},"properties":{"a":"40.269464","cty":"DAUPHIN","id":8875523,"mun":"HUMMELSTOWN BORO","nc":5,"o":"-76.705787"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.374747,40.61099],"type":"Point"},"properties":{"a":"40.61099","cty":"NORTHAMPTON","id":8875524,"mun":"BETHLEHEM","nc":0,"o":"-75.374747"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.374747,40.61099],"type":"Point"},"properties":{"a":"40.61099","cty":"NORTHAMPTON","id":8875524,"mun":"BETHLEHEM","nc":0,"o":"-75.374747"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.387804,40.42693],"type":"Point"},"properties":{"a":"40.42693","cty":"BUCKS","id":8875529,"mun":"MILFORD TWP","nc":2,"o":"-75.387804"},"type":"Feature"}
 ]}
