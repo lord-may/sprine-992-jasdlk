@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.30383,45.077455],"type":"Point"},"properties":{"EstRest":"12/15/2026 5:00:00 PM","Outages":3,"cause":"Equipment Interruption","county":"FRANKLIN","crewstatus":"ONST ","customers":10,"hamlet":"CARRABASSETT VALLEY","incidentnumber":"004DBF","incidents":1,"level":"street","opco":"CMP","street":"RIDGE RD","town":"CARRABASSETT VALLEY"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.30383,45.077455],"type":"Point"},"properties":{"EstRest":"12/15/2026 5:00:00 PM","Outages":8,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.974509,43.958168],"type":"Point"},"properties":{"EstRest":"12/15/2026 4:30:00 PM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"ENRT ","customers":101,"hamlet":"TOPSHAM","incidentnumber":"004DBT","incidents":1,"level":"street","opco":"CMP","street":"MEADOW RD","town":"TOPSHAM"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.974509,43.958168],"type":"Point"},"properties":{"EstRest":"12/15/2026 4:30:00 PM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.30383,45.077455],"type":"Point"},"properties":{"EstRest":"12/15/2026 5:00:00 PM","Outages":8,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
