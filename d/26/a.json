@@ -1,3 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.486071,43.767263],"type":"Point"},"properties":{"comment":"Limited Access Island Outage. Restoration will be attempted when conditions permit. Estimated time of restoration is not yet available.","id":"597608","nbrOut":1,"timeOff":1797018881102},"type":"Feature"}
+{"geometry":{"coordinates":[-71.486071,43.767263],"type":"Point"},"properties":{"comment":"Limited Access Island Outage. Restoration will be attempted when conditions permit. Estimated time of restoration is not yet available.","id":"597608","nbrOut":1,"timeOff":1797018881102},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-71.666947,43.907838],[-71.659931,43.908699],[-71.613533,43.919506],[-71.605933,43.922955],[-71.604702,43.923867],[-71.604334,43.924754],[-71.612482,43.942343],[-71.652681,43.923997],[-71.666866,43.908595],[-71.666947,43.907838]]],"type":"Polygon"},{"coordinates":[-71.662087,43.908874],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"A crew has been assigned to the outage affecting your area. Estimated time of restoration is not yet available.","id":"597668","nbrOut":1,"timeOff":1797305773240},"type":"Feature"},
+{"geometry":{"coordinates":[-71.618024,43.933507],"type":"Point"},"properties":{"id":"597670","nbrOut":1,"timeOff":1797305878248},"type":"Feature"},
+{"geometry":{"coordinates":[-71.61223,43.938294],"type":"Point"},"properties":{"id":"597673","nbrOut":4,"timeOff":1797305894322},"type":"Feature"},
+{"geometry":{"coordinates":[-71.613084,43.920069],"type":"Point"},"properties":{"id":"597674","nbrOut":1,"timeOff":1797306047433},"type":"Feature"},
+{"geometry":{"coordinates":[-71.666866,43.908595],"type":"Point"},"properties":{"id":"597676","nbrOut":1,"timeOff":1797306198303},"type":"Feature"},
+{"geometry":{"coordinates":[-71.649043,43.921835],"type":"Point"},"properties":{"id":"597677","nbrOut":17,"timeOff":1797305799474},"type":"Feature"},
+{"geometry":{"coordinates":[-71.63087,43.92575],"type":"Point"},"properties":{"id":"597678","nbrOut":1,"timeOff":1797306335905},"type":"Feature"}
 ]}
