@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.228823,44.086438],"type":"Point"},"properties":{"EstRest":"12/15/2026 7:15:00 PM","Outages":6,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ENRT ","customers":99,"hamlet":"AUBURN","incidentnumber":"004DCX","incidents":1,"level":"street","opco":"CMP","street":"MILL ST","town":"AUBURN"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.228823,44.086438],"type":"Point"},"properties":{"EstRest":"12/15/2026 7:15:00 PM","Outages":6,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
