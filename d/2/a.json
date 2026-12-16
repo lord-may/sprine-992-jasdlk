@@ -1,10 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.94334,40.99876],"type":"Point"},"properties":{"cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569918","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.95241,40.99217],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"569933","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.98951,41.31368],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":3},"etr":"ETR-EXP","inc_id":"569727","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.11928,41.06175],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":2},"etr":"ETR-EXP","inc_id":"569806","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.12424,41.33647],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":2},"etr":"ETR-EXP","inc_id":"569902","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.16139,41.09794],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569904","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.19082,41.35035],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":2},"etr":"2026-12-16T00:24:21-0500","inc_id":"569934","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.20487,41.24025],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-15T23:09:31-0500","inc_id":"569926","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.22917,41.00654],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569853","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.28413,41.23812],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"569643","title":"Outage Information"},"type":"Feature"},

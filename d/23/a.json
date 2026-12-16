@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.528263,40.638186],"type":"Point"},"properties":{"a":"40.638186","cty":"SCHUYLKILL","id":8877757,"mun":"HEGINS TWP","nc":1,"o":"-76.528263"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.591285,40.636685],"type":"Point"},"properties":{"a":"40.636685","cty":"LEHIGH","id":8877785,"mun":"NORTH WHITEHALL TWP","nc":2,"o":"-75.591285"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.3512,40.11211],"type":"Point"},"properties":{"a":"40.11211","cty":"LANCASTER","hp":true,"id":8877786,"mun":"EAST HEMPFIELD TWP","nc":4,"ne":{"a":"40.11371","o":"-76.34886"},"o":"-76.3512","sw":{"a":"40.11051","o":"-76.35354"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.40284,40.66802],"type":"Point"},"properties":{"a":"40.66802","cty":"NORTHAMPTON","hp":true,"id":8877803,"mun":"HANOVER TWP","nc":15,"ne":{"a":"40.66895","o":"-75.40105"},"o":"-75.40284","sw":{"a":"40.66709","o":"-75.40462"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26902,41.11419],"type":"Point"},"properties":{"a":"41.11419","cty":"COLUMBIA","hp":true,"id":8877833,"mun":"BRIAR CREEK TWP","nc":17,"ne":{"a":"41.12623","o":"-76.25269"},"o":"-76.26902","sw":{"a":"41.10215","o":"-76.28534"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.809367,40.288885],"type":"Point"},"properties":{"a":"40.288885","cty":"DAUPHIN","id":8877845,"mun":"LOWER PAXTON TWP","nc":7,"o":"-76.809367"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.809367,40.288885],"type":"Point"},"properties":{"a":"40.288885","cty":"DAUPHIN","id":8877845,"mun":"LOWER PAXTON TWP","nc":7,"o":"-76.809367"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.400723,40.667462],"type":"Point"},"properties":{"a":"40.667462","cty":"NORTHAMPTON","id":8877846,"mun":"HANOVER TWP","nc":4,"o":"-75.400723"},"type":"Feature"}
 ]}
