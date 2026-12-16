@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-72.65783,44.143999],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":0,"county":"Washington","crew_name":",MONT-JOHNSON","customers_affected":12,"customers_affected_label":"12 Customers","device":"TRANSFORMER","has_etor":0,"incident_id":1027230,"status":"CREW_ASSIGNED","street":"CENTRAL ST","town":"Northfield","trouble":"OTHER"},"type":"Feature"}
+{"geometry":{"coordinates":[-73.235499,44.552052],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":0,"county":"Chittenden","crew_name":",COLC-HURLEY","customers_affected":470,"customers_affected_label":"470 Customers","device":"FUSE","etor":"2026-12-16T15:00-05:00","has_etor":1,"incident_id":1027245,"status":"CREW_ASSIGNED","street":"W LAKESHORE DR","town":"Colchester","trouble":"NO_POWER"},"type":"Feature"}
 ]}

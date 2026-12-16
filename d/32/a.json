@@ -3,5 +3,5 @@
 {"geometry":{"coordinates":[-77.008042,41.544856],"type":"Point"},"properties":{"cause":"TREE CONTACT - IN ROW ","crewAssigned":true,"estimateTime":1797440400000,"id":"375630","nbrOut":76,"planned":true,"timeOff":1797432922000},"type":"Feature"},
 {"geometry":{"coordinates":[-77.818744,41.996052],"type":"Point"},"properties":{"cause":"PLANNED","crewAssigned":true,"id":"375637","nbrOut":1,"planned":false,"timeOff":1797431362000},"type":"Feature"},
 {"geometry":{"coordinates":[-77.411305,41.359795],"type":"Point"},"properties":{"crewAssigned":true,"id":"375641","nbrOut":8,"planned":false,"timeOff":1797431405000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.745859,41.865505],"type":"Point"},"properties":{"cause":"PLANNED","crewAssigned":false,"id":"375646","nbrOut":1,"planned":false,"timeOff":1797432820000},"type":"Feature"}
+{"geometry":{"coordinates":[-76.745859,41.865505],"type":"Point"},"properties":{"cause":"PLANNED","crewAssigned":true,"id":"375646","nbrOut":1,"planned":false,"timeOff":1797432820000},"type":"Feature"}
 ]}
