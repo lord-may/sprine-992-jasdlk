@@ -1,12 +1,10 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.591285,40.636685],"type":"Point"},"properties":{"a":"40.636685","cty":"LEHIGH","id":8877785,"mun":"NORTH WHITEHALL TWP","nc":2,"o":"-75.591285"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.3512,40.11211],"type":"Point"},"properties":{"a":"40.11211","cty":"LANCASTER","hp":true,"id":8877786,"mun":"EAST HEMPFIELD TWP","nc":4,"ne":{"a":"40.11371","o":"-76.34886"},"o":"-76.3512","sw":{"a":"40.11051","o":"-76.35354"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.40284,40.66802],"type":"Point"},"properties":{"a":"40.66802","cty":"NORTHAMPTON","hp":true,"id":8877803,"mun":"HANOVER TWP","nc":15,"ne":{"a":"40.66895","o":"-75.40105"},"o":"-75.40284","sw":{"a":"40.66709","o":"-75.40462"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26902,41.11419],"type":"Point"},"properties":{"a":"41.11419","cty":"COLUMBIA","hp":true,"id":8877833,"mun":"BRIAR CREEK TWP","nc":17,"ne":{"a":"41.12623","o":"-76.25269"},"o":"-76.26902","sw":{"a":"41.10215","o":"-76.28534"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.809367,40.288885],"type":"Point"},"properties":{"a":"40.288885","cty":"DAUPHIN","id":8877845,"mun":"LOWER PAXTON TWP","nc":7,"o":"-76.809367"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.1592,41.74702],"type":"Point"},"properties":{"a":"41.74702","cty":"WAYNE","hp":true,"id":8877857,"mun":"LEBANON TWP","nc":536,"ne":{"a":"41.77707","o":"-75.09067"},"o":"-75.1592","sw":{"a":"41.71697","o":"-75.22774"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.55146,40.48154],"type":"Point"},"properties":{"a":"40.48154","cty":"LEHIGH","hp":true,"id":8877860,"mun":"UPPER MILFORD TWP","nc":22,"ne":{"a":"40.48517","o":"-75.54807"},"o":"-75.55146","sw":{"a":"40.47792","o":"-75.55486"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.297905,40.652507],"type":"Point"},"properties":{"a":"40.652507","cty":"NORTHAMPTON","id":8877864,"mun":"BETHLEHEM TWP","nc":7,"o":"-75.297905"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30879,40.55657],"type":"Point"},"properties":{"a":"40.55657","cty":"NORTHAMPTON","hp":true,"id":8877866,"mun":"LOWER SAUCON TWP","nc":65,"ne":{"a":"40.56271","o":"-75.29544"},"o":"-75.30879","sw":{"a":"40.55043","o":"-75.32214"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.48518,39.95633],"type":"Point"},"properties":{"a":"39.95633","cty":"YORK","hp":true,"id":8877868,"mun":"LOWER WINDSOR TWP","nc":62,"ne":{"a":"39.96112","o":"-76.47812"},"o":"-76.48518","sw":{"a":"39.95154","o":"-76.49224"}},"type":"Feature"}
 ]}
