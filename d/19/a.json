@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.48622,44.556302],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:15:00 AM","Outages":33,"cause":"","county":"CLINTON","crewstatus":"ONST ","customers":34,"hamlet":"PERU","incidentnumber":"011WMW","incidents":1,"level":"street","opco":"NYSEG","street":"SULLIVAN RD","town":"PERU T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.48679,44.565531],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:15:00 AM","Outages":320,"county":"CLINTON","customers":28765,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.61197,41.383999],"type":"Point"},"properties":{"EstRest":"12/16/2026 10:00:00 AM","Outages":4,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":79,"hamlet":"BREWSTER","incidentnumber":"011WN7","incidents":1,"level":"street","opco":"NYSEG","street":"ALLVIEW AVE","town":"SOUTHEAST T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.61197,41.383999],"type":"Point"},"properties":{"EstRest":"12/16/2026 10:00:00 AM","Outages":4,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.689231,41.241153],"type":"Point"},"properties":{"EstRest":"12/16/2026 8:25:00 AM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"DISP ","customers":126,"hamlet":"BEDFORD HILLS","incidentnumber":"011WMT","incidents":1,"level":"street","opco":"NYSEG","street":"ADAMS ST","town":"BEDFORD T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.689231,41.241153],"type":"Point"},"properties":{"EstRest":"12/16/2026 8:25:00 AM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
