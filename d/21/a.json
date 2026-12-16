@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.683223,43.815461],"type":"Point"},"properties":{"EstRest":"12/16/2026 6:00:00 PM","Outages":26,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.683965,43.814773],"type":"Point"},"properties":{"EstRest":"12/16/2026 6:00:00 PM","Outages":14,"cause":"","county":"LINCOLN","crewstatus":"ENRT ","customers":41,"hamlet":"SOUTHPORT","incidentnumber":"004DKI","incidents":1,"level":"street","opco":"CMP","street":"PRATTS ISLAND RD","town":"SOUTHPORT"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.232347,44.971369],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:15:00 PM","Outages":1,"cause":"","county":"PENOBSCOT","crewstatus":"DISP ","customers":43,"hamlet":"CORINNA","incidentnumber":"004DK4","incidents":1,"level":"street","opco":"CMP","street":"BOND RD","town":"CORINNA"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.232347,44.971369],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:15:00 PM","Outages":1,"county":"PENOBSCOT","customers":15475,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.741343,43.120818],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:30:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":63,"hamlet":"KITTERY","incidentnumber":"004DK2","incidents":1,"level":"street","opco":"CMP","street":"WILSON RD","town":"KITTERY"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.741343,43.120818],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:30:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
