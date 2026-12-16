@@ -23,7 +23,6 @@
 {"geometry":{"coordinates":[-75.34141,40.450965],"type":"Point"},"properties":{"a":"40.450965","cty":"BUCKS","id":8878459,"mun":"RICHLAND TWP","nc":9,"o":"-75.34141"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.44984,41.12504],"type":"Point"},"properties":{"a":"41.12504","cty":"CLINTON","hp":true,"id":8878474,"mun":"LOCK HAVEN","nc":40,"ne":{"a":"41.12927","o":"-77.44727"},"o":"-77.44984","sw":{"a":"41.12081","o":"-77.45242"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.56236,41.73712],"type":"Point"},"properties":{"a":"41.73712","cty":"SUSQUEHANNA","hp":true,"id":8878484,"mun":"HERRICK TWP","nc":78,"ne":{"a":"41.74629","o":"-75.54949"},"o":"-75.56236","sw":{"a":"41.72795","o":"-75.57523"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.45443,41.133376],"type":"Point"},"properties":{"a":"41.133376","cty":"CLINTON","id":8878501,"mun":"LOCK HAVEN","nc":3,"o":"-77.45443"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.098835,41.758081],"type":"Point"},"properties":{"a":"41.758081","cty":"WAYNE","id":8878506,"mun":"DAMASCUS TWP","nc":1,"o":"-75.098835"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47046,41.03247],"type":"Point"},"properties":{"a":"41.03247","cty":"COLUMBIA","hp":true,"id":8878517,"mun":"MOUNT PLEASANT TWP","nc":27,"ne":{"a":"41.0344","o":"-76.46622"},"o":"-76.47046","sw":{"a":"41.03053","o":"-76.47469"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.585491,40.846567],"type":"Point"},"properties":{"a":"40.846567","cty":"NORTHUMBERLAND","id":8878518,"mun":"SHAMOKIN TWP","nc":1,"o":"-76.585491"},"type":"Feature"},
@@ -49,5 +48,10 @@
 {"geometry":{"coordinates":[-75.408546,41.116002],"type":"Point"},"properties":{"a":"41.116002","cty":"MONROE","id":8878657,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.408546"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.467816,41.03786],"type":"Point"},"properties":{"a":"41.03786","cty":"COLUMBIA","id":8878658,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-76.467816"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.466414,41.041],"type":"Point"},"properties":{"a":"41.041","cty":"COLUMBIA","id":8878660,"mun":"MOUNT PLEASANT TWP","nc":2,"o":"-76.466414"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.55124,41.34883],"type":"Point"},"properties":{"a":"41.34883","cty":"LACKAWANNA","hp":true,"id":8878664,"mun":"MOSCOW BORO","nc":30,"ne":{"a":"41.35869","o":"-75.54184"},"o":"-75.55124","sw":{"a":"41.33898","o":"-75.56064"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.55124,41.34883],"type":"Point"},"properties":{"a":"41.34883","cty":"LACKAWANNA","hp":true,"id":8878664,"mun":"MOSCOW BORO","nc":30,"ne":{"a":"41.35869","o":"-75.54184"},"o":"-75.55124","sw":{"a":"41.33898","o":"-75.56064"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.189116,40.994297],"type":"Point"},"properties":{"a":"40.994297","cty":"MONROE","id":8878666,"mun":"STROUDSBURG BORO","nc":9,"o":"-75.189116"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.75388,41.18831],"type":"Point"},"properties":{"a":"41.18831","cty":"LUZERNE","hp":true,"id":8878675,"mun":"BEAR CREEK TWP","nc":197,"ne":{"a":"41.21452","o":"-75.7432"},"o":"-75.75388","sw":{"a":"41.16211","o":"-75.76456"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.292426,40.585657],"type":"Point"},"properties":{"a":"40.585657","cty":"NORTHAMPTON","id":8878678,"mun":"LOWER SAUCON TWP","nc":10,"o":"-75.292426"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.79575,41.46706],"type":"Point"},"properties":{"a":"41.46706","cty":"LACKAWANNA","hp":true,"id":8878682,"mun":"NEWTON TWP","nc":23,"ne":{"a":"41.47101","o":"-75.78939"},"o":"-75.79575","sw":{"a":"41.46312","o":"-75.80212"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.005684,40.256772],"type":"Point"},"properties":{"a":"40.256772","cty":"CUMBERLAND","id":8878683,"mun":"HAMPDEN TWP","nc":13,"o":"-77.005684"},"type":"Feature"}
 ]}

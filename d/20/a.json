@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.180092,42.880201],"type":"Point"},"properties":{"EstRest":"12/16/2026 7:00:00 PM","Outages":6,"cause":"","county":"ONTARIO","crewstatus":"     ","customers":75,"hamlet":"CANANDAIGUA","incidentnumber":"011X1E","incidents":1,"level":"street","opco":"RGE","street":"COUNTY RD 47","town":"HOPEWELL"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.180092,42.880201],"type":"Point"},"properties":{"EstRest":"12/16/2026 7:00:00 PM","Outages":6,"cause":"","county":"ONTARIO","crewstatus":"DISP ","customers":75,"hamlet":"CANANDAIGUA","incidentnumber":"011X1E","incidents":1,"level":"street","opco":"RGE","street":"COUNTY RD 47","town":"HOPEWELL"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.180092,42.880201],"type":"Point"},"properties":{"EstRest":"12/16/2026 7:00:00 PM","Outages":6,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.257604,43.173196],"type":"Point"},"properties":{"EstRest":"12/16/2026 7:30:00 PM","Outages":17,"county":"WAYNE","customers":26811,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
