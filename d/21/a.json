@@ -1,7 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.340128,44.074826],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:00:00 PM","Outages":5,"cause":"Equipment Interruption","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":56,"hamlet":"POLAND","incidentnumber":"004DHF","incidents":1,"level":"street","opco":"CMP","street":"HARRIS HILL RD","town":"POLAND"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.340128,44.074826],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:00:00 PM","Outages":5,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.505861,43.89213],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:15:00 AM","Outages":40,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.08487,43.881789],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:15:00 AM","Outages":29,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.085173,43.883428],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:15:00 AM","Outages":16,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":16,"hamlet":"FREEPORT","incidentnumber":"004DH3","incidents":1,"level":"street","opco":"CMP","street":"ACORN RIDGE RD","town":"FREEPORT"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.514429,43.903176],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:00:00 AM","Outages":36,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.899166,43.35325],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:30:00 AM","Outages":40,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
