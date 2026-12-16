@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.683223,43.815461],"type":"Point"},"properties":{"EstRest":"12/16/2026 6:00:00 PM","Outages":26,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.683965,43.814773],"type":"Point"},"properties":{"EstRest":"12/16/2026 6:00:00 PM","Outages":14,"cause":"","county":"LINCOLN","crewstatus":"ENRT ","customers":41,"hamlet":"SOUTHPORT","incidentnumber":"004DKI","incidents":1,"level":"street","opco":"CMP","street":"PRATTS ISLAND RD","town":"SOUTHPORT"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.741343,43.120818],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:30:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":63,"hamlet":"KITTERY","incidentnumber":"004DK2","incidents":1,"level":"street","opco":"CMP","street":"WILSON RD","town":"KITTERY"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.741343,43.120818],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:30:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.536321,44.090709],"type":"Point"},"properties":{"EstRest":"","Outages":24,"cause":"","county":"OXFORD","crewstatus":"     ","customers":94,"hamlet":"OTISFIELD","incidentnumber":"004DKU","incidents":1,"level":"street","opco":"CMP","street":"STATE ROUTE 121","town":"OTISFIELD"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.547256,44.074883],"type":"Point"},"properties":{"EstRest":"","Outages":61,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.410826,43.46987],"type":"Point"},"properties":{"EstRest":"12/16/2026 5:30:00 PM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
