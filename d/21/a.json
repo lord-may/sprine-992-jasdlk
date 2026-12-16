@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-70.340128,44.074826],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:00:00 PM","Outages":5,"cause":"","county":"ANDROSCOGGIN","crewstatus":"     ","customers":56,"hamlet":"POLAND","incidentnumber":"004DHF","incidents":1,"level":"street","opco":"CMP","street":"HARRIS HILL RD","town":"POLAND"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.340128,44.074826],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:00:00 PM","Outages":5,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.505861,43.89213],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:15:00 AM","Outages":40,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.982374,44.441267],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:30:00 AM","Outages":1,"cause":"Tree","county":"KENNEBEC","crewstatus":"CMPL ","customers":5,"hamlet":"MOUNT VERNON","incidentnumber":"004DG6","incidents":1,"level":"street","opco":"CMP","street":"N FIVE SEASONS RD","town":"MOUNT VERNON"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.982374,44.441267],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:30:00 AM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.514429,43.903176],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:00:00 AM","Outages":36,"county":"LINCOLN","customers":29109,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.892247,43.349127],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:30:00 AM","Outages":40,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.899166,43.35325],"type":"Point"},"properties":{"EstRest":"12/16/2026 11:30:00 AM","Outages":40,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
