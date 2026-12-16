@@ -2,9 +2,7 @@
 {"geometry":{"coordinates":[-76.29378,39.805366],"type":"Point"},"properties":{"a":"39.805366","cty":"LANCASTER","id":8877895,"mun":"DRUMORE TWP","nc":2,"o":"-76.29378"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.3105,40.52452],"type":"Point"},"properties":{"a":"40.52452","cty":"BUCKS","hp":true,"id":8877907,"mun":"SPRINGFIELD TWP","nc":104,"ne":{"a":"40.53153","o":"-75.29479"},"o":"-75.3105","sw":{"a":"40.51751","o":"-75.32621"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.299222,40.330513],"type":"Point"},"properties":{"a":"40.330513","cty":"BUCKS","id":8877918,"mun":"HILLTOWN TWP","nc":1,"o":"-75.299222"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.990175,40.252079],"type":"Point"},"properties":{"a":"40.252079","cty":"CUMBERLAND","id":8877920,"mun":"HAMPDEN TWP","nc":4,"o":"-76.990175"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.78273,40.796739],"type":"Point"},"properties":{"a":"40.796739","cty":"CARBON","id":8877926,"mun":"MAHONING TWP","nc":1,"o":"-75.78273"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.974042,39.948255],"type":"Point"},"properties":{"a":"39.948255","cty":"CHESTER","id":8877937,"mun":"ATGLEN BORO","nc":19,"o":"-75.974042"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.007512,40.236579],"type":"Point"},"properties":{"a":"40.236579","cty":"CUMBERLAND","id":8877940,"mun":"SILVER SPRING TWP","nc":14,"o":"-77.007512"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.050521,41.459603],"type":"Point"},"properties":{"a":"41.459603","cty":"PIKE","id":8877946,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.050521"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.225077,39.749699],"type":"Point"},"properties":{"a":"39.749699","cty":"LANCASTER","id":8877958,"mun":"FULTON TWP","nc":8,"o":"-76.225077"},"type":"Feature"},
@@ -24,5 +22,9 @@
 {"geometry":{"coordinates":[-76.54827,41.15761],"type":"Point"},"properties":{"a":"41.15761","cty":"COLUMBIA","hp":true,"id":8878020,"mun":"PINE TWP","nc":17,"ne":{"a":"41.16167","o":"-76.53925"},"o":"-76.54827","sw":{"a":"41.15355","o":"-76.5573"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.067172,40.80493],"type":"Point"},"properties":{"a":"40.80493","cty":"SCHUYLKILL","id":8878024,"mun":"RYAN TWP","nc":2,"o":"-76.067172"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.609189,41.458718],"type":"Point"},"properties":{"a":"41.458718","cty":"LACKAWANNA","id":8878029,"mun":"THROOP BORO","nc":7,"o":"-75.609189"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.630015,40.541842],"type":"Point"},"properties":{"a":"40.541842","cty":"LEHIGH","id":8878031,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.630015"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.630015,40.541842],"type":"Point"},"properties":{"a":"40.541842","cty":"LEHIGH","id":8878031,"mun":"UPPER MACUNGIE TWP","nc":8,"o":"-75.630015"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.29116,40.545965],"type":"Point"},"properties":{"a":"40.545965","cty":"SCHUYLKILL","id":8878034,"mun":"WASHINGTON TWP","nc":2,"o":"-76.29116"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.577698,40.97378],"type":"Point"},"properties":{"a":"40.97378","cty":"MONTOUR","id":8878037,"mun":"MAHONING TWP","nc":1,"o":"-76.577698"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.683131,41.413002],"type":"Point"},"properties":{"a":"41.413002","cty":"LACKAWANNA","id":8878041,"mun":"SCRANTON","nc":1,"o":"-75.683131"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.716078,40.26154],"type":"Point"},"properties":{"a":"40.26154","cty":"DAUPHIN","id":8878042,"mun":"HUMMELSTOWN BORO","nc":3,"o":"-76.716078"},"type":"Feature"}
 ]}

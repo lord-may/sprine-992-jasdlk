@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-77.615784,43.06793],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:15:00 PM","Outages":3,"cause":"System Upgrade","county":"MONROE","crewstatus":"ONST ","customers":190,"hamlet":"ROCHESTER","incidentnumber":"011WOG","incidents":1,"level":"street","opco":"RGE","street":"CALKINS RD","town":"HENRIETTA"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.615784,43.06793],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:15:00 PM","Outages":3,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
