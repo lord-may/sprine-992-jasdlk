@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-72.273588,43.273451],"type":"Point"},"properties":{"comment":"There is a crew enroute with a new transformer to the outage affecting your area. Estimated time of restoration is not yet available.","id":"597812","nbrOut":1,"timeOff":1797442347943},"type":"Feature"}
+{"geometry":{"coordinates":[-72.273588,43.273451],"type":"Point"},"properties":{"comment":"There is a crew enroute with a new transformer to the outage affecting your area. Estimated time of restoration is not yet available.","id":"597812","nbrOut":1,"timeOff":1797442347943},"type":"Feature"},
+{"geometry":{"coordinates":[-71.721798,43.606957],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"597814","nbrOut":1,"timeOff":1797449114943},"type":"Feature"},
+{"geometry":{"coordinates":[-71.590338,43.64291],"type":"Point"},"properties":{"id":"597815","nbrOut":1,"timeOff":1797449430068},"type":"Feature"}
 ]}
