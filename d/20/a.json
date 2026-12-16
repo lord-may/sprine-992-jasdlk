@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.615784,43.06793],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:15:00 PM","Outages":3,"cause":"System Upgrade","county":"MONROE","crewstatus":"ONST ","customers":190,"hamlet":"ROCHESTER","incidentnumber":"011WOG","incidents":1,"level":"street","opco":"RGE","street":"CALKINS RD","town":"HENRIETTA"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.615784,43.06793],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:15:00 PM","Outages":3,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.497046,43.24221],"type":"Point"},"properties":{"EstRest":"12/16/2026 4:00:00 PM","Outages":7,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.287199,43.273344],"type":"Point"},"properties":{"EstRest":"12/16/2026 2:00:00 PM","Outages":2,"cause":"System Upgrade","county":"WAYNE","crewstatus":"DISP ","customers":243,"hamlet":"ONTARIO","incidentnumber":"011WPD","incidents":1,"level":"street","opco":"RGE","street":"LAKE RD","town":"ONTARIO"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.287199,43.273344],"type":"Point"},"properties":{"EstRest":"12/16/2026 2:00:00 PM","Outages":2,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
