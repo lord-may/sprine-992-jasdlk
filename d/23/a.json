@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.22083,40.2593],"type":"Point"},"properties":{"a":"40.2593","cty":"LANCASTER","hp":true,"id":8875754,"mun":"CLAY TWP","nc":37,"ne":{"a":"40.26202","o":"-76.21759"},"o":"-76.22083","sw":{"a":"40.25657","o":"-76.22406"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.527352,41.22339],"type":"Point"},"properties":{"a":"41.22339","cty":"LYCOMING","id":8877250,"mun":"JORDAN TWP","nc":1,"o":"-76.527352"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.528263,40.638186],"type":"Point"},"properties":{"a":"40.638186","cty":"SCHUYLKILL","id":8877757,"mun":"HEGINS TWP","nc":1,"o":"-76.528263"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.9514,40.74278],"type":"Point"},"properties":{"a":"40.74278","cty":"SNYDER","hp":true,"id":8877765,"mun":"WASHINGTON TWP","nc":62,"ne":{"a":"40.75328","o":"-76.92309"},"o":"-76.9514","sw":{"a":"40.73229","o":"-76.97972"}},"type":"Feature"},
@@ -9,6 +8,6 @@
 {"geometry":{"coordinates":[-76.058651,40.156116],"type":"Point"},"properties":{"a":"40.156116","cty":"LANCASTER","id":8877789,"mun":"EAST EARL TWP","nc":1,"o":"-76.058651"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.804444,40.270387],"type":"Point"},"properties":{"a":"40.270387","cty":"DAUPHIN","id":8877794,"mun":"LOWER PAXTON TWP","nc":5,"o":"-76.804444"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.9815,40.63021],"type":"Point"},"properties":{"a":"40.63021","cty":"JUNIATA","hp":true,"id":8877798,"mun":"SUSQUEHANNA TWP","nc":15,"ne":{"a":"40.63171","o":"-76.97281"},"o":"-76.9815","sw":{"a":"40.62871","o":"-76.99019"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.560094,40.788092],"type":"Point"},"properties":{"a":"40.788092","cty":"NORTHUMBERLAND","id":8877801,"mun":"COAL TWP","nc":26,"o":"-76.560094"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.401889,40.667088],"type":"Point"},"properties":{"a":"40.667088","cty":"NORTHAMPTON","id":8877803,"mun":"HANOVER TWP","nc":3,"o":"-75.401889"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.401889,40.667088],"type":"Point"},"properties":{"a":"40.667088","cty":"NORTHAMPTON","id":8877803,"mun":"HANOVER TWP","nc":3,"o":"-75.401889"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.17399,40.54214],"type":"Point"},"properties":{"a":"40.54214","cty":"PERRY","hp":true,"id":8877810,"mun":"BUFFALO TWP","nc":818,"ne":{"a":"40.57691","o":"-76.98079"},"o":"-77.17399","sw":{"a":"40.50736","o":"-77.36718"}},"type":"Feature"}
 ]}
