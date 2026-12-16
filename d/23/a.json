@@ -4,7 +4,8 @@
 {"geometry":{"coordinates":[-75.18582,41.76616],"type":"Point"},"properties":{"a":"41.76616","cty":"WAYNE","hp":true,"id":8877857,"mun":"DAMASCUS TWP","nc":62,"ne":{"a":"41.77511","o":"-75.17181"},"o":"-75.18582","sw":{"a":"41.75722","o":"-75.19983"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.55146,40.48154],"type":"Point"},"properties":{"a":"40.48154","cty":"LEHIGH","hp":true,"id":8877860,"mun":"UPPER MILFORD TWP","nc":22,"ne":{"a":"40.48517","o":"-75.54807"},"o":"-75.55146","sw":{"a":"40.47792","o":"-75.55486"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30879,40.55657],"type":"Point"},"properties":{"a":"40.55657","cty":"NORTHAMPTON","hp":true,"id":8877866,"mun":"LOWER SAUCON TWP","nc":65,"ne":{"a":"40.56271","o":"-75.29544"},"o":"-75.30879","sw":{"a":"40.55043","o":"-75.32214"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.48518,39.95633],"type":"Point"},"properties":{"a":"39.95633","cty":"YORK","hp":true,"id":8877868,"mun":"LOWER WINDSOR TWP","nc":62,"ne":{"a":"39.96112","o":"-76.47812"},"o":"-76.48518","sw":{"a":"39.95154","o":"-76.49224"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.480339,39.955456],"type":"Point"},"properties":{"a":"39.955456","cty":"YORK","id":8877868,"mun":"LOWER WINDSOR TWP","nc":1,"o":"-76.480339"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.66633,40.84865],"type":"Point"},"properties":{"a":"40.84865","cty":"NORTHUMBERLAND","hp":true,"id":8877879,"mun":"SNYDERTOWN BORO","nc":343,"ne":{"a":"40.87129","o":"-76.63545"},"o":"-76.66633","sw":{"a":"40.82602","o":"-76.69721"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.952084,40.855528],"type":"Point"},"properties":{"a":"40.855528","cty":"SNYDER","id":8877882,"mun":"JACKSON TWP","nc":1,"o":"-76.952084"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.952084,40.855528],"type":"Point"},"properties":{"a":"40.855528","cty":"SNYDER","id":8877882,"mun":"JACKSON TWP","nc":1,"o":"-76.952084"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.174702,41.382297],"type":"Point"},"properties":{"a":"41.382297","cty":"PIKE","id":8877883,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.174702"},"type":"Feature"}
 ]}
