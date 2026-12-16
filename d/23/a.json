@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.3512,40.11211],"type":"Point"},"properties":{"a":"40.11211","cty":"LANCASTER","hp":true,"id":8877786,"mun":"EAST HEMPFIELD TWP","nc":4,"ne":{"a":"40.11371","o":"-76.34886"},"o":"-76.3512","sw":{"a":"40.11051","o":"-76.35354"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26902,41.11419],"type":"Point"},"properties":{"a":"41.11419","cty":"COLUMBIA","hp":true,"id":8877833,"mun":"BRIAR CREEK TWP","nc":17,"ne":{"a":"41.12623","o":"-76.25269"},"o":"-76.26902","sw":{"a":"41.10215","o":"-76.28534"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.55146,40.48154],"type":"Point"},"properties":{"a":"40.48154","cty":"LEHIGH","hp":true,"id":8877860,"mun":"UPPER MILFORD TWP","nc":22,"ne":{"a":"40.48517","o":"-75.54807"},"o":"-75.55146","sw":{"a":"40.47792","o":"-75.55486"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30879,40.55657],"type":"Point"},"properties":{"a":"40.55657","cty":"NORTHAMPTON","hp":true,"id":8877866,"mun":"LOWER SAUCON TWP","nc":65,"ne":{"a":"40.56271","o":"-75.29544"},"o":"-75.30879","sw":{"a":"40.55043","o":"-75.32214"}},"type":"Feature"},
@@ -8,5 +7,7 @@
 {"geometry":{"coordinates":[-76.952084,40.855528],"type":"Point"},"properties":{"a":"40.855528","cty":"SNYDER","id":8877882,"mun":"JACKSON TWP","nc":1,"o":"-76.952084"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.37659,40.52271],"type":"Point"},"properties":{"a":"40.52271","cty":"JUNIATA","hp":true,"id":8877887,"mun":"TURBETT TWP","nc":16,"ne":{"a":"40.52589","o":"-77.36836"},"o":"-77.37659","sw":{"a":"40.51952","o":"-77.38481"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.371825,41.173663],"type":"Point"},"properties":{"a":"41.173663","cty":"CLINTON","id":8877891,"mun":"DUNNSTABLE TWP","nc":4,"o":"-77.371825"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.29378,39.805366],"type":"Point"},"properties":{"a":"39.805366","cty":"LANCASTER","id":8877895,"mun":"DRUMORE TWP","nc":2,"o":"-76.29378"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.29378,39.805366],"type":"Point"},"properties":{"a":"39.805366","cty":"LANCASTER","id":8877895,"mun":"DRUMORE TWP","nc":2,"o":"-76.29378"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.55359,40.79315],"type":"Point"},"properties":{"a":"40.79315","cty":"NORTHAMPTON","hp":true,"id":8877896,"mun":"LEHIGH TWP","nc":34,"ne":{"a":"40.79658","o":"-75.55023"},"o":"-75.55359","sw":{"a":"40.78971","o":"-75.55695"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.174702,41.382297],"type":"Point"},"properties":{"a":"41.382297","cty":"PIKE","id":8877898,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.174702"},"type":"Feature"}
 ]}
