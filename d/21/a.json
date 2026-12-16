@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.259466,44.107274],"type":"Point"},"properties":{"EstRest":"12/15/2026 11:00:00 PM","Outages":12,"cause":"","county":"ANDROSCOGGIN","crewstatus":"ONST ","customers":42,"hamlet":"AUBURN","incidentnumber":"004DDJ","incidents":1,"level":"street","opco":"CMP","street":"COLONIAL WAY","town":"AUBURN"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.259466,44.107274],"type":"Point"},"properties":{"EstRest":"12/15/2026 11:00:00 PM","Outages":12,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.983814,44.321098],"type":"Point"},"properties":{"EstRest":"12/15/2026 11:45:00 PM","Outages":32,"cause":"","county":"KENNEBEC","crewstatus":"ONST ","customers":32,"hamlet":"WINTHROP","incidentnumber":"004DDQ","incidents":1,"level":"street","opco":"CMP","street":"SQUIRE CT","town":"WINTHROP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.983814,44.321098],"type":"Point"},"properties":{"EstRest":"12/15/2026 11:45:00 PM","Outages":32,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.956418,43.695258],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:30:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":5,"hamlet":"PARSONSFIELD","incidentnumber":"004DDT","incidents":1,"level":"street","opco":"CMP","street":"LOMBARD HILL RD","town":"PARSONSFIELD"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.956418,43.695258],"type":"Point"},"properties":{"EstRest":"12/16/2026 12:30:00 AM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
