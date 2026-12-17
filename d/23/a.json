@@ -15,7 +15,6 @@
 {"geometry":{"coordinates":[-76.615438,41.004596],"type":"Point"},"properties":{"a":"41.004596","cty":"MONTOUR","id":8878963,"mun":"VALLEY TWP","nc":10,"o":"-76.615438"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.196178,40.647425],"type":"Point"},"properties":{"a":"40.647425","cty":"SCHUYLKILL","id":8878964,"mun":"NORTH MANHEIM TWP","nc":1,"o":"-76.196178"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.40463,40.59709],"type":"Point"},"properties":{"a":"40.59709","cty":"LEHIGH","hp":true,"id":8878965,"mun":"FOUNTAIN HILL BORO","nc":22,"ne":{"a":"40.59788","o":"-75.40444"},"o":"-75.40463","sw":{"a":"40.5963","o":"-75.40481"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.588277,40.640527],"type":"Point"},"properties":{"a":"40.640527","cty":"LEHIGH","id":8878966,"mun":"NORTH WHITEHALL TWP","nc":16,"o":"-75.588277"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982148,40.963014],"type":"Point"},"properties":{"a":"40.963014","cty":"LUZERNE","id":8878967,"mun":"HAZLETON","nc":15,"o":"-75.982148"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.693246,40.862779],"type":"Point"},"properties":{"a":"40.862779","cty":"NORTHUMBERLAND","id":8878975,"mun":"SNYDERTOWN BORO","nc":2,"o":"-76.693246"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.466057,40.996804],"type":"Point"},"properties":{"a":"40.996804","cty":"COLUMBIA","id":8878976,"mun":"BLOOMSBURG","nc":3,"o":"-76.466057"},"type":"Feature"},
@@ -41,8 +40,5 @@
 {"geometry":{"coordinates":[-75.332849,40.517732],"type":"Point"},"properties":{"a":"40.517732","cty":"BUCKS","id":8879027,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.332849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.21667,41.34209],"type":"Point"},"properties":{"a":"41.34209","cty":"PIKE","hp":true,"id":8879031,"mun":"PALMYRA TWP","nc":235,"ne":{"a":"41.35631","o":"-75.19119"},"o":"-75.21667","sw":{"a":"41.32788","o":"-75.24215"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.155841,40.992182],"type":"Point"},"properties":{"a":"40.992182","cty":"LUZERNE","id":8879032,"mun":"BLACK CREEK TWP","nc":1,"o":"-76.155841"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.317938,40.03256],"type":"Point"},"properties":{"a":"40.03256","cty":"LANCASTER","id":8879037,"mun":"LANCASTER","nc":1,"o":"-76.317938"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.234628,40.737314],"type":"Point"},"properties":{"a":"40.737314","cty":"SNYDER","id":8879039,"mun":"SPRING TWP","nc":2,"o":"-77.234628"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.185716,40.781352],"type":"Point"},"properties":{"a":"40.781352","cty":"NORTHAMPTON","id":8879040,"mun":"LOWER MOUNT BETHEL TWP","nc":3,"o":"-75.185716"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.726748,41.482196],"type":"Point"},"properties":{"a":"41.482196","cty":"LACKAWANNA","id":8879044,"mun":"SOUTH ABINGTON TWP","nc":3,"o":"-75.726748"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.234628,40.737314],"type":"Point"},"properties":{"a":"40.737314","cty":"SNYDER","id":8879039,"mun":"SPRING TWP","nc":2,"o":"-77.234628"},"type":"Feature"}
 ]}
