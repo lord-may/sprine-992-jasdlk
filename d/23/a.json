@@ -7,14 +7,11 @@
 {"geometry":{"coordinates":[-74.94669,41.47234],"type":"Point"},"properties":{"a":"41.47234","cty":"PIKE","hp":true,"id":8878878,"mun":"SHOHOLA TWP","nc":5,"ne":{"a":"41.47698","o":"-74.94233"},"o":"-74.94669","sw":{"a":"41.46771","o":"-74.95105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.06003,39.7854],"type":"Point"},"properties":{"a":"39.7854","cty":"LANCASTER","hp":true,"id":8878892,"mun":"LITTLE BRITAIN TWP","nc":93,"ne":{"a":"39.79462","o":"-76.04673"},"o":"-76.06003","sw":{"a":"39.77618","o":"-76.07332"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.045076,41.317885],"type":"Point"},"properties":{"a":"41.317885","cty":"PIKE","id":8878893,"mun":"BLOOMING GROVE TWP","nc":4,"o":"-75.045076"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.103087,40.481379],"type":"Point"},"properties":{"a":"40.481379","cty":"PERRY","id":8878914,"mun":"MILLER TWP","nc":2,"o":"-77.103087"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.535151,40.539102],"type":"Point"},"properties":{"a":"40.539102","cty":"LEHIGH","id":8878920,"mun":"LOWER MACUNGIE TWP","nc":7,"o":"-75.535151"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.06797,41.51617],"type":"Point"},"properties":{"a":"41.51617","cty":"PIKE","hp":true,"id":8878923,"mun":"LACKAWAXEN TWP","nc":111,"ne":{"a":"41.52039","o":"-75.06084"},"o":"-75.06797","sw":{"a":"41.51194","o":"-75.07509"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.531879,41.295101],"type":"Point"},"properties":{"a":"41.295101","cty":"LACKAWANNA","id":8878928,"mun":"COVINGTON TWP","nc":1,"o":"-75.531879"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.539253,41.525024],"type":"Point"},"properties":{"a":"41.525024","cty":"LACKAWANNA","id":8878935,"mun":"JERMYN BORO","nc":4,"o":"-75.539253"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.925429,41.125661],"type":"Point"},"properties":{"a":"41.125661","cty":"LUZERNE","id":8878940,"mun":"WRIGHT TWP","nc":2,"o":"-75.925429"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.548363,40.66658],"type":"Point"},"properties":{"a":"40.66658","cty":"LEHIGH","id":8878947,"mun":"NORTH WHITEHALL TWP","nc":1,"o":"-75.548363"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.225496,40.173597],"type":"Point"},"properties":{"a":"40.173597","cty":"LANCASTER","id":8878948,"mun":"EPHRATA TWP","nc":2,"o":"-76.225496"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.595327,41.547018],"type":"Point"},"properties":{"a":"41.547018","cty":"LACKAWANNA","id":8878952,"mun":"SCOTT TWP","nc":21,"o":"-75.595327"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.27503,40.12326],"type":"Point"},"properties":{"a":"40.12326","cty":"LANCASTER","hp":true,"id":8878954,"mun":"MANHEIM TWP","nc":4,"ne":{"a":"40.12463","o":"-76.27359"},"o":"-76.27503","sw":{"a":"40.12189","o":"-76.27646"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.340196,40.626004],"type":"Point"},"properties":{"a":"40.626004","cty":"NORTHAMPTON","id":8878956,"mun":"FREEMANSBURG BORO","nc":7,"o":"-75.340196"},"type":"Feature"},
@@ -35,5 +32,7 @@
 {"geometry":{"coordinates":[-75.280476,41.57738],"type":"Point"},"properties":{"a":"41.57738","cty":"WAYNE","id":8878983,"mun":"TEXAS TWP","nc":1,"o":"-75.280476"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.939379,40.220812],"type":"Point"},"properties":{"a":"40.220812","cty":"CUMBERLAND","id":8878984,"mun":"LOWER ALLEN TWP","nc":14,"o":"-76.939379"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.999866,41.031183],"type":"Point"},"properties":{"a":"41.031183","cty":"LUZERNE","id":8878985,"mun":"BUTLER TWP","nc":3,"o":"-75.999866"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.073458,41.665818],"type":"Point"},"properties":{"a":"41.665818","cty":"WAYNE","id":8878986,"mun":"DAMASCUS TWP","nc":1,"o":"-75.073458"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.550693,41.625572],"type":"Point"},"properties":{"a":"41.625572","cty":"LACKAWANNA","id":8878991,"mun":"GREENFIELD TWP","nc":6,"o":"-75.550693"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.938638,40.172178],"type":"Point"},"properties":{"a":"40.172178","cty":"CUMBERLAND","id":8878994,"mun":"UPPER ALLEN TWP","nc":1,"o":"-76.938638"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.551895,41.624874],"type":"Point"},"properties":{"a":"41.624874","cty":"LACKAWANNA","id":8878995,"mun":"GREENFIELD TWP","nc":2,"o":"-75.551895"},"type":"Feature"}
 ]}
