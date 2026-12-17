@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.24114,40.03247],"type":"Point"},"properties":{"a":"40.03247","cty":"NA","hp":true,"id":8878336,"mun":"NA","nc":12,"ne":{"a":"40.03335","o":"-76.23973"},"o":"-76.24114","sw":{"a":"40.03158","o":"-76.24255"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.443415,41.483604],"type":"Point"},"properties":{"a":"41.483604","cty":"WAYNE","id":8878443,"mun":"SOUTH CANAAN TWP","nc":2,"o":"-75.443415"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.47046,41.03247],"type":"Point"},"properties":{"a":"41.03247","cty":"COLUMBIA","hp":true,"id":8878517,"mun":"MOUNT PLEASANT TWP","nc":27,"ne":{"a":"41.0344","o":"-76.46622"},"o":"-76.47046","sw":{"a":"41.03053","o":"-76.47469"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53848,41.29634],"type":"Point"},"properties":{"a":"41.29634","cty":"LACKAWANNA","hp":true,"id":8878533,"mun":"COVINGTON TWP","nc":19,"ne":{"a":"41.29815","o":"-75.53391"},"o":"-75.53848","sw":{"a":"41.29453","o":"-75.54305"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.32201,39.9222],"type":"Point"},"properties":{"a":"39.9222","cty":"LANCASTER","hp":true,"id":8878555,"mun":"MARTIC TWP","nc":27,"ne":{"a":"39.92703","o":"-76.31508"},"o":"-76.32201","sw":{"a":"39.91738","o":"-76.32893"}},"type":"Feature"},
 {"geometry":{"coordinates":[-74.94339,41.4613],"type":"Point"},"properties":{"a":"41.4613","cty":"PIKE","hp":true,"id":8878571,"mun":"SHOHOLA TWP","nc":62,"ne":{"a":"41.47916","o":"-74.93397"},"o":"-74.94339","sw":{"a":"41.44344","o":"-74.95281"}},"type":"Feature"},
@@ -18,5 +17,6 @@
 {"geometry":{"coordinates":[-75.00253,41.45302],"type":"Point"},"properties":{"a":"41.45302","cty":"PIKE","hp":true,"id":8878811,"mun":"LACKAWAXEN TWP","nc":11,"ne":{"a":"41.45553","o":"-75.00142"},"o":"-75.00253","sw":{"a":"41.4505","o":"-75.00363"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.37075,41.66705],"type":"Point"},"properties":{"a":"41.66705","cty":"WAYNE","hp":true,"id":8878819,"mun":"CLINTON TWP","nc":48,"ne":{"a":"41.68229","o":"-75.36104"},"o":"-75.37075","sw":{"a":"41.65182","o":"-75.38045"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.535381,41.297914],"type":"Point"},"properties":{"a":"41.297914","cty":"LACKAWANNA","id":8878825,"mun":"COVINGTON TWP","nc":4,"o":"-75.535381"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.683131,41.413002],"type":"Point"},"properties":{"a":"41.413002","cty":"LACKAWANNA","id":8878847,"mun":"SCRANTON","nc":1,"o":"-75.683131"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.403088,41.138477],"type":"Point"},"properties":{"a":"41.138477","cty":"MONROE","id":8878850,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.403088"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.410997,41.118254],"type":"Point"},"properties":{"a":"41.118254","cty":"MONROE","id":8878851,"mun":"TOBYHANNA TWP","nc":4,"o":"-75.410997"},"type":"Feature"}
 ]}
