@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.40964,41.11801],"type":"Point"},"properties":{"a":"41.11801","cty":"MONROE","hp":true,"id":8878230,"mun":"TOBYHANNA TWP","nc":70,"ne":{"a":"41.1199","o":"-75.40613"},"o":"-75.40964","sw":{"a":"41.11612","o":"-75.41315"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.20654,41.57287],"type":"Point"},"properties":{"a":"41.57287","cty":"WAYNE","hp":true,"id":8878291,"mun":"BERLIN TWP","nc":27,"ne":{"a":"41.57998","o":"-75.20247"},"o":"-75.20654","sw":{"a":"41.56577","o":"-75.21062"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.24114,40.03247],"type":"Point"},"properties":{"a":"40.03247","cty":"NA","hp":true,"id":8878336,"mun":"NA","nc":12,"ne":{"a":"40.03335","o":"-76.23973"},"o":"-76.24114","sw":{"a":"40.03158","o":"-76.24255"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.356926,41.416153],"type":"Point"},"properties":{"a":"41.416153","cty":"WAYNE","id":8878343,"mun":"SALEM TWP","nc":3,"o":"-75.356926"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.262124,41.36026],"type":"Point"},"properties":{"a":"41.36026","cty":"PIKE","id":8878402,"mun":"PALMYRA TWP","nc":5,"o":"-75.262124"},"type":"Feature"},
@@ -23,9 +22,7 @@
 {"geometry":{"coordinates":[-75.297011,41.10584],"type":"Point"},"properties":{"a":"41.10584","cty":"MONROE","id":8878714,"mun":"PARADISE TWP","nc":1,"o":"-75.297011"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.730044,40.726893],"type":"Point"},"properties":{"a":"40.726893","cty":"LEHIGH","id":8878721,"mun":"HEIDELBERG TWP","nc":1,"o":"-75.730044"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.23079,41.18763],"type":"Point"},"properties":{"a":"41.18763","cty":"MONROE","hp":true,"id":8878722,"mun":"BARRETT TWP","nc":15,"ne":{"a":"41.19136","o":"-75.22818"},"o":"-75.23079","sw":{"a":"41.18389","o":"-75.23341"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.238975,40.081025],"type":"Point"},"properties":{"a":"40.081025","cty":"LANCASTER","id":8878728,"mun":"UPPER LEACOCK TWP","nc":2,"o":"-76.238975"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.92506,40.90701],"type":"Point"},"properties":{"a":"40.90701","cty":"CARBON","hp":true,"id":8878730,"mun":"PACKER TWP","nc":6,"ne":{"a":"40.90797","o":"-75.92301"},"o":"-75.92506","sw":{"a":"40.90605","o":"-75.92711"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.240933,40.080804],"type":"Point"},"properties":{"a":"40.080804","cty":"LANCASTER","id":8878734,"mun":"EAST LAMPETER TWP","nc":5,"o":"-76.240933"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475318,41.600693],"type":"Point"},"properties":{"a":"41.600693","cty":"LACKAWANNA","id":8878740,"mun":"FELL TWP","nc":7,"o":"-75.475318"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.21563,41.17621],"type":"Point"},"properties":{"a":"41.17621","cty":"MONROE","hp":true,"id":8878742,"mun":"BARRETT TWP","nc":105,"ne":{"a":"41.18579","o":"-75.20539"},"o":"-75.21563","sw":{"a":"41.16664","o":"-75.22588"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.355331,41.29004],"type":"Point"},"properties":{"a":"41.29004","cty":"WAYNE","id":8878743,"mun":"DREHER TWP","nc":1,"o":"-75.355331"},"type":"Feature"},
@@ -37,5 +34,5 @@
 {"geometry":{"coordinates":[-76.868362,40.345264],"type":"Point"},"properties":{"a":"40.345264","cty":"DAUPHIN","id":8878777,"mun":"MIDDLE PAXTON TWP","nc":3,"o":"-76.868362"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.448623,41.126397],"type":"Point"},"properties":{"a":"41.126397","cty":"CLINTON","id":8878779,"mun":"LOCK HAVEN","nc":7,"o":"-77.448623"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.82457,41.429974],"type":"Point"},"properties":{"a":"41.429974","cty":"PIKE","id":8878784,"mun":"SHOHOLA TWP","nc":4,"o":"-74.82457"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.505083,40.111798],"type":"Point"},"properties":{"a":"40.111798","cty":"LANCASTER","id":8878788,"mun":"MOUNT JOY BORO","nc":2,"o":"-76.505083"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.403088,41.138477],"type":"Point"},"properties":{"a":"41.138477","cty":"MONROE","id":8878794,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.403088"},"type":"Feature"}
 ]}

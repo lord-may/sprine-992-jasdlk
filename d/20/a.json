@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.572737,43.166491],"type":"Point"},"properties":{"EstRest":"12/16/2026 10:30:00 PM","Outages":15,"county":"CAYUGA","customers":6002,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.999217,43.269698],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:45:00 PM","Outages":1,"cause":"Tree","county":"MONROE","crewstatus":"DISP ","customers":1,"hamlet":"SODUS","incidentnumber":"011X4S","incidents":1,"level":"street","opco":"RGE","street":"LAKE RD","town":"SODUS V SODPT"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.999217,43.269698],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:45:00 PM","Outages":1,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.88668,43.200769],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:30:00 PM","Outages":134,"county":"WAYNE","customers":26811,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.88668,43.200769],"type":"Point"},"properties":{"EstRest":"12/16/2026 9:30:00 PM","Outages":28,"county":"WAYNE","customers":26811,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
