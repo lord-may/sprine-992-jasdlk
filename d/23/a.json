@@ -7,6 +7,7 @@
 {"geometry":{"coordinates":[-76.030872,40.363195],"type":"Point"},"properties":{"a":"40.363195","cty":"BERKS","id":8879174,"mun":"LOWER HEIDELBERG TWP","nc":1,"o":"-76.030872"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.42435,40.623296],"type":"Point"},"properties":{"a":"40.623296","cty":"LEHIGH","id":8879185,"mun":"ALLENTOWN","nc":8,"o":"-75.42435"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.982526,41.252574],"type":"Point"},"properties":{"a":"41.252574","cty":"LYCOMING","id":8879211,"mun":"WILLIAMSPORT","nc":1,"o":"-76.982526"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.186819,41.009749],"type":"Point"},"properties":{"a":"41.009749","cty":"MONROE","id":8879213,"mun":"EAST STROUDSBURG BORO","nc":9,"o":"-75.186819"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.469991,40.977005],"type":"Point"},"properties":{"a":"40.977005","cty":"MONROE","id":8879218,"mun":"CHESTNUT HILL TWP","nc":5,"o":"-75.469991"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.469991,40.977005],"type":"Point"},"properties":{"a":"40.977005","cty":"MONROE","id":8879218,"mun":"CHESTNUT HILL TWP","nc":5,"o":"-75.469991"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.25059,41.19793],"type":"Point"},"properties":{"a":"41.19793","cty":"MONROE","hp":true,"id":8879222,"mun":"BARRETT TWP","nc":10,"ne":{"a":"41.19899","o":"-75.24904"},"o":"-75.25059","sw":{"a":"41.19688","o":"-75.25214"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.668197,41.39381],"type":"Point"},"properties":{"a":"41.39381","cty":"LACKAWANNA","id":8879224,"mun":"SCRANTON","nc":1,"o":"-75.668197"},"type":"Feature"}
 ]}
