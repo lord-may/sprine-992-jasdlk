@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.23079,41.18763],"type":"Point"},"properties":{"a":"41.18763","cty":"MONROE","hp":true,"id":8878722,"mun":"BARRETT TWP","nc":15,"ne":{"a":"41.19136","o":"-75.22818"},"o":"-75.23079","sw":{"a":"41.18389","o":"-75.23341"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.06003,39.7854],"type":"Point"},"properties":{"a":"39.7854","cty":"LANCASTER","hp":true,"id":8878892,"mun":"LITTLE BRITAIN TWP","nc":93,"ne":{"a":"39.79462","o":"-76.04673"},"o":"-76.06003","sw":{"a":"39.77618","o":"-76.07332"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.535151,40.539102],"type":"Point"},"properties":{"a":"40.539102","cty":"LEHIGH","id":8878920,"mun":"LOWER MACUNGIE TWP","nc":7,"o":"-75.535151"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.34461,40.63621],"type":"Point"},"properties":{"a":"40.63621","cty":"NORTHAMPTON","hp":true,"id":8878957,"mun":"BETHLEHEM","nc":55,"ne":{"a":"40.63767","o":"-75.34404"},"o":"-75.34461","sw":{"a":"40.63476","o":"-75.34517"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.615438,41.004596],"type":"Point"},"properties":{"a":"41.004596","cty":"MONTOUR","id":8878963,"mun":"VALLEY TWP","nc":10,"o":"-76.615438"},"type":"Feature"},
@@ -18,8 +17,14 @@
 {"geometry":{"coordinates":[-75.596516,41.54606],"type":"Point"},"properties":{"a":"41.54606","cty":"LACKAWANNA","id":8879116,"mun":"SCOTT TWP","nc":13,"o":"-75.596516"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.93297,40.77532],"type":"Point"},"properties":{"a":"40.77532","cty":"SNYDER","hp":true,"id":8879123,"mun":"WASHINGTON TWP","nc":72,"ne":{"a":"40.7843","o":"-76.91681"},"o":"-76.93297","sw":{"a":"40.76635","o":"-76.94914"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.595195,41.008584],"type":"Point"},"properties":{"a":"41.008584","cty":"CARBON","id":8879128,"mun":"PENN FOREST TWP","nc":1,"o":"-75.595195"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.971327,40.930343],"type":"Point"},"properties":{"a":"40.930343","cty":"LUZERNE","id":8879140,"mun":"HAZLE TWP","nc":3,"o":"-75.971327"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.366172,40.746546],"type":"Point"},"properties":{"a":"40.746546","cty":"SCHUYLKILL","id":8879154,"mun":"BUTLER TWP","nc":1,"o":"-76.366172"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.713552,40.829233],"type":"Point"},"properties":{"a":"40.829233","cty":"NORTHUMBERLAND","id":8879155,"mun":"ROCKEFELLER TWP","nc":1,"o":"-76.713552"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.382553,41.299337],"type":"Point"},"properties":{"a":"41.299337","cty":"WAYNE","id":8879159,"mun":"DREHER TWP","nc":7,"o":"-75.382553"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.382553,41.299337],"type":"Point"},"properties":{"a":"41.299337","cty":"WAYNE","id":8879159,"mun":"DREHER TWP","nc":7,"o":"-75.382553"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.986838,40.33056],"type":"Point"},"properties":{"a":"40.33056","cty":"BERKS","id":8879164,"mun":"WYOMISSING BORO","nc":2,"o":"-75.986838"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.331701,41.452699],"type":"Point"},"properties":{"a":"41.452699","cty":"WAYNE","id":8879169,"mun":"LAKE TWP","nc":1,"o":"-75.331701"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.4484,40.903198],"type":"Point"},"properties":{"a":"40.903198","cty":"COLUMBIA","id":8879170,"mun":"CLEVELAND TWP","nc":1,"o":"-76.4484"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.073734,41.745299],"type":"Point"},"properties":{"a":"41.745299","cty":"WAYNE","id":8879172,"mun":"DAMASCUS TWP","nc":2,"o":"-75.073734"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.129543,41.399118],"type":"Point"},"properties":{"a":"41.399118","cty":"PIKE","id":8879173,"mun":"BLOOMING GROVE TWP","nc":1,"o":"-75.129543"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.030872,40.363195],"type":"Point"},"properties":{"a":"40.363195","cty":"BERKS","id":8879174,"mun":"LOWER HEIDELBERG TWP","nc":1,"o":"-76.030872"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.112083,40.199028],"type":"Point"},"properties":{"a":"40.199028","cty":"CUMBERLAND","id":8879175,"mun":"MIDDLESEX TWP","nc":1,"o":"-77.112083"},"type":"Feature"}
 ]}
