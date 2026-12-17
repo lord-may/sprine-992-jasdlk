@@ -6,7 +6,6 @@
 {"geometry":{"coordinates":[-74.94669,41.47234],"type":"Point"},"properties":{"a":"41.47234","cty":"PIKE","hp":true,"id":8878878,"mun":"SHOHOLA TWP","nc":5,"ne":{"a":"41.47698","o":"-74.94233"},"o":"-74.94669","sw":{"a":"41.46771","o":"-74.95105"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.06003,39.7854],"type":"Point"},"properties":{"a":"39.7854","cty":"LANCASTER","hp":true,"id":8878892,"mun":"LITTLE BRITAIN TWP","nc":93,"ne":{"a":"39.79462","o":"-76.04673"},"o":"-76.06003","sw":{"a":"39.77618","o":"-76.07332"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.535151,40.539102],"type":"Point"},"properties":{"a":"40.539102","cty":"LEHIGH","id":8878920,"mun":"LOWER MACUNGIE TWP","nc":7,"o":"-75.535151"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.06797,41.51617],"type":"Point"},"properties":{"a":"41.51617","cty":"PIKE","hp":true,"id":8878923,"mun":"LACKAWAXEN TWP","nc":111,"ne":{"a":"41.52039","o":"-75.06084"},"o":"-75.06797","sw":{"a":"41.51194","o":"-75.07509"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.548363,40.66658],"type":"Point"},"properties":{"a":"40.66658","cty":"LEHIGH","id":8878947,"mun":"NORTH WHITEHALL TWP","nc":1,"o":"-75.548363"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.595327,41.547018],"type":"Point"},"properties":{"a":"41.547018","cty":"LACKAWANNA","id":8878952,"mun":"SCOTT TWP","nc":21,"o":"-75.595327"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.27503,40.12326],"type":"Point"},"properties":{"a":"40.12326","cty":"LANCASTER","hp":true,"id":8878954,"mun":"MANHEIM TWP","nc":4,"ne":{"a":"40.12463","o":"-76.27359"},"o":"-76.27503","sw":{"a":"40.12189","o":"-76.27646"}},"type":"Feature"},
@@ -15,7 +14,6 @@
 {"geometry":{"coordinates":[-76.615438,41.004596],"type":"Point"},"properties":{"a":"41.004596","cty":"MONTOUR","id":8878963,"mun":"VALLEY TWP","nc":10,"o":"-76.615438"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.40463,40.59709],"type":"Point"},"properties":{"a":"40.59709","cty":"LEHIGH","hp":true,"id":8878965,"mun":"FOUNTAIN HILL BORO","nc":22,"ne":{"a":"40.59788","o":"-75.40444"},"o":"-75.40463","sw":{"a":"40.5963","o":"-75.40481"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.982148,40.963014],"type":"Point"},"properties":{"a":"40.963014","cty":"LUZERNE","id":8878967,"mun":"HAZLETON","nc":15,"o":"-75.982148"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.307481,40.164564],"type":"Point"},"properties":{"a":"40.164564","cty":"CUMBERLAND","id":8878979,"mun":"WEST PENNSBORO TWP","nc":2,"o":"-77.307481"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.415986,40.905817],"type":"Point"},"properties":{"a":"40.905817","cty":"COLUMBIA","id":8878980,"mun":"LOCUST TWP","nc":4,"o":"-76.415986"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.939379,40.220812],"type":"Point"},"properties":{"a":"40.220812","cty":"CUMBERLAND","id":8878984,"mun":"LOWER ALLEN TWP","nc":14,"o":"-76.939379"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.999866,41.031183],"type":"Point"},"properties":{"a":"41.031183","cty":"LUZERNE","id":8878985,"mun":"BUTLER TWP","nc":3,"o":"-75.999866"},"type":"Feature"},
@@ -25,9 +23,8 @@
 {"geometry":{"coordinates":[-75.886018,41.168122],"type":"Point"},"properties":{"a":"41.168122","cty":"LUZERNE","id":8879004,"mun":"FAIRVIEW TWP","nc":2,"o":"-75.886018"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.578552,40.972991],"type":"Point"},"properties":{"a":"40.972991","cty":"MONTOUR","id":8879006,"mun":"MAHONING TWP","nc":2,"o":"-76.578552"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.298665,40.773209],"type":"Point"},"properties":{"a":"40.773209","cty":"SCHUYLKILL","id":8879011,"mun":"BUTLER TWP","nc":1,"o":"-76.298665"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.170575,40.937563],"type":"Point"},"properties":{"a":"40.937563","cty":"SCHUYLKILL","id":8879015,"mun":"NORTH UNION TWP","nc":5,"o":"-76.170575"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.511252,41.566038],"type":"Point"},"properties":{"a":"41.566038","cty":"LACKAWANNA","id":8879023,"mun":"CARBONDALE","nc":10,"o":"-75.511252"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.982458,41.252004],"type":"Point"},"properties":{"a":"41.252004","cty":"LYCOMING","id":8879026,"mun":"WILLIAMSPORT","nc":5,"o":"-76.982458"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.982483,41.252337],"type":"Point"},"properties":{"a":"41.252337","cty":"LYCOMING","id":8879026,"mun":"WILLIAMSPORT","nc":14,"o":"-76.982483"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.332849,40.517732],"type":"Point"},"properties":{"a":"40.517732","cty":"BUCKS","id":8879027,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.332849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.21667,41.34209],"type":"Point"},"properties":{"a":"41.34209","cty":"PIKE","hp":true,"id":8879031,"mun":"PALMYRA TWP","nc":235,"ne":{"a":"41.35631","o":"-75.19119"},"o":"-75.21667","sw":{"a":"41.32788","o":"-75.24215"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.155841,40.992182],"type":"Point"},"properties":{"a":"40.992182","cty":"LUZERNE","id":8879032,"mun":"BLACK CREEK TWP","nc":1,"o":"-76.155841"},"type":"Feature"},
@@ -42,5 +39,7 @@
 {"geometry":{"coordinates":[-76.202254,40.039438],"type":"Point"},"properties":{"a":"40.039438","cty":"LANCASTER","id":8879070,"mun":"EAST LAMPETER TWP","nc":3,"o":"-76.202254"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.311309,40.034986],"type":"Point"},"properties":{"a":"40.034986","cty":"LANCASTER","id":8879071,"mun":"LANCASTER","nc":29,"o":"-76.311309"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.351955,40.66133],"type":"Point"},"properties":{"a":"40.66133","cty":"NORTHAMPTON","id":8879072,"mun":"BETHLEHEM","nc":2,"o":"-75.351955"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.181125,41.454508],"type":"Point"},"properties":{"a":"41.454508","cty":"PIKE","id":8879077,"mun":"PALMYRA TWP","nc":1,"o":"-75.181125"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.181125,41.454508],"type":"Point"},"properties":{"a":"41.454508","cty":"PIKE","id":8879077,"mun":"PALMYRA TWP","nc":1,"o":"-75.181125"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.159041,40.527453],"type":"Point"},"properties":{"a":"40.527453","cty":"PERRY","id":8879082,"mun":"TUSCARORA TWP","nc":2,"o":"-77.159041"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.4162,41.27271],"type":"Point"},"properties":{"a":"41.27271","cty":"WAYNE","hp":true,"id":8879088,"mun":"LEHIGH TWP","nc":33,"ne":{"a":"41.2765","o":"-75.41097"},"o":"-75.4162","sw":{"a":"41.26892","o":"-75.42142"}},"type":"Feature"}
 ]}
