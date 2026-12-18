@@ -13,12 +13,19 @@
 {"geometry":{"coordinates":[-75.298393,41.562181],"type":"Point"},"properties":{"a":"41.562181","cty":"WAYNE","id":8879347,"mun":"TEXAS TWP","nc":1,"o":"-75.298393"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.399681,40.603384],"type":"Point"},"properties":{"a":"40.603384","cty":"LEHIGH","id":8879349,"mun":"FOUNTAIN HILL BORO","nc":25,"o":"-75.399681"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.578042,40.975345],"type":"Point"},"properties":{"a":"40.975345","cty":"MONTOUR","id":8879353,"mun":"MAHONING TWP","nc":2,"o":"-76.578042"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.723476,40.265812],"type":"Point"},"properties":{"a":"40.265812","cty":"DAUPHIN","id":8879363,"mun":"HUMMELSTOWN BORO","nc":4,"o":"-76.723476"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.986678,41.251655],"type":"Point"},"properties":{"a":"41.251655","cty":"LYCOMING","id":8879367,"mun":"WILLIAMSPORT","nc":13,"o":"-76.986678"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.429729,40.619489],"type":"Point"},"properties":{"a":"40.619489","cty":"LEHIGH","id":8879368,"mun":"ALLENTOWN","nc":10,"o":"-75.429729"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279084,41.576109],"type":"Point"},"properties":{"a":"41.576109","cty":"WAYNE","id":8879370,"mun":"TEXAS TWP","nc":4,"o":"-75.279084"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.402324,40.651956],"type":"Point"},"properties":{"a":"40.651956","cty":"NORTHAMPTON","id":8879371,"mun":"HANOVER TWP","nc":4,"o":"-75.402324"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.981388,40.960246],"type":"Point"},"properties":{"a":"40.960246","cty":"LUZERNE","id":8879372,"mun":"HAZLETON","nc":20,"o":"-75.981388"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.347471,40.574644],"type":"Point"},"properties":{"a":"40.574644","cty":"NORTHAMPTON","id":8879373,"mun":"LOWER SAUCON TWP","nc":1,"o":"-75.347471"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.9505,40.864438],"type":"Point"},"properties":{"a":"40.864438","cty":"SNYDER","id":8879374,"mun":"JACKSON TWP","nc":1,"o":"-76.9505"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.9505,40.864438],"type":"Point"},"properties":{"a":"40.864438","cty":"SNYDER","id":8879374,"mun":"JACKSON TWP","nc":1,"o":"-76.9505"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.630959,40.544552],"type":"Point"},"properties":{"a":"40.544552","cty":"LEHIGH","id":8879378,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.630959"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.39175,40.64862],"type":"Point"},"properties":{"a":"40.64862","cty":"NORTHAMPTON","hp":true,"id":8879379,"mun":"HANOVER TWP","nc":894,"ne":{"a":"40.65472","o":"-75.37839"},"o":"-75.39175","sw":{"a":"40.64252","o":"-75.40511"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.607439,40.959407],"type":"Point"},"properties":{"a":"40.959407","cty":"MONTOUR","id":8879380,"mun":"DANVILLE BORO","nc":1,"o":"-76.607439"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.439329,40.991021],"type":"Point"},"properties":{"a":"40.991021","cty":"MONROE","id":8879382,"mun":"CHESTNUT HILL TWP","nc":2,"o":"-75.439329"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.176902,40.233523],"type":"Point"},"properties":{"a":"40.233523","cty":"CUMBERLAND","id":8879383,"mun":"NORTH MIDDLETON TWP","nc":11,"o":"-77.176902"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.570167,40.143649],"type":"Point"},"properties":{"a":"40.143649","cty":"LANCASTER","id":8879384,"mun":"MOUNT JOY TWP","nc":4,"o":"-76.570167"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.063527,40.2084],"type":"Point"},"properties":{"a":"40.2084","cty":"LANCASTER","id":8879385,"mun":"BRECKNOCK TWP","nc":3,"o":"-76.063527"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.974494,40.33925],"type":"Point"},"properties":{"a":"40.33925","cty":"BERKS","id":8879386,"mun":"WYOMISSING BORO","nc":9,"o":"-75.974494"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.815734,40.239472],"type":"Point"},"properties":{"a":"40.239472","cty":"DAUPHIN","id":8879387,"mun":"SWATARA TWP","nc":6,"o":"-76.815734"},"type":"Feature"}
 ]}

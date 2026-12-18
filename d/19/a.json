@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.410041,42.484808],"type":"Point"},"properties":{"EstRest":"12/18/2026 11:45:00 AM","Outages":4,"cause":"System Upgrade","county":"TOMPKINS","crewstatus":"DISP ","customers":8,"hamlet":"ITHACA","incidentnumber":"011XM8","incidents":1,"level":"street","opco":"NYSEG","street":"SUNSET WEST","town":"DRYDEN T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.410041,42.484808],"type":"Point"},"properties":{"EstRest":"12/18/2026 11:45:00 AM","Outages":4,"county":"TOMPKINS","customers":49651,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.499752,42.465242],"type":"Point"},"properties":{"EstRest":"12/18/2026 11:45:00 AM","Outages":20,"county":"TOMPKINS","customers":49651,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
