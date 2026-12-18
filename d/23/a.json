@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.607439,40.959407],"type":"Point"},"properties":{"a":"40.959407","cty":"MONTOUR","id":8879380,"mun":"DANVILLE BORO","nc":1,"o":"-76.607439"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.570167,40.143649],"type":"Point"},"properties":{"a":"40.143649","cty":"LANCASTER","id":8879384,"mun":"MOUNT JOY TWP","nc":4,"o":"-76.570167"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.463819,40.561963],"type":"Point"},"properties":{"a":"40.561963","cty":"LEHIGH","id":8879393,"mun":"ALLENTOWN","nc":2,"o":"-75.463819"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.301734,40.053124],"type":"Point"},"properties":{"a":"40.053124","cty":"LANCASTER","id":8879397,"mun":"LANCASTER","nc":6,"o":"-76.301734"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.829673,40.733392],"type":"Point"},"properties":{"a":"40.733392","cty":"NORTHUMBERLAND","id":8879493,"mun":"JACKSON TWP","nc":1,"o":"-76.829673"},"type":"Feature"},
@@ -9,6 +8,8 @@
 {"geometry":{"coordinates":[-75.4638,41.02474],"type":"Point"},"properties":{"a":"41.02474","cty":"MONROE","hp":true,"id":8879528,"mun":"TUNKHANNOCK TWP","nc":17,"ne":{"a":"41.02588","o":"-75.4628"},"o":"-75.4638","sw":{"a":"41.02361","o":"-75.46479"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.836047,41.259669],"type":"Point"},"properties":{"a":"41.259669","cty":"LUZERNE","id":8879530,"mun":"WILKES-BARRE","nc":1,"o":"-75.836047"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.264486,41.206585],"type":"Point"},"properties":{"a":"41.206585","cty":"MONROE","id":8879558,"mun":"BARRETT TWP","nc":15,"o":"-75.264486"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.00727,40.315096],"type":"Point"},"properties":{"a":"40.315096","cty":"BERKS","id":8879578,"mun":"SPRING TWP","nc":4,"o":"-76.00727"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.965201,40.302224],"type":"Point"},"properties":{"a":"40.302224","cty":"BERKS","id":8879582,"mun":"SHILLINGTON BORO","nc":1,"o":"-75.965201"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.849,40.31632],"type":"Point"},"properties":{"a":"40.31632","cty":"DAUPHIN","id":8879583,"mun":"SUSQUEHANNA TWP","nc":3,"o":"-76.849"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.271633,41.187616],"type":"Point"},"properties":{"a":"41.187616","cty":"MONROE","id":8879586,"mun":"BARRETT TWP","nc":3,"o":"-75.271633"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.492706,41.72108],"type":"Point"},"properties":{"a":"41.72108","cty":"SUSQUEHANNA","id":8879590,"mun":"UNIONDALE BORO","nc":2,"o":"-75.492706"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.505965,40.994535],"type":"Point"},"properties":{"a":"40.994535","cty":"CARBON","id":8879592,"mun":"PENN FOREST TWP","nc":2,"o":"-75.505965"},"type":"Feature"}
 ]}
