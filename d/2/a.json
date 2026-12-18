@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.18922,41.01435],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"570749","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.22329,41.04954],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-18T11:22:00-0500","inc_id":"570614","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.22435,41.04943],"type":"Point"},"properties":{"cluster":false,"cust_a":{"val":1},"etr":"2026-12-18T11:22:00-0500","inc_id":"570747","title":"Outage Information"},"type":"Feature"}
 ]}
