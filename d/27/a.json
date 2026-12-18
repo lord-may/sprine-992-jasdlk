@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.739014,41.654856],"type":"Point"},"properties":{"id":"367995","nbrOut":1,"planned":false,"timeOff":1797615086000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.740164,41.658501],"type":"Point"},"properties":{"id":"367996","nbrOut":1,"planned":false,"timeOff":1797615085000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.739365,41.657836],"type":"Point"},"properties":{"id":"367997","nbrOut":1,"planned":false,"timeOff":1797615084000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-76.739014,41.654856],[-76.739365,41.657836],[-76.740164,41.658501],[-76.739014,41.654856]]],"type":"Polygon"},{"coordinates":[-76.739508,41.657065],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"CONSTRUCTION","comment":"CREW ONSITE","estimateTime":1797624000000,"id":"367997","nbrOut":3,"planned":false,"timeOff":1797615084000},"type":"Feature"}
 ]}
