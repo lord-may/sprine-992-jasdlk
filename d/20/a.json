@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-77.338306,43.218802],"type":"Point"},"properties":{"EstRest":"12/18/2026 2:15:00 PM","Outages":3,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":4,"hamlet":"ONTARIO","incidentnumber":"011XP5","incidents":1,"level":"street","opco":"RGE","street":"LAUREL WOOD WAY","town":"ONTARIO"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.338617,43.223222],"type":"Point"},"properties":{"EstRest":"12/18/2026 2:15:00 PM","Outages":19,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
