@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.1099,40.58336],"type":"Point"},"properties":{"a":"40.58336","cty":"SCHUYLKILL","hp":true,"id":8879302,"mun":"SOUTH MANHEIM TWP","nc":13,"ne":{"a":"40.58721","o":"-76.10487"},"o":"-76.1099","sw":{"a":"40.5795","o":"-76.11493"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.60317,40.80741],"type":"Point"},"properties":{"a":"40.80741","cty":"CARBON","hp":true,"id":8879307,"mun":"PALMERTON BORO","nc":709,"ne":{"a":"40.81163","o":"-75.59343"},"o":"-75.60317","sw":{"a":"40.80319","o":"-75.61291"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.613648,40.803431],"type":"Point"},"properties":{"a":"40.803431","cty":"CARBON","id":8879313,"mun":"PALMERTON BORO","nc":1,"o":"-75.613648"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.613648,40.803431],"type":"Point"},"properties":{"a":"40.803431","cty":"CARBON","id":8879313,"mun":"PALMERTON BORO","nc":1,"o":"-75.613648"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.993052,39.93417],"type":"Point"},"properties":{"a":"39.93417","cty":"LANCASTER","id":8879319,"mun":"SADSBURY TWP","nc":1,"o":"-75.993052"},"type":"Feature"}
 ]}
