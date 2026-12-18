@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.113716,43.847191],"type":"Point"},"properties":{"EstRest":"12/18/2026 5:30:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":62,"hamlet":"FREEPORT","incidentnumber":"004GN9","incidents":1,"level":"street","opco":"CMP","street":"LOWER MAIN ST","town":"FREEPORT"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.113716,43.847191],"type":"Point"},"properties":{"EstRest":"12/18/2026 5:30:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.246689,45.069515],"type":"Point"},"properties":{"EstRest":"12/18/2026 5:30:00 PM","Outages":1433,"county":"FRANKLIN","customers":24758,"incidents":83,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.557296,44.574622],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":5090,"county":"OXFORD","customers":44093,"incidents":241,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.705262,45.62085],"type":"Point"},"properties":{"EstRest":"12/18/2026 11:00:00 PM","Outages":37,"county":"SOMERSET","customers":31784,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.27336,45.089643],"type":"Point"},"properties":{"EstRest":"12/18/2026 5:30:00 PM","Outages":1433,"county":"FRANKLIN","customers":24758,"incidents":82,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.863564,44.487018],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":4894,"county":"OXFORD","customers":44093,"incidents":237,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.742918,45.669423],"type":"Point"},"properties":{"EstRest":"12/19/2026 4:00:00 PM","Outages":37,"county":"SOMERSET","customers":31784,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.642069,43.134696],"type":"Point"},"properties":{"EstRest":"12/18/2026 6:45:00 PM","Outages":107,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
