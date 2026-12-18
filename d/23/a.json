@@ -31,5 +31,10 @@
 {"geometry":{"coordinates":[-76.023526,41.152511],"type":"Point"},"properties":{"a":"41.152511","cty":"LUZERNE","id":8879437,"mun":"SLOCUM TWP","nc":1,"o":"-76.023526"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.899428,41.241637],"type":"Point"},"properties":{"a":"41.241637","cty":"LUZERNE","id":8879439,"mun":"WILKES-BARRE","nc":18,"o":"-75.899428"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.274518,39.990755],"type":"Point"},"properties":{"a":"39.990755","cty":"LANCASTER","id":8879441,"mun":"WEST LAMPETER TWP","nc":3,"o":"-76.274518"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.32211,40.31582],"type":"Point"},"properties":{"a":"40.31582","cty":"MONTGOMERY","hp":true,"id":8879442,"mun":"SOUDERTON BORO","nc":70,"ne":{"a":"40.31758","o":"-75.31978"},"o":"-75.32211","sw":{"a":"40.31406","o":"-75.32443"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.32211,40.31582],"type":"Point"},"properties":{"a":"40.31582","cty":"MONTGOMERY","hp":true,"id":8879442,"mun":"SOUDERTON BORO","nc":70,"ne":{"a":"40.31758","o":"-75.31978"},"o":"-75.32211","sw":{"a":"40.31406","o":"-75.32443"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.569239,40.78324],"type":"Point"},"properties":{"a":"40.78324","cty":"NORTHUMBERLAND","id":8879447,"mun":"COAL TWP","nc":12,"o":"-76.569239"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.471053,41.104341],"type":"Point"},"properties":{"a":"41.104341","cty":"MONROE","id":8879449,"mun":"TOBYHANNA TWP","nc":3,"o":"-75.471053"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.330679,40.63774],"type":"Point"},"properties":{"a":"40.63774","cty":"NORTHAMPTON","id":8879450,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.330679"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.392219,40.650808],"type":"Point"},"properties":{"a":"40.650808","cty":"NORTHAMPTON","id":8879454,"mun":"HANOVER TWP","nc":5,"o":"-75.392219"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.264799,40.512597],"type":"Point"},"properties":{"a":"40.512597","cty":"BUCKS","id":8879456,"mun":"SPRINGFIELD TWP","nc":2,"o":"-75.264799"},"type":"Feature"}
 ]}
