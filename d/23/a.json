@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.070504,40.996301],"type":"Point"},"properties":{"a":"40.996301","cty":"LUZERNE","id":8879274,"mun":"SUGARLOAF TWP","nc":4,"o":"-76.070504"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.593392,40.85278],"type":"Point"},"properties":{"a":"40.85278","cty":"CARBON","id":8879296,"mun":"TOWAMENSING TWP","nc":3,"o":"-75.593392"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.841287,40.882377],"type":"Point"},"properties":{"a":"40.882377","cty":"SNYDER","id":8879299,"mun":"MONROE TWP","nc":3,"o":"-76.841287"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.841287,40.882377],"type":"Point"},"properties":{"a":"40.882377","cty":"SNYDER","id":8879299,"mun":"MONROE TWP","nc":3,"o":"-76.841287"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.1099,40.58336],"type":"Point"},"properties":{"a":"40.58336","cty":"SCHUYLKILL","hp":true,"id":8879302,"mun":"SOUTH MANHEIM TWP","nc":13,"ne":{"a":"40.58721","o":"-76.10487"},"o":"-76.1099","sw":{"a":"40.5795","o":"-76.11493"}},"type":"Feature"}
 ]}
