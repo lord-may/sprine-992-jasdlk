@@ -4,7 +4,6 @@
 {"geometry":{"coordinates":[-76.618163,40.29897],"type":"Point"},"properties":{"a":"40.29897","cty":"DAUPHIN","id":8879328,"mun":"DERRY TWP","nc":24,"o":"-76.618163"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.400315,40.602957],"type":"Point"},"properties":{"a":"40.602957","cty":"LEHIGH","id":8879330,"mun":"FOUNTAIN HILL BORO","nc":13,"o":"-75.400315"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.478887,40.673731],"type":"Point"},"properties":{"a":"40.673731","cty":"NORTHAMPTON","id":8879331,"mun":"NORTHAMPTON BORO","nc":7,"o":"-75.478887"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.997509,40.337563],"type":"Point"},"properties":{"a":"40.337563","cty":"BERKS","id":8879334,"mun":"SPRING TWP","nc":6,"o":"-75.997509"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.477259,40.641674],"type":"Point"},"properties":{"a":"40.641674","cty":"LEHIGH","id":8879339,"mun":"WHITEHALL TWP","nc":14,"o":"-75.477259"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.220929,40.178575],"type":"Point"},"properties":{"a":"40.178575","cty":"CUMBERLAND","id":8879346,"mun":"SOUTH MIDDLETON TWP","nc":3,"o":"-77.220929"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.399681,40.603384],"type":"Point"},"properties":{"a":"40.603384","cty":"LEHIGH","id":8879349,"mun":"FOUNTAIN HILL BORO","nc":25,"o":"-75.399681"},"type":"Feature"},
@@ -25,12 +24,12 @@
 {"geometry":{"coordinates":[-76.301734,40.053124],"type":"Point"},"properties":{"a":"40.053124","cty":"LANCASTER","id":8879397,"mun":"LANCASTER","nc":6,"o":"-76.301734"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.147615,41.040596],"type":"Point"},"properties":{"a":"41.040596","cty":"LUZERNE","id":8879399,"mun":"NESCOPECK TWP","nc":2,"o":"-76.147615"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.340203,41.180476],"type":"Point"},"properties":{"a":"41.180476","cty":"CLINTON","id":8879408,"mun":"PINE CREEK TWP","nc":3,"o":"-77.340203"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.372854,40.632783],"type":"Point"},"properties":{"a":"40.632783","cty":"NORTHAMPTON","id":8879409,"mun":"BETHLEHEM","nc":13,"o":"-75.372854"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.998876,41.243481],"type":"Point"},"properties":{"a":"41.243481","cty":"LYCOMING","id":8879410,"mun":"WILLIAMSPORT","nc":11,"o":"-76.998876"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.882081,40.226149],"type":"Point"},"properties":{"a":"40.226149","cty":"CUMBERLAND","id":8879413,"mun":"NEW CUMBERLAND BORO","nc":2,"o":"-76.882081"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.437614,40.629331],"type":"Point"},"properties":{"a":"40.629331","cty":"LEHIGH","id":8879419,"mun":"ALLENTOWN","nc":1,"o":"-75.437614"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.27489,40.418182],"type":"Point"},"properties":{"a":"40.418182","cty":"BUCKS","id":8879421,"mun":"EAST ROCKHILL TWP","nc":3,"o":"-75.27489"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.40796,40.15497],"type":"Point"},"properties":{"a":"40.15497","cty":"LANCASTER","hp":true,"id":8879423,"mun":"MANHEIM BORO","nc":10,"ne":{"a":"40.15614","o":"-76.40745"},"o":"-76.40796","sw":{"a":"40.15381","o":"-76.40848"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.510444,41.56639],"type":"Point"},"properties":{"a":"41.56639","cty":"LACKAWANNA","id":8879427,"mun":"CARBONDALE","nc":20,"o":"-75.510444"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.971303,40.306192],"type":"Point"},"properties":{"a":"40.306192","cty":"BERKS","id":8879428,"mun":"SHILLINGTON BORO","nc":8,"o":"-75.971303"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.023526,41.152511],"type":"Point"},"properties":{"a":"41.152511","cty":"LUZERNE","id":8879437,"mun":"SLOCUM TWP","nc":1,"o":"-76.023526"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.899428,41.241637],"type":"Point"},"properties":{"a":"41.241637","cty":"LUZERNE","id":8879439,"mun":"WILKES-BARRE","nc":18,"o":"-75.899428"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.274518,39.990755],"type":"Point"},"properties":{"a":"39.990755","cty":"LANCASTER","id":8879441,"mun":"WEST LAMPETER TWP","nc":3,"o":"-76.274518"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.32211,40.31582],"type":"Point"},"properties":{"a":"40.31582","cty":"MONTGOMERY","hp":true,"id":8879442,"mun":"SOUDERTON BORO","nc":70,"ne":{"a":"40.31758","o":"-75.31978"},"o":"-75.32211","sw":{"a":"40.31406","o":"-75.32443"}},"type":"Feature"}
 ]}
