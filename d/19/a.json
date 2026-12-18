@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.489927,42.270883],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"COLUMBIA","customers":15368,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.422941,42.654801],"type":"Point"},"properties":{"EstRest":"12/18/2026 6:00:00 AM","Outages":16,"cause":"","county":"RENSSELAER","crewstatus":"DISP ","customers":16,"hamlet":"SAND LAKE","incidentnumber":"011XCZ","incidents":1,"level":"street","opco":"NYSEG","street":"SPRING LAKE RD","town":"BERLIN T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.423259,42.651968],"type":"Point"},"properties":{"EstRest":"12/18/2026 6:00:00 AM","Outages":22,"county":"RENSSELAER","customers":11130,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-73.423259,42.651968],"type":"Point"},"properties":{"EstRest":"12/18/2026 6:00:00 AM","Outages":22,"county":"RENSSELAER","customers":11130,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.695521,41.260595],"type":"Point"},"properties":{"EstRest":"12/18/2026 3:15:00 AM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"DISP ","customers":26,"hamlet":"KATONAH","incidentnumber":"011XLE","incidents":1,"level":"street","opco":"NYSEG","street":"WHITLOCKVILLE RD","town":"BEDFORD T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.695521,41.260595],"type":"Point"},"properties":{"EstRest":"12/18/2026 3:15:00 AM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
