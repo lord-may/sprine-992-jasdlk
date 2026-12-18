@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-72.438389,43.719917],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":173,"county":"Windsor","crew_name":",ROYA-HINTON","customers_affected":4,"customers_affected_label":"4 Customers","device":"FUSE","etor":"2026-12-18T17:00-05:00","has_etor":1,"incident_id":1029802,"status":"CREW_ASSIGNED","street":"HANDY RD","town":"Pomfret","trouble":"NONE"},"type":"Feature"},
 {"geometry":{"coordinates":[-72.901171,43.169022],"type":"Point"},"properties":{"active":true,"affectingCustomers":true,"cause":0,"county":"Bennington","crew_name":",SUND-GRUBER","customers_affected":1,"customers_affected_label":"1 Customer","device":"SERVICE","etor":"2026-12-18T18:00-05:00","has_etor":1,"incident_id":1029803,"status":"CREW_ASSIGNED","street":"WINHALL HOLLOW RD","town":"Winhall","trouble":"NO_POWER"},"type":"Feature"}
 ]}
