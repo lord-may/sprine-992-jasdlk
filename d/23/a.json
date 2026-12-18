@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.25059,41.19793],"type":"Point"},"properties":{"a":"41.19793","cty":"MONROE","hp":true,"id":8879222,"mun":"BARRETT TWP","nc":10,"ne":{"a":"41.19899","o":"-75.24904"},"o":"-75.25059","sw":{"a":"41.19688","o":"-75.25214"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.07054,39.95569],"type":"Point"},"properties":{"a":"39.95569","cty":"LANCASTER","hp":true,"id":8879257,"mun":"BART TWP","nc":6,"ne":{"a":"39.95801","o":"-76.06597"},"o":"-76.07054","sw":{"a":"39.95338","o":"-76.07512"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.070504,40.996301],"type":"Point"},"properties":{"a":"40.996301","cty":"LUZERNE","id":8879274,"mun":"SUGARLOAF TWP","nc":4,"o":"-76.070504"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.070504,40.996301],"type":"Point"},"properties":{"a":"40.996301","cty":"LUZERNE","id":8879274,"mun":"SUGARLOAF TWP","nc":4,"o":"-76.070504"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.352343,40.954587],"type":"Point"},"properties":{"a":"40.954587","cty":"COLUMBIA","id":8879289,"mun":"BEAVER TWP","nc":4,"o":"-76.352343"},"type":"Feature"}
 ]}
