@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.974757,42.124131],"type":"Point"},"properties":{"EstRest":"12/18/2026 1:30:00 PM","Outages":5,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":7,"hamlet":"HAMDEN","incidentnumber":"011XNN","incidents":1,"level":"street","opco":"NYSEG","street":"DOE BROOK RD","town":"COLCHESTER T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.97782,42.125113],"type":"Point"},"properties":{"EstRest":"12/18/2026 1:30:00 PM","Outages":10,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.664552,42.807529],"type":"Point"},"properties":{"EstRest":"12/18/2026 1:30:00 PM","Outages":32,"county":"ERIE","customers":157883,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.443731,42.419011],"type":"Point"},"properties":{"EstRest":"12/18/2026 1:00:00 PM","Outages":1,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":8,"hamlet":"AVOCA","incidentnumber":"011XN5","incidents":1,"level":"street","opco":"NYSEG","street":"MACKEY HILL RD","town":"AVOCA T"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.443731,42.419011],"type":"Point"},"properties":{"EstRest":"12/18/2026 1:00:00 PM","Outages":1,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
