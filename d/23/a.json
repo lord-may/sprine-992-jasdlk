@@ -14,7 +14,6 @@
 {"geometry":{"coordinates":[-75.429729,40.619489],"type":"Point"},"properties":{"a":"40.619489","cty":"LEHIGH","id":8879368,"mun":"ALLENTOWN","nc":10,"o":"-75.429729"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279084,41.576109],"type":"Point"},"properties":{"a":"41.576109","cty":"WAYNE","id":8879370,"mun":"TEXAS TWP","nc":4,"o":"-75.279084"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.981388,40.960246],"type":"Point"},"properties":{"a":"40.960246","cty":"LUZERNE","id":8879372,"mun":"HAZLETON","nc":20,"o":"-75.981388"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.9505,40.864438],"type":"Point"},"properties":{"a":"40.864438","cty":"SNYDER","id":8879374,"mun":"JACKSON TWP","nc":1,"o":"-76.9505"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.630959,40.544552],"type":"Point"},"properties":{"a":"40.544552","cty":"LEHIGH","id":8879378,"mun":"UPPER MACUNGIE TWP","nc":5,"o":"-75.630959"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.607439,40.959407],"type":"Point"},"properties":{"a":"40.959407","cty":"MONTOUR","id":8879380,"mun":"DANVILLE BORO","nc":1,"o":"-76.607439"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.439329,40.991021],"type":"Point"},"properties":{"a":"40.991021","cty":"MONROE","id":8879382,"mun":"CHESTNUT HILL TWP","nc":2,"o":"-75.439329"},"type":"Feature"},
@@ -26,13 +25,14 @@
 {"geometry":{"coordinates":[-76.656965,40.943519],"type":"Point"},"properties":{"a":"40.943519","cty":"NORTHUMBERLAND","id":8879391,"mun":"RIVERSIDE BORO","nc":1,"o":"-76.656965"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.463819,40.561963],"type":"Point"},"properties":{"a":"40.561963","cty":"LEHIGH","id":8879393,"mun":"ALLENTOWN","nc":2,"o":"-75.463819"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.198877,40.137666],"type":"Point"},"properties":{"a":"40.137666","cty":"LANCASTER","id":8879394,"mun":"WEST EARL TWP","nc":7,"o":"-76.198877"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.112515,39.805492],"type":"Point"},"properties":{"a":"39.805492","cty":"LANCASTER","id":8879395,"mun":"LITTLE BRITAIN TWP","nc":3,"o":"-76.112515"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.301734,40.053124],"type":"Point"},"properties":{"a":"40.053124","cty":"LANCASTER","id":8879397,"mun":"LANCASTER","nc":6,"o":"-76.301734"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.147615,41.040596],"type":"Point"},"properties":{"a":"41.040596","cty":"LUZERNE","id":8879399,"mun":"NESCOPECK TWP","nc":2,"o":"-76.147615"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.511252,41.566038],"type":"Point"},"properties":{"a":"41.566038","cty":"LACKAWANNA","id":8879400,"mun":"CARBONDALE","nc":10,"o":"-75.511252"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.020712,41.241979],"type":"Point"},"properties":{"a":"41.241979","cty":"LYCOMING","id":8879405,"mun":"WILLIAMSPORT","nc":1,"o":"-77.020712"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.340203,41.180476],"type":"Point"},"properties":{"a":"41.180476","cty":"CLINTON","id":8879408,"mun":"PINE CREEK TWP","nc":3,"o":"-77.340203"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.372854,40.632783],"type":"Point"},"properties":{"a":"40.632783","cty":"NORTHAMPTON","id":8879409,"mun":"BETHLEHEM","nc":13,"o":"-75.372854"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.998876,41.243481],"type":"Point"},"properties":{"a":"41.243481","cty":"LYCOMING","id":8879410,"mun":"WILLIAMSPORT","nc":11,"o":"-76.998876"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.882081,40.226149],"type":"Point"},"properties":{"a":"40.226149","cty":"CUMBERLAND","id":8879413,"mun":"NEW CUMBERLAND BORO","nc":2,"o":"-76.882081"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.882081,40.226149],"type":"Point"},"properties":{"a":"40.226149","cty":"CUMBERLAND","id":8879413,"mun":"NEW CUMBERLAND BORO","nc":2,"o":"-76.882081"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.437614,40.629331],"type":"Point"},"properties":{"a":"40.629331","cty":"LEHIGH","id":8879419,"mun":"ALLENTOWN","nc":1,"o":"-75.437614"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.27489,40.418182],"type":"Point"},"properties":{"a":"40.418182","cty":"BUCKS","id":8879421,"mun":"EAST ROCKHILL TWP","nc":3,"o":"-75.27489"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.40796,40.15497],"type":"Point"},"properties":{"a":"40.15497","cty":"LANCASTER","hp":true,"id":8879423,"mun":"MANHEIM BORO","nc":10,"ne":{"a":"40.15614","o":"-76.40745"},"o":"-76.40796","sw":{"a":"40.15381","o":"-76.40848"}},"type":"Feature"}
 ]}
