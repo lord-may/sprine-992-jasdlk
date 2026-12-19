@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-78.716486,43.183272],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:30:00 AM","Outages":25,"cause":"","county":"NIAGARA","crewstatus":"     ","customers":25,"hamlet":"LOCKPORT","incidentnumber":"011XT9","incidents":1,"level":"street","opco":"NYSEG","street":"W JACKSON ST","town":"LOCKPORT T"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.733069,43.162164],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:30:00 AM","Outages":767,"county":"NIAGARA","customers":20431,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.372143,42.411191],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":19,"county":"TOMPKINS","customers":49651,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.373304,42.411943],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":11,"cause":"","county":"TOMPKINS","crewstatus":"ONST ","customers":31,"hamlet":"ITHACA","incidentnumber":"011XT4","incidents":1,"level":"street","opco":"NYSEG","street":"ELLIS HOLLOW RD","town":"CAROLINE T"},"type":"Feature"}
 ]}
