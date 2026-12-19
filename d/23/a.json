@@ -1,9 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.283753,40.202053],"type":"Point"},"properties":{"a":"40.202053","cty":"CUMBERLAND","id":8879690,"mun":"WEST PENNSBORO TWP","nc":7,"o":"-77.283753"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.261293,41.005192],"type":"Point"},"properties":{"a":"41.005192","cty":"MONROE","id":8879758,"mun":"STROUD TWP","nc":2,"o":"-75.261293"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.350276,41.249276],"type":"Point"},"properties":{"a":"41.249276","cty":"COLUMBIA","id":8879773,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.350276"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.955111,41.120245],"type":"Point"},"properties":{"a":"41.120245","cty":"LUZERNE","id":8879778,"mun":"RICE TWP","nc":2,"o":"-75.955111"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.883684,40.185778],"type":"Point"},"properties":{"a":"40.185778","cty":"YORK","id":8879781,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.883684"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.508225,40.691316],"type":"Point"},"properties":{"a":"40.691316","cty":"LEHIGH","id":8879783,"mun":"WHITEHALL TWP","nc":1,"o":"-75.508225"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.867165,41.237598],"type":"Point"},"properties":{"a":"41.237598","cty":"LUZERNE","id":8879784,"mun":"WILKES-BARRE","nc":1,"o":"-75.867165"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.883684,40.185778],"type":"Point"},"properties":{"a":"40.185778","cty":"YORK","id":8879781,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.883684"},"type":"Feature"}
 ]}
