@@ -12,6 +12,6 @@
 {"geometry":{"coordinates":[-71.299069,43.64568],"type":"Point"},"properties":{"comment":"There is a crew on scene making repairs to restore the outage affecting your area. Estimated time of restoration is 12:30pm.","estimateTime":1797701400000,"id":"600488","nbrOut":1,"timeOff":1797695595901},"type":"Feature"},
 {"geometry":{"coordinates":[-71.292843,43.675067],"type":"Point"},"properties":{"id":"600489","nbrOut":1,"timeOff":1797695855492},"type":"Feature"},
 {"geometry":{"coordinates":[-71.406489,43.718765],"type":"Point"},"properties":{"id":"600491","nbrOut":1,"timeOff":1797697308312},"type":"Feature"},
-{"geometry":{"coordinates":[-71.515356,43.625343],"type":"Point"},"properties":{"id":"600492","nbrOut":1,"timeOff":1797697500000},"type":"Feature"},
+{"geometry":{"coordinates":[-71.515356,43.625343],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"600492","nbrOut":1,"timeOff":1797697500000},"type":"Feature"},
 {"geometry":{"coordinates":[-71.490985,43.66005],"type":"Point"},"properties":{"id":"600493","nbrOut":1,"timeOff":1797697620000},"type":"Feature"}
 ]}
