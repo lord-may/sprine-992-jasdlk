@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.802962,41.025948],"type":"Point"},"properties":{"a":"41.025948","cty":"LUZERNE","id":8879804,"mun":"FOSTER TWP","nc":3,"o":"-75.802962"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.30995,40.04931],"type":"Point"},"properties":{"a":"40.04931","cty":"LANCASTER","hp":true,"id":8879808,"mun":"LANCASTER","nc":227,"ne":{"a":"40.05169","o":"-76.30709"},"o":"-76.30995","sw":{"a":"40.04693","o":"-76.31281"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.641571,40.26212],"type":"Point"},"properties":{"a":"40.26212","cty":"DAUPHIN","id":8879826,"mun":"DERRY TWP","nc":9,"o":"-76.641571"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.641571,40.26212],"type":"Point"},"properties":{"a":"40.26212","cty":"DAUPHIN","id":8879826,"mun":"DERRY TWP","nc":9,"o":"-76.641571"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.196402,40.205903],"type":"Point"},"properties":{"a":"40.205903","cty":"CUMBERLAND","id":8879830,"mun":"CARLISLE BORO","nc":6,"o":"-77.196402"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.326934,40.07885],"type":"Point"},"properties":{"a":"40.07885","cty":"LANCASTER","id":8879832,"mun":"MANHEIM TWP","nc":4,"o":"-76.326934"},"type":"Feature"}
 ]}
