@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.283753,40.202053],"type":"Point"},"properties":{"a":"40.202053","cty":"CUMBERLAND","id":8879690,"mun":"WEST PENNSBORO TWP","nc":7,"o":"-77.283753"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.685502,41.408698],"type":"Point"},"properties":{"a":"41.408698","cty":"LACKAWANNA","id":8879692,"mun":"SCRANTON","nc":1,"o":"-75.685502"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.271633,41.187616],"type":"Point"},"properties":{"a":"41.187616","cty":"MONROE","id":8879693,"mun":"BARRETT TWP","nc":3,"o":"-75.271633"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.888767,40.976613],"type":"Point"},"properties":{"a":"40.976613","cty":"UNION","id":8879695,"mun":"KELLY TWP","nc":4,"o":"-76.888767"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.888767,40.976613],"type":"Point"},"properties":{"a":"40.976613","cty":"UNION","id":8879695,"mun":"KELLY TWP","nc":4,"o":"-76.888767"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.301884,40.568105],"type":"Point"},"properties":{"a":"40.568105","cty":"SCHUYLKILL","id":8879696,"mun":"WASHINGTON TWP","nc":1,"o":"-76.301884"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.221184,40.198097],"type":"Point"},"properties":{"a":"40.198097","cty":"CUMBERLAND","id":8879700,"mun":"CARLISLE BORO","nc":1,"o":"-77.221184"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.00727,40.315096],"type":"Point"},"properties":{"a":"40.315096","cty":"BERKS","id":8879701,"mun":"SPRING TWP","nc":4,"o":"-76.00727"},"type":"Feature"}
 ]}
