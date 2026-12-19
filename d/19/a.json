@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.917505,42.275036],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:30:00 PM","Outages":23,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.917505,42.275036],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:30:00 PM","Outages":6,"cause":"Equipment Interruption","county":"DELAWARE","crewstatus":"DISP ","customers":7,"hamlet":"DELHI","incidentnumber":"011XVD","incidents":1,"level":"street","opco":"NYSEG","street":"KINGSTON ST","town":"DELHI V"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.917505,42.275036],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:30:00 PM","Outages":6,"cause":"Equipment Interruption","county":"DELAWARE","crewstatus":"DISP ","customers":7,"hamlet":"DELHI","incidentnumber":"011XVD","incidents":1,"level":"street","opco":"NYSEG","street":"KINGSTON ST","town":"DELHI V"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.040478,41.886108],"type":"Point"},"properties":{"EstRest":"12/19/2026 6:15:00 PM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":15,"hamlet":"LONG EDDY","incidentnumber":"011XVI","incidents":1,"level":"street","opco":"NYSEG","street":"BASKET RD","town":"FREMONT T"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.040478,41.886108],"type":"Point"},"properties":{"EstRest":"12/19/2026 6:15:00 PM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
