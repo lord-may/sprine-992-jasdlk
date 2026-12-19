@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.87447,40.68449],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"NEW","cust_a":{"val":1},"etr":"ETR-NULL","outages":null,"reported_problem":"Partial Outage","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.9926,40.72058],"type":"Point"},"properties":{"cluster":true,"cust_a":{"val":24},"etr":"2026-12-19T03:00:00-0500","n_out":2,"outages":[{"cause":"Not Supplied","cluster":false,"crew_status":"ASN","cust_a":{"val":23},"etr":"2026-12-19T03:00:00-0500","outages":null,"reported_problem":"Partial Outage"},{"cause":"Not Supplied","cluster":false,"crew_status":"ASN","cust_a":{"val":1},"etr":"2026-12-19T03:00:00-0500","outages":null,"reported_problem":"Partial Outage"}],"title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-73.87447,40.68449],"type":"Point"},"properties":{"cause":"Not Supplied","cluster":false,"crew_status":"NEW","cust_a":{"val":1},"etr":"ETR-NULL","outages":null,"reported_problem":"Partial Outage","title":"Outage Information"},"type":"Feature"}
 ]}
