@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.167439,45.015388],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":433,"county":"FRANKLIN","customers":24758,"incidents":43,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.845054,45.006194],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":2538,"county":"OXFORD","customers":44093,"incidents":126,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.32646,45.147938],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"     ","customers":25,"hamlet":"SANGERVILLE","incidentnumber":"004GWU","incidents":1,"level":"street","opco":"CMP","street":"FLANDERS HILL RD","town":"SANGERVILLE"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.32646,45.147938],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.167439,45.015388],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":445,"county":"FRANKLIN","customers":24758,"incidents":44,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.785074,44.244647],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":2540,"county":"OXFORD","customers":44093,"incidents":129,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.32646,45.147938],"type":"Point"},"properties":{"EstRest":"12/19/2026 1:45:00 PM","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"DISP ","customers":25,"hamlet":"SANGERVILLE","incidentnumber":"004GWU","incidents":1,"level":"street","opco":"CMP","street":"FLANDERS HILL RD","town":"SANGERVILLE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.32646,45.147938],"type":"Point"},"properties":{"EstRest":"12/19/2026 1:45:00 PM","Outages":1,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.707424,45.634483],"type":"Point"},"properties":{"EstRest":"12/19/2026 6:00:00 PM","Outages":34,"county":"SOMERSET","customers":31784,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
