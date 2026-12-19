@@ -1,7 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.27336,45.089643],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":553,"county":"FRANKLIN","customers":24758,"incidents":56,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":3328,"county":"OXFORD","customers":44093,"incidents":162,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.27336,45.089643],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":552,"county":"FRANKLIN","customers":24758,"incidents":54,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.915929,44.177991],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":3088,"county":"OXFORD","customers":44093,"incidents":155,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.742918,45.669423],"type":"Point"},"properties":{"EstRest":"12/19/2026 4:00:00 PM","Outages":37,"county":"SOMERSET","customers":31784,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-68.831908,44.491242],"type":"Point"},"properties":{"EstRest":"12/18/2026 10:00:00 PM","Outages":1,"cause":"","county":"WALDO","crewstatus":"DISP ","customers":5,"hamlet":"STOCKTON SPRINGS","incidentnumber":"004GTU","incidents":1,"level":"street","opco":"CMP","street":"SCHOONER DR","town":"STOCKTON SPRINGS"},"type":"Feature"},
+{"geometry":{"coordinates":[-68.831908,44.491242],"type":"Point"},"properties":{"EstRest":"12/18/2026 10:00:00 PM","Outages":1,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.894647,43.74324],"type":"Point"},"properties":{"EstRest":"12/18/2026 8:30:00 PM","Outages":4,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.894921,43.743925],"type":"Point"},"properties":{"EstRest":"12/18/2026 8:30:00 PM","Outages":2,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":2,"hamlet":"PARSONSFIELD","incidentnumber":"004GSI","incidents":1,"level":"street","opco":"CMP","street":"CORSON RD","town":"PARSONSFIELD"},"type":"Feature"}
 ]}
