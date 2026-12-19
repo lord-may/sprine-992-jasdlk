@@ -1,13 +1,11 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.283753,40.202053],"type":"Point"},"properties":{"a":"40.202053","cty":"CUMBERLAND","id":8879690,"mun":"WEST PENNSBORO TWP","nc":7,"o":"-77.283753"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.888767,40.976613],"type":"Point"},"properties":{"a":"40.976613","cty":"UNION","id":8879695,"mun":"KELLY TWP","nc":4,"o":"-76.888767"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.301884,40.568105],"type":"Point"},"properties":{"a":"40.568105","cty":"SCHUYLKILL","id":8879696,"mun":"WASHINGTON TWP","nc":1,"o":"-76.301884"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.221184,40.198097],"type":"Point"},"properties":{"a":"40.198097","cty":"CUMBERLAND","id":8879700,"mun":"CARLISLE BORO","nc":1,"o":"-77.221184"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.888789,40.976501],"type":"Point"},"properties":{"a":"40.976501","cty":"UNION","id":8879702,"mun":"KELLY TWP","nc":3,"o":"-76.888789"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.765822,41.115116],"type":"Point"},"properties":{"a":"41.115116","cty":"LUZERNE","id":8879706,"mun":"PENN LAKE PARK BORO","nc":4,"o":"-75.765822"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.865191,40.265525],"type":"Point"},"properties":{"a":"40.265525","cty":"DAUPHIN","id":8879709,"mun":"HARRISBURG","nc":1,"o":"-76.865191"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.310735,40.129644],"type":"Point"},"properties":{"a":"40.129644","cty":"LANCASTER","id":8879712,"mun":"WARWICK TWP","nc":1,"o":"-76.310735"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.139013,39.936686],"type":"Point"},"properties":{"a":"39.936686","cty":"LANCASTER","id":8879717,"mun":"EDEN TWP","nc":2,"o":"-76.139013"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.564684,41.160088],"type":"Point"},"properties":{"a":"41.160088","cty":"MONROE","id":8879718,"mun":"COOLBAUGH TWP","nc":5,"o":"-75.564684"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.529753,40.997863],"type":"Point"},"properties":{"a":"40.997863","cty":"CARBON","id":8879719,"mun":"PENN FOREST TWP","nc":1,"o":"-75.529753"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.89208,41.242523],"type":"Point"},"properties":{"a":"41.242523","cty":"LUZERNE","id":8879721,"mun":"WILKES-BARRE","nc":43,"o":"-75.89208"},"type":"Feature"},
@@ -15,5 +13,7 @@
 {"geometry":{"coordinates":[-75.970851,40.802629],"type":"Point"},"properties":{"a":"40.802629","cty":"SCHUYLKILL","id":8879723,"mun":"TAMAQUA BORO","nc":22,"o":"-75.970851"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.975877,40.958965],"type":"Point"},"properties":{"a":"40.958965","cty":"LUZERNE","id":8879724,"mun":"HAZLETON","nc":17,"o":"-75.975877"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.195691,40.67178],"type":"Point"},"properties":{"a":"40.67178","cty":"SCHUYLKILL","id":8879725,"mun":"NA","nc":7,"o":"-76.195691"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.589912,40.0723],"type":"Point"},"properties":{"a":"40.0723","cty":"LANCASTER","id":8879726,"mun":"EAST DONEGAL TWP","nc":1,"o":"-76.589912"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.589912,40.0723],"type":"Point"},"properties":{"a":"40.0723","cty":"LANCASTER","id":8879726,"mun":"EAST DONEGAL TWP","nc":1,"o":"-76.589912"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.687414,41.079865],"type":"Point"},"properties":{"a":"41.079865","cty":"CARBON","id":8879728,"mun":"KIDDER TWP","nc":1,"o":"-75.687414"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.357521,41.191108],"type":"Point"},"properties":{"a":"41.191108","cty":"MONROE","id":8879731,"mun":"COOLBAUGH TWP","nc":4,"o":"-75.357521"},"type":"Feature"}
 ]}
