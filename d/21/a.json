@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.424747,45.131092],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":99,"county":"FRANKLIN","customers":24758,"incidents":11,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":1081,"county":"OXFORD","customers":44093,"incidents":39,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.424747,45.131092],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":98,"county":"FRANKLIN","customers":24758,"incidents":10,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":1006,"county":"OXFORD","customers":44093,"incidents":39,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.783978,43.168931],"type":"Point"},"properties":{"EstRest":"12/19/2026 6:15:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":11,"hamlet":"ELIOT","incidentnumber":"004H20","incidents":1,"level":"street","opco":"CMP","street":"JOHNSON LN","town":"ELIOT"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.783978,43.168931],"type":"Point"},"properties":{"EstRest":"12/19/2026 6:15:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
