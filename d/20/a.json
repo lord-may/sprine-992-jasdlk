@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.450365,43.14024],"type":"Point"},"properties":{"EstRest":"12/19/2026 3:30:00 PM","Outages":3,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":42,"hamlet":"PENFIELD","incidentnumber":"011XV6","incidents":1,"level":"street","opco":"RGE","street":"LAZY TR","town":"PENFIELD"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.450365,43.14024],"type":"Point"},"properties":{"EstRest":"12/19/2026 3:30:00 PM","Outages":3,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.361541,42.977753],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:15:00 PM","Outages":1,"cause":"","county":"ONTARIO","crewstatus":"     ","customers":8,"hamlet":"FARMINGTON","incidentnumber":"011XVJ","incidents":1,"level":"street","opco":"RGE","street":"CENTER ST","town":"FARMINGTON"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.361541,42.977753],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:15:00 PM","Outages":1,"cause":"","county":"ONTARIO","crewstatus":"DISP ","customers":8,"hamlet":"FARMINGTON","incidentnumber":"011XVJ","incidents":1,"level":"street","opco":"RGE","street":"CENTER ST","town":"FARMINGTON"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.361541,42.977753],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:15:00 PM","Outages":1,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
