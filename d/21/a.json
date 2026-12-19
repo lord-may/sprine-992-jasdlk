@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.631338,44.039892],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":52,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.301289,45.075391],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":90,"county":"FRANKLIN","customers":24758,"incidents":15,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.845054,45.006194],"type":"Point"},"properties":{"EstRest":"12/19/2026 7:00:00 PM","Outages":1935,"county":"OXFORD","customers":44093,"incidents":67,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.082164,43.895927],"type":"Point"},"properties":{"EstRest":"12/19/2026 3:30:00 PM","Outages":52,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.301289,45.075391],"type":"Point"},"properties":{"EstRest":"12/19/2026 5:00:00 PM","Outages":160,"county":"FRANKLIN","customers":24758,"incidents":12,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.845054,45.006194],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":1142,"county":"OXFORD","customers":44093,"incidents":65,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.868647,45.09873],"type":"Point"},"properties":{"EstRest":"12/19/2026 4:30:00 PM","Outages":1,"cause":"","county":"SOMERSET","crewstatus":"ENRT ","customers":68,"hamlet":"MOSCOW","incidentnumber":"004H0S","incidents":1,"level":"street","opco":"CMP","street":"STREAM RD","town":"MOSCOW"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.868647,45.09873],"type":"Point"},"properties":{"EstRest":"12/19/2026 4:30:00 PM","Outages":1,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
