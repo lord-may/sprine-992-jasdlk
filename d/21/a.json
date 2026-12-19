@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.27336,45.089643],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":558,"county":"FRANKLIN","customers":24758,"incidents":61,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":3488,"county":"OXFORD","customers":44093,"incidents":179,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.834216,44.469673],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":3286,"county":"OXFORD","customers":44093,"incidents":180,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.742918,45.669423],"type":"Point"},"properties":{"EstRest":"12/19/2026 4:00:00 PM","Outages":37,"county":"SOMERSET","customers":31784,"incidents":5,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.580719,43.278306],"type":"Point"},"properties":{"EstRest":"12/18/2026 8:45:00 PM","Outages":22,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.894647,43.74324],"type":"Point"},"properties":{"EstRest":"12/18/2026 8:30:00 PM","Outages":4,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.894921,43.743925],"type":"Point"},"properties":{"EstRest":"12/18/2026 8:30:00 PM","Outages":2,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":2,"hamlet":"PARSONSFIELD","incidentnumber":"004GSI","incidents":1,"level":"street","opco":"CMP","street":"CORSON RD","town":"PARSONSFIELD"},"type":"Feature"}
 ]}
