@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.372143,42.411191],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":19,"county":"TOMPKINS","customers":49651,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.373304,42.411943],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":11,"cause":"","county":"TOMPKINS","crewstatus":"DISP ","customers":31,"hamlet":"ITHACA","incidentnumber":"011XT4","incidents":1,"level":"street","opco":"NYSEG","street":"ELLIS HOLLOW RD","town":"CAROLINE T"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.373304,42.411943],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":11,"cause":"","county":"TOMPKINS","crewstatus":"ONST ","customers":31,"hamlet":"ITHACA","incidentnumber":"011XT4","incidents":1,"level":"street","opco":"NYSEG","street":"ELLIS HOLLOW RD","town":"CAROLINE T"},"type":"Feature"}
 ]}
