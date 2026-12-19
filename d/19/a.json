@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.530045,43.834328],"type":"Point"},"properties":{"EstRest":"","Outages":4,"county":"HAMILTON","customers":1322,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.549983,43.83434],"type":"Point"},"properties":{"EstRest":"","Outages":3,"cause":"","county":"HAMILTON","crewstatus":"DISP ","customers":3,"hamlet":"BLUE MOUNTAIN LAKE","incidentnumber":"011XSM","incidents":1,"level":"street","opco":"NYSEG","street":"MARION RIVER","town":"INDIAN LAKE T"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.549983,43.83434],"type":"Point"},"properties":{"EstRest":"","Outages":3,"cause":"","county":"HAMILTON","crewstatus":"DISP ","customers":3,"hamlet":"BLUE MOUNTAIN LAKE","incidentnumber":"011XSM","incidents":1,"level":"street","opco":"NYSEG","street":"MARION RIVER","town":"INDIAN LAKE T"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.372143,42.411191],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":19,"county":"TOMPKINS","customers":49651,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.373304,42.411943],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:15:00 AM","Outages":11,"cause":"","county":"TOMPKINS","crewstatus":"     ","customers":31,"hamlet":"ITHACA","incidentnumber":"011XT4","incidents":1,"level":"street","opco":"NYSEG","street":"ELLIS HOLLOW RD","town":"CAROLINE T"},"type":"Feature"}
 ]}
