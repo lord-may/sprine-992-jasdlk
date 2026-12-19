@@ -2,8 +2,9 @@
 {"geometry":{"coordinates":[-77.283753,40.202053],"type":"Point"},"properties":{"a":"40.202053","cty":"CUMBERLAND","id":8879690,"mun":"WEST PENNSBORO TWP","nc":7,"o":"-77.283753"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.310735,40.129644],"type":"Point"},"properties":{"a":"40.129644","cty":"LANCASTER","id":8879712,"mun":"WARWICK TWP","nc":1,"o":"-76.310735"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.734122,40.789671],"type":"Point"},"properties":{"a":"40.789671","cty":"NORTHUMBERLAND","id":8879722,"mun":"ROCKEFELLER TWP","nc":2,"o":"-76.734122"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.19288,40.67219],"type":"Point"},"properties":{"a":"40.67219","cty":"SCHUYLKILL","hp":true,"id":8879725,"mun":"MOUNT CARBON BORO","nc":86,"ne":{"a":"40.67434","o":"-76.18957"},"o":"-76.19288","sw":{"a":"40.67004","o":"-76.1962"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.261734,40.551913],"type":"Point"},"properties":{"a":"40.551913","cty":"SCHUYLKILL","id":8879739,"mun":"WASHINGTON TWP","nc":2,"o":"-76.261734"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.261293,41.005192],"type":"Point"},"properties":{"a":"41.005192","cty":"MONROE","id":8879758,"mun":"STROUD TWP","nc":2,"o":"-75.261293"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.32852,41.07058],"type":"Point"},"properties":{"a":"41.07058","cty":"COLUMBIA","hp":true,"id":8879765,"mun":"NORTH CENTRE TWP","nc":12,"ne":{"a":"41.07423","o":"-76.32304"},"o":"-76.32852","sw":{"a":"41.06693","o":"-76.334"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.725691,41.244462],"type":"Point"},"properties":{"a":"41.244462","cty":"LYCOMING","id":8879769,"mun":"WOLF TWP","nc":5,"o":"-76.725691"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.3187,41.66027],"type":"Point"},"properties":{"a":"41.66027","cty":"WAYNE","hp":true,"id":8879770,"mun":"DYBERRY TWP","nc":13,"ne":{"a":"41.66221","o":"-75.31756"},"o":"-75.3187","sw":{"a":"41.65833","o":"-75.31983"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.350276,41.249276],"type":"Point"},"properties":{"a":"41.249276","cty":"COLUMBIA","id":8879773,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.350276"},"type":"Feature"}
 ]}
