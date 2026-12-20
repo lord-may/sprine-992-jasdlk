@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.36232,40.708394],"type":"Point"},"properties":{"a":"40.708394","cty":"SCHUYLKILL","id":8879869,"mun":"FOSTER TWP","nc":1,"o":"-76.36232"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.627146,40.704395],"type":"Point"},"properties":{"a":"40.704395","cty":"LEHIGH","id":8879870,"mun":"WASHINGTON TWP","nc":2,"o":"-75.627146"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.34569,41.06165],"type":"Point"},"properties":{"a":"41.06165","cty":"MONROE","hp":true,"id":8879871,"mun":"POCONO TWP","nc":53,"ne":{"a":"41.06349","o":"-75.3414"},"o":"-75.34569","sw":{"a":"41.05981","o":"-75.34999"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.713365,41.361337],"type":"Point"},"properties":{"a":"41.361337","cty":"LACKAWANNA","id":8879872,"mun":"MOOSIC BORO","nc":9,"o":"-75.713365"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.627146,40.704395],"type":"Point"},"properties":{"a":"40.704395","cty":"LEHIGH","id":8879870,"mun":"WASHINGTON TWP","nc":2,"o":"-75.627146"},"type":"Feature"}
 ]}
