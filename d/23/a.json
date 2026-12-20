@@ -1,4 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.36232,40.708394],"type":"Point"},"properties":{"a":"40.708394","cty":"SCHUYLKILL","id":8879869,"mun":"FOSTER TWP","nc":1,"o":"-76.36232"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.112858,41.041334],"type":"Point"},"properties":{"a":"41.041334","cty":"LUZERNE","id":8879875,"mun":"NESCOPECK TWP","nc":1,"o":"-76.112858"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.631793,40.54302],"type":"Point"},"properties":{"a":"40.54302","cty":"LEHIGH","id":8879877,"mun":"UPPER MACUNGIE TWP","nc":7,"o":"-75.631793"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.09504,40.67417],"type":"Point"},"properties":{"a":"40.67417","cty":"SNYDER","hp":true,"id":8879878,"mun":"WEST PERRY TWP","nc":11,"ne":{"a":"40.67987","o":"-77.09282"},"o":"-77.09504","sw":{"a":"40.66846","o":"-77.09727"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.264202,41.392792],"type":"Point"},"properties":{"a":"41.392792","cty":"WAYNE","id":8879879,"mun":"PAUPACK TWP","nc":3,"o":"-75.264202"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.973547,40.975241],"type":"Point"},"properties":{"a":"40.975241","cty":"LUZERNE","id":8879880,"mun":"HAZLE TWP","nc":3,"o":"-75.973547"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.342344,40.574548],"type":"Point"},"properties":{"a":"40.574548","cty":"NORTHAMPTON","id":8879881,"mun":"HELLERTOWN BORO","nc":8,"o":"-75.342344"},"type":"Feature"}
 ]}
