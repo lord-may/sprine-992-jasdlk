@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-70.308204,43.700749],"type":"Point"},"properties":{"EstRest":"12/20/2026 2:45:00 AM","Outages":146,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.310367,43.70032],"type":"Point"},"properties":{"EstRest":"12/20/2026 2:45:00 AM","Outages":26,"cause":"Equipment Interruption","county":"CUMBERLAND","crewstatus":"ONST ","customers":26,"hamlet":"PORTLAND","incidentnumber":"004H3U","incidents":1,"level":"street","opco":"CMP","street":"BAILEY AVE","town":"PORTLAND"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"     ","customers":1,"hamlet":"STETSONTOWN","incidentnumber":"004H27","incidents":1,"level":"street","opco":"CMP","street":"KENNEBEGO RIVER RD","town":"STETSONTOWN"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
