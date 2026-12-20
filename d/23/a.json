@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.474045,40.643463],"type":"Point"},"properties":{"a":"40.643463","cty":"LEHIGH","id":8879912,"mun":"WHITEHALL TWP","nc":2,"o":"-75.474045"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.471723,40.613624],"type":"Point"},"properties":{"a":"40.613624","cty":"LEHIGH","id":8879924,"mun":"ALLENTOWN","nc":1,"o":"-75.471723"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.471723,40.613624],"type":"Point"},"properties":{"a":"40.613624","cty":"LEHIGH","id":8879924,"mun":"ALLENTOWN","nc":1,"o":"-75.471723"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.11418,41.04956],"type":"Point"},"properties":{"a":"41.04956","cty":"LUZERNE","hp":true,"id":8879936,"mun":"NESCOPECK TWP","nc":159,"ne":{"a":"41.0641","o":"-76.07476"},"o":"-76.11418","sw":{"a":"41.03502","o":"-76.15361"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.152778,41.051014],"type":"Point"},"properties":{"a":"41.051014","cty":"LUZERNE","id":8879937,"mun":"NESCOPECK TWP","nc":2,"o":"-76.152778"},"type":"Feature"}
 ]}
