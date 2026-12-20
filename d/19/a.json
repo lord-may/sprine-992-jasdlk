@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-73.520226,42.118163],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:30:00 PM","Outages":15,"county":"COLUMBIA","customers":15368,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.520366,42.119711],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:30:00 PM","Outages":14,"cause":"","county":"COLUMBIA","crewstatus":"     ","customers":19,"hamlet":"COPAKE FALLS","incidentnumber":"011XZ8","incidents":1,"level":"street","opco":"NYSEG","street":"MILES RD","town":"COPAKE T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.741595,41.331718],"type":"Point"},"properties":{"EstRest":"12/20/2026 4:00:00 PM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"DISP ","customers":30,"hamlet":"YORKTOWN HEIGHTS","incidentnumber":"011XXW","incidents":1,"level":"street","opco":"NYSEG","street":"SHENOROCK DR","town":"SOMERS T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.741595,41.331718],"type":"Point"},"properties":{"EstRest":"12/20/2026 4:00:00 PM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
