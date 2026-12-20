@@ -1,4 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"DISP ","customers":1,"hamlet":"STETSONTOWN","incidentnumber":"004H27","incidents":1,"level":"street","opco":"CMP","street":"KENNEBEGO RIVER RD","town":"STETSONTOWN"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.357117,44.030428],"type":"Point"},"properties":{"EstRest":"12/20/2026 9:30:00 AM","Outages":1,"cause":"","county":"LINCOLN","crewstatus":"     ","customers":93,"hamlet":"WALDOBORO","incidentnumber":"004H43","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"WALDOBORO"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.359069,44.029423],"type":"Point"},"properties":{"EstRest":"12/20/2026 9:30:00 AM","Outages":8,"county":"LINCOLN","customers":29109,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.635144,43.203416],"type":"Point"},"properties":{"EstRest":"12/20/2026 9:30:00 AM","Outages":2,"cause":"","county":"YORK","crewstatus":"     ","customers":110,"hamlet":"YORK","incidentnumber":"004H41","incidents":1,"level":"street","opco":"CMP","street":"MOUNTAIN RD","town":"YORK"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.635144,43.203416],"type":"Point"},"properties":{"EstRest":"12/20/2026 9:30:00 AM","Outages":4,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
