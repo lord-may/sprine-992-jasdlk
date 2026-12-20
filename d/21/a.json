@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.700233,44.265154],"type":"Point"},"properties":{"EstRest":"12/20/2026 5:15:00 PM","Outages":5,"county":"KENNEBEC","customers":76032,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.589704,44.6187],"type":"Point"},"properties":{"EstRest":"12/20/2026 5:30:00 PM","Outages":14,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.593104,44.62439],"type":"Point"},"properties":{"EstRest":"12/20/2026 5:30:00 PM","Outages":13,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":75,"hamlet":"ROXBURY","incidentnumber":"004H6Q","incidents":1,"level":"street","opco":"CMP","street":"ROXBURY NOTCH RD","town":"ROXBURY"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.188215,43.993383],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:45:00 PM","Outages":1,"cause":"","county":"KNOX","crewstatus":"     ","customers":4,"hamlet":"ST GEORGE","incidentnumber":"004H75","incidents":1,"level":"street","opco":"CMP","street":"TYLER LN","town":"ST GEORGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.188215,43.993383],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:45:00 PM","Outages":1,"county":"KNOX","customers":27260,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.582491,44.615682],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:15:00 PM","Outages":38,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.593104,44.62439],"type":"Point"},"properties":{"EstRest":"12/20/2026 6:15:00 PM","Outages":27,"cause":"","county":"OXFORD","crewstatus":"ONST ","customers":75,"hamlet":"ROXBURY","incidentnumber":"004H72","incidents":1,"level":"street","opco":"CMP","street":"ROXBURY NOTCH RD","town":"ROXBURY"},"type":"Feature"}
 ]}
