@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.766169,44.955903],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":21,"county":"FRANKLIN","customers":24758,"incidents":7,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":124,"county":"OXFORD","customers":44093,"incidents":16,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.154754,43.992182],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"DISP ","customers":17,"hamlet":"DURHAM","incidentnumber":"004H34","incidents":1,"level":"street","opco":"CMP","street":"SNOW RD","town":"DURHAM"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.154754,43.992182],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.605241,45.304337],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":20,"county":"FRANKLIN","customers":24758,"incidents":6,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":472,"county":"OXFORD","customers":44093,"incidents":18,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
