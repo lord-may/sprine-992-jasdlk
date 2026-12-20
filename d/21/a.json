@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-70.336282,44.823939],"type":"Point"},"properties":{"EstRest":"12/20/2026 8:30:00 PM","Outages":5,"cause":"","county":"FRANKLIN","crewstatus":"ENRT ","customers":17,"hamlet":"PHILLIPS","incidentnumber":"004H7G","incidents":1,"level":"street","opco":"CMP","street":"RIVER RD","town":"PHILLIPS"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.336282,44.823939],"type":"Point"},"properties":{"EstRest":"12/20/2026 8:30:00 PM","Outages":5,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.851487,44.488146],"type":"Point"},"properties":{"EstRest":"12/20/2026 7:00:00 PM","Outages":2,"county":"OXFORD","customers":44093,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
