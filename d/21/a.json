@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.154754,43.992182],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"DISP ","customers":17,"hamlet":"DURHAM","incidentnumber":"004H34","incidents":1,"level":"street","opco":"CMP","street":"SNOW RD","town":"DURHAM"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.154754,43.992182],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.321614,43.85789],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:15:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":159,"hamlet":"GRAY","incidentnumber":"004H35","incidents":1,"level":"street","opco":"CMP","street":"PORTLAND RD","town":"GRAY"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.321614,43.85789],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:15:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.605241,45.304337],"type":"Point"},"properties":{"EstRest":"12/19/2026 8:00:00 PM","Outages":20,"county":"FRANKLIN","customers":24758,"incidents":6,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":472,"county":"OXFORD","customers":44093,"incidents":18,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.853888,44.471971],"type":"Point"},"properties":{"EstRest":"12/19/2026 9:00:00 PM","Outages":399,"county":"OXFORD","customers":44093,"incidents":17,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
