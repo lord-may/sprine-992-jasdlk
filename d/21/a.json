@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.625813,43.937643],"type":"Point"},"properties":{"EstRest":"12/20/2026 10:51:00 AM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":20,"hamlet":"NAPLES","incidentnumber":"004H4G","incidents":1,"level":"street","opco":"CMP","street":"WHIPPOORWILL DR","town":"NAPLES"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.625813,43.937643],"type":"Point"},"properties":{"EstRest":"12/20/2026 10:51:00 AM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"ONST ","customers":20,"hamlet":"NAPLES","incidentnumber":"004H4G","incidents":1,"level":"street","opco":"CMP","street":"WHIPPOORWILL DR","town":"NAPLES"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.625813,43.937643],"type":"Point"},"properties":{"EstRest":"12/20/2026 10:51:00 AM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.755792,45.111046],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"FRANKLIN","customers":24758,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
