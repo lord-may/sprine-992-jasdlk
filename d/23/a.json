@@ -15,7 +15,7 @@
 {"geometry":{"coordinates":[-76.984544,41.251769],"type":"Point"},"properties":{"a":"41.251769","cty":"LYCOMING","id":8880151,"mun":"WILLIAMSPORT","nc":21,"o":"-76.984544"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.777546,41.101676],"type":"Point"},"properties":{"a":"41.101676","cty":"LUZERNE","id":8880155,"mun":"DENNISON TWP","nc":1,"o":"-75.777546"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.045834,40.306887],"type":"Point"},"properties":{"a":"40.306887","cty":"BERKS","id":8880161,"mun":"SPRING TWP","nc":12,"o":"-76.045834"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.48013,41.2405],"type":"Point"},"properties":{"a":"41.2405","cty":"COLUMBIA","hp":true,"id":8880171,"mun":"PINE TWP","nc":15,"ne":{"a":"41.24496","o":"-76.47741"},"o":"-76.48013","sw":{"a":"41.23605","o":"-76.48285"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.483156,41.244989],"type":"Point"},"properties":{"a":"41.244989","cty":"COLUMBIA","id":8880171,"mun":"PINE TWP","nc":5,"o":"-76.483156"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.992895,40.315563],"type":"Point"},"properties":{"a":"40.315563","cty":"BERKS","id":8880180,"mun":"SPRING TWP","nc":2,"o":"-75.992895"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.656274,40.949614],"type":"Point"},"properties":{"a":"40.949614","cty":"NORTHUMBERLAND","id":8880184,"mun":"RIVERSIDE BORO","nc":2,"o":"-76.656274"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.238871,41.189851],"type":"Point"},"properties":{"a":"41.189851","cty":"LYCOMING","id":8880189,"mun":"NIPPENOSE TWP","nc":2,"o":"-77.238871"},"type":"Feature"},
@@ -25,11 +25,12 @@
 {"geometry":{"coordinates":[-75.400078,41.089304],"type":"Point"},"properties":{"a":"41.089304","cty":"MONROE","id":8880201,"mun":"TOBYHANNA TWP","nc":4,"o":"-75.400078"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.446142,40.609582],"type":"Point"},"properties":{"a":"40.609582","cty":"LEHIGH","id":8880202,"mun":"ALLENTOWN","nc":29,"o":"-75.446142"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.479268,41.114131],"type":"Point"},"properties":{"a":"41.114131","cty":"COLUMBIA","id":8880204,"mun":"GREENWOOD TWP","nc":1,"o":"-76.479268"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.255827,40.300164],"type":"Point"},"properties":{"a":"40.300164","cty":"LEBANON","id":8880209,"mun":"HEIDELBERG TWP","nc":4,"o":"-76.255827"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.255269,40.300148],"type":"Point"},"properties":{"a":"40.300148","cty":"LEBANON","id":8880211,"mun":"HEIDELBERG TWP","nc":1,"o":"-76.255269"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.759141,41.550709],"type":"Point"},"properties":{"a":"41.550709","cty":"LACKAWANNA","id":8880217,"mun":"DALTON BORO","nc":2,"o":"-75.759141"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.35469,41.06302],"type":"Point"},"properties":{"a":"41.06302","cty":"COLUMBIA","hp":true,"id":8880220,"mun":"NORTH CENTRE TWP","nc":40,"ne":{"a":"41.06763","o":"-76.3441"},"o":"-76.35469","sw":{"a":"41.05842","o":"-76.36528"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.653857,41.411753],"type":"Point"},"properties":{"a":"41.411753","cty":"LACKAWANNA","id":8880221,"mun":"SCRANTON","nc":13,"o":"-75.653857"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.77718,41.11129],"type":"Point"},"properties":{"a":"41.11129","cty":"LUZERNE","id":8880223,"mun":"PENN LAKE PARK BORO","nc":2,"o":"-75.77718"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.998685,41.240796],"type":"Point"},"properties":{"a":"41.240796","cty":"LYCOMING","id":8880224,"mun":"WILLIAMSPORT","nc":8,"o":"-76.998685"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.971181,40.929645],"type":"Point"},"properties":{"a":"40.929645","cty":"LUZERNE","id":8880228,"mun":"HAZLE TWP","nc":8,"o":"-75.971181"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.351709,40.651166],"type":"Point"},"properties":{"a":"40.651166","cty":"NORTHAMPTON","id":8880229,"mun":"BETHLEHEM","nc":5,"o":"-75.351709"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.254722,40.300124],"type":"Point"},"properties":{"a":"40.300124","cty":"LEBANON","id":8880231,"mun":"HEIDELBERG TWP","nc":1,"o":"-76.254722"},"type":"Feature"}
 ]}
