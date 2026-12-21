@@ -1,8 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.82208,42.053981],"type":"Point"},"properties":{"EstRest":"12/21/2026 3:15:00 AM","Outages":2,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":305,"hamlet":"PINE CITY","incidentnumber":"011Y0H","incidents":1,"level":"street","opco":"NYSEG","street":"PENNSYLVANIA AVE","town":"SOUTHPORT T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.82208,42.053981],"type":"Point"},"properties":{"EstRest":"12/21/2026 3:15:00 AM","Outages":2,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.315989,42.318989],"type":"Point"},"properties":{"EstRest":"12/21/2026 4:30:00 AM","Outages":20,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.323049,42.309615],"type":"Point"},"properties":{"EstRest":"12/21/2026 4:30:00 AM","Outages":12,"cause":"","county":"DELAWARE","crewstatus":"DISP ","customers":17,"hamlet":"UNADILLA","incidentnumber":"011Y0K","incidents":1,"level":"street","opco":"NYSEG","street":"POPLAR HILL RD","town":"SIDNEY T"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.314705,42.323543],"type":"Point"},"properties":{"EstRest":"12/21/2026 4:30:00 AM","Outages":7,"cause":"","county":"OTSEGO","crewstatus":"DISP ","customers":8,"hamlet":"UNADILLA","incidentnumber":"011Y0K","incidents":1,"level":"street","opco":"NYSEG","street":"PAGE ST","town":"UNADILLA V"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.316676,42.323576],"type":"Point"},"properties":{"EstRest":"12/21/2026 4:30:00 AM","Outages":65,"county":"OTSEGO","customers":25570,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+
 ]}
