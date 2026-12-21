@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.47776,40.71012],"type":"Point"},"properties":{"a":"40.71012","cty":"SCHUYLKILL","hp":true,"id":8880281,"mun":"ELDRED TWP","nc":140,"ne":{"a":"40.73483","o":"-76.44101"},"o":"-76.47776","sw":{"a":"40.68541","o":"-76.5145"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.34346,40.59031],"type":"Point"},"properties":{"a":"40.59031","cty":"SCHUYLKILL","hp":true,"id":8880290,"mun":"WASHINGTON TWP","nc":144,"ne":{"a":"40.60044","o":"-76.32174"},"o":"-76.34346","sw":{"a":"40.58018","o":"-76.36518"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.18351,40.69092],"type":"Point"},"properties":{"a":"40.69092","cty":"SCHUYLKILL","hp":true,"id":8880291,"mun":"MECHANICSVILLE BORO","nc":52,"ne":{"a":"40.69193","o":"-76.18126"},"o":"-76.18351","sw":{"a":"40.6899","o":"-76.18575"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.45684,41.1237],"type":"Point"},"properties":{"a":"41.1237","cty":"MONROE","hp":true,"id":8880346,"mun":"TOBYHANNA TWP","nc":21,"ne":{"a":"41.12541","o":"-75.45498"},"o":"-75.45684","sw":{"a":"41.122","o":"-75.45869"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.40839,40.37724],"type":"Point"},"properties":{"a":"40.37724","cty":"BUCKS","hp":true,"id":8880353,"mun":"MILFORD TWP","nc":23,"ne":{"a":"40.38041","o":"-75.40452"},"o":"-75.40839","sw":{"a":"40.37407","o":"-75.41227"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.40839,40.37724],"type":"Point"},"properties":{"a":"40.37724","cty":"BUCKS","hp":true,"id":8880353,"mun":"MILFORD TWP","nc":23,"ne":{"a":"40.38041","o":"-75.40452"},"o":"-75.40839","sw":{"a":"40.37407","o":"-75.41227"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.299127,41.194262],"type":"Point"},"properties":{"a":"41.194262","cty":"CLINTON","id":8880363,"mun":"PINE CREEK TWP","nc":4,"o":"-77.299127"},"type":"Feature"}
 ]}
