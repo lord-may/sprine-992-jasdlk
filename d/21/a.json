@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.751524,44.912273],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:30:00 AM","Outages":11,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.752493,44.914907],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:30:00 AM","Outages":10,"cause":"","county":"SOMERSET","crewstatus":"     ","customers":26,"hamlet":"SOLON","incidentnumber":"004H7O","incidents":1,"level":"street","opco":"CMP","street":"ROWELL MOUNTAIN RD","town":"SOLON"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.752493,44.914907],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:30:00 AM","Outages":10,"cause":"","county":"SOMERSET","crewstatus":"DISP ","customers":26,"hamlet":"SOLON","incidentnumber":"004H7O","incidents":1,"level":"street","opco":"CMP","street":"ROWELL MOUNTAIN RD","town":"SOLON"},"type":"Feature"}
 ]}
