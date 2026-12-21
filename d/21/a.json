@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[0,0],"type":"Point"},"properties":{"EstRest":"12/21/2026 2:00:00 PM","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"ENRT ","customers":6,"hamlet":"VASSALBORO","incidentnumber":"004HAT","incidents":1,"level":"street","opco":"CMP","street":"TABOR RD","town":"VASSALBORO"},"type":"Feature"},
 {"geometry":{"coordinates":[0,0],"type":"Point"},"properties":{"EstRest":"12/21/2026 2:00:00 PM","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.99417,44.168895],"type":"Point"},"properties":{"EstRest":"12/21/2026 2:15:00 PM","Outages":19,"county":"OXFORD","customers":44093,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.939065,44.165507],"type":"Point"},"properties":{"EstRest":"12/21/2026 1:30:00 PM","Outages":18,"county":"OXFORD","customers":44093,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.876208,43.798422],"type":"Point"},"properties":{"EstRest":"12/21/2026 2:00:00 PM","Outages":1,"cause":"","county":"YORK","crewstatus":"ENRT ","customers":33,"hamlet":"PARSONSFIELD","incidentnumber":"004HAX","incidents":1,"level":"street","opco":"CMP","street":"DEVEREUX RD","town":"PARSONSFIELD"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.876208,43.798422],"type":"Point"},"properties":{"EstRest":"12/21/2026 2:00:00 PM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
