@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-73.660718,42.684464],"type":"Point"},"properties":{"EstRest":"12/21/2026 9:00:00 AM","Outages":4,"cause":"","county":"RENSSELAER","crewstatus":"     ","customers":4,"hamlet":"TROY","incidentnumber":"011Y10","incidents":1,"level":"street","opco":"NYSEG","street":"OAK CREEK WAY","town":"NORTH GREEN T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.662979,42.687225],"type":"Point"},"properties":{"EstRest":"12/21/2026 9:00:00 AM","Outages":30,"county":"RENSSELAER","customers":11130,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
