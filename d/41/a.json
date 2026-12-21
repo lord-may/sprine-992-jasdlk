@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.31998,41.99943],"type":"Point"},"properties":{"additionalProperties":[{"property":"event_server_id","value":"5353"}],"cause":"","id":2224618,"identifier":"2200014229","lastUpdatedTime":1797351613000,"latitude":41.99943,"longitude":-71.31998,"numPeople":1,"startTime":1797351461000,"status":"","title":"Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.31998,41.99943],"type":"Point"},"properties":{"additionalProperties":[{"property":"event_server_id","value":"5353"}],"cause":"","id":2224618,"identifier":"2200014229","lastUpdatedTime":1797351613000,"latitude":41.99943,"longitude":-71.31998,"numPeople":1,"startTime":1797351461000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-71.38053,41.92911],"type":"Point"},"properties":{"additionalProperties":[{"property":"event_server_id","value":"5591"}],"cause":"","id":2273843,"identifier":"2200008985","lastUpdatedTime":1797869413000,"latitude":41.92911,"longitude":-71.38053,"numPeople":1,"startTime":1797869193000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
