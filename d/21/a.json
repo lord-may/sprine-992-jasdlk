@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.259252,45.085709],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:45:00 PM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"DISP ","customers":4,"hamlet":"CARRABASSETT VALLEY","incidentnumber":"004H83","incidents":1,"level":"street","opco":"CMP","street":"MARAY RD","town":"CARRABASSETT VALLEY"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.259252,45.085709],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:45:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.318294,44.225645],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:15:00 PM","Outages":5,"county":"KNOX","customers":27260,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.857151,44.167933],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:15:00 PM","Outages":22,"county":"OXFORD","customers":44093,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.318294,44.225645],"type":"Point"},"properties":{"EstRest":"12/21/2026 11:15:00 AM","Outages":2,"county":"KNOX","customers":27260,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.905942,44.194888],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:30:00 PM","Outages":23,"county":"OXFORD","customers":44093,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.036352,44.284402],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:15:00 PM","Outages":1,"cause":"","county":"WALDO","crewstatus":"ACKN ","customers":2,"hamlet":"LINCOLNVILLE","incidentnumber":"004H9K","incidents":1,"level":"street","opco":"CMP","street":"LANNING LN","town":"LINCOLNVILLE"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.036352,44.284402],"type":"Point"},"properties":{"EstRest":"12/21/2026 12:15:00 PM","Outages":1,"county":"WALDO","customers":26737,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
