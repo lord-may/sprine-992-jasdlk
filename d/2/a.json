@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-74.07637,41.05507],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"571118","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-73.97858,41.10886],[-73.97803,41.10938],[-73.9788,41.1096],[-73.97858,41.10886]]],"type":"Polygon"},{"coordinates":[-73.97847,41.10928],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Tree(s) Involved","cluster":false,"cust_a":{"val":3},"etr":"2026-12-21T15:15:59-0500","inc_id":"571113","title":"Outage Information"},"type":"Feature"}
 ]}
