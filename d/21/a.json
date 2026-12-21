@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-70.284507,43.700051],"type":"Point"},"properties":{"EstRest":"12/21/2026 8:30:00 PM","Outages":1,"cause":"","county":"CUMBERLAND","crewstatus":"     ","customers":13,"hamlet":"PORTLAND","incidentnumber":"004HDN","incidents":1,"level":"street","opco":"CMP","street":"NORTHPORT DR","town":"PORTLAND"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.284507,43.700051],"type":"Point"},"properties":{"EstRest":"12/21/2026 8:30:00 PM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.851009,44.274463],"type":"Point"},"properties":{"EstRest":"12/21/2026 7:30:00 PM","Outages":18,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.851748,44.273582],"type":"Point"},"properties":{"EstRest":"12/21/2026 7:30:00 PM","Outages":9,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":9,"hamlet":"STONEHAM","incidentnumber":"004HDH","incidents":1,"level":"street","opco":"CMP","street":"HAY RD","town":"STONEHAM"},"type":"Feature"}
 ]}
