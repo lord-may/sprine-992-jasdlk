@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.876041,40.324998],"type":"Point"},"properties":{"a":"40.324998","cty":"DAUPHIN","id":8879992,"mun":"SUSQUEHANNA TWP","nc":6,"o":"-76.876041"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.896044,40.313456],"type":"Point"},"properties":{"a":"40.313456","cty":"DAUPHIN","id":8879994,"mun":"SUSQUEHANNA TWP","nc":3,"o":"-76.896044"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.273587,40.124631],"type":"Point"},"properties":{"a":"40.124631","cty":"LANCASTER","id":8879999,"mun":"MANHEIM TWP","nc":1,"o":"-76.273587"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.070296,40.836324],"type":"Point"},"properties":{"a":"40.836324","cty":"SCHUYLKILL","id":8880000,"mun":"DELANO TWP","nc":2,"o":"-76.070296"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.975877,40.958965],"type":"Point"},"properties":{"a":"40.958965","cty":"LUZERNE","id":8880002,"mun":"HAZLETON","nc":17,"o":"-75.975877"},"type":"Feature"},
@@ -12,5 +11,9 @@
 {"geometry":{"coordinates":[-75.993891,40.904326],"type":"Point"},"properties":{"a":"40.904326","cty":"SCHUYLKILL","id":8880011,"mun":"MCADOO BORO","nc":19,"o":"-75.993891"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.867437,40.828397],"type":"Point"},"properties":{"a":"40.828397","cty":"CARBON","id":8880012,"mun":"SUMMIT HILL BORO","nc":1,"o":"-75.867437"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.224678,39.750138],"type":"Point"},"properties":{"a":"39.750138","cty":"LANCASTER","id":8880015,"mun":"FULTON TWP","nc":4,"o":"-76.224678"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.43746,40.62852],"type":"Point"},"properties":{"a":"40.62852","cty":"LEHIGH","id":8880018,"mun":"ALLENTOWN","nc":1,"o":"-75.43746"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.975969,40.958787],"type":"Point"},"properties":{"a":"40.958787","cty":"LUZERNE","id":8880021,"mun":"HAZLETON","nc":7,"o":"-75.975969"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.40238,40.88178],"type":"Point"},"properties":{"a":"40.88178","cty":"COLUMBIA","hp":true,"id":8880022,"mun":"LOCUST TWP","nc":15,"ne":{"a":"40.88247","o":"-76.40223"},"o":"-76.40238","sw":{"a":"40.88109","o":"-76.40252"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.868728,40.829101],"type":"Point"},"properties":{"a":"40.829101","cty":"CARBON","id":8880026,"mun":"SUMMIT HILL BORO","nc":7,"o":"-75.868728"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.052689,40.164398],"type":"Point"},"properties":{"a":"40.164398","cty":"LANCASTER","id":8880028,"mun":"EAST EARL TWP","nc":1,"o":"-76.052689"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.43746,40.62852],"type":"Point"},"properties":{"a":"40.62852","cty":"LEHIGH","id":8880029,"mun":"ALLENTOWN","nc":1,"o":"-75.43746"},"type":"Feature"}
 ]}
