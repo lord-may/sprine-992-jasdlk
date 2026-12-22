@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.46317,40.7265],"type":"Point"},"properties":{"a":"40.7265","cty":"SCHUYLKILL","hp":true,"id":8880281,"mun":"ELDRED TWP","nc":26,"ne":{"a":"40.73483","o":"-76.44101"},"o":"-76.46317","sw":{"a":"40.71817","o":"-76.48533"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.374354,40.646029],"type":"Point"},"properties":{"a":"40.646029","cty":"NORTHAMPTON","id":8880377,"mun":"BETHLEHEM","nc":1,"o":"-75.374354"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.374354,40.646029],"type":"Point"},"properties":{"a":"40.646029","cty":"NORTHAMPTON","id":8880377,"mun":"BETHLEHEM","nc":1,"o":"-75.374354"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.466451,40.594743],"type":"Point"},"properties":{"a":"40.594743","cty":"LEHIGH","id":8880402,"mun":"ALLENTOWN","nc":1,"o":"-75.466451"},"type":"Feature"}
 ]}
