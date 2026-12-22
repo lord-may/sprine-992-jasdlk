@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-70.835198,44.268248],"type":"Point"},"properties":{"EstRest":"12/22/2026 3:00:00 AM","Outages":63,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.848983,44.270316],"type":"Point"},"properties":{"EstRest":"12/22/2026 3:00:00 AM","Outages":14,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":23,"hamlet":"STONEHAM","incidentnumber":"004HES","incidents":1,"level":"street","opco":"CMP","street":"BIRCH AVE","town":"STONEHAM"},"type":"Feature"}
 ]}
