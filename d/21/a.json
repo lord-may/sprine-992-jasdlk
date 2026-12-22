@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.710278,43.588427],"type":"Point"},"properties":{"EstRest":"12/22/2026 6:45:00 AM","Outages":60,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.737194,43.578547],"type":"Point"},"properties":{"EstRest":"12/22/2026 6:45:00 AM","Outages":4,"cause":"","county":"YORK","crewstatus":"ONST ","customers":4,"hamlet":"WATERBORO","incidentnumber":"004HEU","incidents":1,"level":"street","opco":"CMP","street":"KNIGHT RD","town":"WATERBORO"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.852628,44.276],"type":"Point"},"properties":{"EstRest":"12/22/2026 8:30:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"     ","customers":9,"hamlet":"STONEHAM","incidentnumber":"004HEV","incidents":1,"level":"street","opco":"CMP","street":"HAY RD","town":"STONEHAM"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.852628,44.276],"type":"Point"},"properties":{"EstRest":"12/22/2026 8:30:00 AM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
