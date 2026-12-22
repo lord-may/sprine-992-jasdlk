@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.47776,40.71012],"type":"Point"},"properties":{"a":"40.71012","cty":"SCHUYLKILL","hp":true,"id":8880281,"mun":"ELDRED TWP","nc":140,"ne":{"a":"40.73483","o":"-76.44101"},"o":"-76.47776","sw":{"a":"40.68541","o":"-76.5145"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.34346,40.59031],"type":"Point"},"properties":{"a":"40.59031","cty":"SCHUYLKILL","hp":true,"id":8880290,"mun":"WASHINGTON TWP","nc":144,"ne":{"a":"40.60044","o":"-76.32174"},"o":"-76.34346","sw":{"a":"40.58018","o":"-76.36518"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.346091,40.654029],"type":"Point"},"properties":{"a":"40.654029","cty":"NORTHAMPTON","id":8880369,"mun":"BETHLEHEM","nc":16,"o":"-75.346091"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.507545,40.427184],"type":"Point"},"properties":{"a":"40.427184","cty":"MONTGOMERY","id":8880371,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.507545"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.374354,40.646029],"type":"Point"},"properties":{"a":"40.646029","cty":"NORTHAMPTON","id":8880377,"mun":"BETHLEHEM","nc":1,"o":"-75.374354"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.507548,40.717666],"type":"Point"},"properties":{"a":"40.717666","cty":"SCHUYLKILL","id":8880380,"mun":"ELDRED TWP","nc":3,"o":"-76.507548"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.374354,40.646029],"type":"Point"},"properties":{"a":"40.646029","cty":"NORTHAMPTON","id":8880377,"mun":"BETHLEHEM","nc":1,"o":"-75.374354"},"type":"Feature"}
 ]}
