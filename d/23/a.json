@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.467218,41.249238],"type":"Point"},"properties":{"a":"41.249238","cty":"LACKAWANNA","id":8880404,"mun":"CLIFTON TWP","nc":4,"o":"-75.467218"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.09657,39.95439],"type":"Point"},"properties":{"a":"39.95439","cty":"NA","hp":true,"id":8880437,"mun":"NA","nc":367,"ne":{"a":"39.97497","o":"-76.07787"},"o":"-76.09657","sw":{"a":"39.9338","o":"-76.11526"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.390325,41.202654],"type":"Point"},"properties":{"a":"41.202654","cty":"MONROE","id":8880454,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.390325"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.985619,41.249264],"type":"Point"},"properties":{"a":"41.249264","cty":"LYCOMING","id":8880466,"mun":"WILLIAMSPORT","nc":8,"o":"-76.985619"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.997847,41.241205],"type":"Point"},"properties":{"a":"41.241205","cty":"LYCOMING","id":8880473,"mun":"WILLIAMSPORT","nc":7,"o":"-76.997847"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.374177,40.422612],"type":"Point"},"properties":{"a":"40.422612","cty":"BUCKS","id":8880476,"mun":"MILFORD TWP","nc":6,"o":"-75.374177"},"type":"Feature"},
@@ -36,8 +35,11 @@
 {"geometry":{"coordinates":[-75.1849,41.602209],"type":"Point"},"properties":{"a":"41.602209","cty":"WAYNE","id":8880550,"mun":"BERLIN TWP","nc":3,"o":"-75.1849"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.382812,40.423113],"type":"Point"},"properties":{"a":"40.423113","cty":"BUCKS","id":8880551,"mun":"MILFORD TWP","nc":4,"o":"-75.382812"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.411562,40.927232],"type":"Point"},"properties":{"a":"40.927232","cty":"COLUMBIA","id":8880556,"mun":"LOCUST TWP","nc":2,"o":"-76.411562"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.031874,39.943005],"type":"Point"},"properties":{"a":"39.943005","cty":"LANCASTER","id":8880558,"mun":"SADSBURY TWP","nc":2,"o":"-76.031874"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.477174,40.612263],"type":"Point"},"properties":{"a":"40.612263","cty":"LEHIGH","id":8880560,"mun":"ALLENTOWN","nc":55,"o":"-75.477174"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.607956,40.950972],"type":"Point"},"properties":{"a":"40.950972","cty":"MONTOUR","id":8880561,"mun":"DANVILLE BORO","nc":5,"o":"-76.607956"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.24311,40.6953],"type":"Point"},"properties":{"a":"40.6953","cty":"SCHUYLKILL","hp":true,"id":8880563,"mun":"MINERSVILLE BORO","nc":257,"ne":{"a":"40.70403","o":"-76.23274"},"o":"-76.24311","sw":{"a":"40.68658","o":"-76.25348"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.249276,40.691965],"type":"Point"},"properties":{"a":"40.691965","cty":"SCHUYLKILL","id":8880563,"mun":"MINERSVILLE BORO","nc":11,"o":"-76.249276"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.656208,40.948604],"type":"Point"},"properties":{"a":"40.948604","cty":"NORTHUMBERLAND","id":8880566,"mun":"RIVERSIDE BORO","nc":2,"o":"-76.656208"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.904191,40.258052],"type":"Point"},"properties":{"a":"40.258052","cty":"CUMBERLAND","id":8880567,"mun":"WORMLEYSBURG BORO","nc":12,"o":"-76.904191"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.61843,41.42755],"type":"Point"},"properties":{"a":"41.42755","cty":"LACKAWANNA","hp":true,"id":8880568,"mun":"DUNMORE BORO","nc":73,"ne":{"a":"41.42886","o":"-75.61605"},"o":"-75.61843","sw":{"a":"41.42623","o":"-75.62081"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.330587,41.243541],"type":"Point"},"properties":{"a":"41.243541","cty":"COLUMBIA","id":8880574,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.330587"},"type":"Feature"}
 ]}
