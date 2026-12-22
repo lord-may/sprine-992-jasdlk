@@ -13,7 +13,6 @@
 {"geometry":{"coordinates":[-76.754482,40.390308],"type":"Point"},"properties":{"a":"40.390308","cty":"DAUPHIN","id":8880529,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.754482"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.783957,40.858244],"type":"Point"},"properties":{"a":"40.858244","cty":"NORTHUMBERLAND","id":8880531,"mun":"UPPER AUGUSTA TWP","nc":17,"o":"-76.783957"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47798,40.612835],"type":"Point"},"properties":{"a":"40.612835","cty":"LEHIGH","id":8880535,"mun":"ALLENTOWN","nc":61,"o":"-75.47798"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.251415,40.30012],"type":"Point"},"properties":{"a":"40.30012","cty":"LEBANON","id":8880539,"mun":"HEIDELBERG TWP","nc":12,"o":"-76.251415"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.213847,40.200734],"type":"Point"},"properties":{"a":"40.200734","cty":"CUMBERLAND","id":8880543,"mun":"CARLISLE BORO","nc":1,"o":"-77.213847"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.477174,40.612263],"type":"Point"},"properties":{"a":"40.612263","cty":"LEHIGH","id":8880560,"mun":"ALLENTOWN","nc":55,"o":"-75.477174"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.61843,41.42755],"type":"Point"},"properties":{"a":"41.42755","cty":"LACKAWANNA","hp":true,"id":8880568,"mun":"DUNMORE BORO","nc":73,"ne":{"a":"41.42886","o":"-75.61605"},"o":"-75.61843","sw":{"a":"41.42623","o":"-75.62081"}},"type":"Feature"},
@@ -25,17 +24,12 @@
 {"geometry":{"coordinates":[-75.631149,40.541818],"type":"Point"},"properties":{"a":"40.541818","cty":"LEHIGH","id":8880607,"mun":"UPPER MACUNGIE TWP","nc":24,"o":"-75.631149"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.504134,41.007395],"type":"Point"},"properties":{"a":"41.007395","cty":"COLUMBIA","id":8880610,"mun":"HEMLOCK TWP","nc":1,"o":"-76.504134"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.382199,40.422978],"type":"Point"},"properties":{"a":"40.422978","cty":"BUCKS","id":8880620,"mun":"MILFORD TWP","nc":2,"o":"-75.382199"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.69209,41.49757],"type":"Point"},"properties":{"a":"41.49757","cty":"LACKAWANNA","hp":true,"id":8880628,"mun":"CLARKS GREEN BORO","nc":13,"ne":{"a":"41.49841","o":"-75.69159"},"o":"-75.69209","sw":{"a":"41.49672","o":"-75.69258"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.721251,40.679948],"type":"Point"},"properties":{"a":"40.679948","cty":"LEHIGH","id":8880630,"mun":"HEIDELBERG TWP","nc":0,"o":"-75.721251"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.055278,41.33596],"type":"Point"},"properties":{"a":"41.33596","cty":"PIKE","id":8880643,"mun":"BLOOMING GROVE TWP","nc":4,"o":"-75.055278"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.254777,41.17251],"type":"Point"},"properties":{"a":"41.17251","cty":"MONROE","id":8880647,"mun":"BARRETT TWP","nc":2,"o":"-75.254777"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.856772,40.076508],"type":"Point"},"properties":{"a":"40.076508","cty":"CHESTER","id":8880648,"mun":"HONEYBROOK TWP","nc":8,"o":"-75.856772"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.968945,40.388121],"type":"Point"},"properties":{"a":"40.388121","cty":"DAUPHIN","id":8880649,"mun":"MIDDLE PAXTON TWP","nc":3,"o":"-76.968945"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.607517,40.95109],"type":"Point"},"properties":{"a":"40.95109","cty":"MONTOUR","id":8880651,"mun":"DANVILLE BORO","nc":2,"o":"-76.607517"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.657473,40.947693],"type":"Point"},"properties":{"a":"40.947693","cty":"NORTHUMBERLAND","id":8880669,"mun":"RIVERSIDE BORO","nc":1,"o":"-76.657473"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.415365,41.351893],"type":"Point"},"properties":{"a":"41.351893","cty":"WAYNE","id":8880670,"mun":"STERLING TWP","nc":3,"o":"-75.415365"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.17235,40.81951],"type":"Point"},"properties":{"a":"40.81951","cty":"SNYDER","hp":true,"id":8880677,"mun":"ADAMS TWP","nc":86,"ne":{"a":"40.83165","o":"-77.14693"},"o":"-77.17235","sw":{"a":"40.80736","o":"-77.19777"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.252647,40.300048],"type":"Point"},"properties":{"a":"40.300048","cty":"LEBANON","id":8880678,"mun":"HEIDELBERG TWP","nc":2,"o":"-76.252647"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.857838,40.076302],"type":"Point"},"properties":{"a":"40.076302","cty":"CHESTER","id":8880679,"mun":"HONEYBROOK TWP","nc":13,"o":"-75.857838"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.382812,40.423113],"type":"Point"},"properties":{"a":"40.423113","cty":"BUCKS","id":8880680,"mun":"MILFORD TWP","nc":4,"o":"-75.382812"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.206427,40.188282],"type":"Point"},"properties":{"a":"40.188282","cty":"CUMBERLAND","id":8880682,"mun":"CARLISLE BORO","nc":32,"o":"-77.206427"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.351945,40.650413],"type":"Point"},"properties":{"a":"40.650413","cty":"NORTHAMPTON","id":8880687,"mun":"BETHLEHEM","nc":4,"o":"-75.351945"},"type":"Feature"}
 ]}
