@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.284279,43.701154],"type":"Point"},"properties":{"EstRest":"12/22/2026 9:45:00 AM","Outages":1,"cause":"Animal","county":"CUMBERLAND","crewstatus":"CMPL ","customers":13,"hamlet":"PORTLAND","incidentnumber":"004HF3","incidents":1,"level":"street","opco":"CMP","street":"NORTHPORT DR","town":"PORTLAND"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.284279,43.701154],"type":"Point"},"properties":{"EstRest":"12/22/2026 9:45:00 AM","Outages":1,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.852628,44.276],"type":"Point"},"properties":{"EstRest":"12/22/2026 9:00:00 AM","Outages":2,"county":"OXFORD","customers":44093,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.835853,44.479315],"type":"Point"},"properties":{"EstRest":"12/22/2026 9:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":4,"hamlet":"NEWRY","incidentnumber":"004HEY","incidents":1,"level":"street","opco":"CMP","street":"EVERGREEN LN","town":"NEWRY"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.835853,44.479315],"type":"Point"},"properties":{"EstRest":"12/22/2026 9:00:00 AM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
