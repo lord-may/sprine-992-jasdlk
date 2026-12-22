@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.19082,41.35035],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"571151","title":"Outage Information"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.1855,41.00657],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"571177","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.19082,41.35035],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"571151","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.86875,41.46063],"type":"Point"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":2},"etr":"ETR-NULL","inc_id":"571176","title":"Outage Information"},"type":"Feature"}
 ]}
