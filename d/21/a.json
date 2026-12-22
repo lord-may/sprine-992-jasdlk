@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.25318,43.65783],"type":"Point"},"properties":{"EstRest":"12/22/2026 4:00:00 PM","Outages":46,"cause":"Fire/Emergency","county":"CUMBERLAND","crewstatus":"DISP ","customers":280,"hamlet":"PORTLAND","incidentnumber":"004HFS","incidents":1,"level":"street","opco":"CMP","street":"MIDDLE ST","town":"PORTLAND"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.25318,43.65783],"type":"Point"},"properties":{"EstRest":"12/22/2026 4:00:00 PM","Outages":59,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.25318,43.65783],"type":"Point"},"properties":{"EstRest":"12/22/2026 4:00:00 PM","Outages":59,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.033075,44.890927],"type":"Point"},"properties":{"EstRest":"12/22/2026 3:45:00 PM","Outages":9,"county":"PENOBSCOT","customers":15475,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.034715,44.891703],"type":"Point"},"properties":{"EstRest":"12/22/2026 3:45:00 PM","Outages":7,"cause":"Equipment Interruption","county":"PENOBSCOT","crewstatus":"ONST ","customers":7,"hamlet":"LEVANT","incidentnumber":"004HH9","incidents":1,"level":"street","opco":"CMP","street":"CLUBHOUSE RD","town":"LEVANT"},"type":"Feature"}
 ]}

@@ -10,7 +10,6 @@
 {"geometry":{"coordinates":[-76.267007,40.12733],"type":"Point"},"properties":{"a":"40.12733","cty":"LANCASTER","id":8880519,"mun":"WARWICK TWP","nc":2,"o":"-76.267007"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.754482,40.390308],"type":"Point"},"properties":{"a":"40.390308","cty":"DAUPHIN","id":8880529,"mun":"WEST HANOVER TWP","nc":1,"o":"-76.754482"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.783957,40.858244],"type":"Point"},"properties":{"a":"40.858244","cty":"NORTHUMBERLAND","id":8880531,"mun":"UPPER AUGUSTA TWP","nc":17,"o":"-76.783957"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.47798,40.612835],"type":"Point"},"properties":{"a":"40.612835","cty":"LEHIGH","id":8880535,"mun":"ALLENTOWN","nc":61,"o":"-75.47798"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.213847,40.200734],"type":"Point"},"properties":{"a":"40.200734","cty":"CUMBERLAND","id":8880543,"mun":"CARLISLE BORO","nc":1,"o":"-77.213847"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.477174,40.612263],"type":"Point"},"properties":{"a":"40.612263","cty":"LEHIGH","id":8880560,"mun":"ALLENTOWN","nc":55,"o":"-75.477174"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.330587,41.243541],"type":"Point"},"properties":{"a":"41.243541","cty":"COLUMBIA","id":8880574,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.330587"},"type":"Feature"},
@@ -23,8 +22,17 @@
 {"geometry":{"coordinates":[-75.055278,41.33596],"type":"Point"},"properties":{"a":"41.33596","cty":"PIKE","id":8880643,"mun":"BLOOMING GROVE TWP","nc":4,"o":"-75.055278"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.254777,41.17251],"type":"Point"},"properties":{"a":"41.17251","cty":"MONROE","id":8880647,"mun":"BARRETT TWP","nc":2,"o":"-75.254777"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.607517,40.95109],"type":"Point"},"properties":{"a":"40.95109","cty":"MONTOUR","id":8880651,"mun":"DANVILLE BORO","nc":2,"o":"-76.607517"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.657473,40.947693],"type":"Point"},"properties":{"a":"40.947693","cty":"NORTHUMBERLAND","id":8880669,"mun":"RIVERSIDE BORO","nc":1,"o":"-76.657473"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.252647,40.300048],"type":"Point"},"properties":{"a":"40.300048","cty":"LEBANON","id":8880678,"mun":"HEIDELBERG TWP","nc":2,"o":"-76.252647"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.206427,40.188282],"type":"Point"},"properties":{"a":"40.188282","cty":"CUMBERLAND","id":8880682,"mun":"CARLISLE BORO","nc":32,"o":"-77.206427"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.351945,40.650413],"type":"Point"},"properties":{"a":"40.650413","cty":"NORTHAMPTON","id":8880687,"mun":"BETHLEHEM","nc":4,"o":"-75.351945"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.351945,40.650413],"type":"Point"},"properties":{"a":"40.650413","cty":"NORTHAMPTON","id":8880687,"mun":"BETHLEHEM","nc":4,"o":"-75.351945"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.224153,40.197037],"type":"Point"},"properties":{"a":"40.197037","cty":"CUMBERLAND","id":8880701,"mun":"CARLISLE BORO","nc":0,"o":"-77.224153"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.703015,40.566901],"type":"Point"},"properties":{"a":"40.566901","cty":"DAUPHIN","id":8880704,"mun":"LYKENS BORO","nc":12,"o":"-76.703015"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.341466,41.250455],"type":"Point"},"properties":{"a":"41.250455","cty":"COLUMBIA","id":8880705,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.341466"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.7553,40.895817],"type":"Point"},"properties":{"a":"40.895817","cty":"NORTHUMBERLAND","id":8880706,"mun":"UPPER AUGUSTA TWP","nc":1,"o":"-76.7553"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.836865,40.293236],"type":"Point"},"properties":{"a":"40.293236","cty":"DAUPHIN","id":8880707,"mun":"SUSQUEHANNA TWP","nc":5,"o":"-76.836865"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.179992,40.807357],"type":"Point"},"properties":{"a":"40.807357","cty":"SNYDER","id":8880709,"mun":"ADAMS TWP","nc":1,"o":"-77.179992"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.16279,40.826526],"type":"Point"},"properties":{"a":"40.826526","cty":"SNYDER","id":8880710,"mun":"ADAMS TWP","nc":4,"o":"-77.16279"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.550723,41.15358],"type":"Point"},"properties":{"a":"41.15358","cty":"MONROE","id":8880712,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.550723"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.154992,40.820062],"type":"Point"},"properties":{"a":"40.820062","cty":"SNYDER","id":8880713,"mun":"ADAMS TWP","nc":1,"o":"-77.154992"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.184046,40.812855],"type":"Point"},"properties":{"a":"40.812855","cty":"SNYDER","id":8880716,"mun":"ADAMS TWP","nc":1,"o":"-77.184046"},"type":"Feature"}
 ]}
