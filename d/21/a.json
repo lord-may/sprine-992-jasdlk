@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-70.038884,44.08548],"type":"Point"},"properties":{"EstRest":"12/22/2026 11:00:00 AM","Outages":1,"cause":"","county":"ANDROSCOGGIN","crewstatus":"DISP ","customers":42,"hamlet":"SABATTUS","incidentnumber":"004HFE","incidents":1,"level":"street","opco":"CMP","street":"WILLIAMS RD","town":"SABATTUS"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.038884,44.08548],"type":"Point"},"properties":{"EstRest":"12/22/2026 11:00:00 AM","Outages":1,"county":"ANDROSCOGGIN","customers":59791,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.835853,44.479315],"type":"Point"},"properties":{"EstRest":"12/22/2026 11:00:00 AM","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":4,"hamlet":"NEWRY","incidentnumber":"004HEY","incidents":1,"level":"street","opco":"CMP","street":"EVERGREEN LN","town":"NEWRY"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.835853,44.479315],"type":"Point"},"properties":{"EstRest":"12/22/2026 11:00:00 AM","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
