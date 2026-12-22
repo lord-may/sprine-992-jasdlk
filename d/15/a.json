@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.9217,41.7077],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Pending","ES-ES":"Pendiente","orig":"dispatched"},"cust_a":{"val":29},"etr":"2026-12-22T16:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T12:53:34Z","title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.2316,41.8698],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{},"cust_a":{"mask":5,"val":4},"etr":"2026-12-22T17:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T13:56:48Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.04179,41.5432],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On Site","ES-ES":"En el sitio","orig":"arrived"},"cust_a":{"val":8},"etr":"2026-12-22T16:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T14:06:51Z","title":"Area Outage"},"type":"Feature"}
 ]}
