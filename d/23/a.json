@@ -1,4 +1,11 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.466797,41.248617],"type":"Point"},"properties":{"a":"41.248617","cty":"LACKAWANNA","id":8880404,"mun":"CLIFTON TWP","nc":2,"o":"-75.466797"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.05311,39.9169],"type":"Point"},"properties":{"a":"39.9169","cty":"LANCASTER","hp":true,"id":8880437,"mun":"BART TWP","nc":889,"ne":{"a":"39.97497","o":"-75.99096"},"o":"-76.05311","sw":{"a":"39.85884","o":"-76.11526"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.05311,39.9169],"type":"Point"},"properties":{"a":"39.9169","cty":"LANCASTER","hp":true,"id":8880437,"mun":"BART TWP","nc":889,"ne":{"a":"39.97497","o":"-75.99096"},"o":"-76.05311","sw":{"a":"39.85884","o":"-76.11526"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.798366,40.349404],"type":"Point"},"properties":{"a":"40.349404","cty":"DAUPHIN","id":8880449,"mun":"LOWER PAXTON TWP","nc":1,"o":"-76.798366"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.174587,40.191111],"type":"Point"},"properties":{"a":"40.191111","cty":"CUMBERLAND","id":8880450,"mun":"SOUTH MIDDLETON TWP","nc":1,"o":"-77.174587"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.511929,40.665898],"type":"Point"},"properties":{"a":"40.665898","cty":"LEHIGH","id":8880451,"mun":"WHITEHALL TWP","nc":2,"o":"-75.511929"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.580266,40.999372],"type":"Point"},"properties":{"a":"40.999372","cty":"CARBON","id":8880452,"mun":"PENN FOREST TWP","nc":1,"o":"-75.580266"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.713333,40.777957],"type":"Point"},"properties":{"a":"40.777957","cty":"CARBON","id":8880453,"mun":"EAST PENN TWP","nc":1,"o":"-75.713333"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.390325,41.202654],"type":"Point"},"properties":{"a":"41.202654","cty":"MONROE","id":8880454,"mun":"COOLBAUGH TWP","nc":1,"o":"-75.390325"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.42599,41.113327],"type":"Point"},"properties":{"a":"41.113327","cty":"MONROE","id":8880455,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.42599"},"type":"Feature"}
 ]}
