@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.04393,41.22536],"type":"Point"},"properties":{"a":"41.22536","cty":"LYCOMING","hp":true,"id":8880829,"mun":"WILLIAMSPORT","nc":7,"ne":{"a":"41.22733","o":"-77.04155"},"o":"-77.04393","sw":{"a":"41.22338","o":"-77.04631"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.973049,40.323882],"type":"Point"},"properties":{"a":"40.323882","cty":"BERKS","id":8880888,"mun":"WYOMISSING BORO","nc":4,"o":"-75.973049"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.39188,40.31214],"type":"Point"},"properties":{"a":"40.31214","cty":"MONTGOMERY","hp":true,"id":8880990,"mun":"FRANCONIA TWP","nc":17,"ne":{"a":"40.31392","o":"-75.39074"},"o":"-75.39188","sw":{"a":"40.31035","o":"-75.39301"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.1375,41.63264],"type":"Point"},"properties":{"a":"41.63264","cty":"WAYNE","hp":true,"id":8881007,"mun":"BERLIN TWP","nc":35,"ne":{"a":"41.64492","o":"-75.1315"},"o":"-75.1375","sw":{"a":"41.62037","o":"-75.1435"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.481809,40.373485],"type":"Point"},"properties":{"a":"40.373485","cty":"MONTGOMERY","id":8881008,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.481809"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.252401,40.833884],"type":"Point"},"properties":{"a":"40.833884","cty":"NORTHAMPTON","id":8881027,"mun":"PLAINFIELD TWP","nc":5,"o":"-75.252401"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.519177,40.880246],"type":"Point"},"properties":{"a":"40.880246","cty":"CARBON","id":8881046,"mun":"TOWAMENSING TWP","nc":2,"o":"-75.519177"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.522346,40.581363],"type":"Point"},"properties":{"a":"40.581363","cty":"LEHIGH","id":8881049,"mun":"SOUTH WHITEHALL TWP","nc":3,"o":"-75.522346"},"type":"Feature"}
 ]}
