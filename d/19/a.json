@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.657267,42.97919],"type":"Point"},"properties":{"EstRest":"12/23/2026 5:00:00 AM","Outages":104,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":201,"hamlet":"CLARENCE","incidentnumber":"011Z8X","incidents":1,"level":"street","opco":"NYSEG","street":"SHIMERVILLE RD","town":"CLARENCE T"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.661791,42.990457],"type":"Point"},"properties":{"EstRest":"12/23/2026 5:00:00 AM","Outages":219,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.541472,41.495711],"type":"Point"},"properties":{"EstRest":"12/23/2026 3:45:00 AM","Outages":12,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":21,"hamlet":"PATTERSON","incidentnumber":"011Z98","incidents":1,"level":"street","opco":"NYSEG","street":"HAVILAND HOLLOW RD","town":"PATTERSON T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.545619,41.495011],"type":"Point"},"properties":{"EstRest":"12/23/2026 3:45:00 AM","Outages":15,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.661791,42.990457],"type":"Point"},"properties":{"EstRest":"12/23/2026 5:00:00 AM","Outages":219,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
