@@ -2,7 +2,6 @@
 {"geometry":{"coordinates":[-77.04393,41.22536],"type":"Point"},"properties":{"a":"41.22536","cty":"LYCOMING","hp":true,"id":8880829,"mun":"WILLIAMSPORT","nc":7,"ne":{"a":"41.22733","o":"-77.04155"},"o":"-77.04393","sw":{"a":"41.22338","o":"-77.04631"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.460752,41.330243],"type":"Point"},"properties":{"a":"41.330243","cty":"LACKAWANNA","id":8880835,"mun":"MADISON TWP","nc":2,"o":"-75.460752"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.533673,40.541853],"type":"Point"},"properties":{"a":"40.541853","cty":"LEHIGH","id":8880837,"mun":"LOWER MACUNGIE TWP","nc":5,"o":"-75.533673"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.594953,41.545907],"type":"Point"},"properties":{"a":"41.545907","cty":"LACKAWANNA","id":8880875,"mun":"SCOTT TWP","nc":3,"o":"-75.594953"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.497896,40.9191],"type":"Point"},"properties":{"a":"40.9191","cty":"MONROE","id":8880877,"mun":"POLK TWP","nc":2,"o":"-75.497896"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.604961,40.950767],"type":"Point"},"properties":{"a":"40.950767","cty":"MONTOUR","id":8880879,"mun":"DANVILLE BORO","nc":3,"o":"-76.604961"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.554314,40.563783],"type":"Point"},"properties":{"a":"40.563783","cty":"LEHIGH","id":8880884,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.554314"},"type":"Feature"},
@@ -15,5 +14,5 @@
 {"geometry":{"coordinates":[-76.095206,40.035951],"type":"Point"},"properties":{"a":"40.035951","cty":"LANCASTER","id":8880897,"mun":"LEACOCK TWP","nc":4,"o":"-76.095206"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.88897,41.12689],"type":"Point"},"properties":{"a":"41.12689","cty":"NORTHUMBERLAND","hp":true,"id":8880901,"mun":"DELAWARE TWP","nc":11,"ne":{"a":"41.13484","o":"-76.887"},"o":"-76.88897","sw":{"a":"41.11895","o":"-76.89095"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.50493,40.629446],"type":"Point"},"properties":{"a":"40.629446","cty":"LEHIGH","id":8880913,"mun":"WHITEHALL TWP","nc":15,"o":"-75.50493"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.738161,41.482316],"type":"Point"},"properties":{"a":"41.482316","cty":"LACKAWANNA","id":8880914,"mun":"NEWTON TWP","nc":1,"o":"-75.738161"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.10826,39.96754],"type":"Point"},"properties":{"a":"39.96754","cty":"LANCASTER","hp":true,"id":8880918,"mun":"PARADISE TWP","nc":72,"ne":{"a":"39.97234","o":"-76.10397"},"o":"-76.10826","sw":{"a":"39.96274","o":"-76.11255"}},"type":"Feature"}
 ]}
