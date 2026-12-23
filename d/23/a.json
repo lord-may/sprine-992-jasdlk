@@ -17,7 +17,9 @@
 {"geometry":{"coordinates":[-75.490607,40.384165],"type":"Point"},"properties":{"a":"40.384165","cty":"MONTGOMERY","id":8880890,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.490607"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.795119,40.813847],"type":"Point"},"properties":{"a":"40.813847","cty":"NORTHUMBERLAND","id":8880892,"mun":"LOWER AUGUSTA TWP","nc":2,"o":"-76.795119"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.373034,41.173954],"type":"Point"},"properties":{"a":"41.173954","cty":"MONROE","id":8880893,"mun":"COOLBAUGH TWP","nc":5,"o":"-75.373034"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.000957,39.993614],"type":"Point"},"properties":{"a":"39.993614","cty":"LANCASTER","id":8880895,"mun":"SALISBURY TWP","nc":3,"o":"-76.000957"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.46349,40.58292],"type":"Point"},"properties":{"a":"40.58292","cty":"LEHIGH","id":8880896,"mun":"ALLENTOWN","nc":1,"o":"-75.46349"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.095206,40.035951],"type":"Point"},"properties":{"a":"40.035951","cty":"LANCASTER","id":8880897,"mun":"LEACOCK TWP","nc":4,"o":"-76.095206"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.095206,40.035951],"type":"Point"},"properties":{"a":"40.035951","cty":"LANCASTER","id":8880897,"mun":"LEACOCK TWP","nc":4,"o":"-76.095206"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.490185,41.006781],"type":"Point"},"properties":{"a":"41.006781","cty":"MONROE","id":8880900,"mun":"TUNKHANNOCK TWP","nc":3,"o":"-75.490185"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.88897,41.12689],"type":"Point"},"properties":{"a":"41.12689","cty":"NORTHUMBERLAND","hp":true,"id":8880901,"mun":"DELAWARE TWP","nc":11,"ne":{"a":"41.13484","o":"-76.887"},"o":"-76.88897","sw":{"a":"41.11895","o":"-76.89095"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.332011,40.668948],"type":"Point"},"properties":{"a":"40.668948","cty":"NORTHAMPTON","id":8880903,"mun":"BETHLEHEM TWP","nc":5,"o":"-75.332011"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.500699,40.914439],"type":"Point"},"properties":{"a":"40.914439","cty":"MONROE","id":8880904,"mun":"POLK TWP","nc":4,"o":"-75.500699"},"type":"Feature"}
 ]}
