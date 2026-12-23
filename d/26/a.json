@@ -1,9 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.797472,44.255526],"type":"Point"},"properties":{"comment":"There is a crew enroute to the outage affecting your area. Estimated time of restoration is not yet available.","id":"600614","nbrOut":1,"timeOff":1798048499020},"type":"Feature"},
-{"geometry":{"coordinates":[-71.803751,44.264218],"type":"Point"},"properties":{"id":"600615","nbrOut":1,"timeOff":1798048559972},"type":"Feature"},
-{"geometry":{"coordinates":[-71.826478,44.259206],"type":"Point"},"properties":{"id":"600617","nbrOut":1,"timeOff":1798048641105},"type":"Feature"},
-{"geometry":{"coordinates":[-71.813507,44.269879],"type":"Point"},"properties":{"id":"600618","nbrOut":1,"timeOff":1798048755886},"type":"Feature"},
-{"geometry":{"coordinates":[-71.814073,44.271789],"type":"Point"},"properties":{"id":"600619","nbrOut":1,"timeOff":1798048813575},"type":"Feature"},
-{"geometry":{"coordinates":[-71.825742,44.259895],"type":"Point"},"properties":{"id":"600620","nbrOut":1,"timeOff":1798048841754},"type":"Feature"},
-{"geometry":{"coordinates":[-71.05549,43.858722],"type":"Point"},"properties":{"id":"600621","nbrOut":1,"timeOff":1798048943816},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-71.79749,44.25431],[-71.795019,44.254445],[-71.791211,44.258235],[-71.791408,44.261979],[-71.795882,44.264688],[-71.814162,44.274298],[-71.826883,44.259612],[-71.827583,44.258769],[-71.82894,44.25588],[-71.79749,44.25431]]],"type":"Polygon"},{"coordinates":[-71.809482,44.261979],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"There is a crew on scene making repairs to restore the outage affecting your area. Estimated time of restoration is 1:45PM","estimateTime":1798051500000,"id":"600614","nbrOut":99,"timeOff":1798048499020},"type":"Feature"},
+{"geometry":{"coordinates":[-71.05549,43.858722],"type":"Point"},"properties":{"comment":"A crew has been assigned to the outage affecting your area. Estimated time of restoration is not yet available.","id":"600621","nbrOut":1,"timeOff":1798048943816},"type":"Feature"}
 ]}
