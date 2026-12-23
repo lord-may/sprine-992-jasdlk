@@ -9,5 +9,6 @@
 {"geometry":{"coordinates":[-75.779478,41.460376],"type":"Point"},"properties":{"a":"41.460376","cty":"LACKAWANNA","id":8880952,"mun":"NEWTON TWP","nc":1,"o":"-75.779478"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.63629,41.39807],"type":"Point"},"properties":{"a":"41.39807","cty":"LACKAWANNA","hp":true,"id":8880964,"mun":"SCRANTON","nc":15,"ne":{"a":"41.39927","o":"-75.6345"},"o":"-75.63629","sw":{"a":"41.39686","o":"-75.63808"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.378052,40.621619],"type":"Point"},"properties":{"a":"40.621619","cty":"NORTHAMPTON","id":8880967,"mun":"BETHLEHEM","nc":1,"o":"-75.378052"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.886176,40.265052],"type":"Point"},"properties":{"a":"40.265052","cty":"DAUPHIN","id":8880968,"mun":"HARRISBURG","nc":1,"o":"-76.886176"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.886176,40.265052],"type":"Point"},"properties":{"a":"40.265052","cty":"DAUPHIN","id":8880968,"mun":"HARRISBURG","nc":1,"o":"-76.886176"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.915138,40.096853],"type":"Point"},"properties":{"a":"40.096853","cty":"CHESTER","id":8880973,"mun":"HONEYBROOK TWP","nc":8,"o":"-75.915138"},"type":"Feature"}
 ]}
