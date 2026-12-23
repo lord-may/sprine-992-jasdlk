@@ -1,3 +1,6 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.005499,43.129219],"type":"Point"},"properties":{"comment":"A crew has been assigned to the outage affecting your area. Estimated time of restoration is not yet available.","id":"600625","nbrOut":1,"timeOff":1798056932956},"type":"Feature"},
+{"geometry":{"coordinates":[-71.004107,43.130419],"type":"Point"},"properties":{"id":"600626","nbrOut":1,"timeOff":1798056987509},"type":"Feature"},
+{"geometry":{"coordinates":[-71.004331,43.131277],"type":"Point"},"properties":{"id":"600627","nbrOut":1,"timeOff":1798057080551},"type":"Feature"},
+{"geometry":{"coordinates":[-71.004556,43.130353],"type":"Point"},"properties":{"id":"600628","nbrOut":1,"timeOff":1798057134030},"type":"Feature"}
 ]}
