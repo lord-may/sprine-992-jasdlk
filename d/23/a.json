@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.04987,41.22577],"type":"Point"},"properties":{"a":"41.22577","cty":"LYCOMING","hp":true,"id":8880829,"mun":"WILLIAMSPORT","nc":26,"ne":{"a":"41.22815","o":"-77.04155"},"o":"-77.04987","sw":{"a":"41.22338","o":"-77.05818"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.052275,41.240375],"type":"Point"},"properties":{"a":"41.240375","cty":"LYCOMING","id":8880831,"mun":"WILLIAMSPORT","nc":9,"o":"-77.052275"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.460752,41.330243],"type":"Point"},"properties":{"a":"41.330243","cty":"LACKAWANNA","id":8880835,"mun":"MADISON TWP","nc":2,"o":"-75.460752"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.460752,41.330243],"type":"Point"},"properties":{"a":"41.330243","cty":"LACKAWANNA","id":8880835,"mun":"MADISON TWP","nc":2,"o":"-75.460752"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.533673,40.541853],"type":"Point"},"properties":{"a":"40.541853","cty":"LEHIGH","id":8880837,"mun":"LOWER MACUNGIE TWP","nc":5,"o":"-75.533673"},"type":"Feature"}
 ]}
