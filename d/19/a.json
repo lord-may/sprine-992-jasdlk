@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-75.52684,42.530247],"type":"Point"},"properties":{"EstRest":"12/23/2026 10:30:00 AM","Outages":14,"cause":"System Upgrade","county":"CHENANGO","crewstatus":"DISP ","customers":57,"hamlet":"NORWICH","incidentnumber":"011ZA2","incidents":1,"level":"street","opco":"NYSEG","street":"ELM ST","town":"NORWICH C"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.52684,42.530247],"type":"Point"},"properties":{"EstRest":"12/23/2026 10:30:00 AM","Outages":17,"county":"CHENANGO","customers":23234,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-78.130301,42.73492],"type":"Point"},"properties":{"EstRest":"12/23/2026 10:45:00 AM","Outages":1,"cause":"","county":"WYOMING","crewstatus":"DISP ","customers":15,"hamlet":"WARSAW","incidentnumber":"011Z9N","incidents":1,"level":"street","opco":"NYSEG","street":"JACKSON ST","town":"WARSAW V"},"type":"Feature"},
 {"geometry":{"coordinates":[-78.130301,42.73492],"type":"Point"},"properties":{"EstRest":"12/23/2026 10:45:00 AM","Outages":1,"county":"WYOMING","customers":12259,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
