@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.04393,41.22536],"type":"Point"},"properties":{"a":"41.22536","cty":"LYCOMING","hp":true,"id":8880829,"mun":"WILLIAMSPORT","nc":7,"ne":{"a":"41.22733","o":"-77.04155"},"o":"-77.04393","sw":{"a":"41.22338","o":"-77.04631"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.554314,40.563783],"type":"Point"},"properties":{"a":"40.563783","cty":"LEHIGH","id":8880884,"mun":"LOWER MACUNGIE TWP","nc":1,"o":"-75.554314"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.754148,40.910323],"type":"Point"},"properties":{"a":"40.910323","cty":"NORTHUMBERLAND","id":8880887,"mun":"POINT TWP","nc":1,"o":"-76.754148"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.973049,40.323882],"type":"Point"},"properties":{"a":"40.323882","cty":"BERKS","id":8880888,"mun":"WYOMISSING BORO","nc":4,"o":"-75.973049"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.490607,40.384165],"type":"Point"},"properties":{"a":"40.384165","cty":"MONTGOMERY","id":8880890,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.490607"},"type":"Feature"},
@@ -10,9 +9,10 @@
 {"geometry":{"coordinates":[-75.378052,40.621619],"type":"Point"},"properties":{"a":"40.621619","cty":"NORTHAMPTON","id":8880967,"mun":"BETHLEHEM","nc":1,"o":"-75.378052"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.915138,40.096853],"type":"Point"},"properties":{"a":"40.096853","cty":"CHESTER","id":8880973,"mun":"HONEYBROOK TWP","nc":8,"o":"-75.915138"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.218324,39.806594],"type":"Point"},"properties":{"a":"39.806594","cty":"LANCASTER","id":8880977,"mun":"DRUMORE TWP","nc":1,"o":"-76.218324"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.48618,40.37304],"type":"Point"},"properties":{"a":"40.37304","cty":"MONTGOMERY","hp":true,"id":8880988,"mun":"UPPER HANOVER TWP","nc":2264,"ne":{"a":"40.39078","o":"-75.46768"},"o":"-75.48618","sw":{"a":"40.3553","o":"-75.50468"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.481328,40.40048],"type":"Point"},"properties":{"a":"40.40048","cty":"MONTGOMERY","id":8880989,"mun":"UPPER HANOVER TWP","nc":2,"o":"-75.481328"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.39188,40.31214],"type":"Point"},"properties":{"a":"40.31214","cty":"MONTGOMERY","hp":true,"id":8880990,"mun":"FRANCONIA TWP","nc":17,"ne":{"a":"40.31392","o":"-75.39074"},"o":"-75.39188","sw":{"a":"40.31035","o":"-75.39301"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.472574,40.6073],"type":"Point"},"properties":{"a":"40.6073","cty":"LEHIGH","id":8880991,"mun":"ALLENTOWN","nc":1,"o":"-75.472574"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.394897,41.167586],"type":"Point"},"properties":{"a":"41.167586","cty":"MONROE","id":8880993,"mun":"COOLBAUGH TWP","nc":6,"o":"-75.394897"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.886176,40.265052],"type":"Point"},"properties":{"a":"40.265052","cty":"DAUPHIN","id":8880996,"mun":"HARRISBURG","nc":1,"o":"-76.886176"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.394897,41.167586],"type":"Point"},"properties":{"a":"41.167586","cty":"MONROE","id":8881001,"mun":"COOLBAUGH TWP","nc":6,"o":"-75.394897"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.487505,40.387632],"type":"Point"},"properties":{"a":"40.387632","cty":"MONTGOMERY","id":8881003,"mun":"UPPER HANOVER TWP","nc":15,"o":"-75.487505"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.487072,40.378969],"type":"Point"},"properties":{"a":"40.378969","cty":"MONTGOMERY","id":8881004,"mun":"UPPER HANOVER TWP","nc":7,"o":"-75.487072"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.481328,40.40048],"type":"Point"},"properties":{"a":"40.40048","cty":"MONTGOMERY","id":8881005,"mun":"UPPER HANOVER TWP","nc":2,"o":"-75.481328"},"type":"Feature"}
 ]}
