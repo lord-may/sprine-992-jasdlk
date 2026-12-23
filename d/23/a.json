@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.39188,40.31214],"type":"Point"},"properties":{"a":"40.31214","cty":"MONTGOMERY","hp":true,"id":8880990,"mun":"FRANCONIA TWP","nc":17,"ne":{"a":"40.31392","o":"-75.39074"},"o":"-75.39188","sw":{"a":"40.31035","o":"-75.39301"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.522346,40.581363],"type":"Point"},"properties":{"a":"40.581363","cty":"LEHIGH","id":8881049,"mun":"SOUTH WHITEHALL TWP","nc":3,"o":"-75.522346"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.96956,40.30938],"type":"Point"},"properties":{"a":"40.30938","cty":"BERKS","hp":true,"id":8881083,"mun":"SHILLINGTON BORO","nc":98,"ne":{"a":"40.31141","o":"-75.96714"},"o":"-75.96956","sw":{"a":"40.30734","o":"-75.97199"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.96996,40.30988],"type":"Point"},"properties":{"a":"40.30988","cty":"BERKS","hp":true,"id":8881083,"mun":"SHILLINGTON BORO","nc":49,"ne":{"a":"40.31141","o":"-75.96793"},"o":"-75.96996","sw":{"a":"40.30835","o":"-75.97199"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.68282,40.56669],"type":"Point"},"properties":{"a":"40.56669","cty":"DAUPHIN","hp":true,"id":8881086,"mun":"LYKENS BORO","nc":53,"ne":{"a":"40.56858","o":"-76.67038"},"o":"-76.68282","sw":{"a":"40.5648","o":"-76.69526"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.105151,40.219015],"type":"Point"},"properties":{"a":"40.219015","cty":"CUMBERLAND","id":8881095,"mun":"MIDDLESEX TWP","nc":3,"o":"-77.105151"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.073458,41.665818],"type":"Point"},"properties":{"a":"41.665818","cty":"WAYNE","id":8881097,"mun":"DAMASCUS TWP","nc":1,"o":"-75.073458"},"type":"Feature"},
@@ -9,5 +8,6 @@
 {"geometry":{"coordinates":[-76.466019,40.802892],"type":"Point"},"properties":{"a":"40.802892","cty":"NORTHUMBERLAND","id":8881117,"mun":"MARION HEIGHTS BORO","nc":5,"o":"-76.466019"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.01634,40.81209],"type":"Point"},"properties":{"a":"40.81209","cty":"SCHUYLKILL","hp":true,"id":8881125,"mun":"RUSH TWP","nc":39,"ne":{"a":"40.81938","o":"-76.00939"},"o":"-76.01634","sw":{"a":"40.8048","o":"-76.0233"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.02538,40.42793],"type":"Point"},"properties":{"a":"40.42793","cty":"PERRY","hp":true,"id":8881129,"mun":"PENN TWP","nc":9,"ne":{"a":"40.43099","o":"-77.02194"},"o":"-77.02538","sw":{"a":"40.42488","o":"-77.02882"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.99871,40.348635],"type":"Point"},"properties":{"a":"40.348635","cty":"BERKS","id":8881132,"mun":"SPRING TWP","nc":1,"o":"-75.99871"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.99871,40.348635],"type":"Point"},"properties":{"a":"40.348635","cty":"BERKS","id":8881132,"mun":"SPRING TWP","nc":1,"o":"-75.99871"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.30809,40.3356],"type":"Point"},"properties":{"a":"40.3356","cty":"PERRY","hp":true,"id":8881141,"mun":"TYRONE TWP","nc":18,"ne":{"a":"40.33951","o":"-77.30571"},"o":"-77.30809","sw":{"a":"40.33168","o":"-77.31046"}},"type":"Feature"}
 ]}
