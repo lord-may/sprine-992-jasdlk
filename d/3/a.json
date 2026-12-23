@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-72.21395,41.71754],"type":"Point"},"properties":{"cause":"EQUP","cluster":false,"cust_a":{"val":28},"etr":"2026-12-23T07:15:00-0500","inc_id":"W6189276-0","start":"2026-12-22T19:44:09-0500","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-72.37613,41.97583],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T07:15:00-0500","inc_id":"W6189297-0","start":"2026-12-23T00:43:27-0500","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.40553,41.29819],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T06:15:00-0500","inc_id":"W6189305-0","start":"2026-12-23T02:40:55-0500","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-72.59422,41.27239],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T07:15:00-0500","inc_id":"W6189311-0","start":"2026-12-23T03:41:58-0500","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.88416,41.56554],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T07:45:00-0500","inc_id":"W6189312-0","start":"2026-12-23T04:03:18-0500","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-71.25017,42.37061],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T06:15:00-0500","inc_id":"E1564720-0","start":"2026-12-23T04:16:16-0500","title":"Outage Information"},"type":"Feature"}
+{"geometry":{"coordinates":[-71.25017,42.37061],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T06:15:00-0500","inc_id":"E1564720-0","start":"2026-12-23T04:16:16-0500","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.98012,41.85822],"type":"Point"},"properties":{"cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-23T06:15:00-0500","inc_id":"E1564721-0","start":"2026-12-23T04:25:19-0500","title":"Outage Information"},"type":"Feature"}
 ]}
