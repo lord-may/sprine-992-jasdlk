@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"cause":"","county":"CAYUGA","crewstatus":"DISP ","customers":9,"hamlet":"CATO","incidentnumber":"0121BE","incidents":1,"level":"street","opco":"RGE","street":"SWAMP RD","town":"VICTORY"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.47851,43.21817],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:30:00 PM","Outages":508,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.484722,43.216389],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:30:00 PM","Outages":16,"cause":"","county":"MONROE","crewstatus":"ONST ","customers":24,"hamlet":"WEBSTER","incidentnumber":"01219Q","incidents":1,"level":"street","opco":"RGE","street":"DAVENTRY CIR","town":"WEBSTER"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
