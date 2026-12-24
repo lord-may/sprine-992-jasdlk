@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.611329,43.346148],"type":"Point"},"properties":{"EstRest":"12/24/2026 3:30:00 PM","Outages":12,"county":"CAYUGA","customers":6002,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.902897,43.29041],"type":"Point"},"properties":{"EstRest":"12/24/2026 1:00:00 PM","Outages":130,"county":"WAYNE","customers":26811,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.889007,43.200316],"type":"Point"},"properties":{"EstRest":"12/24/2026 1:00:00 PM","Outages":4,"cause":"","county":"WAYNE","crewstatus":"ONST ","customers":4,"hamlet":"NORTH ROSE","incidentnumber":"011ZZ8","incidents":1,"level":"street","opco":"RGE","street":"DEVAY RD","town":"HURON"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.889007,43.200316],"type":"Point"},"properties":{"EstRest":"12/24/2026 1:00:00 PM","Outages":4,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
