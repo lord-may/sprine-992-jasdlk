@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-76.587608,40.835054],"type":"Point"},"properties":{"a":"40.835054","cty":"NORTHUMBERLAND","id":8881306,"mun":"SHAMOKIN TWP","nc":2,"o":"-76.587608"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.285338,41.532067],"type":"Point"},"properties":{"a":"41.532067","cty":"WAYNE","id":8881316,"mun":"CHERRY RIDGE TWP","nc":5,"o":"-75.285338"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.45911,41.26347],"type":"Point"},"properties":{"a":"41.26347","cty":"CLINTON","hp":true,"id":8881330,"mun":"GALLAGHER TWP","nc":104,"ne":{"a":"41.28401","o":"-77.43911"},"o":"-77.45911","sw":{"a":"41.24293","o":"-77.4791"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.35467,40.0818],"type":"Point"},"properties":{"a":"40.0818","cty":"LANCASTER","hp":true,"id":8881337,"mun":"MANHEIM TWP","nc":600,"ne":{"a":"40.08935","o":"-76.34128"},"o":"-76.35467","sw":{"a":"40.07425","o":"-76.36806"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.741426,41.182316],"type":"Point"},"properties":{"a":"41.182316","cty":"LYCOMING","id":8881345,"mun":"MUNCY CREEK TWP","nc":3,"o":"-76.741426"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.747754,40.847623],"type":"Point"},"properties":{"a":"40.847623","cty":"NORTHUMBERLAND","id":8881376,"mun":"ROCKEFELLER TWP","nc":1,"o":"-76.747754"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.86383,40.81323],"type":"Point"},"properties":{"a":"40.81323","cty":"SNYDER","hp":true,"id":8881465,"mun":"PENN TWP","nc":14,"ne":{"a":"40.81395","o":"-76.86149"},"o":"-76.86383","sw":{"a":"40.81251","o":"-76.86618"}},"type":"Feature"},
@@ -21,7 +20,6 @@
 {"geometry":{"coordinates":[-76.00478,40.87028],"type":"Point"},"properties":{"a":"40.87028","cty":"SCHUYLKILL","hp":true,"id":8881518,"mun":"RUSH TWP","nc":223,"ne":{"a":"40.88453","o":"-75.97472"},"o":"-76.00478","sw":{"a":"40.85604","o":"-76.03483"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.990176,41.27318],"type":"Point"},"properties":{"a":"41.27318","cty":"LYCOMING","id":8881523,"mun":"LOYALSOCK TWP","nc":3,"o":"-76.990176"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.12115,41.29275],"type":"Point"},"properties":{"a":"41.29275","cty":"LYCOMING","hp":true,"id":8881531,"mun":"LYCOMING TWP","nc":9,"ne":{"a":"41.29536","o":"-77.11671"},"o":"-77.12115","sw":{"a":"41.29013","o":"-77.12558"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.424719,40.622556],"type":"Point"},"properties":{"a":"40.622556","cty":"SCHUYLKILL","id":8881534,"mun":"TREMONT TWP","nc":5,"o":"-76.424719"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.227415,40.12001],"type":"Point"},"properties":{"a":"40.12001","cty":"LANCASTER","id":8881542,"mun":"WEST EARL TWP","nc":3,"o":"-76.227415"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.04445,40.6139],"type":"Point"},"properties":{"a":"40.6139","cty":"PERRY","hp":true,"id":8881545,"mun":"LIVERPOOL TWP","nc":124,"ne":{"a":"40.63286","o":"-77.00681"},"o":"-77.04445","sw":{"a":"40.59494","o":"-77.08208"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.347994,41.012298],"type":"Point"},"properties":{"a":"41.012298","cty":"COLUMBIA","id":8881557,"mun":"MIFFLIN TWP","nc":1,"o":"-76.347994"},"type":"Feature"},
@@ -105,9 +103,8 @@
 {"geometry":{"coordinates":[-75.43973,41.33742],"type":"Point"},"properties":{"a":"41.33742","cty":"LACKAWANNA","hp":true,"id":8881878,"mun":"MADISON TWP","nc":251,"ne":{"a":"41.35632","o":"-75.40783"},"o":"-75.43973","sw":{"a":"41.31852","o":"-75.47162"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.0976,41.0778],"type":"Point"},"properties":{"a":"41.0778","cty":"LUZERNE","hp":true,"id":8881884,"mun":"HOLLENBACK TWP","nc":199,"ne":{"a":"41.09246","o":"-76.07443"},"o":"-76.0976","sw":{"a":"41.06313","o":"-76.12078"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47526,40.74645],"type":"Point"},"properties":{"a":"40.74645","cty":"NORTHUMBERLAND","hp":true,"id":8881887,"mun":"EAST CAMERON TWP","nc":12,"ne":{"a":"40.74815","o":"-76.4664"},"o":"-76.47526","sw":{"a":"40.74474","o":"-76.48412"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.954384,40.185951],"type":"Point"},"properties":{"a":"40.185951","cty":"LANCASTER","id":8881888,"mun":"BRECKNOCK TWP","nc":4,"o":"-75.954384"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.616268,40.710258],"type":"Point"},"properties":{"a":"40.710258","cty":"LEHIGH","id":8881891,"mun":"WASHINGTON TWP","nc":11,"o":"-75.616268"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.105013,40.09808],"type":"Point"},"properties":{"a":"40.09808","cty":"LANCASTER","id":8881892,"mun":"EARL TWP","nc":4,"o":"-76.105013"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.252521,40.034671],"type":"Point"},"properties":{"a":"40.034671","cty":"LANCASTER","id":8881893,"mun":"EAST LAMPETER TWP","nc":16,"o":"-76.252521"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.336737,39.872035],"type":"Point"},"properties":{"a":"39.872035","cty":"LANCASTER","id":8881894,"mun":"MARTIC TWP","nc":1,"o":"-76.336737"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.336737,39.872035],"type":"Point"},"properties":{"a":"39.872035","cty":"LANCASTER","id":8881894,"mun":"MARTIC TWP","nc":1,"o":"-76.336737"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.800125,40.898801],"type":"Point"},"properties":{"a":"40.898801","cty":"NORTHUMBERLAND","id":8881895,"mun":"POINT TWP","nc":1,"o":"-76.800125"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.973958,40.796365],"type":"Point"},"properties":{"a":"40.796365","cty":"SCHUYLKILL","id":8881897,"mun":"TAMAQUA BORO","nc":14,"o":"-75.973958"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.28436,39.92179],"type":"Point"},"properties":{"a":"39.92179","cty":"LANCASTER","hp":true,"id":8881901,"mun":"PROVIDENCE TWP","nc":103,"ne":{"a":"39.92506","o":"-76.27157"},"o":"-76.28436","sw":{"a":"39.91852","o":"-76.29714"}},"type":"Feature"}
 ]}

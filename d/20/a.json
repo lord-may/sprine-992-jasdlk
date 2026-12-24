@@ -1,9 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.172309,42.089831],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":140,"county":"ALLEGANY","customers":11025,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.693723,43.148172],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":5527,"county":"CAYUGA","customers":6002,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.678315,43.278846],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":5527,"county":"CAYUGA","customers":6002,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.496807,43.106848],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":1,"cause":"","county":"ONONDAGA","crewstatus":"     ","customers":1,"hamlet":"CATO","incidentnumber":"011ZWU","incidents":1,"level":"street","opco":"RGE","street":"JORDAN RD FL5","town":"CATO"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.496807,43.106848],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":1,"county":"ONONDAGA","customers":1,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.699364,43.330025],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":13,"county":"OSWEGO","customers":13,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.704169,43.328119],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":10,"cause":"","county":"OSWEGO","crewstatus":"     ","customers":10,"hamlet":"FAIR HAVEN","incidentnumber":"011ZWU","incidents":1,"level":"street","opco":"RGE","street":"FANCHER AVE","town":"STERLING V FAIR HAVEN"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.693723,43.148172],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":375,"county":"WAYNE","customers":26811,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.016658,43.25982],"type":"Point"},"properties":{"EstRest":"12/24/2026 4:45:00 AM","Outages":375,"county":"WAYNE","customers":26811,"incidents":3,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
