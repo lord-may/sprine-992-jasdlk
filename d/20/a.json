@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.784425,43.170529],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:30:00 AM","Outages":1,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":16,"hamlet":"SPENCERPORT","incidentnumber":"011ZJW","incidents":1,"level":"street","opco":"RGE","street":"MCCLEARY RD","town":"OGDEN"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.784425,43.170529],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:30:00 AM","Outages":1,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:30:00 AM","Outages":20,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.917512,43.192564],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:30:00 AM","Outages":18,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":42,"hamlet":"NORTH ROSE","incidentnumber":"011ZJE","incidents":1,"level":"street","opco":"RGE","street":"GLENMARK RD","town":"ROSE"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/24/2026 1:15:00 AM","Outages":36,"county":"WAYNE","customers":26811,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
