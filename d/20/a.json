@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"cause":"","county":"CAYUGA","crewstatus":"DISP ","customers":9,"hamlet":"CATO","incidentnumber":"0121BE","incidents":1,"level":"street","opco":"RGE","street":"SWAMP RD","town":"VICTORY"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.68111,43.163116],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.492068,43.16054],"type":"Point"},"properties":{"EstRest":"12/24/2026 8:15:00 PM","Outages":20,"cause":"","county":"MONROE","crewstatus":"     ","customers":40,"hamlet":"ROCHESTER","incidentnumber":"0121LJ","incidents":1,"level":"street","opco":"RGE","street":"HORIZON DR","town":"PENFIELD"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.492068,43.16054],"type":"Point"},"properties":{"EstRest":"12/24/2026 8:15:00 PM","Outages":40,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
