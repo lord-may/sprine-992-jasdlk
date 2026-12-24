@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.806857,43.17731],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:45:00 PM","Outages":893,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.818851,43.190546],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:45:00 PM","Outages":22,"cause":"","county":"MONROE","crewstatus":"     ","customers":22,"hamlet":"SPENCERPORT","incidentnumber":"011ZIB","incidents":1,"level":"street","opco":"RGE","street":"BIRDSONG TER","town":"OGDEN"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.806857,43.17731],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:45:00 PM","Outages":229,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.845422,43.178866],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:45:00 PM","Outages":105,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":105,"hamlet":"SPENCERPORT","incidentnumber":"011ZIB","incidents":1,"level":"street","opco":"RGE","street":"COLBY ST","town":"OGDEN"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.835996,43.163022],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:00:00 AM","Outages":14,"county":"WAYNE","customers":26811,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
