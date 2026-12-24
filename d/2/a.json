@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.1444,41.42836],"type":"Point"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":2},"etr":"2026-12-24T00:30:32-0500","inc_id":"571322","title":"Outage Information"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.1444,41.42836],"type":"Point"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":2},"etr":"2026-12-24T00:30:32-0500","inc_id":"571322","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-74.11524,41.33977],[-74.10478,41.33978],[-74.09729,41.35875],[-74.09954,41.35964],[-74.10187,41.35915],[-74.10414,41.35855],[-74.1253,41.34778],[-74.12654,41.34608],[-74.12647,41.34559],[-74.12128,41.34267],[-74.11662,41.34005],[-74.11524,41.33977]]],"type":"Polygon"},{"coordinates":[-74.11052,41.34846],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Tree(s) Involved","cluster":false,"cust_a":{"val":413},"etr":"2026-12-24T01:48:07-0500","inc_id":"571328","title":"Outage Information"},"type":"Feature"}
 ]}
