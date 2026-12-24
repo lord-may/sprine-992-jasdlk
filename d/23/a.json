@@ -124,5 +124,9 @@
 {"geometry":{"coordinates":[-75.64039,40.85687],"type":"Point"},"properties":{"a":"40.85687","cty":"CARBON","hp":true,"id":8881969,"mun":"FRANKLIN TWP","nc":27,"ne":{"a":"40.86397","o":"-75.62621"},"o":"-75.64039","sw":{"a":"40.84978","o":"-75.65458"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.109511,40.176309],"type":"Point"},"properties":{"a":"40.176309","cty":"LANCASTER","id":8881972,"mun":"EAST COCALICO TWP","nc":2,"o":"-76.109511"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.7299,40.49323],"type":"Point"},"properties":{"a":"40.49323","cty":"DAUPHIN","hp":true,"id":8881973,"mun":"JEFFERSON TWP","nc":32,"ne":{"a":"40.49793","o":"-76.71845"},"o":"-76.7299","sw":{"a":"40.48853","o":"-76.74134"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.459884,40.609962],"type":"Point"},"properties":{"a":"40.609962","cty":"LEHIGH","id":8881974,"mun":"ALLENTOWN","nc":11,"o":"-75.459884"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.40355,40.6452],"type":"Point"},"properties":{"a":"40.6452","cty":"NORTHAMPTON","hp":true,"id":8881975,"mun":"BETHLEHEM","nc":44,"ne":{"a":"40.64602","o":"-75.40214"},"o":"-75.40355","sw":{"a":"40.64437","o":"-75.40496"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.13165,40.98876],"type":"Point"},"properties":{"a":"40.98876","cty":"UNION","hp":true,"id":8881984,"mun":"WEST BUFFALO TWP","nc":166,"ne":{"a":"41.00143","o":"-77.05981"},"o":"-77.13165","sw":{"a":"40.97608","o":"-77.20349"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.106009,40.179123],"type":"Point"},"properties":{"a":"40.179123","cty":"LANCASTER","id":8881985,"mun":"EAST COCALICO TWP","nc":2,"o":"-76.106009"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.29024,41.53082],"type":"Point"},"properties":{"a":"41.53082","cty":"WAYNE","hp":true,"id":8881987,"mun":"CHERRY RIDGE TWP","nc":28,"ne":{"a":"41.53392","o":"-75.2837"},"o":"-75.29024","sw":{"a":"41.52772","o":"-75.29679"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.212809,40.966908],"type":"Point"},"properties":{"a":"40.966908","cty":"COLUMBIA","id":8881988,"mun":"BEAVER TWP","nc":2,"o":"-76.212809"},"type":"Feature"}
 ]}
