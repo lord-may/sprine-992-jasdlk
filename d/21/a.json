@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.373527,43.669909],"type":"Point"},"properties":{"EstRest":"12/24/2026 12:00:00 AM","Outages":22,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.373527,43.669909],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:30:00 PM","Outages":16,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.373527,43.669909],"type":"Point"},"properties":{"EstRest":"12/23/2026 11:30:00 PM","Outages":4,"cause":"Equipment Interruption","county":"CUMBERLAND","crewstatus":"ONST ","customers":4,"hamlet":"WESTBROOK","incidentnumber":"004HNY","incidents":1,"level":"street","opco":"CMP","street":"OLIVE ST","town":"WESTBROOK"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.533678,44.421313],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"OXFORD","crewstatus":"DISP ","customers":19,"hamlet":"WOODSTOCK","incidentnumber":"004HO6","incidents":1,"level":"street","opco":"CMP","street":"REDDING RD","town":"WOODSTOCK"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.533678,44.421313],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"OXFORD","customers":44093,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
