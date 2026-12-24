@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-70.451608,44.632706],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:50:00 AM","Outages":11,"cause":"","county":"FRANKLIN","crewstatus":"DISP ","customers":16,"hamlet":"CARTHAGE","incidentnumber":"004HOT","incidents":1,"level":"street","opco":"CMP","street":"W SIDE RD","town":"CARTHAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.451608,44.632706],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:50:00 AM","Outages":11,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.882461,45.350967],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:30:00 AM","Outages":2,"cause":"","county":"SOMERSET","crewstatus":"ONST ","customers":2,"hamlet":"THE FORKS","incidentnumber":"004HOR","incidents":1,"level":"street","opco":"CMP","street":"MOXIE FIELDS LN","town":"THE FORKS"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.252437,45.650315],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:30:00 AM","Outages":1495,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.213668,45.611254],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:30:00 AM","Outages":175,"cause":"","county":"SOMERSET","crewstatus":"ONST ","customers":176,"hamlet":"JACKMAN","incidentnumber":"004HOR","incidents":1,"level":"street","opco":"CMP","street":"MAIN ST","town":"JACKMAN"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.254329,45.61839],"type":"Point"},"properties":{"EstRest":"12/24/2026 6:30:00 AM","Outages":1495,"county":"SOMERSET","customers":31784,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
