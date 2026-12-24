@@ -16,5 +16,9 @@
 {"geometry":{"coordinates":[-75.35316,41.36946],"type":"Point"},"properties":{"a":"41.36946","cty":"WAYNE","hp":true,"id":8881229,"mun":"SALEM TWP","nc":8,"ne":{"a":"41.37114","o":"-75.35248"},"o":"-75.35316","sw":{"a":"41.36778","o":"-75.35383"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.199898,41.22052],"type":"Point"},"properties":{"a":"41.22052","cty":"LYCOMING","id":8881247,"mun":"PIATT TWP","nc":2,"o":"-77.199898"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.5291,41.11077],"type":"Point"},"properties":{"a":"41.11077","cty":"MONROE","hp":true,"id":8881253,"mun":"TOBYHANNA TWP","nc":213,"ne":{"a":"41.12222","o":"-75.51567"},"o":"-75.5291","sw":{"a":"41.09933","o":"-75.54253"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.56822,41.096274],"type":"Point"},"properties":{"a":"41.096274","cty":"MONROE","id":8881255,"mun":"TOBYHANNA TWP","nc":3,"o":"-75.56822"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.020133,40.249752],"type":"Point"},"properties":{"a":"40.249752","cty":"CUMBERLAND","id":8881267,"mun":"SILVER SPRING TWP","nc":1,"o":"-77.020133"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.350058,39.902609],"type":"Point"},"properties":{"a":"39.902609","cty":"LANCASTER","id":8881278,"mun":"CONESTOGA TWP","nc":2,"o":"-76.350058"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.12745,40.51248],"type":"Point"},"properties":{"a":"40.51248","cty":"PERRY","hp":true,"id":8881288,"mun":"HOWE TWP","nc":89,"ne":{"a":"40.52688","o":"-77.11683"},"o":"-77.12745","sw":{"a":"40.49808","o":"-77.13808"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.90028,40.63875],"type":"Point"},"properties":{"a":"40.63875","cty":"NORTHUMBERLAND","hp":true,"id":8881297,"mun":"LOWER MAHANOY TWP","nc":5,"ne":{"a":"40.64004","o":"-76.89803"},"o":"-76.90028","sw":{"a":"40.63747","o":"-76.90254"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.3688,41.03322],"type":"Point"},"properties":{"a":"41.03322","cty":"CLINTON","hp":true,"id":8881300,"mun":"GREENE TWP","nc":1126,"ne":{"a":"41.09584","o":"-77.2456"},"o":"-77.3688","sw":{"a":"40.97061","o":"-77.492"}},"type":"Feature"}
 ]}
