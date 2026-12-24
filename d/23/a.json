@@ -20,5 +20,10 @@
 {"geometry":{"coordinates":[-76.350058,39.902609],"type":"Point"},"properties":{"a":"39.902609","cty":"LANCASTER","id":8881278,"mun":"CONESTOGA TWP","nc":2,"o":"-76.350058"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.12745,40.51248],"type":"Point"},"properties":{"a":"40.51248","cty":"PERRY","hp":true,"id":8881288,"mun":"HOWE TWP","nc":89,"ne":{"a":"40.52688","o":"-77.11683"},"o":"-77.12745","sw":{"a":"40.49808","o":"-77.13808"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.90028,40.63875],"type":"Point"},"properties":{"a":"40.63875","cty":"NORTHUMBERLAND","hp":true,"id":8881297,"mun":"LOWER MAHANOY TWP","nc":5,"ne":{"a":"40.64004","o":"-76.89803"},"o":"-76.90028","sw":{"a":"40.63747","o":"-76.90254"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.3688,41.03322],"type":"Point"},"properties":{"a":"41.03322","cty":"CLINTON","hp":true,"id":8881300,"mun":"GREENE TWP","nc":1126,"ne":{"a":"41.09584","o":"-77.2456"},"o":"-77.3688","sw":{"a":"40.97061","o":"-77.492"}},"type":"Feature"}
+{"geometry":{"coordinates":[-77.3688,41.03322],"type":"Point"},"properties":{"a":"41.03322","cty":"CLINTON","hp":true,"id":8881300,"mun":"GREENE TWP","nc":1126,"ne":{"a":"41.09584","o":"-77.2456"},"o":"-77.3688","sw":{"a":"40.97061","o":"-77.492"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.587608,40.835054],"type":"Point"},"properties":{"a":"40.835054","cty":"NORTHUMBERLAND","id":8881306,"mun":"SHAMOKIN TWP","nc":2,"o":"-76.587608"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.486017,40.600427],"type":"Point"},"properties":{"a":"40.600427","cty":"LEHIGH","id":8881310,"mun":"ALLENTOWN","nc":1,"o":"-75.486017"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.29024,41.53082],"type":"Point"},"properties":{"a":"41.53082","cty":"WAYNE","hp":true,"id":8881316,"mun":"CHERRY RIDGE TWP","nc":33,"ne":{"a":"41.53392","o":"-75.2837"},"o":"-75.29024","sw":{"a":"41.52772","o":"-75.29679"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.232784,41.064256],"type":"Point"},"properties":{"a":"41.064256","cty":"COLUMBIA","id":8881317,"mun":"BERWICK BORO","nc":11,"o":"-76.232784"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.341432,41.312016],"type":"Point"},"properties":{"a":"41.312016","cty":"WAYNE","id":8881319,"mun":"DREHER TWP","nc":3,"o":"-75.341432"},"type":"Feature"}
 ]}
