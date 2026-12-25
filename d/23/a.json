@@ -3,7 +3,6 @@
 {"geometry":{"coordinates":[-76.13684,40.60712],"type":"Point"},"properties":{"a":"40.60712","cty":"SCHUYLKILL","hp":true,"id":8882961,"mun":"SOUTH MANHEIM TWP","nc":46,"ne":{"a":"40.61627","o":"-76.12622"},"o":"-76.13684","sw":{"a":"40.59797","o":"-76.14745"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.135901,40.799232],"type":"Point"},"properties":{"a":"40.799232","cty":"SNYDER","id":8883293,"mun":"BEAVER TWP","nc":1,"o":"-77.135901"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.54602,40.60197],"type":"Point"},"properties":{"a":"40.60197","cty":"NA","hp":true,"id":8883351,"mun":"NA","nc":317,"ne":{"a":"40.60688","o":"-75.53577"},"o":"-75.54602","sw":{"a":"40.59706","o":"-75.55627"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.47357,40.44452],"type":"Point"},"properties":{"a":"40.44452","cty":"LEHIGH","hp":true,"id":8883388,"mun":"LOWER MILFORD TWP","nc":33,"ne":{"a":"40.44927","o":"-75.47067"},"o":"-75.47357","sw":{"a":"40.43977","o":"-75.47647"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.19117,41.26494],"type":"Point"},"properties":{"a":"41.26494","cty":"LYCOMING","hp":true,"id":8883414,"mun":"ANTHONY TWP","nc":11,"ne":{"a":"41.27314","o":"-77.1879"},"o":"-77.19117","sw":{"a":"41.25674","o":"-77.19444"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.231293,41.270919],"type":"Point"},"properties":{"a":"41.270919","cty":"LYCOMING","id":8883472,"mun":"MIFFLIN TWP","nc":5,"o":"-77.231293"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.628776,40.833064],"type":"Point"},"properties":{"a":"40.833064","cty":"CARBON","id":8883487,"mun":"FRANKLIN TWP","nc":2,"o":"-75.628776"},"type":"Feature"},
@@ -14,7 +13,6 @@
 {"geometry":{"coordinates":[-75.39024,40.45256],"type":"Point"},"properties":{"a":"40.45256","cty":"BUCKS","hp":true,"id":8883554,"mun":"MILFORD TWP","nc":22,"ne":{"a":"40.45367","o":"-75.38448"},"o":"-75.39024","sw":{"a":"40.45145","o":"-75.39601"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.355044,40.506932],"type":"Point"},"properties":{"a":"40.506932","cty":"JUNIATA","id":8883571,"mun":"TURBETT TWP","nc":1,"o":"-77.355044"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.576149,41.275478],"type":"Point"},"properties":{"a":"41.275478","cty":"LYCOMING","id":8883582,"mun":"FRANKLIN TWP","nc":4,"o":"-76.576149"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.550714,41.24858],"type":"Point"},"properties":{"a":"41.24858","cty":"LACKAWANNA","id":8883588,"mun":"CLIFTON TWP","nc":1,"o":"-75.550714"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.930749,41.133577],"type":"Point"},"properties":{"a":"41.133577","cty":"LUZERNE","id":8883644,"mun":"RICE TWP","nc":4,"o":"-75.930749"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.24484,41.246],"type":"Point"},"properties":{"a":"41.246","cty":"LYCOMING","hp":true,"id":8883685,"mun":"PIATT TWP","nc":61,"ne":{"a":"41.25384","o":"-77.22448"},"o":"-77.24484","sw":{"a":"41.23817","o":"-77.2652"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.179407,40.23113],"type":"Point"},"properties":{"a":"40.23113","cty":"CUMBERLAND","id":8883698,"mun":"NORTH MIDDLETON TWP","nc":1,"o":"-77.179407"},"type":"Feature"},
@@ -28,7 +26,7 @@
 {"geometry":{"coordinates":[-76.47858,41.00667],"type":"Point"},"properties":{"a":"41.00667","cty":"COLUMBIA","hp":true,"id":8883757,"mun":"BLOOMSBURG","nc":244,"ne":{"a":"41.01718","o":"-76.4621"},"o":"-76.47858","sw":{"a":"40.99617","o":"-76.49506"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.39572,40.37147],"type":"Point"},"properties":{"a":"40.37147","cty":"BUCKS","hp":true,"id":8883758,"mun":"WEST ROCKHILL TWP","nc":49,"ne":{"a":"40.37793","o":"-75.38982"},"o":"-75.39572","sw":{"a":"40.36501","o":"-75.40161"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.548078,40.646789],"type":"Point"},"properties":{"a":"40.646789","cty":"LEHIGH","id":8883784,"mun":"SOUTH WHITEHALL TWP","nc":1,"o":"-75.548078"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.55534,41.04734],"type":"Point"},"properties":{"a":"41.04734","cty":"CARBON","hp":true,"id":8883792,"mun":"KIDDER TWP","nc":561,"ne":{"a":"41.05544","o":"-75.53062"},"o":"-75.55534","sw":{"a":"41.03925","o":"-75.58006"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.55414,40.699756],"type":"Point"},"properties":{"a":"40.699756","cty":"LEHIGH","id":8883799,"mun":"NORTH WHITEHALL TWP","nc":1,"o":"-75.55414"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.88614,41.23086],"type":"Point"},"properties":{"a":"41.23086","cty":"LUZERNE","hp":true,"id":8883800,"mun":"WILKES-BARRE","nc":428,"ne":{"a":"41.2332","o":"-75.88182"},"o":"-75.88614","sw":{"a":"41.22851","o":"-75.89045"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.88614,41.23086],"type":"Point"},"properties":{"a":"41.23086","cty":"LUZERNE","hp":true,"id":8883800,"mun":"WILKES-BARRE","nc":428,"ne":{"a":"41.2332","o":"-75.88182"},"o":"-75.88614","sw":{"a":"41.22851","o":"-75.89045"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.536952,41.043651],"type":"Point"},"properties":{"a":"41.043651","cty":"MONROE","id":8883804,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.536952"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.268976,40.905457],"type":"Point"},"properties":{"a":"40.905457","cty":"UNION","id":8883805,"mun":"HARTLEY TWP","nc":2,"o":"-77.268976"},"type":"Feature"}
 ]}
