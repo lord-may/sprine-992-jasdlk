@@ -28,5 +28,10 @@
 {"geometry":{"coordinates":[-75.315541,41.132469],"type":"Point"},"properties":{"a":"41.132469","cty":"MONROE","id":8883418,"mun":"PARADISE TWP","nc":1,"o":"-75.315541"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.39699,40.5403],"type":"Point"},"properties":{"a":"40.5403","cty":"JUNIATA","hp":true,"id":8883431,"mun":"WALKER TWP","nc":453,"ne":{"a":"40.55665","o":"-77.364"},"o":"-77.39699","sw":{"a":"40.52395","o":"-77.42997"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.11473,40.52555],"type":"Point"},"properties":{"a":"40.52555","cty":"PERRY","hp":true,"id":8883433,"mun":"GREENWOOD TWP","nc":31,"ne":{"a":"40.5345","o":"-77.1029"},"o":"-77.11473","sw":{"a":"40.5166","o":"-77.12655"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.709973,40.568052],"type":"Point"},"properties":{"a":"40.568052","cty":"DAUPHIN","id":8883435,"mun":"LYKENS BORO","nc":5,"o":"-76.709973"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.709973,40.568052],"type":"Point"},"properties":{"a":"40.568052","cty":"DAUPHIN","id":8883435,"mun":"LYKENS BORO","nc":5,"o":"-76.709973"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.968023,41.156729],"type":"Point"},"properties":{"a":"41.156729","cty":"LUZERNE","id":8883436,"mun":"NUANGOLA BORO","nc":3,"o":"-75.968023"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.18598,40.35391],"type":"Point"},"properties":{"a":"40.35391","cty":"PERRY","hp":true,"id":8883437,"mun":"CARROLL TWP","nc":29,"ne":{"a":"40.35946","o":"-77.17992"},"o":"-77.18598","sw":{"a":"40.34836","o":"-77.19204"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.85628,41.41438],"type":"Point"},"properties":{"a":"41.41438","cty":"LUZERNE","hp":true,"id":8883442,"mun":"EXETER TWP","nc":107,"ne":{"a":"41.42075","o":"-75.8379"},"o":"-75.85628","sw":{"a":"41.40801","o":"-75.87465"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.779219,41.042958],"type":"Point"},"properties":{"a":"41.042958","cty":"LUZERNE","id":8883445,"mun":"FOSTER TWP","nc":6,"o":"-75.779219"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.959663,41.162999],"type":"Point"},"properties":{"a":"41.162999","cty":"LUZERNE","id":8883446,"mun":"RICE TWP","nc":6,"o":"-75.959663"},"type":"Feature"}
 ]}
