@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-72.652363,44.912927],"type":"Point"},"properties":{"cause":"UNKNOWN","comment":"Power is out due to tree(s) on line. Thank you for your patience.","crewAssigned":true,"estimateTime":1798246800000,"id":"851561","nbrOut":1,"timeOff":1798136788627},"type":"Feature"},
 {"geometry":{"coordinates":[-72.586345,44.880931],"type":"Point"},"properties":{"cause":"UNKNOWN","crewAssigned":false,"estimateTime":1798254000000,"id":"851623","nbrOut":1,"timeOff":1798159124000},"type":"Feature"},
-{"geometry":{"coordinates":[-72.927759,44.774935],"type":"Point"},"properties":{"cause":"UNKNOWN","crewAssigned":false,"id":"851672","nbrOut":1,"timeOff":1798240605292},"type":"Feature"}
+{"geometry":{"coordinates":[-72.927759,44.774935],"type":"Point"},"properties":{"cause":"UNKNOWN","crewAssigned":false,"id":"851672","nbrOut":1,"timeOff":1798240605292},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-72.586345,44.880931],[-72.586426,44.882599],[-72.586875,44.881702],[-72.586345,44.880931]]],"type":"Polygon"},{"coordinates":[-72.586552,44.881746],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"UNKNOWN","crewAssigned":false,"id":"851673","nbrOut":3,"timeOff":1798241602844},"type":"Feature"}
 ]}
