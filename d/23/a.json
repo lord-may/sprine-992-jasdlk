@@ -20,7 +20,6 @@
 {"geometry":{"coordinates":[-75.968023,41.156729],"type":"Point"},"properties":{"a":"41.156729","cty":"LUZERNE","id":8883436,"mun":"NUANGOLA BORO","nc":3,"o":"-75.968023"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.85628,41.41438],"type":"Point"},"properties":{"a":"41.41438","cty":"LUZERNE","hp":true,"id":8883442,"mun":"EXETER TWP","nc":107,"ne":{"a":"41.42075","o":"-75.8379"},"o":"-75.85628","sw":{"a":"41.40801","o":"-75.87465"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.779219,41.042958],"type":"Point"},"properties":{"a":"41.042958","cty":"LUZERNE","id":8883445,"mun":"FOSTER TWP","nc":6,"o":"-75.779219"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.035542,40.660291],"type":"Point"},"properties":{"a":"40.660291","cty":"JUNIATA","id":8883451,"mun":"MONROE TWP","nc":2,"o":"-77.035542"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.956786,40.572524],"type":"Point"},"properties":{"a":"40.572524","cty":"DAUPHIN","id":8883452,"mun":"UPPER PAXTON TWP","nc":2,"o":"-76.956786"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.04053,40.62213],"type":"Point"},"properties":{"a":"40.62213","cty":"PERRY","hp":true,"id":8883459,"mun":"LIVERPOOL TWP","nc":55,"ne":{"a":"40.63286","o":"-77.02727"},"o":"-77.04053","sw":{"a":"40.61139","o":"-77.05379"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8883463,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"},
@@ -41,5 +40,6 @@
 {"geometry":{"coordinates":[-76.557844,41.163318],"type":"Point"},"properties":{"a":"41.163318","cty":"COLUMBIA","id":8883515,"mun":"PINE TWP","nc":1,"o":"-76.557844"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53965,40.61423],"type":"Point"},"properties":{"a":"40.61423","cty":"LEHIGH","hp":true,"id":8883524,"mun":"SOUTH WHITEHALL TWP","nc":1184,"ne":{"a":"40.62726","o":"-75.5207"},"o":"-75.53965","sw":{"a":"40.60121","o":"-75.55861"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.8052,40.76582],"type":"Point"},"properties":{"a":"40.76582","cty":"NORTHUMBERLAND","hp":true,"id":8883527,"mun":"LOWER AUGUSTA TWP","nc":7,"ne":{"a":"40.76774","o":"-76.79922"},"o":"-76.8052","sw":{"a":"40.76389","o":"-76.81118"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.71703,40.85368],"type":"Point"},"properties":{"a":"40.85368","cty":"NORTHUMBERLAND","hp":true,"id":8883530,"mun":"ROCKEFELLER TWP","nc":45,"ne":{"a":"40.85958","o":"-76.70753"},"o":"-76.71703","sw":{"a":"40.84778","o":"-76.72654"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.71703,40.85368],"type":"Point"},"properties":{"a":"40.85368","cty":"NORTHUMBERLAND","hp":true,"id":8883530,"mun":"ROCKEFELLER TWP","nc":45,"ne":{"a":"40.85958","o":"-76.70753"},"o":"-76.71703","sw":{"a":"40.84778","o":"-76.72654"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.614479,40.689293],"type":"Point"},"properties":{"a":"40.689293","cty":"LEHIGH","id":8883531,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.614479"},"type":"Feature"}
 ]}
