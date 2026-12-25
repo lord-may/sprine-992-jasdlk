@@ -28,8 +28,9 @@
 {"geometry":{"coordinates":[-75.614479,40.689293],"type":"Point"},"properties":{"a":"40.689293","cty":"LEHIGH","id":8883531,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.614479"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.28785,40.65129],"type":"Point"},"properties":{"a":"40.65129","cty":"NORTHAMPTON","hp":true,"id":8883543,"mun":"BETHLEHEM TWP","nc":17,"ne":{"a":"40.65443","o":"-75.28559"},"o":"-75.28785","sw":{"a":"40.64815","o":"-75.29011"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.49508,40.93156],"type":"Point"},"properties":{"a":"40.93156","cty":"MONROE","hp":true,"id":8883547,"mun":"POLK TWP","nc":27,"ne":{"a":"40.93659","o":"-75.49191"},"o":"-75.49508","sw":{"a":"40.92653","o":"-75.49825"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.242233,41.048898],"type":"Point"},"properties":{"a":"41.048898","cty":"MONROE","id":8883551,"mun":"STROUD TWP","nc":1,"o":"-75.242233"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.61947,40.859468],"type":"Point"},"properties":{"a":"40.859468","cty":"NORTHUMBERLAND","id":8883552,"mun":"SHAMOKIN TWP","nc":1,"o":"-76.61947"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.39024,40.45256],"type":"Point"},"properties":{"a":"40.45256","cty":"BUCKS","hp":true,"id":8883554,"mun":"MILFORD TWP","nc":22,"ne":{"a":"40.45367","o":"-75.38448"},"o":"-75.39024","sw":{"a":"40.45145","o":"-75.39601"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.10435,40.97682],"type":"Point"},"properties":{"a":"40.97682","cty":"LUZERNE","hp":true,"id":8883556,"mun":"SUGARLOAF TWP","nc":6,"ne":{"a":"40.97883","o":"-76.10303"},"o":"-76.10435","sw":{"a":"40.9748","o":"-76.10567"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.10435,40.97682],"type":"Point"},"properties":{"a":"40.97682","cty":"LUZERNE","hp":true,"id":8883556,"mun":"SUGARLOAF TWP","nc":6,"ne":{"a":"40.97883","o":"-76.10303"},"o":"-76.10435","sw":{"a":"40.9748","o":"-76.10567"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.835981,41.341999],"type":"Point"},"properties":{"a":"41.341999","cty":"LUZERNE","id":8883557,"mun":"EXETER BORO","nc":2,"o":"-75.835981"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.99488,40.566443],"type":"Point"},"properties":{"a":"40.566443","cty":"PERRY","id":8883561,"mun":"LIVERPOOL BORO","nc":2,"o":"-76.99488"},"type":"Feature"}
 ]}
