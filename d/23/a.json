@@ -14,7 +14,6 @@
 {"geometry":{"coordinates":[-77.355044,40.506932],"type":"Point"},"properties":{"a":"40.506932","cty":"JUNIATA","id":8883571,"mun":"TURBETT TWP","nc":1,"o":"-77.355044"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.576149,41.275478],"type":"Point"},"properties":{"a":"41.275478","cty":"LYCOMING","id":8883582,"mun":"FRANKLIN TWP","nc":4,"o":"-76.576149"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.930749,41.133577],"type":"Point"},"properties":{"a":"41.133577","cty":"LUZERNE","id":8883644,"mun":"RICE TWP","nc":4,"o":"-75.930749"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.24484,41.246],"type":"Point"},"properties":{"a":"41.246","cty":"LYCOMING","hp":true,"id":8883685,"mun":"PIATT TWP","nc":61,"ne":{"a":"41.25384","o":"-77.22448"},"o":"-77.24484","sw":{"a":"41.23817","o":"-77.2652"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.279313,41.124951],"type":"Point"},"properties":{"a":"41.124951","cty":"MONROE","id":8883703,"mun":"PARADISE TWP","nc":1,"o":"-75.279313"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.30442,40.28661],"type":"Point"},"properties":{"a":"40.28661","cty":"MONTGOMERY","hp":true,"id":8883704,"mun":"HATFIELD TWP","nc":30,"ne":{"a":"40.28795","o":"-75.30245"},"o":"-75.30442","sw":{"a":"40.28528","o":"-75.30639"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.50312,40.41173],"type":"Point"},"properties":{"a":"40.41173","cty":"MONTGOMERY","hp":true,"id":8883708,"mun":"UPPER HANOVER TWP","nc":60,"ne":{"a":"40.41324","o":"-75.50113"},"o":"-75.50312","sw":{"a":"40.41021","o":"-75.50512"}},"type":"Feature"},
@@ -29,7 +28,11 @@
 {"geometry":{"coordinates":[-77.268976,40.905457],"type":"Point"},"properties":{"a":"40.905457","cty":"UNION","id":8883805,"mun":"HARTLEY TWP","nc":2,"o":"-77.268976"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.541556,41.049295],"type":"Point"},"properties":{"a":"41.049295","cty":"MONROE","id":8883808,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.541556"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.569646,40.69078],"type":"Point"},"properties":{"a":"40.69078","cty":"LEHIGH","id":8883809,"mun":"NORTH WHITEHALL TWP","nc":3,"o":"-75.569646"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.112267,40.30161],"type":"Point"},"properties":{"a":"40.30161","cty":"BERKS","id":8883810,"mun":"SOUTH HEIDELBERG TWP","nc":2,"o":"-76.112267"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.23402,41.139299],"type":"Point"},"properties":{"a":"41.139299","cty":"MONROE","id":8883811,"mun":"PRICE TWP","nc":4,"o":"-75.23402"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.39572,40.37147],"type":"Point"},"properties":{"a":"40.37147","cty":"BUCKS","hp":true,"id":8883812,"mun":"WEST ROCKHILL TWP","nc":48,"ne":{"a":"40.37793","o":"-75.38982"},"o":"-75.39572","sw":{"a":"40.36501","o":"-75.40161"}},"type":"Feature"}
+{"geometry":{"coordinates":[-75.233662,41.139451],"type":"Point"},"properties":{"a":"41.139451","cty":"MONROE","id":8883813,"mun":"PRICE TWP","nc":6,"o":"-75.233662"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.92504,40.255434],"type":"Point"},"properties":{"a":"40.255434","cty":"CUMBERLAND","id":8883814,"mun":"CAMP HILL BORO","nc":1,"o":"-76.92504"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.394995,40.369856],"type":"Point"},"properties":{"a":"40.369856","cty":"BUCKS","id":8883815,"mun":"WEST ROCKHILL TWP","nc":5,"o":"-75.394995"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.692841,40.963065],"type":"Point"},"properties":{"a":"40.963065","cty":"MONTOUR","id":8883816,"mun":"LIBERTY TWP","nc":1,"o":"-76.692841"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.506091,40.592064],"type":"Point"},"properties":{"a":"40.592064","cty":"LEHIGH","id":8883817,"mun":"ALLENTOWN","nc":18,"o":"-75.506091"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.05752,41.239634],"type":"Point"},"properties":{"a":"41.239634","cty":"LYCOMING","id":8883818,"mun":"WILLIAMSPORT","nc":11,"o":"-77.05752"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.729379,41.460085],"type":"Point"},"properties":{"a":"41.460085","cty":"LACKAWANNA","id":8883820,"mun":"NEWTON TWP","nc":2,"o":"-75.729379"},"type":"Feature"}
 ]}

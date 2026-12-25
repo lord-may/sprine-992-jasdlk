@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-71.283366,43.551096],[-71.281596,43.551649],[-71.281731,43.551851],[-71.282279,43.551949],[-71.283635,43.551545],[-71.283725,43.551167],[-71.283366,43.551096]]],"type":"Polygon"},{"coordinates":[-71.282737,43.551538],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Limited Access Island Outage. Restoration will be attempted when conditions permit. Estimated time of restoration is not yet available.","id":"600904","nbrOut":9,"timeOff":1798136772937},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-71.842226,43.717492],[-71.841687,43.717856],[-71.84228,43.722011],[-71.84396,43.722089],[-71.845541,43.722108],[-71.846789,43.721972],[-71.845136,43.718602],[-71.842226,43.717492]]],"type":"Polygon"},{"coordinates":[-71.843897,43.720128],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"The outage affecting your area is caused by trees on lines. Our crews are on scene making repairs. Estimated time of restoration is 1:45PM","estimateTime":1798224300000,"id":"601114","nbrOut":16,"timeOff":1798213093926},"type":"Feature"},
 {"geometry":{"coordinates":[-71.073178,43.14891],"type":"Point"},"properties":{"id":"601132","nbrOut":1,"timeOff":1798222127321},"type":"Feature"},
-{"geometry":{"coordinates":[-71.118525,43.053995],"type":"Point"},"properties":{"id":"601134","nbrOut":2,"timeOff":1798222355965},"type":"Feature"}
+{"geometry":{"coordinates":[-71.118525,43.053995],"type":"Point"},"properties":{"id":"601134","nbrOut":2,"timeOff":1798222355965},"type":"Feature"},
+{"geometry":{"coordinates":[-71.988337,44.30236],"type":"Point"},"properties":{"id":"601136","nbrOut":1,"timeOff":1798223520000},"type":"Feature"}
 ]}
