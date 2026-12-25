@@ -3,7 +3,6 @@
 {"geometry":{"coordinates":[-76.89544,40.84598],"type":"Point"},"properties":{"a":"40.84598","cty":"SNYDER","hp":true,"id":8881966,"mun":"PENN TWP","nc":18,"ne":{"a":"40.84911","o":"-76.88589"},"o":"-76.89544","sw":{"a":"40.84285","o":"-76.90499"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.64807,41.0542],"type":"Point"},"properties":{"a":"41.0542","cty":"MONTOUR","hp":true,"id":8882589,"mun":"DERRY TWP","nc":22,"ne":{"a":"41.06226","o":"-76.63535"},"o":"-76.64807","sw":{"a":"41.04613","o":"-76.66079"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.54394,41.25756],"type":"Point"},"properties":{"a":"41.25756","cty":"LACKAWANNA","hp":true,"id":8882795,"mun":"CLIFTON TWP","nc":4,"ne":{"a":"41.26099","o":"-75.54112"},"o":"-75.54394","sw":{"a":"41.25412","o":"-75.54675"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.49108,40.66455],"type":"Point"},"properties":{"a":"40.66455","cty":"LEHIGH","hp":true,"id":8882804,"mun":"COPLAY BORO","nc":684,"ne":{"a":"40.67124","o":"-75.48614"},"o":"-75.49108","sw":{"a":"40.65785","o":"-75.49601"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26633,40.77333],"type":"Point"},"properties":{"a":"40.77333","cty":"SCHUYLKILL","hp":true,"id":8882817,"mun":"BUTLER TWP","nc":10,"ne":{"a":"40.77743","o":"-76.24958"},"o":"-76.26633","sw":{"a":"40.76923","o":"-76.28309"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.043408,41.325709],"type":"Point"},"properties":{"a":"41.325709","cty":"PIKE","id":8882866,"mun":"BLOOMING GROVE TWP","nc":3,"o":"-75.043408"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26352,41.040397],"type":"Point"},"properties":{"a":"41.040397","cty":"COLUMBIA","id":8882934,"mun":"BERWICK BORO","nc":3,"o":"-76.26352"},"type":"Feature"},
@@ -25,8 +24,13 @@
 {"geometry":{"coordinates":[-77.024054,41.249415],"type":"Point"},"properties":{"a":"41.249415","cty":"LYCOMING","id":8883272,"mun":"LOYALSOCK TWP","nc":9,"o":"-77.024054"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.278336,40.067575],"type":"Point"},"properties":{"a":"40.067575","cty":"LANCASTER","id":8883276,"mun":"MANHEIM TWP","nc":13,"o":"-76.278336"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.74492,41.18188],"type":"Point"},"properties":{"a":"41.18188","cty":"LUZERNE","hp":true,"id":8883278,"mun":"BEAR CREEK TWP","nc":7,"ne":{"a":"41.18398","o":"-75.7432"},"o":"-75.74492","sw":{"a":"41.17977","o":"-75.74664"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.211093,40.690595],"type":"Point"},"properties":{"a":"40.690595","cty":"SCHUYLKILL","id":8883279,"mun":"POTTSVILLE","nc":15,"o":"-76.211093"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.299957,40.072849],"type":"Point"},"properties":{"a":"40.072849","cty":"LANCASTER","id":8883281,"mun":"MANHEIM TWP","nc":2,"o":"-76.299957"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.06595,41.30316],"type":"Point"},"properties":{"a":"41.30316","cty":"PIKE","id":8883282,"mun":"BLOOMING GROVE TWP","nc":2,"o":"-75.06595"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.189397,40.792459],"type":"Point"},"properties":{"a":"40.792459","cty":"SNYDER","id":8883285,"mun":"ADAMS TWP","nc":2,"o":"-77.189397"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.848722,41.348133],"type":"Point"},"properties":{"a":"41.348133","cty":"LUZERNE","id":8883287,"mun":"EXETER TWP","nc":1,"o":"-75.848722"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.81684,41.03765],"type":"Point"},"properties":{"a":"41.03765","cty":"LUZERNE","hp":true,"id":8883289,"mun":"FOSTER TWP","nc":22,"ne":{"a":"41.0384","o":"-75.81439"},"o":"-75.81684","sw":{"a":"41.03689","o":"-75.81929"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.135901,40.799232],"type":"Point"},"properties":{"a":"40.799232","cty":"SNYDER","id":8883293,"mun":"BEAVER TWP","nc":1,"o":"-77.135901"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.491752,40.660923],"type":"Point"},"properties":{"a":"40.660923","cty":"LEHIGH","id":8883295,"mun":"WHITEHALL TWP","nc":3,"o":"-75.491752"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.186901,41.367644],"type":"Point"},"properties":{"a":"41.367644","cty":"PIKE","id":8883296,"mun":"BLOOMING GROVE TWP","nc":2,"o":"-75.186901"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.480279,41.013156],"type":"Point"},"properties":{"a":"41.013156","cty":"MONROE","id":8883298,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.480279"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.36184,41.203244],"type":"Point"},"properties":{"a":"41.203244","cty":"MONROE","id":8883299,"mun":"COOLBAUGH TWP","nc":5,"o":"-75.36184"},"type":"Feature"}
 ]}
