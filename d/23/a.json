@@ -19,6 +19,7 @@
 {"geometry":{"coordinates":[-75.261899,40.568388],"type":"Point"},"properties":{"a":"40.568388","cty":"BUCKS","id":8883880,"mun":"SPRINGFIELD TWP","nc":2,"o":"-75.261899"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.266124,40.567925],"type":"Point"},"properties":{"a":"40.567925","cty":"BUCKS","id":8883882,"mun":"SPRINGFIELD TWP","nc":2,"o":"-75.266124"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.265218,40.561726],"type":"Point"},"properties":{"a":"40.561726","cty":"BUCKS","id":8883885,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.265218"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.305033,41.461355],"type":"Point"},"properties":{"a":"41.461355","cty":"WAYNE","id":8883893,"mun":"LAKE TWP","nc":3,"o":"-75.305033"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.497891,40.932765],"type":"Point"},"properties":{"a":"40.932765","cty":"MONROE","id":8883896,"mun":"POLK TWP","nc":1,"o":"-75.497891"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.49508,40.93156],"type":"Point"},"properties":{"a":"40.93156","cty":"MONROE","hp":true,"id":8883898,"mun":"POLK TWP","nc":27,"ne":{"a":"40.93659","o":"-75.49191"},"o":"-75.49508","sw":{"a":"40.92653","o":"-75.49825"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.374673,40.389498],"type":"Point"},"properties":{"a":"40.389498","cty":"BUCKS","id":8883900,"mun":"WEST ROCKHILL TWP","nc":6,"o":"-75.374673"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.294754,41.455694],"type":"Point"},"properties":{"a":"41.455694","cty":"WAYNE","id":8883902,"mun":"PAUPACK TWP","nc":1,"o":"-75.294754"},"type":"Feature"}
 ]}
