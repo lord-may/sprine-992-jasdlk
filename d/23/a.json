@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-75.233662,41.139451],"type":"Point"},"properties":{"a":"41.139451","cty":"MONROE","id":8883813,"mun":"PRICE TWP","nc":6,"o":"-75.233662"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.00013,39.91028],"type":"Point"},"properties":{"a":"39.91028","cty":"LANCASTER","hp":true,"id":8883825,"mun":"SADSBURY TWP","nc":14,"ne":{"a":"39.91515","o":"-75.99573"},"o":"-76.00013","sw":{"a":"39.90541","o":"-76.00453"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.46306,40.86007],"type":"Point"},"properties":{"a":"40.86007","cty":"COLUMBIA","hp":true,"id":8883840,"mun":"CLEVELAND TWP","nc":38,"ne":{"a":"40.87114","o":"-76.45309"},"o":"-76.46306","sw":{"a":"40.84899","o":"-76.47303"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.290919,41.244052],"type":"Point"},"properties":{"a":"41.244052","cty":"PIKE","id":8883849,"mun":"GREENE TWP","nc":2,"o":"-75.290919"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.730242,40.884761],"type":"Point"},"properties":{"a":"40.884761","cty":"NORTHUMBERLAND","id":8883873,"mun":"UPPER AUGUSTA TWP","nc":1,"o":"-76.730242"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.261899,40.568388],"type":"Point"},"properties":{"a":"40.568388","cty":"BUCKS","id":8883880,"mun":"SPRINGFIELD TWP","nc":2,"o":"-75.261899"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.266124,40.567925],"type":"Point"},"properties":{"a":"40.567925","cty":"BUCKS","id":8883882,"mun":"SPRINGFIELD TWP","nc":2,"o":"-75.266124"},"type":"Feature"},
@@ -16,5 +15,5 @@
 {"geometry":{"coordinates":[-75.49508,40.93156],"type":"Point"},"properties":{"a":"40.93156","cty":"MONROE","hp":true,"id":8883898,"mun":"POLK TWP","nc":27,"ne":{"a":"40.93659","o":"-75.49191"},"o":"-75.49508","sw":{"a":"40.92653","o":"-75.49825"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.294754,41.455694],"type":"Point"},"properties":{"a":"41.455694","cty":"WAYNE","id":8883902,"mun":"PAUPACK TWP","nc":1,"o":"-75.294754"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.264931,40.563397],"type":"Point"},"properties":{"a":"40.563397","cty":"BUCKS","id":8883908,"mun":"SPRINGFIELD TWP","nc":1,"o":"-75.264931"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.555358,40.599627],"type":"Point"},"properties":{"a":"40.599627","cty":"LEHIGH","id":8883910,"mun":"SOUTH WHITEHALL TWP","nc":5,"o":"-75.555358"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.35333,41.2801],"type":"Point"},"properties":{"a":"41.2801","cty":"WAYNE","hp":true,"id":8883914,"mun":"DREHER TWP","nc":8,"ne":{"a":"41.28223","o":"-75.34833"},"o":"-75.35333","sw":{"a":"41.27797","o":"-75.35833"}},"type":"Feature"}
 ]}
