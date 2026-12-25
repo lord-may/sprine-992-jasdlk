@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.36438,42.707151],"type":"Point"},"properties":{"EstRest":"12/25/2026 10:00:00 AM","Outages":4,"cause":"","county":"ONTARIO","crewstatus":"DISP ","customers":23,"hamlet":"NAPLES","incidentnumber":"0121WQ","incidents":1,"level":"street","opco":"RGE","street":"HAWKS RD","town":"SOUTH BRISTOL"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.36438,42.707151],"type":"Point"},"properties":{"EstRest":"12/25/2026 10:00:00 AM","Outages":4,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.36438,42.707151],"type":"Point"},"properties":{"EstRest":"12/25/2026 10:00:00 AM","Outages":4,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.821081,43.284619],"type":"Point"},"properties":{"EstRest":"12/25/2026 11:15:00 AM","Outages":3,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":5,"hamlet":"WOLCOTT","incidentnumber":"0121XP","incidents":1,"level":"street","opco":"RGE","street":"FINCH RD","town":"WOLCOTT"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.821081,43.284619],"type":"Point"},"properties":{"EstRest":"12/25/2026 11:15:00 AM","Outages":3,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
