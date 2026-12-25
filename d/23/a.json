@@ -28,7 +28,6 @@
 {"geometry":{"coordinates":[-77.231293,41.270919],"type":"Point"},"properties":{"a":"41.270919","cty":"LYCOMING","id":8883472,"mun":"MIFFLIN TWP","nc":5,"o":"-77.231293"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.559342,41.164643],"type":"Point"},"properties":{"a":"41.164643","cty":"COLUMBIA","id":8883475,"mun":"PINE TWP","nc":2,"o":"-76.559342"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38218,40.48482],"type":"Point"},"properties":{"a":"40.48482","cty":"BUCKS","hp":true,"id":8883480,"mun":"SPRINGFIELD TWP","nc":9,"ne":{"a":"40.48605","o":"-75.38145"},"o":"-75.38218","sw":{"a":"40.48359","o":"-75.38292"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.796952,40.338055],"type":"Point"},"properties":{"a":"40.338055","cty":"DAUPHIN","id":8883483,"mun":"LOWER PAXTON TWP","nc":1,"o":"-76.796952"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.552414,41.167756],"type":"Point"},"properties":{"a":"41.167756","cty":"COLUMBIA","id":8883484,"mun":"PINE TWP","nc":1,"o":"-76.552414"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.62778,40.83247],"type":"Point"},"properties":{"a":"40.83247","cty":"CARBON","hp":true,"id":8883487,"mun":"FRANKLIN TWP","nc":15,"ne":{"a":"40.83561","o":"-75.62536"},"o":"-75.62778","sw":{"a":"40.82933","o":"-75.6302"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.103786,40.231042],"type":"Point"},"properties":{"a":"40.231042","cty":"CUMBERLAND","id":8883490,"mun":"SILVER SPRING TWP","nc":8,"o":"-77.103786"},"type":"Feature"},
@@ -39,7 +38,6 @@
 {"geometry":{"coordinates":[-76.12446,39.88792],"type":"Point"},"properties":{"a":"39.88792","cty":"LANCASTER","hp":true,"id":8883505,"mun":"COLERAIN TWP","nc":9,"ne":{"a":"39.8893","o":"-76.12245"},"o":"-76.12446","sw":{"a":"39.88654","o":"-76.12647"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.544754,40.658756],"type":"Point"},"properties":{"a":"40.658756","cty":"SCHUYLKILL","id":8883506,"mun":"HEGINS TWP","nc":1,"o":"-76.544754"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.41616,41.3691],"type":"Point"},"properties":{"a":"41.3691","cty":"WAYNE","hp":true,"id":8883507,"mun":"SALEM TWP","nc":234,"ne":{"a":"41.38878","o":"-75.39476"},"o":"-75.41616","sw":{"a":"41.34943","o":"-75.43757"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.44852,41.387434],"type":"Point"},"properties":{"a":"41.387434","cty":"LACKAWANNA","id":8883508,"mun":"MADISON TWP","nc":1,"o":"-75.44852"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.062668,40.603367],"type":"Point"},"properties":{"a":"40.603367","cty":"JUNIATA","id":8883509,"mun":"SUSQUEHANNA TWP","nc":2,"o":"-77.062668"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.389423,40.930159],"type":"Point"},"properties":{"a":"40.930159","cty":"COLUMBIA","id":8883510,"mun":"ROARING CREEK TWP","nc":2,"o":"-76.389423"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.389423,40.930159],"type":"Point"},"properties":{"a":"40.930159","cty":"COLUMBIA","id":8883510,"mun":"ROARING CREEK TWP","nc":2,"o":"-76.389423"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.557844,41.163318],"type":"Point"},"properties":{"a":"41.163318","cty":"COLUMBIA","id":8883515,"mun":"PINE TWP","nc":1,"o":"-76.557844"},"type":"Feature"}
 ]}
