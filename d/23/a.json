@@ -34,5 +34,8 @@
 {"geometry":{"coordinates":[-76.956786,40.572524],"type":"Point"},"properties":{"a":"40.572524","cty":"DAUPHIN","id":8883452,"mun":"UPPER PAXTON TWP","nc":2,"o":"-76.956786"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.610741,40.506505],"type":"Point"},"properties":{"a":"40.506505","cty":"LEHIGH","id":8883453,"mun":"LOWER MACUNGIE TWP","nc":3,"o":"-75.610741"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.04053,40.62213],"type":"Point"},"properties":{"a":"40.62213","cty":"JUNIATA","hp":true,"id":8883459,"mun":"SUSQUEHANNA TWP","nc":55,"ne":{"a":"40.63286","o":"-77.02727"},"o":"-77.04053","sw":{"a":"40.61139","o":"-77.05379"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8883463,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8883463,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.95332,40.54557],"type":"Point"},"properties":{"a":"40.54557","cty":"DAUPHIN","hp":true,"id":8883467,"mun":"UPPER PAXTON TWP","nc":35,"ne":{"a":"40.54698","o":"-76.95019"},"o":"-76.95332","sw":{"a":"40.54416","o":"-76.95645"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.231293,41.270919],"type":"Point"},"properties":{"a":"41.270919","cty":"LYCOMING","id":8883472,"mun":"MIFFLIN TWP","nc":5,"o":"-77.231293"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.818836,40.299611],"type":"Point"},"properties":{"a":"40.299611","cty":"DAUPHIN","id":8883473,"mun":"LOWER PAXTON TWP","nc":4,"o":"-76.818836"},"type":"Feature"}
 ]}
