@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-76.795576,43.111326],"type":"Point"},"properties":{"EstRest":"12/25/2026 1:30:00 AM","Outages":1,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":5,"hamlet":"SAVANNAH","incidentnumber":"0121PR","incidents":1,"level":"street","opco":"RGE","street":"FERRIS RD","town":"SAVANNAH"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.795576,43.111326],"type":"Point"},"properties":{"EstRest":"12/25/2026 1:30:00 AM","Outages":1,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
