@@ -11,7 +11,6 @@
 {"geometry":{"coordinates":[-75.47357,40.44452],"type":"Point"},"properties":{"a":"40.44452","cty":"LEHIGH","hp":true,"id":8883388,"mun":"LOWER MILFORD TWP","nc":33,"ne":{"a":"40.44927","o":"-75.47067"},"o":"-75.47357","sw":{"a":"40.43977","o":"-75.47647"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.19117,41.26494],"type":"Point"},"properties":{"a":"41.26494","cty":"LYCOMING","hp":true,"id":8883414,"mun":"ANTHONY TWP","nc":11,"ne":{"a":"41.27314","o":"-77.1879"},"o":"-77.19117","sw":{"a":"41.25674","o":"-77.19444"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.315541,41.132469],"type":"Point"},"properties":{"a":"41.132469","cty":"MONROE","id":8883418,"mun":"PARADISE TWP","nc":1,"o":"-75.315541"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.779219,41.042958],"type":"Point"},"properties":{"a":"41.042958","cty":"LUZERNE","id":8883445,"mun":"FOSTER TWP","nc":6,"o":"-75.779219"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.52661,40.9135],"type":"Point"},"properties":{"a":"40.9135","cty":"MONTOUR","hp":true,"id":8883463,"mun":"MAYBERRY TWP","nc":11,"ne":{"a":"40.91598","o":"-76.52037"},"o":"-76.52661","sw":{"a":"40.91103","o":"-76.53285"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.95332,40.54557],"type":"Point"},"properties":{"a":"40.54557","cty":"DAUPHIN","hp":true,"id":8883467,"mun":"UPPER PAXTON TWP","nc":35,"ne":{"a":"40.54698","o":"-76.95019"},"o":"-76.95332","sw":{"a":"40.54416","o":"-76.95645"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.231293,41.270919],"type":"Point"},"properties":{"a":"41.270919","cty":"LYCOMING","id":8883472,"mun":"MIFFLIN TWP","nc":5,"o":"-77.231293"},"type":"Feature"},
@@ -36,6 +35,8 @@
 {"geometry":{"coordinates":[-75.693171,41.399304],"type":"Point"},"properties":{"a":"41.399304","cty":"LACKAWANNA","id":8883581,"mun":"SCRANTON","nc":5,"o":"-75.693171"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.564375,41.285368],"type":"Point"},"properties":{"a":"41.285368","cty":"LYCOMING","id":8883582,"mun":"FRANKLIN TWP","nc":1,"o":"-76.564375"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.550714,41.24858],"type":"Point"},"properties":{"a":"41.24858","cty":"LACKAWANNA","id":8883588,"mun":"CLIFTON TWP","nc":1,"o":"-75.550714"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.222007,40.260671],"type":"Point"},"properties":{"a":"40.260671","cty":"LANCASTER","id":8883589,"mun":"CLAY TWP","nc":3,"o":"-76.222007"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.239828,40.217326],"type":"Point"},"properties":{"a":"40.217326","cty":"LANCASTER","id":8883591,"mun":"CLAY TWP","nc":13,"o":"-76.239828"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.538062,40.61032],"type":"Point"},"properties":{"a":"40.61032","cty":"LEHIGH","id":8883594,"mun":"SOUTH WHITEHALL TWP","nc":6,"o":"-75.538062"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.232881,41.038505],"type":"Point"},"properties":{"a":"41.038505","cty":"MONROE","id":8883598,"mun":"STROUD TWP","nc":4,"o":"-75.232881"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.811088,40.763984],"type":"Point"},"properties":{"a":"40.763984","cty":"SCHUYLKILL","id":8883602,"mun":"WEST PENN TWP","nc":2,"o":"-75.811088"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.579327,41.165884],"type":"Point"},"properties":{"a":"41.165884","cty":"MONROE","id":8883603,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.579327"},"type":"Feature"}
 ]}
