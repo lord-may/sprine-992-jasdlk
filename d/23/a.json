@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.64807,41.05554],"type":"Point"},"properties":{"a":"41.05554","cty":"MONTOUR","hp":true,"id":8882589,"mun":"DERRY TWP","nc":30,"ne":{"a":"41.06495","o":"-76.63535"},"o":"-76.64807","sw":{"a":"41.04613","o":"-76.66079"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.26633,40.77333],"type":"Point"},"properties":{"a":"40.77333","cty":"SCHUYLKILL","hp":true,"id":8882817,"mun":"BUTLER TWP","nc":10,"ne":{"a":"40.77743","o":"-76.24958"},"o":"-76.26633","sw":{"a":"40.76923","o":"-76.28309"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.13684,40.60712],"type":"Point"},"properties":{"a":"40.60712","cty":"SCHUYLKILL","hp":true,"id":8882961,"mun":"SOUTH MANHEIM TWP","nc":46,"ne":{"a":"40.61627","o":"-76.12622"},"o":"-76.13684","sw":{"a":"40.59797","o":"-76.14745"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.940271,40.416663],"type":"Point"},"properties":{"a":"40.416663","cty":"DAUPHIN","id":8883104,"mun":"HALIFAX TWP","nc":2,"o":"-76.940271"},"type":"Feature"},
@@ -15,7 +14,7 @@
 {"geometry":{"coordinates":[-76.95332,40.54557],"type":"Point"},"properties":{"a":"40.54557","cty":"DAUPHIN","hp":true,"id":8883467,"mun":"UPPER PAXTON TWP","nc":35,"ne":{"a":"40.54698","o":"-76.95019"},"o":"-76.95332","sw":{"a":"40.54416","o":"-76.95645"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.231293,41.270919],"type":"Point"},"properties":{"a":"41.270919","cty":"LYCOMING","id":8883472,"mun":"MIFFLIN TWP","nc":5,"o":"-77.231293"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.55584,41.16701],"type":"Point"},"properties":{"a":"41.16701","cty":"COLUMBIA","hp":true,"id":8883484,"mun":"PINE TWP","nc":11,"ne":{"a":"41.17024","o":"-76.54983"},"o":"-76.55584","sw":{"a":"41.16378","o":"-76.56184"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.62778,40.83247],"type":"Point"},"properties":{"a":"40.83247","cty":"CARBON","hp":true,"id":8883487,"mun":"FRANKLIN TWP","nc":15,"ne":{"a":"40.83561","o":"-75.62536"},"o":"-75.62778","sw":{"a":"40.82933","o":"-75.6302"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.628776,40.833064],"type":"Point"},"properties":{"a":"40.833064","cty":"CARBON","id":8883487,"mun":"FRANKLIN TWP","nc":2,"o":"-75.628776"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.92504,40.255434],"type":"Point"},"properties":{"a":"40.255434","cty":"CUMBERLAND","id":8883500,"mun":"CAMP HILL BORO","nc":1,"o":"-76.92504"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.928605,40.858465],"type":"Point"},"properties":{"a":"40.858465","cty":"SNYDER","id":8883504,"mun":"JACKSON TWP","nc":2,"o":"-76.928605"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.12446,39.88792],"type":"Point"},"properties":{"a":"39.88792","cty":"LANCASTER","hp":true,"id":8883505,"mun":"COLERAIN TWP","nc":9,"ne":{"a":"39.8893","o":"-76.12245"},"o":"-76.12446","sw":{"a":"39.88654","o":"-76.12647"}},"type":"Feature"},
@@ -32,7 +31,6 @@
 {"geometry":{"coordinates":[-75.835981,41.341999],"type":"Point"},"properties":{"a":"41.341999","cty":"LUZERNE","id":8883557,"mun":"EXETER BORO","nc":2,"o":"-75.835981"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.568975,41.284647],"type":"Point"},"properties":{"a":"41.284647","cty":"LYCOMING","id":8883569,"mun":"FRANKLIN TWP","nc":1,"o":"-76.568975"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.355044,40.506932],"type":"Point"},"properties":{"a":"40.506932","cty":"JUNIATA","id":8883571,"mun":"TURBETT TWP","nc":1,"o":"-77.355044"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.693171,41.399304],"type":"Point"},"properties":{"a":"41.399304","cty":"LACKAWANNA","id":8883581,"mun":"SCRANTON","nc":5,"o":"-75.693171"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.564375,41.285368],"type":"Point"},"properties":{"a":"41.285368","cty":"LYCOMING","id":8883582,"mun":"FRANKLIN TWP","nc":1,"o":"-76.564375"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.550714,41.24858],"type":"Point"},"properties":{"a":"41.24858","cty":"LACKAWANNA","id":8883588,"mun":"CLIFTON TWP","nc":1,"o":"-75.550714"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.538062,40.61032],"type":"Point"},"properties":{"a":"40.61032","cty":"LEHIGH","id":8883594,"mun":"SOUTH WHITEHALL TWP","nc":6,"o":"-75.538062"},"type":"Feature"},
@@ -40,7 +38,9 @@
 {"geometry":{"coordinates":[-75.579327,41.165884],"type":"Point"},"properties":{"a":"41.165884","cty":"MONROE","id":8883603,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.579327"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.276519,41.376247],"type":"Point"},"properties":{"a":"41.376247","cty":"WAYNE","id":8883606,"mun":"PAUPACK TWP","nc":5,"o":"-75.276519"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.864054,40.719036],"type":"Point"},"properties":{"a":"40.719036","cty":"SCHUYLKILL","id":8883609,"mun":"WEST PENN TWP","nc":1,"o":"-75.864054"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.275552,40.66041],"type":"Point"},"properties":{"a":"40.66041","cty":"NORTHAMPTON","id":8883610,"mun":"BETHLEHEM TWP","nc":6,"o":"-75.275552"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.595363,40.67913],"type":"Point"},"properties":{"a":"40.67913","cty":"SCHUYLKILL","id":8883611,"mun":"UPPER MAHANTONGO TWP","nc":1,"o":"-76.595363"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.183125,40.577872],"type":"Point"},"properties":{"a":"40.577872","cty":"JUNIATA","id":8883612,"mun":"DELAWARE TWP","nc":2,"o":"-77.183125"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.329077,40.638287],"type":"Point"},"properties":{"a":"40.638287","cty":"NORTHAMPTON","id":8883614,"mun":"BETHLEHEM TWP","nc":4,"o":"-75.329077"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.473514,41.019401],"type":"Point"},"properties":{"a":"41.019401","cty":"MONROE","id":8883615,"mun":"TUNKHANNOCK TWP","nc":8,"o":"-75.473514"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.221064,40.92986],"type":"Point"},"properties":{"a":"40.92986","cty":"SCHUYLKILL","id":8883616,"mun":"NORTH UNION TWP","nc":1,"o":"-76.221064"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.527659,40.607259],"type":"Point"},"properties":{"a":"40.607259","cty":"LEHIGH","id":8883617,"mun":"SOUTH WHITEHALL TWP","nc":6,"o":"-75.527659"},"type":"Feature"}
 ]}
