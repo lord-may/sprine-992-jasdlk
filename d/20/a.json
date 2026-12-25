@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-78.184039,42.302367],"type":"Point"},"properties":{"EstRest":"12/24/2026 9:30:00 PM","Outages":12,"county":"ALLEGANY","customers":11025,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.184039,42.302367],"type":"Point"},"properties":{"EstRest":"12/24/2026 9:30:00 PM","Outages":2,"cause":"Tree","county":"ALLEGANY","crewstatus":"DISP ","customers":40,"hamlet":"BELFAST","incidentnumber":"0121ME","incidents":1,"level":"street","opco":"RGE","street":"ROUTE 305","town":"BELFAST"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.184039,42.302367],"type":"Point"},"properties":{"EstRest":"12/24/2026 9:30:00 PM","Outages":2,"county":"ALLEGANY","customers":11025,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
