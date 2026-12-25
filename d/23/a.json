@@ -20,8 +20,7 @@
 {"geometry":{"coordinates":[-75.95047,40.67395],"type":"Point"},"properties":{"a":"40.67395","cty":"SCHUYLKILL","hp":true,"id":8883750,"mun":"EAST BRUNSWICK TWP","nc":52,"ne":{"a":"40.67896","o":"-75.9289"},"o":"-75.95047","sw":{"a":"40.66894","o":"-75.97205"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.47858,41.00667],"type":"Point"},"properties":{"a":"41.00667","cty":"COLUMBIA","hp":true,"id":8883757,"mun":"BLOOMSBURG","nc":244,"ne":{"a":"41.01718","o":"-76.4621"},"o":"-76.47858","sw":{"a":"40.99617","o":"-76.49506"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.393333,40.376104],"type":"Point"},"properties":{"a":"40.376104","cty":"BUCKS","id":8883758,"mun":"WEST ROCKHILL TWP","nc":1,"o":"-75.393333"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.548078,40.646789],"type":"Point"},"properties":{"a":"40.646789","cty":"LEHIGH","id":8883784,"mun":"SOUTH WHITEHALL TWP","nc":1,"o":"-75.548078"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.88614,41.23086],"type":"Point"},"properties":{"a":"41.23086","cty":"LUZERNE","hp":true,"id":8883800,"mun":"WILKES-BARRE","nc":428,"ne":{"a":"41.2332","o":"-75.88182"},"o":"-75.88614","sw":{"a":"41.22851","o":"-75.89045"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.88755,41.23105],"type":"Point"},"properties":{"a":"41.23105","cty":"LUZERNE","hp":true,"id":8883800,"mun":"WILKES-BARRE","nc":219,"ne":{"a":"41.2332","o":"-75.88465"},"o":"-75.88755","sw":{"a":"41.22891","o":"-75.89045"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.536952,41.043651],"type":"Point"},"properties":{"a":"41.043651","cty":"MONROE","id":8883804,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.536952"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.268976,40.905457],"type":"Point"},"properties":{"a":"40.905457","cty":"UNION","id":8883805,"mun":"HARTLEY TWP","nc":2,"o":"-77.268976"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.541556,41.049295],"type":"Point"},"properties":{"a":"41.049295","cty":"MONROE","id":8883808,"mun":"TUNKHANNOCK TWP","nc":1,"o":"-75.541556"},"type":"Feature"},
@@ -30,5 +29,9 @@
 {"geometry":{"coordinates":[-75.729379,41.460085],"type":"Point"},"properties":{"a":"41.460085","cty":"LACKAWANNA","id":8883820,"mun":"NEWTON TWP","nc":2,"o":"-75.729379"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.7039,40.92218],"type":"Point"},"properties":{"a":"40.92218","cty":"CARBON","hp":true,"id":8883824,"mun":"PENN FOREST TWP","nc":59,"ne":{"a":"40.92611","o":"-75.69418"},"o":"-75.7039","sw":{"a":"40.91824","o":"-75.71361"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.00013,39.91028],"type":"Point"},"properties":{"a":"39.91028","cty":"LANCASTER","hp":true,"id":8883825,"mun":"SADSBURY TWP","nc":14,"ne":{"a":"39.91515","o":"-75.99573"},"o":"-76.00013","sw":{"a":"39.90541","o":"-76.00453"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.390809,40.375886],"type":"Point"},"properties":{"a":"40.375886","cty":"BUCKS","id":8883826,"mun":"WEST ROCKHILL TWP","nc":1,"o":"-75.390809"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.456053,40.112286],"type":"Point"},"properties":{"a":"40.112286","cty":"LANCASTER","id":8883828,"mun":"RAPHO TWP","nc":8,"o":"-76.456053"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.501082,40.56432],"type":"Point"},"properties":{"a":"40.56432","cty":"LEHIGH","id":8883829,"mun":"NA","nc":3,"o":"-75.501082"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.390752,40.630152],"type":"Point"},"properties":{"a":"40.630152","cty":"SCHUYLKILL","id":8883830,"mun":"TREMONT BORO","nc":3,"o":"-76.390752"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.112267,40.30161],"type":"Point"},"properties":{"a":"40.30161","cty":"BERKS","id":8883831,"mun":"SOUTH HEIDELBERG TWP","nc":2,"o":"-76.112267"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.273456,40.025247],"type":"Point"},"properties":{"a":"40.025247","cty":"LANCASTER","id":8883832,"mun":"WEST LAMPETER TWP","nc":4,"o":"-76.273456"},"type":"Feature"}
 ]}
