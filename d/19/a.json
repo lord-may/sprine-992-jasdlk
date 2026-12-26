@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.228725,42.232897],"type":"Point"},"properties":{"EstRest":"12/26/2026 5:45:00 PM","Outages":1,"cause":"","county":"DELAWARE","crewstatus":"     ","customers":10,"hamlet":"WALTON","incidentnumber":"0122EZ","incidents":1,"level":"street","opco":"NYSEG","street":"SMITH RD","town":"WALTON T"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.228725,42.232897],"type":"Point"},"properties":{"EstRest":"12/26/2026 5:45:00 PM","Outages":1,"county":"DELAWARE","customers":28281,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.773278,42.869185],"type":"Point"},"properties":{"EstRest":"12/26/2026 4:45:00 PM","Outages":1,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":550,"hamlet":"BUFFALO","incidentnumber":"0122EQ","incidents":1,"level":"street","opco":"NYSEG","street":"CLINTON ST","town":"WEST SENECA T"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.773278,42.869185],"type":"Point"},"properties":{"EstRest":"12/26/2026 4:45:00 PM","Outages":1,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.502752,41.866931],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"DUTCHESS","crewstatus":"DISP ","customers":145,"hamlet":"AMENIA","incidentnumber":"0122FB","incidents":1,"level":"street","opco":"NYSEG","street":"ROUTE 343","town":"AMENIA T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.502752,41.866931],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"DUTCHESS","customers":16310,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.56475,41.184232],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
