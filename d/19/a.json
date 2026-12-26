@@ -5,6 +5,6 @@
 {"geometry":{"coordinates":[-73.603896,41.387282],"type":"Point"},"properties":{"EstRest":"","Outages":28,"county":"PUTNAM","customers":39595,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.084373,42.392318],"type":"Point"},"properties":{"EstRest":"","Outages":2,"cause":"","county":"SCHUYLER","crewstatus":"DISP ","customers":18,"hamlet":"BRADFORD","incidentnumber":"01228L","incidents":1,"level":"street","opco":"NYSEG","street":"HUGGINS RD","town":"TYRONE T"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.084373,42.392318],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"SCHUYLER","customers":9945,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.760107,41.768702],"type":"Point"},"properties":{"EstRest":"12/26/2026 1:45:00 AM","Outages":118,"county":"SULLIVAN","customers":48967,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.537451,41.263703],"type":"Point"},"properties":{"EstRest":"","Outages":6,"county":"WESTCHESTER","customers":33738,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.760107,41.768702],"type":"Point"},"properties":{"EstRest":"12/26/2026 1:45:00 AM","Outages":117,"county":"SULLIVAN","customers":48967,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.537451,41.263703],"type":"Point"},"properties":{"EstRest":"12/25/2026 10:55:00 PM","Outages":6,"county":"WESTCHESTER","customers":33738,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
