@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.396792,42.462981],"type":"Point"},"properties":{"EstRest":"12/26/2026 12:00:00 AM","Outages":64,"county":"COLUMBIA","customers":15368,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.396792,42.462981],"type":"Point"},"properties":{"EstRest":"","Outages":64,"county":"COLUMBIA","customers":15368,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.544564,41.767888],"type":"Point"},"properties":{"EstRest":"","Outages":6,"county":"DUTCHESS","customers":16310,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.514156,44.457313],"type":"Point"},"properties":{"EstRest":"12/26/2026 1:00:00 AM","Outages":52,"county":"ESSEX","customers":10242,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.603896,41.387282],"type":"Point"},"properties":{"EstRest":"","Outages":28,"county":"PUTNAM","customers":39595,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"},
