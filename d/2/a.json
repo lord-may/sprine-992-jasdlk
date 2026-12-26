@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-73.9701,40.95631],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"573682","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.22605,41.14094],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"573587","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.22724,41.14108],"type":"Point"},"properties":{"cluster":false,"cust_a":{"val":2},"etr":"ETR-NULL","inc_id":"573644","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-74.09299,41.27139],[-74.09138,41.27161],[-74.09117,41.27169],[-74.08868,41.27588],[-74.09299,41.27139]]],"type":"Polygon"},{"coordinates":[-74.09095,41.27297],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Tree(s) Involved","cluster":false,"cust_a":{"val":4},"etr":"ETR-NULL","inc_id":"573142","title":"Outage Information"},"type":"Feature"},
