@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.62604,42.886562],"type":"Point"},"properties":{"EstRest":"12/26/2026 8:15:00 PM","Outages":1,"cause":"","county":"MADISON","crewstatus":"DISP ","customers":20,"hamlet":"MORRISVILLE","incidentnumber":"0122G7","incidents":1,"level":"street","opco":"NYSEG","street":"ENGLISH AVE","town":"EATON T"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.62604,42.886562],"type":"Point"},"properties":{"EstRest":"12/26/2026 8:15:00 PM","Outages":1,"county":"MADISON","customers":6346,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.779035,41.345083],"type":"Point"},"properties":{"EstRest":"12/26/2026 8:15:00 PM","Outages":8,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":43,"hamlet":"MAHOPAC","incidentnumber":"0122GL","incidents":1,"level":"street","opco":"NYSEG","street":"BONNIELLO DR","town":"CARMEL T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.779035,41.345083],"type":"Point"},"properties":{"EstRest":"12/26/2026 8:15:00 PM","Outages":9,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.590987,41.192402],"type":"Point"},"properties":{"EstRest":"","Outages":2,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
