@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.667099,43.096422],"type":"Point"},"properties":{"EstRest":"12/26/2026 2:30:00 PM","Outages":40,"county":"NIAGARA","customers":20431,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.667196,43.089286],"type":"Point"},"properties":{"EstRest":"12/26/2026 2:30:00 PM","Outages":37,"cause":"","county":"NIAGARA","crewstatus":"DISP ","customers":215,"hamlet":"LOCKPORT","incidentnumber":"0122E9","incidents":1,"level":"street","opco":"NYSEG","street":"MINNICK RD","town":"LOCKPORT T"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.667196,43.089286],"type":"Point"},"properties":{"EstRest":"12/26/2026 2:30:00 PM","Outages":37,"cause":"","county":"NIAGARA","crewstatus":"ONST ","customers":215,"hamlet":"LOCKPORT","incidentnumber":"0122E9","incidents":1,"level":"street","opco":"NYSEG","street":"MINNICK RD","town":"LOCKPORT T"},"type":"Feature"}
 ]}
