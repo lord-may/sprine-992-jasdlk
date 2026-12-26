@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.188244,39.766445],"type":"Point"},"properties":{"a":"39.766445","cty":"LANCASTER","id":8884225,"mun":"FULTON TWP","nc":1,"o":"-76.188244"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46728,40.609172],"type":"Point"},"properties":{"a":"40.609172","cty":"LEHIGH","id":8884287,"mun":"ALLENTOWN","nc":28,"o":"-75.46728"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.968553,40.967168],"type":"Point"},"properties":{"a":"40.967168","cty":"LUZERNE","id":8884320,"mun":"HAZLETON","nc":11,"o":"-75.968553"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.464146,41.24402],"type":"Point"},"properties":{"a":"41.24402","cty":"WAYNE","id":8884327,"mun":"LEHIGH TWP","nc":1,"o":"-75.464146"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.268323,41.377366],"type":"Point"},"properties":{"a":"41.377366","cty":"WAYNE","id":8884340,"mun":"PAUPACK TWP","nc":5,"o":"-75.268323"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.185075,41.40424],"type":"Point"},"properties":{"a":"41.40424","cty":"PIKE","id":8884345,"mun":"PALMYRA TWP","nc":1,"o":"-75.185075"},"type":"Feature"},
@@ -9,5 +8,6 @@
 {"geometry":{"coordinates":[-76.948432,40.282271],"type":"Point"},"properties":{"a":"40.282271","cty":"CUMBERLAND","id":8884379,"mun":"EAST PENNSBORO TWP","nc":3,"o":"-76.948432"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.322253,40.599307],"type":"Point"},"properties":{"a":"40.599307","cty":"SCHUYLKILL","id":8884402,"mun":"WASHINGTON TWP","nc":1,"o":"-76.322253"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.319276,41.329329],"type":"Point"},"properties":{"a":"41.329329","cty":"WAYNE","id":8884406,"mun":"DREHER TWP","nc":4,"o":"-75.319276"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.393276,41.084409],"type":"Point"},"properties":{"a":"41.084409","cty":"MONROE","id":8884408,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.393276"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.393276,41.084409],"type":"Point"},"properties":{"a":"41.084409","cty":"MONROE","id":8884408,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.393276"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.210379,40.397596],"type":"Point"},"properties":{"a":"40.397596","cty":"PERRY","id":8884425,"mun":"CENTRE TWP","nc":2,"o":"-77.210379"},"type":"Feature"}
 ]}
