@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.80394,38.29404],"type":"Point"},"properties":{"cause":{},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Working","orig":"W"},"cust_a":{"val":1},"etr":"2026-12-26T13:06:54Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-26T06:52:50Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.80394,38.29404],"type":"Point"},"properties":{"cause":{"EN-US":"BAD TRANSFORMER","orig":"0107"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Working","orig":"P"},"cust_a":{"val":1},"etr":"2026-12-26T13:06:54Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-26T06:52:50Z","title":"Area Outage"},"type":"Feature"}
 ]}
