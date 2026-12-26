@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.19396,40.38824],"type":"Point"},"properties":{"a":"40.38824","cty":"PERRY","hp":true,"id":8884055,"mun":"CENTRE TWP","nc":186,"ne":{"a":"40.3985","o":"-77.18353"},"o":"-77.19396","sw":{"a":"40.37798","o":"-77.20439"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.188244,39.766445],"type":"Point"},"properties":{"a":"39.766445","cty":"LANCASTER","id":8884225,"mun":"FULTON TWP","nc":1,"o":"-76.188244"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.613857,40.688356],"type":"Point"},"properties":{"a":"40.688356","cty":"LEHIGH","id":8884265,"mun":"NORTH WHITEHALL TWP","nc":1,"o":"-75.613857"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.46728,40.609172],"type":"Point"},"properties":{"a":"40.609172","cty":"LEHIGH","id":8884287,"mun":"ALLENTOWN","nc":28,"o":"-75.46728"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.456053,40.112286],"type":"Point"},"properties":{"a":"40.112286","cty":"LANCASTER","id":8884314,"mun":"RAPHO TWP","nc":8,"o":"-76.456053"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968553,40.967168],"type":"Point"},"properties":{"a":"40.967168","cty":"LUZERNE","id":8884320,"mun":"HAZLETON","nc":11,"o":"-75.968553"},"type":"Feature"},
@@ -9,8 +8,6 @@
 {"geometry":{"coordinates":[-75.268323,41.377366],"type":"Point"},"properties":{"a":"41.377366","cty":"WAYNE","id":8884340,"mun":"PAUPACK TWP","nc":5,"o":"-75.268323"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.185075,41.40424],"type":"Point"},"properties":{"a":"41.40424","cty":"PIKE","id":8884345,"mun":"PALMYRA TWP","nc":1,"o":"-75.185075"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.968619,40.965944],"type":"Point"},"properties":{"a":"40.965944","cty":"LUZERNE","id":8884366,"mun":"HAZLETON","nc":3,"o":"-75.968619"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.35768,41.427888],"type":"Point"},"properties":{"a":"41.427888","cty":"WAYNE","id":8884373,"mun":"SALEM TWP","nc":5,"o":"-75.35768"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.252765,40.816041],"type":"Point"},"properties":{"a":"40.816041","cty":"SCHUYLKILL","id":8884375,"mun":"WEST MAHANOY TWP","nc":2,"o":"-76.252765"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.879811,41.235815],"type":"Point"},"properties":{"a":"41.235815","cty":"LUZERNE","id":8884376,"mun":"WILKES-BARRE","nc":1,"o":"-75.879811"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.948432,40.282271],"type":"Point"},"properties":{"a":"40.282271","cty":"CUMBERLAND","id":8884379,"mun":"EAST PENNSBORO TWP","nc":3,"o":"-76.948432"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.948432,40.282271],"type":"Point"},"properties":{"a":"40.282271","cty":"CUMBERLAND","id":8884379,"mun":"EAST PENNSBORO TWP","nc":3,"o":"-76.948432"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.19301,40.970321],"type":"Point"},"properties":{"a":"40.970321","cty":"MONROE","id":8884387,"mun":"STROUD TWP","nc":1,"o":"-75.19301"},"type":"Feature"}
 ]}
