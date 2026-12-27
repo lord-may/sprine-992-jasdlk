@@ -4,5 +4,6 @@
 {"geometry":{"coordinates":[-75.762736,40.964949],"type":"Point"},"properties":{"a":"40.964949","cty":"CARBON","id":8884505,"mun":"LEHIGH TWP","nc":8,"o":"-75.762736"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.35122,41.159217],"type":"Point"},"properties":{"a":"41.159217","cty":"MONROE","id":8884507,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.35122"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.164075,39.882551],"type":"Point"},"properties":{"a":"39.882551","cty":"LANCASTER","id":8884509,"mun":"EAST DRUMORE TWP","nc":16,"o":"-76.164075"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.10527,40.3361],"type":"Point"},"properties":{"a":"40.3361","cty":"BERKS","hp":true,"id":8884510,"mun":"SOUTH HEIDELBERG TWP","nc":9,"ne":{"a":"40.3371","o":"-76.10475"},"o":"-76.10527","sw":{"a":"40.33511","o":"-76.10579"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.10341,40.34642],"type":"Point"},"properties":{"a":"40.34642","cty":"BERKS","hp":true,"id":8884511,"mun":"HEIDELBERG TWP","nc":288,"ne":{"a":"40.36419","o":"-76.08309"},"o":"-76.10341","sw":{"a":"40.32866","o":"-76.12374"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.924053,40.256858],"type":"Point"},"properties":{"a":"40.256858","cty":"CUMBERLAND","id":8884513,"mun":"EAST PENNSBORO TWP","nc":1,"o":"-76.924053"},"type":"Feature"}
 ]}
