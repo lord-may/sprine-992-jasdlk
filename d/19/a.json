@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.882529,42.067711],"type":"Point"},"properties":{"EstRest":"12/27/2026 8:15:00 AM","Outages":20,"cause":"","county":"CHEMUNG","crewstatus":"ONST ","customers":44,"hamlet":"PINE CITY","incidentnumber":"0122I0","incidents":1,"level":"street","opco":"NYSEG","street":"MOUNT ZOAR RD","town":"SOUTHPORT T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.886318,42.062588],"type":"Point"},"properties":{"EstRest":"12/27/2026 8:15:00 AM","Outages":53,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.541514,41.485979],"type":"Point"},"properties":{"EstRest":"12/27/2026 10:30:00 AM","Outages":18,"county":"PUTNAM","customers":39595,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.541514,41.485979],"type":"Point"},"properties":{"EstRest":"12/27/2026 11:10:00 AM","Outages":93,"county":"PUTNAM","customers":39595,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ENRT ","customers":12,"hamlet":"POUND RIDGE","incidentnumber":"0122FR","incidents":1,"level":"street","opco":"NYSEG","street":"OLD SNAKE HILL RD","town":"POUNDRIDGE T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
