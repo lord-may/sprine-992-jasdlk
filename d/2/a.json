@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-73.93436,41.16679],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-27T19:21:00-0500","inc_id":"573761","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.94914,41.0497],"type":"Point"},"properties":{"cause":"Under Investigation","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"573848","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.97703,41.05464],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"573858","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.97848,41.06129],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-27T17:04:02-0500","inc_id":"573873","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.02479,41.04443],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-27T16:12:12-0500","inc_id":"573861","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.02479,41.04443],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"573861","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.19681,41.28827],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"573731","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.41815,41.23329],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"573836","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.62663,41.39878],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2026-12-27T19:41:00-0500","inc_id":"573818","title":"Outage Information"},"type":"Feature"},

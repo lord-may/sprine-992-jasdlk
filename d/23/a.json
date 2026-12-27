@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.925092,40.255415],"type":"Point"},"properties":{"a":"40.255415","cty":"CUMBERLAND","id":8884513,"mun":"CAMP HILL BORO","nc":1,"o":"-76.925092"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.006025,41.410141],"type":"Point"},"properties":{"a":"41.410141","cty":"PIKE","id":8884583,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.006025"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.501082,40.56432],"type":"Point"},"properties":{"a":"40.56432","cty":"LEHIGH","id":8884596,"mun":"NA","nc":3,"o":"-75.501082"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.478339,40.614043],"type":"Point"},"properties":{"a":"40.614043","cty":"LEHIGH","id":8884603,"mun":"ALLENTOWN","nc":19,"o":"-75.478339"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.37366,40.45316],"type":"Point"},"properties":{"a":"40.45316","cty":"BUCKS","hp":true,"id":8884617,"mun":"MILFORD TWP","nc":9,"ne":{"a":"40.45579","o":"-75.37225"},"o":"-75.37366","sw":{"a":"40.45053","o":"-75.37507"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.688985,41.498675],"type":"Point"},"properties":{"a":"41.498675","cty":"LACKAWANNA","id":8884621,"mun":"SOUTH ABINGTON TWP","nc":1,"o":"-75.688985"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.242233,41.048898],"type":"Point"},"properties":{"a":"41.048898","cty":"MONROE","id":8884622,"mun":"STROUD TWP","nc":1,"o":"-75.242233"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.891525,40.272076],"type":"Point"},"properties":{"a":"40.272076","cty":"DAUPHIN","id":8884623,"mun":"HARRISBURG","nc":7,"o":"-76.891525"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.242233,41.048898],"type":"Point"},"properties":{"a":"41.048898","cty":"MONROE","id":8884622,"mun":"STROUD TWP","nc":1,"o":"-75.242233"},"type":"Feature"}
 ]}
