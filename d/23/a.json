@@ -1,11 +1,11 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.10341,40.34642],"type":"Point"},"properties":{"a":"40.34642","cty":"BERKS","hp":true,"id":8884511,"mun":"HEIDELBERG TWP","nc":288,"ne":{"a":"40.36419","o":"-76.08309"},"o":"-76.10341","sw":{"a":"40.32866","o":"-76.12374"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.925092,40.255415],"type":"Point"},"properties":{"a":"40.255415","cty":"CUMBERLAND","id":8884513,"mun":"CAMP HILL BORO","nc":2,"o":"-76.925092"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.237523,41.38275],"type":"Point"},"properties":{"a":"41.38275","cty":"PIKE","id":8884522,"mun":"PALMYRA TWP","nc":1,"o":"-75.237523"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.801961,40.953755],"type":"Point"},"properties":{"a":"40.953755","cty":"CARBON","id":8884538,"mun":"LEHIGH TWP","nc":1,"o":"-75.801961"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.87764,40.883016],"type":"Point"},"properties":{"a":"40.883016","cty":"SNYDER","id":8884544,"mun":"MONROE TWP","nc":2,"o":"-76.87764"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.33787,40.643982],"type":"Point"},"properties":{"a":"40.643982","cty":"NORTHAMPTON","id":8884546,"mun":"BETHLEHEM TWP","nc":3,"o":"-75.33787"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.355782,40.850277],"type":"Point"},"properties":{"a":"40.850277","cty":"UNION","id":8884550,"mun":"HARTLEY TWP","nc":1,"o":"-77.355782"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.913225,40.262999],"type":"Point"},"properties":{"a":"40.262999","cty":"CUMBERLAND","id":8884552,"mun":"WORMLEYSBURG BORO","nc":3,"o":"-76.913225"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.561047,40.547812],"type":"Point"},"properties":{"a":"40.547812","cty":"LEHIGH","id":8884558,"mun":"LOWER MACUNGIE TWP","nc":13,"o":"-75.561047"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.579327,41.165884],"type":"Point"},"properties":{"a":"41.165884","cty":"MONROE","id":8884559,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.579327"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.417332,41.175055],"type":"Point"},"properties":{"a":"41.175055","cty":"MONROE","id":8884560,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.417332"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.32461,41.082451],"type":"Point"},"properties":{"a":"41.082451","cty":"MONROE","id":8884561,"mun":"POCONO TWP","nc":1,"o":"-75.32461"},"type":"Feature"}
 ]}
