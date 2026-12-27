@@ -6,5 +6,8 @@
 {"geometry":{"coordinates":[-75.237523,41.38275],"type":"Point"},"properties":{"a":"41.38275","cty":"PIKE","id":8884522,"mun":"PALMYRA TWP","nc":1,"o":"-75.237523"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.009338,40.282222],"type":"Point"},"properties":{"a":"40.282222","cty":"CUMBERLAND","id":8884523,"mun":"HAMPDEN TWP","nc":2,"o":"-77.009338"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.47501,40.65861],"type":"Point"},"properties":{"a":"40.65861","cty":"NORTHAMPTON","id":8884528,"mun":"NORTH CATASAUQUA BORO","nc":18,"o":"-75.47501"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.920755,41.460509],"type":"Point"},"properties":{"a":"41.460509","cty":"PIKE","id":8884529,"mun":"SHOHOLA TWP","nc":1,"o":"-74.920755"},"type":"Feature"}
+{"geometry":{"coordinates":[-74.920755,41.460509],"type":"Point"},"properties":{"a":"41.460509","cty":"PIKE","id":8884529,"mun":"SHOHOLA TWP","nc":1,"o":"-74.920755"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.762736,40.964949],"type":"Point"},"properties":{"a":"40.964949","cty":"CARBON","id":8884532,"mun":"LEHIGH TWP","nc":8,"o":"-75.762736"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.73879,41.23049],"type":"Point"},"properties":{"a":"41.23049","cty":"LYCOMING","hp":true,"id":8884535,"mun":"WOLF TWP","nc":80,"ne":{"a":"41.23248","o":"-76.73636"},"o":"-76.73879","sw":{"a":"41.22851","o":"-76.74122"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.981665,40.365883],"type":"Point"},"properties":{"a":"40.365883","cty":"BERKS","id":8884536,"mun":"SPRING TWP","nc":1,"o":"-75.981665"},"type":"Feature"}
 ]}
