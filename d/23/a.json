@@ -1,13 +1,13 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.10341,40.34642],"type":"Point"},"properties":{"a":"40.34642","cty":"BERKS","hp":true,"id":8884511,"mun":"HEIDELBERG TWP","nc":288,"ne":{"a":"40.36419","o":"-76.08309"},"o":"-76.10341","sw":{"a":"40.32866","o":"-76.12374"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.925092,40.255415],"type":"Point"},"properties":{"a":"40.255415","cty":"CUMBERLAND","id":8884513,"mun":"CAMP HILL BORO","nc":2,"o":"-76.925092"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.801961,40.953755],"type":"Point"},"properties":{"a":"40.953755","cty":"CARBON","id":8884538,"mun":"LEHIGH TWP","nc":1,"o":"-75.801961"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.355782,40.850277],"type":"Point"},"properties":{"a":"40.850277","cty":"UNION","id":8884550,"mun":"HARTLEY TWP","nc":1,"o":"-77.355782"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.579327,41.165884],"type":"Point"},"properties":{"a":"41.165884","cty":"MONROE","id":8884559,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.579327"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.31408,40.333366],"type":"Point"},"properties":{"a":"40.333366","cty":"BUCKS","id":8884565,"mun":"WEST ROCKHILL TWP","nc":1,"o":"-75.31408"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.292378,40.686639],"type":"Point"},"properties":{"a":"40.686639","cty":"NORTHAMPTON","id":8884573,"mun":"BETHLEHEM TWP","nc":4,"o":"-75.292378"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.203141,41.013984],"type":"Point"},"properties":{"a":"41.013984","cty":"MONROE","id":8884575,"mun":"STROUD TWP","nc":1,"o":"-75.203141"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.431905,41.157976],"type":"Point"},"properties":{"a":"41.157976","cty":"CLINTON","id":8884576,"mun":"WOODWARD TWP","nc":1,"o":"-77.431905"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.40804,41.75647],"type":"Point"},"properties":{"a":"41.75647","cty":"WAYNE","hp":true,"id":8884582,"mun":"MOUNT PLEASANT TWP","nc":42,"ne":{"a":"41.7737","o":"-75.39298"},"o":"-75.40804","sw":{"a":"41.73924","o":"-75.4231"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.006025,41.410141],"type":"Point"},"properties":{"a":"41.410141","cty":"PIKE","id":8884583,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.006025"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.006025,41.410141],"type":"Point"},"properties":{"a":"41.410141","cty":"PIKE","id":8884583,"mun":"LACKAWAXEN TWP","nc":1,"o":"-75.006025"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.162854,39.936064],"type":"Point"},"properties":{"a":"39.936064","cty":"LANCASTER","id":8884587,"mun":"STRASBURG TWP","nc":1,"o":"-76.162854"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.017627,40.210172],"type":"Point"},"properties":{"a":"40.210172","cty":"CUMBERLAND","id":8884590,"mun":"MECHANICSBURG BORO","nc":14,"o":"-77.017627"},"type":"Feature"}
 ]}
