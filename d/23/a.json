@@ -1,5 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.968136,39.959174],"type":"Point"},"properties":{"a":"39.959174","cty":"CHESTER","id":8884499,"mun":"WEST SADSBURY TWP","nc":3,"o":"-75.968136"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.981665,40.365883],"type":"Point"},"properties":{"a":"40.365883","cty":"BERKS","id":8884502,"mun":"SPRING TWP","nc":1,"o":"-75.981665"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.417332,41.175055],"type":"Point"},"properties":{"a":"41.175055","cty":"MONROE","id":8884503,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.417332"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.417332,41.175055],"type":"Point"},"properties":{"a":"41.175055","cty":"MONROE","id":8884503,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.417332"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.762736,40.964949],"type":"Point"},"properties":{"a":"40.964949","cty":"CARBON","id":8884505,"mun":"LEHIGH TWP","nc":8,"o":"-75.762736"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.35122,41.159217],"type":"Point"},"properties":{"a":"41.159217","cty":"MONROE","id":8884507,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.35122"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.164075,39.882551],"type":"Point"},"properties":{"a":"39.882551","cty":"LANCASTER","id":8884509,"mun":"EAST DRUMORE TWP","nc":16,"o":"-76.164075"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.10527,40.3361],"type":"Point"},"properties":{"a":"40.3361","cty":"BERKS","hp":true,"id":8884510,"mun":"SOUTH HEIDELBERG TWP","nc":9,"ne":{"a":"40.3371","o":"-76.10475"},"o":"-76.10527","sw":{"a":"40.33511","o":"-76.10579"}},"type":"Feature"}
 ]}
