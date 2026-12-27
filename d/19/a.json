@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.665325,41.714373],"type":"Point"},"properties":{"EstRest":"12/26/2026 11:45:00 PM","Outages":5,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":5,"hamlet":"MONTICELLO","incidentnumber":"0122HC","incidents":1,"level":"street","opco":"NYSEG","street":"LEVINE RD","town":"THOMPSON T"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.665325,41.714373],"type":"Point"},"properties":{"EstRest":"12/26/2026 11:45:00 PM","Outages":7,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.665325,41.714373],"type":"Point"},"properties":{"EstRest":"12/26/2026 9:30:00 PM","Outages":5,"cause":"","county":"SULLIVAN","crewstatus":"ONST ","customers":5,"hamlet":"MONTICELLO","incidentnumber":"0122HC","incidents":1,"level":"street","opco":"NYSEG","street":"LEVINE RD","town":"THOMPSON T"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.665325,41.714373],"type":"Point"},"properties":{"EstRest":"12/26/2026 9:30:00 PM","Outages":7,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ENRT ","customers":12,"hamlet":"POUND RIDGE","incidentnumber":"0122FR","incidents":1,"level":"street","opco":"NYSEG","street":"OLD SNAKE HILL RD","town":"POUNDRIDGE T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
