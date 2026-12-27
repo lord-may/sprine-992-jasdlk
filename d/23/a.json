@@ -1,11 +1,11 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.35122,41.159217],"type":"Point"},"properties":{"a":"41.159217","cty":"MONROE","id":8884507,"mun":"COOLBAUGH TWP","nc":2,"o":"-75.35122"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.10341,40.34642],"type":"Point"},"properties":{"a":"40.34642","cty":"BERKS","hp":true,"id":8884511,"mun":"HEIDELBERG TWP","nc":288,"ne":{"a":"40.36419","o":"-76.08309"},"o":"-76.10341","sw":{"a":"40.32866","o":"-76.12374"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.924053,40.256858],"type":"Point"},"properties":{"a":"40.256858","cty":"CUMBERLAND","id":8884513,"mun":"EAST PENNSBORO TWP","nc":1,"o":"-76.924053"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.050538,41.319108],"type":"Point"},"properties":{"a":"41.319108","cty":"PIKE","id":8884514,"mun":"BLOOMING GROVE TWP","nc":7,"o":"-75.050538"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.925092,40.255415],"type":"Point"},"properties":{"a":"40.255415","cty":"CUMBERLAND","id":8884513,"mun":"CAMP HILL BORO","nc":2,"o":"-76.925092"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.237523,41.38275],"type":"Point"},"properties":{"a":"41.38275","cty":"PIKE","id":8884522,"mun":"PALMYRA TWP","nc":1,"o":"-75.237523"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.009338,40.282222],"type":"Point"},"properties":{"a":"40.282222","cty":"CUMBERLAND","id":8884523,"mun":"HAMPDEN TWP","nc":2,"o":"-77.009338"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.762736,40.964949],"type":"Point"},"properties":{"a":"40.964949","cty":"CARBON","id":8884532,"mun":"LEHIGH TWP","nc":8,"o":"-75.762736"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.73879,41.23049],"type":"Point"},"properties":{"a":"41.23049","cty":"LYCOMING","hp":true,"id":8884535,"mun":"WOLF TWP","nc":80,"ne":{"a":"41.23248","o":"-76.73636"},"o":"-76.73879","sw":{"a":"41.22851","o":"-76.74122"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.801961,40.953755],"type":"Point"},"properties":{"a":"40.953755","cty":"CARBON","id":8884538,"mun":"LEHIGH TWP","nc":1,"o":"-75.801961"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.801961,40.953755],"type":"Point"},"properties":{"a":"40.953755","cty":"CARBON","id":8884538,"mun":"LEHIGH TWP","nc":1,"o":"-75.801961"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.662092,40.800904],"type":"Point"},"properties":{"a":"40.800904","cty":"CARBON","id":8884540,"mun":"BOWMANSTOWN BORO","nc":14,"o":"-75.662092"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.73765,41.229027],"type":"Point"},"properties":{"a":"41.229027","cty":"LYCOMING","id":8884542,"mun":"WOLF TWP","nc":14,"o":"-76.73765"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.417332,41.175055],"type":"Point"},"properties":{"a":"41.175055","cty":"MONROE","id":8884543,"mun":"COOLBAUGH TWP","nc":10,"o":"-75.417332"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.87764,40.883016],"type":"Point"},"properties":{"a":"40.883016","cty":"SNYDER","id":8884544,"mun":"MONROE TWP","nc":2,"o":"-76.87764"},"type":"Feature"}
 ]}
