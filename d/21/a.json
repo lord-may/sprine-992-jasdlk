@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.949545,43.916848],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":10,"county":"CUMBERLAND","customers":182704,"incidents":8,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.610491,43.848044],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":55,"county":"LINCOLN","customers":29109,"incidents":29,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.786853,43.909947],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":8,"county":"SAGADAHOC","customers":23167,"incidents":4,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.668889,43.915809],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":55,"county":"LINCOLN","customers":29109,"incidents":29,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.797562,43.964566],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":6,"county":"SAGADAHOC","customers":23167,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
