@@ -1,9 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.822712,42.135395],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"cause":"","county":"CHEMUNG","crewstatus":"ENRT ","customers":40,"hamlet":"ELMIRA","incidentnumber":"0122OG","incidents":1,"level":"street","opco":"NYSEG","street":"UPPER OAKWOOD AVE","town":"HORSEHEADS T"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.822712,42.135395],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.295772,41.66828],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:15:00 PM","Outages":7,"county":"ORANGE","customers":6172,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.381274,41.650266],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:30:00 PM","Outages":8,"county":"ORANGE","customers":6172,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.061798,42.153495],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":2,"hamlet":"LIVINGSTON MANOR","incidentnumber":"0122OC","incidents":1,"level":"street","opco":"NYSEG","street":"HIGH ST","town":"CORNING C"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.061798,42.153495],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.381355,41.641407],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:15:00 PM","Outages":56,"county":"ULSTER","customers":5399,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-74.382363,41.650224],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:30:00 PM","Outages":92,"county":"ULSTER","customers":5399,"incidents":5,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.524404,41.231277],"type":"Point"},"properties":{"EstRest":"12/28/2026 2:00:00 PM","Outages":106,"county":"WESTCHESTER","customers":33738,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
