@@ -1,11 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.383628,39.791391],"type":"Point"},"properties":{"id":"439818","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.874319,39.810633],"type":"Point"},"properties":{"id":"439858","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.875046,39.812717],"type":"Point"},"properties":{"id":"439859","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.874831,39.813614],"type":"Point"},"properties":{"id":"439860","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.876169,39.813993],"type":"Point"},"properties":{"id":"439861","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.873214,39.816015],"type":"Point"},"properties":{"id":"439862","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-78.837676,39.847872],"type":"Point"},"properties":{"id":"439864","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.73914,39.909067],"type":"Point"},"properties":{"id":"439865","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.739419,39.914235],"type":"Point"},"properties":{"id":"439866","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-78.742168,39.916902],"type":"Point"},"properties":{"id":"439867","nbrOut":1},"type":"Feature"},
@@ -146,5 +144,6 @@
 {"geometry":{"coordinates":[-79.30639,39.807914],"type":"Point"},"properties":{"id":"440009","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-79.318545,39.80759],"type":"Point"},"properties":{"id":"440010","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-79.318176,39.808349],"type":"Point"},"properties":{"id":"440011","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-79.315275,39.807735],"type":"Point"},"properties":{"id":"440012","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-79.315275,39.807735],"type":"Point"},"properties":{"id":"440012","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-78.880122,39.975812],"type":"Point"},"properties":{"id":"440015","nbrOut":1},"type":"Feature"}
 ]}
