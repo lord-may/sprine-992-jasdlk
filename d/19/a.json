@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.200306,42.089183],"type":"Point"},"properties":{"EstRest":"12/28/2026 3:56:00 AM","Outages":3,"cause":"","county":"TIOGA","crewstatus":"ONST ","customers":124,"hamlet":"OWEGO","incidentnumber":"0122MD","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 17C","town":"OWEGO T"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.200306,42.089183],"type":"Point"},"properties":{"EstRest":"12/28/2026 3:56:00 AM","Outages":3,"county":"TIOGA","customers":20252,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.706653,41.346535],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:10:00 AM","Outages":336,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:10:00 AM","Outages":336,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
