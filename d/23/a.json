@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.64807,41.05554],"type":"Point"},"properties":{"a":"41.05554","cty":"MONTOUR","hp":true,"id":8884687,"mun":"DERRY TWP","nc":30,"ne":{"a":"41.06495","o":"-76.63535"},"o":"-76.64807","sw":{"a":"41.04613","o":"-76.66079"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.64807,41.05554],"type":"Point"},"properties":{"a":"41.05554","cty":"MONTOUR","hp":true,"id":8884687,"mun":"DERRY TWP","nc":30,"ne":{"a":"41.06495","o":"-76.63535"},"o":"-76.64807","sw":{"a":"41.04613","o":"-76.66079"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.024054,41.249415],"type":"Point"},"properties":{"a":"41.249415","cty":"LYCOMING","id":8884698,"mun":"LOYALSOCK TWP","nc":9,"o":"-77.024054"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.4632,40.615041],"type":"Point"},"properties":{"a":"40.615041","cty":"LEHIGH","id":8884699,"mun":"ALLENTOWN","nc":1,"o":"-75.4632"},"type":"Feature"}
 ]}
