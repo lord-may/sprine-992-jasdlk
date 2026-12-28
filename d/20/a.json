@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.700703,43.205114],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:45:00 AM","Outages":1,"cause":"","county":"MONROE","crewstatus":"     ","customers":35,"hamlet":"ROCHESTER","incidentnumber":"0122NY","incidents":1,"level":"street","opco":"RGE","street":"BRUSH HOLLOW RD","town":"GREECE"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.700703,43.205114],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:45:00 AM","Outages":1,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.700703,43.205114],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:45:00 AM","Outages":1,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":35,"hamlet":"ROCHESTER","incidentnumber":"0122NY","incidents":1,"level":"street","opco":"RGE","street":"BRUSH HOLLOW RD","town":"GREECE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.700703,43.205114],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:45:00 AM","Outages":1,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.376925,43.001587],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:15:00 AM","Outages":16,"cause":"","county":"ONTARIO","crewstatus":"DISP ","customers":35,"hamlet":"VICTOR","incidentnumber":"0122O2","incidents":1,"level":"street","opco":"RGE","street":"BROWNSVILLE RD","town":"VICTOR"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.378398,43.004662],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:15:00 AM","Outages":17,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
