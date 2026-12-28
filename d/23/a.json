@@ -6,10 +6,7 @@
 {"geometry":{"coordinates":[-75.992332,41.140139],"type":"Point"},"properties":{"a":"41.140139","cty":"LUZERNE","id":8884720,"mun":"DORRANCE TWP","nc":1,"o":"-75.992332"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.098603,40.038987],"type":"Point"},"properties":{"a":"40.038987","cty":"LANCASTER","id":8884722,"mun":"LEACOCK TWP","nc":2,"o":"-76.098603"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.45213,40.39474],"type":"Point"},"properties":{"a":"40.39474","cty":"MONTGOMERY","hp":true,"id":8884725,"mun":"UPPER HANOVER TWP","nc":45,"ne":{"a":"40.4004","o":"-75.44348"},"o":"-75.45213","sw":{"a":"40.38908","o":"-75.46078"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.228501,40.498596],"type":"Point"},"properties":{"a":"40.498596","cty":"PERRY","id":8884726,"mun":"TUSCARORA TWP","nc":2,"o":"-77.228501"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.22245,40.50048],"type":"Point"},"properties":{"a":"40.50048","cty":"PERRY","id":8884727,"mun":"TUSCARORA TWP","nc":2,"o":"-77.22245"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.25011,40.47889],"type":"Point"},"properties":{"a":"40.47889","cty":"PERRY","hp":true,"id":8884728,"mun":"TUSCARORA TWP","nc":11,"ne":{"a":"40.48383","o":"-77.24331"},"o":"-77.25011","sw":{"a":"40.47395","o":"-77.25691"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.21882,40.50475],"type":"Point"},"properties":{"a":"40.50475","cty":"PERRY","id":8884729,"mun":"TUSCARORA TWP","nc":2,"o":"-77.21882"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.244583,40.481274],"type":"Point"},"properties":{"a":"40.481274","cty":"PERRY","id":8884730,"mun":"TUSCARORA TWP","nc":2,"o":"-77.244583"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.221433,40.502273],"type":"Point"},"properties":{"a":"40.502273","cty":"PERRY","id":8884731,"mun":"TUSCARORA TWP","nc":2,"o":"-77.221433"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.2383,40.49411],"type":"Point"},"properties":{"a":"40.49411","cty":"PERRY","hp":true,"id":8884740,"mun":"TUSCARORA TWP","nc":183,"ne":{"a":"40.51426","o":"-77.2133"},"o":"-77.2383","sw":{"a":"40.47395","o":"-77.2633"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.661906,40.760965],"type":"Point"},"properties":{"a":"40.760965","cty":"LEHIGH","id":8884742,"mun":"WASHINGTON TWP","nc":1,"o":"-75.661906"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.29087,39.91635],"type":"Point"},"properties":{"a":"39.91635","cty":"LANCASTER","hp":true,"id":8884743,"mun":"MARTIC TWP","nc":39,"ne":{"a":"39.91832","o":"-76.28336"},"o":"-76.29087","sw":{"a":"39.91438","o":"-76.29837"}},"type":"Feature"}
 ]}
