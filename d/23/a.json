@@ -15,5 +15,6 @@
 {"geometry":{"coordinates":[-77.050131,40.246323],"type":"Point"},"properties":{"a":"40.246323","cty":"CUMBERLAND","id":8884767,"mun":"SILVER SPRING TWP","nc":3,"o":"-77.050131"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.55146,40.48154],"type":"Point"},"properties":{"a":"40.48154","cty":"LEHIGH","hp":true,"id":8884768,"mun":"UPPER MILFORD TWP","nc":22,"ne":{"a":"40.48517","o":"-75.54807"},"o":"-75.55146","sw":{"a":"40.47792","o":"-75.55486"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.26194,40.52952],"type":"Point"},"properties":{"a":"40.52952","cty":"BUCKS","hp":true,"id":8884773,"mun":"SPRINGFIELD TWP","nc":42,"ne":{"a":"40.53416","o":"-75.2557"},"o":"-75.26194","sw":{"a":"40.52487","o":"-75.26818"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.568975,41.284647],"type":"Point"},"properties":{"a":"41.284647","cty":"LYCOMING","id":8884774,"mun":"FRANKLIN TWP","nc":1,"o":"-76.568975"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.568975,41.284647],"type":"Point"},"properties":{"a":"41.284647","cty":"LYCOMING","id":8884774,"mun":"FRANKLIN TWP","nc":1,"o":"-76.568975"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.17858,39.90323],"type":"Point"},"properties":{"a":"39.90323","cty":"LANCASTER","hp":true,"id":8884784,"mun":"PROVIDENCE TWP","nc":571,"ne":{"a":"39.9118","o":"-76.17214"},"o":"-76.17858","sw":{"a":"39.89466","o":"-76.18502"}},"type":"Feature"}
 ]}
