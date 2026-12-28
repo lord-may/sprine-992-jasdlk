@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.890901,43.797814],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":8,"county":"CUMBERLAND","customers":182704,"incidents":7,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.949545,43.916848],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":8,"county":"CUMBERLAND","customers":182704,"incidents":7,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.586355,44.324088],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"KENNEBEC","crewstatus":"ENRT ","customers":6,"hamlet":"WINDSOR","incidentnumber":"004OWC","incidents":1,"level":"street","opco":"CMP","street":"MEADOW BROOK LN","town":"WINDSOR"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.586355,44.324088],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.610491,43.848044],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":46,"county":"LINCOLN","customers":29109,"incidents":20,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.76804,44.088801],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":46,"county":"LINCOLN","customers":29109,"incidents":20,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.797562,43.964566],"type":"Point"},"properties":{"EstRest":"12/28/2026 6:00:00 AM","Outages":6,"county":"SAGADAHOC","customers":23167,"incidents":3,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
