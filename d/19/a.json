@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.836166,41.912453],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:15:00 AM","Outages":50,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-74.838955,41.907059],"type":"Point"},"properties":{"EstRest":"12/28/2026 10:15:00 AM","Outages":6,"cause":"","county":"SULLIVAN","crewstatus":"DISP ","customers":30,"hamlet":"LIVINGSTON MANOR","incidentnumber":"0122N8","incidents":1,"level":"street","opco":"NYSEG","street":"BACK SHANDELEE RD","town":"ROCKLAND T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.747996,41.315602],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:00:00 PM","Outages":399,"county":"WESTCHESTER","customers":33738,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.822712,42.135395],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"cause":"","county":"CHEMUNG","crewstatus":"DISP ","customers":40,"hamlet":"ELMIRA","incidentnumber":"0122OG","incidents":1,"level":"street","opco":"NYSEG","street":"UPPER OAKWOOD AVE","town":"HORSEHEADS T"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.822712,42.135395],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":1,"county":"CHEMUNG","customers":39996,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.061798,42.153495],"type":"Point"},"properties":{"EstRest":"12/28/2026 11:00:00 AM","Outages":51,"county":"SULLIVAN","customers":48967,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.747938,41.314106],"type":"Point"},"properties":{"EstRest":"12/28/2026 12:00:00 PM","Outages":123,"county":"WESTCHESTER","customers":33738,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
