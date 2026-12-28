@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.406228,44.524944],"type":"Point"},"properties":{"EstRest":"12/27/2026 10:15:00 PM","Outages":2,"cause":"","county":"ESSEX","crewstatus":"     ","customers":6,"hamlet":"PORT KENT","incidentnumber":"0122LW","incidents":1,"level":"street","opco":"NYSEG","street":"SOUTH ST","town":"CHESTERFIEL T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.406228,44.524944],"type":"Point"},"properties":{"EstRest":"12/27/2026 10:15:00 PM","Outages":2,"cause":"","county":"ESSEX","crewstatus":"ACKN ","customers":6,"hamlet":"PORT KENT","incidentnumber":"0122LW","incidents":1,"level":"street","opco":"NYSEG","street":"SOUTH ST","town":"CHESTERFIEL T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.406228,44.524944],"type":"Point"},"properties":{"EstRest":"12/27/2026 10:15:00 PM","Outages":6,"county":"ESSEX","customers":10242,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"12/27/2026 7:00:00 PM","Outages":17,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.564693,41.184337],"type":"Point"},"properties":{"EstRest":"12/27/2026 8:00:00 PM","Outages":17,"county":"WESTCHESTER","customers":33738,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-78.163003,42.866373],"type":"Point"},"properties":{"EstRest":"12/27/2026 10:45:00 PM","Outages":15,"county":"WYOMING","customers":12259,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
