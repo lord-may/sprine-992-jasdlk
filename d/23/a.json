@@ -296,7 +296,6 @@
 {"geometry":{"coordinates":[-75.301561,40.411353],"type":"Point"},"properties":{"a":"40.411353","cty":"BUCKS","id":8889317,"mun":"RICHLAND TWP","nc":1,"o":"-75.301561"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.670268,41.444821],"type":"Point"},"properties":{"a":"41.444821","cty":"LACKAWANNA","id":8889320,"mun":"SCRANTON","nc":3,"o":"-75.670268"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.671238,41.444284],"type":"Point"},"properties":{"a":"41.444284","cty":"LACKAWANNA","id":8889321,"mun":"SCRANTON","nc":3,"o":"-75.671238"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.322892,41.251732],"type":"Point"},"properties":{"a":"41.251732","cty":"LYCOMING","id":8889322,"mun":"WATSON TWP","nc":7,"o":"-77.322892"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.840208,40.316159],"type":"Point"},"properties":{"a":"40.316159","cty":"DAUPHIN","id":8889324,"mun":"LOWER PAXTON TWP","nc":4,"o":"-76.840208"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.8992,41.15418],"type":"Point"},"properties":{"a":"41.15418","cty":"LUZERNE","hp":true,"id":8889331,"mun":"WRIGHT TWP","nc":34,"ne":{"a":"41.15623","o":"-75.89685"},"o":"-75.8992","sw":{"a":"41.15213","o":"-75.90155"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.767367,41.578416],"type":"Point"},"properties":{"a":"41.578416","cty":"LACKAWANNA","id":8889332,"mun":"BENTON TWP","nc":1,"o":"-75.767367"},"type":"Feature"},
@@ -306,7 +305,6 @@
 {"geometry":{"coordinates":[-76.469337,41.256218],"type":"Point"},"properties":{"a":"41.256218","cty":"COLUMBIA","id":8889345,"mun":"PINE TWP","nc":2,"o":"-76.469337"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.249697,40.921911],"type":"Point"},"properties":{"a":"40.921911","cty":"COLUMBIA","id":8889348,"mun":"BEAVER TWP","nc":1,"o":"-76.249697"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.32555,41.00382],"type":"Point"},"properties":{"a":"41.00382","cty":"MONROE","hp":true,"id":8889353,"mun":"JACKSON TWP","nc":6,"ne":{"a":"41.00715","o":"-75.32394"},"o":"-75.32555","sw":{"a":"41.00049","o":"-75.32716"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.982133,40.258658],"type":"Point"},"properties":{"a":"40.258658","cty":"CUMBERLAND","id":8889358,"mun":"HAMPDEN TWP","nc":4,"o":"-76.982133"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.56205,40.72712],"type":"Point"},"properties":{"a":"40.72712","cty":"NORTHAMPTON","hp":true,"id":8889361,"mun":"LEHIGH TWP","nc":51,"ne":{"a":"40.73254","o":"-75.55422"},"o":"-75.56205","sw":{"a":"40.72169","o":"-75.56988"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.4341,40.61127],"type":"Point"},"properties":{"a":"40.61127","cty":"LEHIGH","hp":true,"id":8889363,"mun":"ALLENTOWN","nc":49,"ne":{"a":"40.61244","o":"-75.43273"},"o":"-75.4341","sw":{"a":"40.61011","o":"-75.43546"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.11583,41.46417],"type":"Point"},"properties":{"a":"41.46417","cty":"PIKE","hp":true,"id":8889365,"mun":"LACKAWAXEN TWP","nc":18,"ne":{"a":"41.46823","o":"-75.10948"},"o":"-75.11583","sw":{"a":"41.46011","o":"-75.12219"}},"type":"Feature"},
@@ -316,5 +314,6 @@
 {"geometry":{"coordinates":[-76.406897,40.546001],"type":"Point"},"properties":{"a":"40.546001","cty":"SCHUYLKILL","id":8889411,"mun":"PINE GROVE TWP","nc":2,"o":"-76.406897"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.46801,40.86476],"type":"Point"},"properties":{"a":"40.86476","cty":"COLUMBIA","hp":true,"id":8889415,"mun":"CLEVELAND TWP","nc":21,"ne":{"a":"40.87114","o":"-76.46298"},"o":"-76.46801","sw":{"a":"40.85838","o":"-76.47303"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.360958,41.061543],"type":"Point"},"properties":{"a":"41.061543","cty":"MONROE","id":8889417,"mun":"POCONO TWP","nc":2,"o":"-75.360958"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.361256,41.249723],"type":"Point"},"properties":{"a":"41.249723","cty":"COLUMBIA","id":8889418,"mun":"SUGARLOAF TWP","nc":6,"o":"-76.361256"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.447036,40.586861],"type":"Point"},"properties":{"a":"40.586861","cty":"LEHIGH","id":8889419,"mun":"ALLENTOWN","nc":2,"o":"-75.447036"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.360427,40.487566],"type":"Point"},"properties":{"a":"40.487566","cty":"BUCKS","id":8889420,"mun":"RICHLAND TWP","nc":1,"o":"-75.360427"},"type":"Feature"}
 ]}
