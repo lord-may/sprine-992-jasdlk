@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-72.362782,44.684459],[-72.354122,44.696669],[-72.356341,44.704172],[-72.35856,44.698572],[-72.362782,44.684459]]],"type":"Polygon"},{"coordinates":[-72.357859,44.695149],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"UNKNOWN","crewAssigned":true,"estimateTime":1798592400000,"id":"851867","nbrOut":15,"timeOff":1798581247000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-72.362782,44.684459],[-72.354122,44.696669],[-72.356341,44.704172],[-72.35856,44.698572],[-72.362782,44.684459]]],"type":"Polygon"},{"coordinates":[-72.357859,44.695149],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"TREES","comment":"Tree took primary down at pole 41B/17X.","crewAssigned":true,"estimateTime":1798592400000,"id":"851867","nbrOut":15,"timeOff":1798581240000},"type":"Feature"}
 ]}
