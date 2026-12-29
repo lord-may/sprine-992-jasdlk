@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-76.703893,43.214966],"type":"Point"},"properties":{"EstRest":"12/29/2026 3:30:00 PM","Outages":1,"cause":"System Upgrade","county":"CAYUGA","crewstatus":"ONST ","customers":33,"hamlet":"RED CREEK","incidentnumber":"01242V","incidents":1,"level":"street","opco":"RGE","street":"VICTORY RD","town":"VICTORY"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.703893,43.214966],"type":"Point"},"properties":{"EstRest":"12/29/2026 3:30:00 PM","Outages":1,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
