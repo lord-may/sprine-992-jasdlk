@@ -111,7 +111,7 @@
 {"geometry":{"coordinates":[-76.362878,39.894135],"type":"Point"},"properties":{"a":"39.894135","cty":"LANCASTER","id":8887037,"mun":"CONESTOGA TWP","nc":1,"o":"-76.362878"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.24615,40.47947],"type":"Point"},"properties":{"a":"40.47947","cty":"BUCKS","hp":true,"id":8887068,"mun":"HAYCOCK TWP","nc":13,"ne":{"a":"40.48126","o":"-75.24218"},"o":"-75.24615","sw":{"a":"40.47768","o":"-75.25012"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.28215,41.15674],"type":"Point"},"properties":{"a":"41.15674","cty":"MONROE","hp":true,"id":8887082,"mun":"BARRETT TWP","nc":13,"ne":{"a":"41.1578","o":"-75.28131"},"o":"-75.28215","sw":{"a":"41.15568","o":"-75.28299"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.035542,40.660291],"type":"Point"},"properties":{"a":"40.660291","cty":"JUNIATA","id":8887084,"mun":"MONROE TWP","nc":2,"o":"-77.035542"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.037671,40.664986],"type":"Point"},"properties":{"a":"40.664986","cty":"JUNIATA","id":8887084,"mun":"MONROE TWP","nc":4,"o":"-77.037671"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.22397,40.25914],"type":"Point"},"properties":{"a":"40.25914","cty":"LANCASTER","hp":true,"id":8887088,"mun":"CLAY TWP","nc":80,"ne":{"a":"40.26202","o":"-76.21759"},"o":"-76.22397","sw":{"a":"40.25625","o":"-76.23036"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.345566,41.01839],"type":"Point"},"properties":{"a":"41.01839","cty":"MONROE","id":8887120,"mun":"JACKSON TWP","nc":2,"o":"-75.345566"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.259996,41.117712],"type":"Point"},"properties":{"a":"41.117712","cty":"MONROE","id":8887121,"mun":"PARADISE TWP","nc":5,"o":"-75.259996"},"type":"Feature"},
@@ -321,5 +321,10 @@
 {"geometry":{"coordinates":[-75.767367,41.578416],"type":"Point"},"properties":{"a":"41.578416","cty":"LACKAWANNA","id":8889332,"mun":"BENTON TWP","nc":1,"o":"-75.767367"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.523123,40.967914],"type":"Point"},"properties":{"a":"40.967914","cty":"MONROE","id":8889334,"mun":"POLK TWP","nc":2,"o":"-75.523123"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.048039,40.791825],"type":"Point"},"properties":{"a":"40.791825","cty":"SNYDER","id":8889338,"mun":"FRANKLIN TWP","nc":17,"o":"-77.048039"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.04161,41.14714],"type":"Point"},"properties":{"a":"41.14714","cty":"LYCOMING","hp":true,"id":8889339,"mun":"WASHINGTON TWP","nc":27,"ne":{"a":"41.14877","o":"-77.03396"},"o":"-77.04161","sw":{"a":"41.14552","o":"-77.04926"}},"type":"Feature"}
+{"geometry":{"coordinates":[-77.04161,41.14714],"type":"Point"},"properties":{"a":"41.14714","cty":"LYCOMING","hp":true,"id":8889339,"mun":"WASHINGTON TWP","nc":27,"ne":{"a":"41.14877","o":"-77.03396"},"o":"-77.04161","sw":{"a":"41.14552","o":"-77.04926"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.113895,40.937263],"type":"Point"},"properties":{"a":"40.937263","cty":"LUZERNE","id":8889342,"mun":"BLACK CREEK TWP","nc":1,"o":"-76.113895"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.594393,40.755063],"type":"Point"},"properties":{"a":"40.755063","cty":"NORTHAMPTON","id":8889344,"mun":"WALNUTPORT BORO","nc":4,"o":"-75.594393"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.469337,41.256218],"type":"Point"},"properties":{"a":"41.256218","cty":"COLUMBIA","id":8889345,"mun":"PINE TWP","nc":2,"o":"-76.469337"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.249697,40.921911],"type":"Point"},"properties":{"a":"40.921911","cty":"COLUMBIA","id":8889348,"mun":"BEAVER TWP","nc":1,"o":"-76.249697"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.32555,41.00382],"type":"Point"},"properties":{"a":"41.00382","cty":"MONROE","hp":true,"id":8889353,"mun":"JACKSON TWP","nc":6,"ne":{"a":"41.00715","o":"-75.32394"},"o":"-75.32555","sw":{"a":"41.00049","o":"-75.32716"}},"type":"Feature"}
 ]}
