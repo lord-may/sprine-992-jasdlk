@@ -277,7 +277,6 @@
 {"geometry":{"coordinates":[-75.19862,41.05478],"type":"Point"},"properties":{"a":"41.05478","cty":"MONROE","hp":true,"id":8889471,"mun":"STROUD TWP","nc":10,"ne":{"a":"41.05755","o":"-75.19669"},"o":"-75.19862","sw":{"a":"41.05202","o":"-75.20056"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.52857,41.24018],"type":"Point"},"properties":{"a":"41.24018","cty":"LACKAWANNA","hp":true,"id":8889477,"mun":"CLIFTON TWP","nc":5,"ne":{"a":"41.24166","o":"-75.52731"},"o":"-75.52857","sw":{"a":"41.23871","o":"-75.52983"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.877593,40.156552],"type":"Point"},"properties":{"a":"40.156552","cty":"BERKS","id":8889481,"mun":"CAERNARVON TWP","nc":38,"o":"-75.877593"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.204527,40.681007],"type":"Point"},"properties":{"a":"40.681007","cty":"SCHUYLKILL","id":8889483,"mun":"POTTSVILLE","nc":19,"o":"-76.204527"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.12741,41.03247],"type":"Point"},"properties":{"a":"41.03247","cty":"LUZERNE","hp":true,"id":8889484,"mun":"NESCOPECK TWP","nc":12,"ne":{"a":"41.03506","o":"-76.12127"},"o":"-76.12741","sw":{"a":"41.02989","o":"-76.13356"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.050501,40.299826],"type":"Point"},"properties":{"a":"40.299826","cty":"CUMBERLAND","id":8889485,"mun":"SILVER SPRING TWP","nc":2,"o":"-77.050501"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.05851,40.99101],"type":"Point"},"properties":{"a":"40.99101","cty":"UNION","hp":true,"id":8889487,"mun":"WEST BUFFALO TWP","nc":5,"ne":{"a":"40.99227","o":"-77.05686"},"o":"-77.05851","sw":{"a":"40.98975","o":"-77.06017"}},"type":"Feature"},
@@ -293,6 +292,12 @@
 {"geometry":{"coordinates":[-75.93151,40.67693],"type":"Point"},"properties":{"a":"40.67693","cty":"SCHUYLKILL","hp":true,"id":8889552,"mun":"EAST BRUNSWICK TWP","nc":11,"ne":{"a":"40.67762","o":"-75.9289"},"o":"-75.93151","sw":{"a":"40.67625","o":"-75.93412"}},"type":"Feature"},
 {"geometry":{"coordinates":[-77.172453,40.911289],"type":"Point"},"properties":{"a":"40.911289","cty":"UNION","id":8889553,"mun":"HARTLEY TWP","nc":2,"o":"-77.172453"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.683464,41.50066],"type":"Point"},"properties":{"a":"41.50066","cty":"LACKAWANNA","id":8889555,"mun":"SOUTH ABINGTON TWP","nc":2,"o":"-75.683464"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.216137,40.324507],"type":"Point"},"properties":{"a":"40.324507","cty":"LEBANON","id":8889562,"mun":"MILLCREEK TWP","nc":1,"o":"-76.216137"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.356591,41.122419],"type":"Point"},"properties":{"a":"41.122419","cty":"MONROE","id":8889563,"mun":"MOUNT POCONO BORO","nc":9,"o":"-75.356591"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.216137,40.324507],"type":"Point"},"properties":{"a":"40.324507","cty":"LEBANON","id":8889566,"mun":"MILLCREEK TWP","nc":1,"o":"-76.216137"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.305667,40.417185],"type":"Point"},"properties":{"a":"40.417185","cty":"BUCKS","id":8889567,"mun":"RICHLAND TWP","nc":1,"o":"-75.305667"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.057482,40.982458],"type":"Point"},"properties":{"a":"40.982458","cty":"UNION","id":8889568,"mun":"WEST BUFFALO TWP","nc":5,"o":"-77.057482"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.164974,40.906297],"type":"Point"},"properties":{"a":"40.906297","cty":"UNION","id":8889569,"mun":"HARTLEY TWP","nc":1,"o":"-77.164974"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.242782,40.25584],"type":"Point"},"properties":{"a":"40.25584","cty":"LANCASTER","id":8889571,"mun":"CLAY TWP","nc":2,"o":"-76.242782"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.134604,40.928874],"type":"Point"},"properties":{"a":"40.928874","cty":"SCHUYLKILL","id":8889572,"mun":"NORTH UNION TWP","nc":3,"o":"-76.134604"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.991768,40.249058],"type":"Point"},"properties":{"a":"40.249058","cty":"CUMBERLAND","id":8889573,"mun":"HAMPDEN TWP","nc":5,"o":"-76.991768"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.081798,40.748369],"type":"Point"},"properties":{"a":"40.748369","cty":"SCHUYLKILL","id":8889575,"mun":"BLYTHE TWP","nc":1,"o":"-76.081798"},"type":"Feature"}
 ]}
