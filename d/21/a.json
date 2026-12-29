@@ -1,16 +1,16 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.377127,44.124416],"type":"Point"},"properties":{"EstRest":"","Outages":4619,"county":"ANDROSCOGGIN","customers":59791,"incidents":83,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.345406,43.945491],"type":"Point"},"properties":{"EstRest":"12/29/2026 12:00:00 PM","Outages":9890,"county":"CUMBERLAND","customers":182704,"incidents":182,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.439251,44.708801],"type":"Point"},"properties":{"EstRest":"","Outages":3708,"county":"FRANKLIN","customers":24758,"incidents":61,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-68.767523,44.562418],"type":"Point"},"properties":{"EstRest":"","Outages":1118,"county":"HANCOCK","customers":6523,"incidents":17,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.377127,44.124416],"type":"Point"},"properties":{"EstRest":"","Outages":4620,"county":"ANDROSCOGGIN","customers":59791,"incidents":84,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.345406,43.945491],"type":"Point"},"properties":{"EstRest":"12/29/2026 12:00:00 PM","Outages":6238,"county":"CUMBERLAND","customers":182704,"incidents":180,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.439251,44.708801],"type":"Point"},"properties":{"EstRest":"","Outages":3842,"county":"FRANKLIN","customers":24758,"incidents":60,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-68.767523,44.562418],"type":"Point"},"properties":{"EstRest":"","Outages":1146,"county":"HANCOCK","customers":6523,"incidents":18,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.769843,44.398318],"type":"Point"},"properties":{"EstRest":"","Outages":2551,"county":"KENNEBEC","customers":76032,"incidents":91,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.045012,44.219876],"type":"Point"},"properties":{"EstRest":"","Outages":5827,"county":"KNOX","customers":27260,"incidents":63,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.39981,44.154192],"type":"Point"},"properties":{"EstRest":"","Outages":3683,"county":"LINCOLN","customers":29109,"incidents":92,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.524303,44.052294],"type":"Point"},"properties":{"EstRest":"","Outages":7272,"county":"OXFORD","customers":44093,"incidents":203,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.165244,44.697203],"type":"Point"},"properties":{"EstRest":"","Outages":2280,"county":"PENOBSCOT","customers":15475,"incidents":41,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.339749,45.302178],"type":"Point"},"properties":{"EstRest":"","Outages":2208,"county":"PISCATAQUIS","customers":10249,"incidents":36,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.764835,44.009537],"type":"Point"},"properties":{"EstRest":"","Outages":671,"county":"SAGADAHOC","customers":23167,"incidents":26,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.39981,44.154192],"type":"Point"},"properties":{"EstRest":"","Outages":3684,"county":"LINCOLN","customers":29109,"incidents":93,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.524303,44.052294],"type":"Point"},"properties":{"EstRest":"","Outages":7275,"county":"OXFORD","customers":44093,"incidents":204,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.165244,44.697203],"type":"Point"},"properties":{"EstRest":"","Outages":2334,"county":"PENOBSCOT","customers":15475,"incidents":41,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.339749,45.302178],"type":"Point"},"properties":{"EstRest":"","Outages":2209,"county":"PISCATAQUIS","customers":10249,"incidents":37,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.764835,44.009537],"type":"Point"},"properties":{"EstRest":"","Outages":670,"county":"SAGADAHOC","customers":23167,"incidents":25,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.924477,44.736871],"type":"Point"},"properties":{"EstRest":"","Outages":10323,"county":"SOMERSET","customers":31784,"incidents":134,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.245743,44.511725],"type":"Point"},"properties":{"EstRest":"","Outages":2953,"county":"WALDO","customers":26737,"incidents":46,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.623473,43.620114],"type":"Point"},"properties":{"EstRest":"","Outages":23408,"county":"YORK","customers":132849,"incidents":256,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-69.220811,44.571317],"type":"Point"},"properties":{"EstRest":"","Outages":2961,"county":"WALDO","customers":26737,"incidents":42,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.623473,43.620114],"type":"Point"},"properties":{"EstRest":"","Outages":23257,"county":"YORK","customers":132849,"incidents":253,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
