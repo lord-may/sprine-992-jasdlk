@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-76.961629,43.187237],"type":"Point"},"properties":{"EstRest":"12/29/2026 1:30:00 AM","Outages":8,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.963544,43.192156],"type":"Point"},"properties":{"EstRest":"12/29/2026 1:30:00 AM","Outages":4,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":12,"hamlet":"NORTH ROSE","incidentnumber":"0123EJ","incidents":1,"level":"street","opco":"RGE","street":"PREEMPTION RD","town":"SODUS"},"type":"Feature"}
 ]}
