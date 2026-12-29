@@ -280,7 +280,6 @@
 {"geometry":{"coordinates":[-75.624705,40.744316],"type":"Point"},"properties":{"a":"40.744316","cty":"LEHIGH","id":8889301,"mun":"WASHINGTON TWP","nc":7,"o":"-75.624705"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.301561,40.411353],"type":"Point"},"properties":{"a":"40.411353","cty":"BUCKS","id":8889317,"mun":"RICHLAND TWP","nc":1,"o":"-75.301561"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.670268,41.444821],"type":"Point"},"properties":{"a":"41.444821","cty":"LACKAWANNA","id":8889320,"mun":"SCRANTON","nc":3,"o":"-75.670268"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.671238,41.444284],"type":"Point"},"properties":{"a":"41.444284","cty":"LACKAWANNA","id":8889321,"mun":"SCRANTON","nc":3,"o":"-75.671238"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.840208,40.316159],"type":"Point"},"properties":{"a":"40.316159","cty":"DAUPHIN","id":8889324,"mun":"LOWER PAXTON TWP","nc":4,"o":"-76.840208"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.767367,41.578416],"type":"Point"},"properties":{"a":"41.578416","cty":"LACKAWANNA","id":8889332,"mun":"BENTON TWP","nc":1,"o":"-75.767367"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.523123,40.967914],"type":"Point"},"properties":{"a":"40.967914","cty":"MONROE","id":8889334,"mun":"POLK TWP","nc":2,"o":"-75.523123"},"type":"Feature"},
@@ -302,7 +301,7 @@
 {"geometry":{"coordinates":[-75.62085,40.76142],"type":"Point"},"properties":{"a":"40.76142","cty":"LEHIGH","hp":true,"id":8889451,"mun":"WASHINGTON TWP","nc":40,"ne":{"a":"40.76596","o":"-75.61676"},"o":"-75.62085","sw":{"a":"40.75688","o":"-75.62493"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.345661,41.004763],"type":"Point"},"properties":{"a":"41.004763","cty":"MONROE","id":8889452,"mun":"JACKSON TWP","nc":2,"o":"-75.345661"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.282723,40.657954],"type":"Point"},"properties":{"a":"40.657954","cty":"JUNIATA","id":8889453,"mun":"FAYETTE TWP","nc":2,"o":"-77.282723"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.121335,40.71754],"type":"Point"},"properties":{"a":"40.71754","cty":"SCHUYLKILL","id":8889455,"mun":"BLYTHE TWP","nc":1,"o":"-76.121335"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.743624,40.335008],"type":"Point"},"properties":{"a":"40.335008","cty":"DAUPHIN","id":8889462,"mun":"WEST HANOVER TWP","nc":4,"o":"-76.743624"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.759457,40.75865],"type":"Point"},"properties":{"a":"40.75865","cty":"CARBON","id":8889463,"mun":"EAST PENN TWP","nc":1,"o":"-75.759457"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.759457,40.75865],"type":"Point"},"properties":{"a":"40.75865","cty":"CARBON","id":8889463,"mun":"EAST PENN TWP","nc":1,"o":"-75.759457"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.649193,40.666029],"type":"Point"},"properties":{"a":"40.666029","cty":"LEHIGH","id":8889464,"mun":"LOWHILL TWP","nc":2,"o":"-75.649193"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.004309,40.683634],"type":"Point"},"properties":{"a":"40.683634","cty":"SCHUYLKILL","id":8889465,"mun":"EAST BRUNSWICK TWP","nc":1,"o":"-76.004309"},"type":"Feature"}
 ]}
