@@ -18,5 +18,8 @@
 {"geometry":{"coordinates":[-76.873537,40.322998],"type":"Point"},"properties":{"a":"40.322998","cty":"DAUPHIN","id":8890808,"mun":"SUSQUEHANNA TWP","nc":3,"o":"-76.873537"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.440947,40.788737],"type":"Point"},"properties":{"a":"40.788737","cty":"NORTHAMPTON","id":8890812,"mun":"MOORE TWP","nc":1,"o":"-75.440947"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.532455,41.600298],"type":"Point"},"properties":{"a":"41.600298","cty":"LACKAWANNA","id":8890814,"mun":"FELL TWP","nc":2,"o":"-75.532455"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.478621,40.754104],"type":"Point"},"properties":{"a":"40.754104","cty":"NORTHAMPTON","id":8890815,"mun":"LEHIGH TWP","nc":2,"o":"-75.478621"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.533174,41.54203],"type":"Point"},"properties":{"a":"41.54203","cty":"LACKAWANNA","id":8890817,"mun":"MAYFIELD BORO","nc":6,"o":"-75.533174"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.361888,40.03896],"type":"Point"},"properties":{"a":"40.03896","cty":"LANCASTER","id":8890818,"mun":"MANOR TWP","nc":2,"o":"-76.361888"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.13101,40.68724],"type":"Point"},"properties":{"a":"40.68724","cty":"SCHUYLKILL","hp":true,"id":8890822,"mun":"BLYTHE TWP","nc":164,"ne":{"a":"40.74835","o":"-76.07541"},"o":"-76.13101","sw":{"a":"40.62613","o":"-76.1866"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.197691,41.429341],"type":"Point"},"properties":{"a":"41.429341","cty":"PIKE","id":8890823,"mun":"PALMYRA TWP","nc":10,"o":"-75.197691"},"type":"Feature"}
 ]}
