@@ -14,9 +14,14 @@
 {"geometry":{"coordinates":[-75.38838,40.93013],"type":"Point"},"properties":{"a":"40.93013","cty":"MONROE","hp":true,"id":8890893,"mun":"CHESTNUT HILL TWP","nc":10,"ne":{"a":"40.9312","o":"-75.38749"},"o":"-75.38838","sw":{"a":"40.92907","o":"-75.38927"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.824691,40.225227],"type":"Point"},"properties":{"a":"40.225227","cty":"DAUPHIN","id":8890897,"mun":"STEELTON BORO","nc":1,"o":"-76.824691"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.504818,40.614241],"type":"Point"},"properties":{"a":"40.614241","cty":"LEHIGH","id":8890898,"mun":"ALLENTOWN","nc":13,"o":"-75.504818"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.483573,40.373192],"type":"Point"},"properties":{"a":"40.373192","cty":"MONTGOMERY","id":8890905,"mun":"UPPER HANOVER TWP","nc":6,"o":"-75.483573"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.483573,40.373192],"type":"Point"},"properties":{"a":"40.373192","cty":"MONTGOMERY","id":8890905,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.483573"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.393996,40.04803],"type":"Point"},"properties":{"a":"40.04803","cty":"LANCASTER","id":8890911,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.393996"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.369573,40.205377],"type":"Point"},"properties":{"a":"40.205377","cty":"LANCASTER","id":8890913,"mun":"PENN TWP","nc":12,"o":"-76.369573"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.513567,40.682725],"type":"Point"},"properties":{"a":"40.682725","cty":"LEHIGH","id":8890915,"mun":"WHITEHALL TWP","nc":6,"o":"-75.513567"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.245443,40.215912],"type":"Point"},"properties":{"a":"40.215912","cty":"LANCASTER","id":8890917,"mun":"CLAY TWP","nc":10,"o":"-76.245443"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.245443,40.215912],"type":"Point"},"properties":{"a":"40.215912","cty":"LANCASTER","id":8890917,"mun":"CLAY TWP","nc":10,"o":"-76.245443"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.762251,40.914206],"type":"Point"},"properties":{"a":"40.914206","cty":"NORTHUMBERLAND","id":8890918,"mun":"POINT TWP","nc":7,"o":"-76.762251"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.386958,40.424926],"type":"Point"},"properties":{"a":"40.424926","cty":"BUCKS","id":8890925,"mun":"MILFORD TWP","nc":6,"o":"-75.386958"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.744218,40.388557],"type":"Point"},"properties":{"a":"40.388557","cty":"DAUPHIN","id":8890928,"mun":"WEST HANOVER TWP","nc":2,"o":"-76.744218"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.323515,40.66667],"type":"Point"},"properties":{"a":"40.66667","cty":"NORTHAMPTON","id":8890932,"mun":"BETHLEHEM TWP","nc":4,"o":"-75.323515"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.781942,40.212972],"type":"Point"},"properties":{"a":"40.212972","cty":"DAUPHIN","id":8890934,"mun":"HIGHSPIRE BORO","nc":2,"o":"-76.781942"},"type":"Feature"}
 ]}
