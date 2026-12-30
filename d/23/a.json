@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.24711,40.48373],"type":"Point"},"properties":{"a":"40.48373","cty":"BUCKS","hp":true,"id":8887265,"mun":"HAYCOCK TWP","nc":4,"ne":{"a":"40.48444","o":"-75.24573"},"o":"-75.24711","sw":{"a":"40.48302","o":"-75.2485"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.435031,40.61081],"type":"Point"},"properties":{"a":"40.61081","cty":"LEHIGH","id":8889363,"mun":"ALLENTOWN","nc":9,"o":"-75.435031"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.21345,41.05132],"type":"Point"},"properties":{"a":"41.05132","cty":"MONROE","hp":true,"id":8889800,"mun":"STROUD TWP","nc":8,"ne":{"a":"41.05237","o":"-75.21225"},"o":"-75.21345","sw":{"a":"41.05027","o":"-75.21466"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.58593,40.759132],"type":"Point"},"properties":{"a":"40.759132","cty":"NORTHAMPTON","id":8889903,"mun":"LEHIGH TWP","nc":4,"o":"-75.58593"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.58666,40.759534],"type":"Point"},"properties":{"a":"40.759534","cty":"NORTHAMPTON","id":8889972,"mun":"LEHIGH TWP","nc":3,"o":"-75.58666"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.668871,40.726125],"type":"Point"},"properties":{"a":"40.726125","cty":"LEHIGH","id":8890705,"mun":"WASHINGTON TWP","nc":1,"o":"-75.668871"},"type":"Feature"},
