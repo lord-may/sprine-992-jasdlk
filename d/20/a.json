@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-77.471903,43.087573],"type":"Point"},"properties":{"EstRest":"12/30/2026 12:15:00 PM","Outages":24,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":126,"hamlet":"FAIRPORT","incidentnumber":"0124FW","incidents":1,"level":"street","opco":"RGE","street":"BRENTWOOD LA","town":"PERINTON"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.471903,43.087573],"type":"Point"},"properties":{"EstRest":"12/30/2026 12:15:00 PM","Outages":24,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/30/2026 11:00:00 AM","Outages":2,"cause":"System Upgrade","county":"WAYNE","crewstatus":"ONST ","customers":2,"hamlet":"NORTH ROSE","incidentnumber":"0124F2","incidents":1,"level":"street","opco":"RGE","street":"YORK SETTLEMENT RD","town":"ROSE"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/30/2026 11:00:00 AM","Outages":2,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
