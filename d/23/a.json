@@ -9,10 +9,12 @@
 {"geometry":{"coordinates":[-76.607042,40.162674],"type":"Point"},"properties":{"a":"40.162674","cty":"LANCASTER","id":8891091,"mun":"ELIZABETHTOWN BORO","nc":1,"o":"-76.607042"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.40237,40.18406],"type":"Point"},"properties":{"a":"40.18406","cty":"LANCASTER","hp":true,"id":8891107,"mun":"RAPHO TWP","nc":12,"ne":{"a":"40.18682","o":"-76.40023"},"o":"-76.40237","sw":{"a":"40.18131","o":"-76.40451"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.393089,40.93755],"type":"Point"},"properties":{"a":"40.93755","cty":"MONROE","id":8891118,"mun":"CHESTNUT HILL TWP","nc":1,"o":"-75.393089"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.722901,41.52443],"type":"Point"},"properties":{"a":"41.52443","cty":"LACKAWANNA","id":8891132,"mun":"GLENBURN TWP","nc":1,"o":"-75.722901"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.245398,40.480152],"type":"Point"},"properties":{"a":"40.480152","cty":"BUCKS","id":8891139,"mun":"HAYCOCK TWP","nc":1,"o":"-75.245398"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.806311,40.865728],"type":"Point"},"properties":{"a":"40.865728","cty":"CARBON","id":8891145,"mun":"NESQUEHONING BORO","nc":35,"o":"-75.806311"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.05635,40.98228],"type":"Point"},"properties":{"a":"40.98228","cty":"UNION","hp":true,"id":8891164,"mun":"WEST BUFFALO TWP","nc":9,"ne":{"a":"40.98367","o":"-77.05584"},"o":"-77.05635","sw":{"a":"40.98088","o":"-77.05686"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.44525,41.24838],"type":"Point"},"properties":{"a":"41.24838","cty":"COLUMBIA","hp":true,"id":8891187,"mun":"BENTON TWP","nc":107,"ne":{"a":"41.26776","o":"-76.4136"},"o":"-76.44525","sw":{"a":"41.229","o":"-76.4769"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.467667,41.120845],"type":"Point"},"properties":{"a":"41.120845","cty":"MONROE","id":8891214,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.467667"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.467667,41.120845],"type":"Point"},"properties":{"a":"41.120845","cty":"MONROE","id":8891214,"mun":"TOBYHANNA TWP","nc":2,"o":"-75.467667"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.531609,40.965548],"type":"Point"},"properties":{"a":"40.965548","cty":"MONROE","id":8891223,"mun":"POLK TWP","nc":16,"o":"-75.531609"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.721576,41.523265],"type":"Point"},"properties":{"a":"41.523265","cty":"LACKAWANNA","id":8891224,"mun":"GLENBURN TWP","nc":1,"o":"-75.721576"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.391651,40.617661],"type":"Point"},"properties":{"a":"40.617661","cty":"LEHIGH","id":8891225,"mun":"BETHLEHEM","nc":1,"o":"-75.391651"},"type":"Feature"}
 ]}
