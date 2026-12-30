@@ -1,13 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.657308,40.706038],"type":"Point"},"properties":{"a":"40.706038","cty":"LEHIGH","id":8890946,"mun":"HEIDELBERG TWP","nc":1,"o":"-75.657308"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.354409,40.546973],"type":"Point"},"properties":{"a":"40.546973","cty":"LEHIGH","id":8890951,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.354409"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.40237,40.18406],"type":"Point"},"properties":{"a":"40.18406","cty":"LANCASTER","hp":true,"id":8891107,"mun":"RAPHO TWP","nc":12,"ne":{"a":"40.18682","o":"-76.40023"},"o":"-76.40237","sw":{"a":"40.18131","o":"-76.40451"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.44525,41.24838],"type":"Point"},"properties":{"a":"41.24838","cty":"COLUMBIA","hp":true,"id":8891187,"mun":"BENTON TWP","nc":107,"ne":{"a":"41.26776","o":"-76.4136"},"o":"-76.44525","sw":{"a":"41.229","o":"-76.4769"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.385343,40.322347],"type":"Point"},"properties":{"a":"40.322347","cty":"MONTGOMERY","id":8891232,"mun":"FRANCONIA TWP","nc":2,"o":"-75.385343"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.692598,40.89446],"type":"Point"},"properties":{"a":"40.89446","cty":"NORTHUMBERLAND","id":8891251,"mun":"RUSH TWP","nc":1,"o":"-76.692598"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.719351,41.42074],"type":"Point"},"properties":{"a":"41.42074","cty":"LACKAWANNA","id":8891261,"mun":"RANSOM TWP","nc":2,"o":"-75.719351"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.565373,41.205871],"type":"Point"},"properties":{"a":"41.205871","cty":"CLINTON","id":8891267,"mun":"GRUGAN TWP","nc":1,"o":"-77.565373"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.51593,40.68641],"type":"Point"},"properties":{"a":"40.68641","cty":"LEHIGH","hp":true,"id":8891273,"mun":"WHITEHALL TWP","nc":905,"ne":{"a":"40.69329","o":"-75.50499"},"o":"-75.51593","sw":{"a":"40.67954","o":"-75.52688"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.31212,40.40715],"type":"Point"},"properties":{"a":"40.40715","cty":"BUCKS","hp":true,"id":8891277,"mun":"EAST ROCKHILL TWP","nc":94,"ne":{"a":"40.4169","o":"-75.29954"},"o":"-75.31212","sw":{"a":"40.39741","o":"-75.32469"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.379284,40.111593],"type":"Point"},"properties":{"a":"40.111593","cty":"CUMBERLAND","id":8891281,"mun":"PENN TWP","nc":1,"o":"-77.379284"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.303426,40.400841],"type":"Point"},"properties":{"a":"40.400841","cty":"BUCKS","id":8891288,"mun":"EAST ROCKHILL TWP","nc":1,"o":"-75.303426"},"type":"Feature"}
 ]}
