@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.58666,40.759534],"type":"Point"},"properties":{"a":"40.759534","cty":"NORTHAMPTON","id":8889972,"mun":"LEHIGH TWP","nc":3,"o":"-75.58666"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.671007,40.760169],"type":"Point"},"properties":{"a":"40.760169","cty":"LEHIGH","id":8890755,"mun":"WASHINGTON TWP","nc":2,"o":"-75.671007"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.483573,40.373192],"type":"Point"},"properties":{"a":"40.373192","cty":"MONTGOMERY","id":8890905,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.483573"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.657308,40.706038],"type":"Point"},"properties":{"a":"40.706038","cty":"LEHIGH","id":8890946,"mun":"HEIDELBERG TWP","nc":1,"o":"-75.657308"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.354409,40.546973],"type":"Point"},"properties":{"a":"40.546973","cty":"LEHIGH","id":8890951,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.354409"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8890964,"mun":"MILFORD TWP","nc":5,"o":"-75.380119"},"type":"Feature"},
@@ -12,6 +11,7 @@
 {"geometry":{"coordinates":[-75.531609,40.965548],"type":"Point"},"properties":{"a":"40.965548","cty":"MONROE","id":8891223,"mun":"POLK TWP","nc":16,"o":"-75.531609"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.721576,41.523265],"type":"Point"},"properties":{"a":"41.523265","cty":"LACKAWANNA","id":8891224,"mun":"GLENBURN TWP","nc":1,"o":"-75.721576"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.385343,40.322347],"type":"Point"},"properties":{"a":"40.322347","cty":"MONTGOMERY","id":8891232,"mun":"FRANCONIA TWP","nc":2,"o":"-75.385343"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.401476,41.091998],"type":"Point"},"properties":{"a":"41.091998","cty":"COLUMBIA","id":8891235,"mun":"ORANGE TWP","nc":1,"o":"-76.401476"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.493605,40.655407],"type":"Point"},"properties":{"a":"40.655407","cty":"LEHIGH","id":8891236,"mun":"WHITEHALL TWP","nc":6,"o":"-75.493605"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.95358,40.23497],"type":"Point"},"properties":{"a":"40.23497","cty":"CUMBERLAND","hp":true,"id":8891237,"mun":"HAMPDEN TWP","nc":40,"ne":{"a":"40.23693","o":"-76.95273"},"o":"-76.95358","sw":{"a":"40.233","o":"-76.95442"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.89783,40.28268],"type":"Point"},"properties":{"a":"40.28268","cty":"DAUPHIN","hp":true,"id":8891241,"mun":"HARRISBURG","nc":786,"ne":{"a":"40.28646","o":"-76.89292"},"o":"-76.89783","sw":{"a":"40.2789","o":"-76.90274"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.898953,40.295613],"type":"Point"},"properties":{"a":"40.295613","cty":"DAUPHIN","id":8891243,"mun":"HARRISBURG","nc":1,"o":"-76.898953"},"type":"Feature"}
 ]}
