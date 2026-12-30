@@ -10,7 +10,6 @@
 {"geometry":{"coordinates":[-75.300735,40.258402],"type":"Point"},"properties":{"a":"40.258402","cty":"MONTGOMERY","id":8890888,"mun":"HATFIELD TWP","nc":1,"o":"-75.300735"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.584643,40.980202],"type":"Point"},"properties":{"a":"40.980202","cty":"MONTOUR","id":8890892,"mun":"MAHONING TWP","nc":1,"o":"-76.584643"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.38838,40.93013],"type":"Point"},"properties":{"a":"40.93013","cty":"MONROE","hp":true,"id":8890893,"mun":"CHESTNUT HILL TWP","nc":10,"ne":{"a":"40.9312","o":"-75.38749"},"o":"-75.38838","sw":{"a":"40.92907","o":"-75.38927"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.824691,40.225227],"type":"Point"},"properties":{"a":"40.225227","cty":"DAUPHIN","id":8890897,"mun":"STEELTON BORO","nc":1,"o":"-76.824691"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.483573,40.373192],"type":"Point"},"properties":{"a":"40.373192","cty":"MONTGOMERY","id":8890905,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.483573"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.386958,40.424926],"type":"Point"},"properties":{"a":"40.424926","cty":"BUCKS","id":8890925,"mun":"MILFORD TWP","nc":6,"o":"-75.386958"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.781942,40.212972],"type":"Point"},"properties":{"a":"40.212972","cty":"DAUPHIN","id":8890934,"mun":"HIGHSPIRE BORO","nc":2,"o":"-76.781942"},"type":"Feature"},
@@ -24,6 +23,8 @@
 {"geometry":{"coordinates":[-76.900998,40.742988],"type":"Point"},"properties":{"a":"40.742988","cty":"SNYDER","id":8891005,"mun":"UNION TWP","nc":2,"o":"-76.900998"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.27048,40.16352],"type":"Point"},"properties":{"a":"40.16352","cty":"CUMBERLAND","hp":true,"id":8891011,"mun":"DICKINSON TWP","nc":194,"ne":{"a":"40.17106","o":"-77.25196"},"o":"-77.27048","sw":{"a":"40.15598","o":"-77.28899"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.981464,40.822706],"type":"Point"},"properties":{"a":"40.822706","cty":"SCHUYLKILL","id":8891013,"mun":"RUSH TWP","nc":4,"o":"-75.981464"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.07286,40.84365],"type":"Point"},"properties":{"a":"40.84365","cty":"SNYDER","hp":true,"id":8891039,"mun":"CENTRE TWP","nc":11,"ne":{"a":"40.84513","o":"-77.07015"},"o":"-77.07286","sw":{"a":"40.84217","o":"-77.07557"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.013612,40.469083],"type":"Point"},"properties":{"a":"40.469083","cty":"PERRY","id":8891044,"mun":"WATTS TWP","nc":2,"o":"-77.013612"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.013612,40.469083],"type":"Point"},"properties":{"a":"40.469083","cty":"PERRY","id":8891044,"mun":"WATTS TWP","nc":2,"o":"-77.013612"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.06707,40.8471],"type":"Point"},"properties":{"a":"40.8471","cty":"SNYDER","hp":true,"id":8891054,"mun":"CENTRE TWP","nc":37,"ne":{"a":"40.85203","o":"-77.05858"},"o":"-77.06707","sw":{"a":"40.84217","o":"-77.07557"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.104258,40.270742],"type":"Point"},"properties":{"a":"40.270742","cty":"CUMBERLAND","id":8891055,"mun":"MIDDLESEX TWP","nc":2,"o":"-77.104258"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.523123,40.967914],"type":"Point"},"properties":{"a":"40.967914","cty":"MONROE","id":8891056,"mun":"POLK TWP","nc":2,"o":"-75.523123"},"type":"Feature"}
 ]}
