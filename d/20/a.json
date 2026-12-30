@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.49141,43.162959],"type":"Point"},"properties":{"EstRest":"12/30/2026 10:00:00 AM","Outages":3,"cause":"","county":"CAYUGA","crewstatus":"ONST ","customers":9,"hamlet":"CATO","incidentnumber":"0124DB","incidents":1,"level":"street","opco":"RGE","street":"EVERTS RD","town":"CATO"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.49141,43.162959],"type":"Point"},"properties":{"EstRest":"12/30/2026 10:00:00 AM","Outages":3,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/30/2026 11:00:00 AM","Outages":2,"cause":"System Upgrade","county":"WAYNE","crewstatus":"ONST ","customers":2,"hamlet":"NORTH ROSE","incidentnumber":"0124F2","incidents":1,"level":"street","opco":"RGE","street":"YORK SETTLEMENT RD","town":"ROSE"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.915215,43.196544],"type":"Point"},"properties":{"EstRest":"12/30/2026 11:00:00 AM","Outages":2,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
