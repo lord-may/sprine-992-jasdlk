@@ -3,11 +3,9 @@
 {"geometry":{"coordinates":[-75.58666,40.759534],"type":"Point"},"properties":{"a":"40.759534","cty":"NORTHAMPTON","id":8889972,"mun":"LEHIGH TWP","nc":3,"o":"-75.58666"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.671007,40.760169],"type":"Point"},"properties":{"a":"40.760169","cty":"LEHIGH","id":8890755,"mun":"WASHINGTON TWP","nc":2,"o":"-75.671007"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.4044,41.27145],"type":"Point"},"properties":{"a":"41.27145","cty":"COLUMBIA","hp":true,"id":8890842,"mun":"SUGARLOAF TWP","nc":6,"ne":{"a":"41.27417","o":"-76.4023"},"o":"-76.4044","sw":{"a":"41.26873","o":"-76.40651"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.38838,40.93013],"type":"Point"},"properties":{"a":"40.93013","cty":"MONROE","hp":true,"id":8890893,"mun":"CHESTNUT HILL TWP","nc":10,"ne":{"a":"40.9312","o":"-75.38749"},"o":"-75.38838","sw":{"a":"40.92907","o":"-75.38927"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.483573,40.373192],"type":"Point"},"properties":{"a":"40.373192","cty":"MONTGOMERY","id":8890905,"mun":"UPPER HANOVER TWP","nc":1,"o":"-75.483573"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.657308,40.706038],"type":"Point"},"properties":{"a":"40.706038","cty":"LEHIGH","id":8890946,"mun":"HEIDELBERG TWP","nc":1,"o":"-75.657308"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.354409,40.546973],"type":"Point"},"properties":{"a":"40.546973","cty":"LEHIGH","id":8890951,"mun":"UPPER SAUCON TWP","nc":1,"o":"-75.354409"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.377092,40.422583],"type":"Point"},"properties":{"a":"40.422583","cty":"BUCKS","id":8890964,"mun":"MILFORD TWP","nc":6,"o":"-75.377092"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.013612,40.469083],"type":"Point"},"properties":{"a":"40.469083","cty":"PERRY","id":8891044,"mun":"WATTS TWP","nc":2,"o":"-77.013612"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.607042,40.162674],"type":"Point"},"properties":{"a":"40.162674","cty":"LANCASTER","id":8891091,"mun":"ELIZABETHTOWN BORO","nc":1,"o":"-76.607042"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.40237,40.18406],"type":"Point"},"properties":{"a":"40.18406","cty":"LANCASTER","hp":true,"id":8891107,"mun":"RAPHO TWP","nc":12,"ne":{"a":"40.18682","o":"-76.40023"},"o":"-76.40237","sw":{"a":"40.18131","o":"-76.40451"}},"type":"Feature"},
@@ -16,7 +14,8 @@
 {"geometry":{"coordinates":[-75.245398,40.480152],"type":"Point"},"properties":{"a":"40.480152","cty":"BUCKS","id":8891139,"mun":"HAYCOCK TWP","nc":1,"o":"-75.245398"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.806311,40.865728],"type":"Point"},"properties":{"a":"40.865728","cty":"CARBON","id":8891145,"mun":"NESQUEHONING BORO","nc":35,"o":"-75.806311"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.34913,41.249119],"type":"Point"},"properties":{"a":"41.249119","cty":"COLUMBIA","id":8891155,"mun":"SUGARLOAF TWP","nc":1,"o":"-76.34913"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.18171,40.232482],"type":"Point"},"properties":{"a":"40.232482","cty":"CUMBERLAND","id":8891161,"mun":"NORTH MIDDLETON TWP","nc":6,"o":"-77.18171"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.05635,40.98228],"type":"Point"},"properties":{"a":"40.98228","cty":"UNION","hp":true,"id":8891164,"mun":"WEST BUFFALO TWP","nc":9,"ne":{"a":"40.98367","o":"-77.05584"},"o":"-77.05635","sw":{"a":"40.98088","o":"-77.05686"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.41239,41.23404],"type":"Point"},"properties":{"a":"41.23404","cty":"COLUMBIA","hp":true,"id":8891168,"mun":"JACKSON TWP","nc":8,"ne":{"a":"41.23523","o":"-76.40829"},"o":"-76.41239","sw":{"a":"41.23286","o":"-76.41649"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.41239,41.23404],"type":"Point"},"properties":{"a":"41.23404","cty":"COLUMBIA","hp":true,"id":8891168,"mun":"JACKSON TWP","nc":8,"ne":{"a":"41.23523","o":"-76.40829"},"o":"-76.41239","sw":{"a":"41.23286","o":"-76.41649"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.867907,40.646189],"type":"Point"},"properties":{"a":"40.646189","cty":"NORTHUMBERLAND","id":8891177,"mun":"LOWER MAHANOY TWP","nc":1,"o":"-76.867907"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.4275,41.2403],"type":"Point"},"properties":{"a":"41.2403","cty":"COLUMBIA","hp":true,"id":8891187,"mun":"BENTON TWP","nc":164,"ne":{"a":"41.26776","o":"-76.3781"},"o":"-76.4275","sw":{"a":"41.21285","o":"-76.4769"}},"type":"Feature"}
 ]}
