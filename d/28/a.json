@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.432505,39.805326],"type":"Point"},"properties":{"cause":"Maintenance","comment":"Contract crew opened fuse to make repairs from storm","crewAssigned":true,"estimateTime":1798650900000,"id":"476793","lifeCycleStatus":"Assigned","nbrOut":14,"planned":false,"timeOff":1798639290181},"type":"Feature"}
+{"geometry":{"coordinates":[-77.432505,39.805326],"type":"Point"},"properties":{"cause":"Maintenance","comment":"Contract crew opened fuse to make repairs from storm","crewAssigned":true,"estimateTime":1798650900000,"id":"476793","lifeCycleStatus":"Assigned","nbrOut":14,"planned":false,"timeOff":1798639290181},"type":"Feature"},
+{"geometry":{"coordinates":[-77.076332,40.036508],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1798655400000,"id":"476794","lifeCycleStatus":"Assigned","nbrOut":1,"planned":false,"timeOff":1798644306489},"type":"Feature"}
 ]}
