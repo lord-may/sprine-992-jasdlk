@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.65655,40.706197],"type":"Point"},"properties":{"a":"40.706197","cty":"LEHIGH","id":8890946,"mun":"WASHINGTON TWP","nc":1,"o":"-75.65655"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.40237,40.18406],"type":"Point"},"properties":{"a":"40.18406","cty":"LANCASTER","hp":true,"id":8891107,"mun":"RAPHO TWP","nc":12,"ne":{"a":"40.18682","o":"-76.40023"},"o":"-76.40237","sw":{"a":"40.18131","o":"-76.40451"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.692598,40.89446],"type":"Point"},"properties":{"a":"40.89446","cty":"NORTHUMBERLAND","id":8891251,"mun":"RUSH TWP","nc":1,"o":"-76.692598"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.862609,40.260388],"type":"Point"},"properties":{"a":"40.260388","cty":"DAUPHIN","id":8891310,"mun":"HARRISBURG","nc":20,"o":"-76.862609"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.48244,40.20633],"type":"Point"},"properties":{"a":"40.20633","cty":"LANCASTER","hp":true,"id":8891324,"mun":"RAPHO TWP","nc":32,"ne":{"a":"40.20964","o":"-76.47618"},"o":"-76.48244","sw":{"a":"40.20302","o":"-76.4887"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.092526,40.201168],"type":"Point"},"properties":{"a":"40.201168","cty":"CUMBERLAND","id":8891327,"mun":"SILVER SPRING TWP","nc":4,"o":"-77.092526"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.092526,40.201168],"type":"Point"},"properties":{"a":"40.201168","cty":"CUMBERLAND","id":8891327,"mun":"SILVER SPRING TWP","nc":4,"o":"-77.092526"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.335294,41.462149],"type":"Point"},"properties":{"a":"41.462149","cty":"WAYNE","id":8891328,"mun":"LAKE TWP","nc":5,"o":"-75.335294"},"type":"Feature"}
 ]}
