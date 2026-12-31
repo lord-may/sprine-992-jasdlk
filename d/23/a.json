@@ -1,9 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.65875,40.70669],"type":"Point"},"properties":{"a":"40.70669","cty":"LEHIGH","hp":true,"id":8890946,"mun":"HEIDELBERG TWP","nc":129,"ne":{"a":"40.71885","o":"-75.63454"},"o":"-75.65875","sw":{"a":"40.69454","o":"-75.68296"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.862609,40.260388],"type":"Point"},"properties":{"a":"40.260388","cty":"DAUPHIN","id":8891310,"mun":"HARRISBURG","nc":20,"o":"-76.862609"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.870562,40.263587],"type":"Point"},"properties":{"a":"40.263587","cty":"DAUPHIN","id":8891338,"mun":"HARRISBURG","nc":33,"o":"-76.870562"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.317592,41.026449],"type":"Point"},"properties":{"a":"41.026449","cty":"COLUMBIA","id":8891342,"mun":"MIFFLIN TWP","nc":1,"o":"-76.317592"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.326016,39.894899],"type":"Point"},"properties":{"a":"39.894899","cty":"LANCASTER","id":8891350,"mun":"MARTIC TWP","nc":1,"o":"-76.326016"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.303605,39.969814],"type":"Point"},"properties":{"a":"39.969814","cty":"LANCASTER","id":8891352,"mun":"PEQUEA TWP","nc":1,"o":"-76.303605"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.471297,40.608804],"type":"Point"},"properties":{"a":"40.608804","cty":"LEHIGH","id":8891354,"mun":"ALLENTOWN","nc":12,"o":"-75.471297"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.303605,39.969814],"type":"Point"},"properties":{"a":"39.969814","cty":"LANCASTER","id":8891352,"mun":"PEQUEA TWP","nc":1,"o":"-76.303605"},"type":"Feature"}
 ]}
