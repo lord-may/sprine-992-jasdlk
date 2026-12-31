@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.794014,44.255521],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":180,"county":"ESSEX","customers":10242,"incidents":27,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.694964,43.014301],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:55:00 AM","Outages":294,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-78.696268,43.012113],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:55:00 AM","Outages":103,"cause":"","county":"ERIE","crewstatus":"     ","customers":314,"hamlet":"EAST AMHERST","incidentnumber":"0124S7","incidents":1,"level":"street","opco":"NYSEG","street":"TRANSIT RD","town":"CLARENCE T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.356572,44.322539],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":180,"county":"ESSEX","customers":10242,"incidents":27,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.746101,42.870485],"type":"Point"},"properties":{"EstRest":"12/31/2026 12:00:00 PM","Outages":8,"county":"SARATOGA","customers":20393,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.746146,42.871178],"type":"Point"},"properties":{"EstRest":"12/31/2026 12:00:00 PM","Outages":5,"cause":"","county":"SARATOGA","crewstatus":"ONST ","customers":37,"hamlet":"CLIFTON PARK","incidentnumber":"0124RU","incidents":1,"level":"street","opco":"NYSEG","street":"WILLOWBROOK TER","town":"HALFMOON T"},"type":"Feature"}
 ]}
