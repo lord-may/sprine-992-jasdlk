@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":7,"o":"-75.380119"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":3,"o":"-75.380119"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":4,"o":"-75.373695"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53647,41.744954],"type":"Point"},"properties":{"a":"41.744954","cty":"SUSQUEHANNA","id":8891529,"mun":"HERRICK TWP","nc":1,"o":"-75.53647"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.037929,40.665856],"type":"Point"},"properties":{"a":"40.665856","cty":"JUNIATA","id":8891550,"mun":"MONROE TWP","nc":1,"o":"-77.037929"},"type":"Feature"},
@@ -7,6 +7,8 @@
 {"geometry":{"coordinates":[-76.899401,40.147982],"type":"Point"},"properties":{"a":"40.147982","cty":"YORK","id":8891602,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.899401"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89754,40.148683],"type":"Point"},"properties":{"a":"40.148683","cty":"YORK","id":8891605,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.89754"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.5432,40.602556],"type":"Point"},"properties":{"a":"40.602556","cty":"LEHIGH","id":8891628,"mun":"SOUTH WHITEHALL TWP","nc":4,"o":"-75.5432"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.94299,40.263376],"type":"Point"},"properties":{"a":"40.263376","cty":"CUMBERLAND","id":8891636,"mun":"EAST PENNSBORO TWP","nc":5,"o":"-76.94299"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.535318,40.948884],"type":"Point"},"properties":{"a":"40.948884","cty":"MONROE","id":8891646,"mun":"POLK TWP","nc":3,"o":"-75.535318"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.535318,40.948884],"type":"Point"},"properties":{"a":"40.948884","cty":"MONROE","id":8891646,"mun":"POLK TWP","nc":3,"o":"-75.535318"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.548468,40.534998],"type":"Point"},"properties":{"a":"40.534998","cty":"LEHIGH","id":8891651,"mun":"LOWER MACUNGIE TWP","nc":19,"o":"-75.548468"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.437125,40.795656],"type":"Point"},"properties":{"a":"40.795656","cty":"NORTHAMPTON","id":8891653,"mun":"MOORE TWP","nc":3,"o":"-75.437125"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.678417,41.388943],"type":"Point"},"properties":{"a":"41.388943","cty":"LACKAWANNA","id":8891657,"mun":"SCRANTON","nc":13,"o":"-75.678417"},"type":"Feature"}
 ]}
