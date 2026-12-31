@@ -1,15 +1,12 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.3363,40.48268],"type":"Point"},"properties":{"a":"40.48268","cty":"BUCKS","hp":true,"id":8891369,"mun":"RICHLAND TWP","nc":19,"ne":{"a":"40.48504","o":"-75.33411"},"o":"-75.3363","sw":{"a":"40.48033","o":"-75.33848"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.94309,40.26395],"type":"Point"},"properties":{"a":"40.26395","cty":"CUMBERLAND","hp":true,"id":8891376,"mun":"EAST PENNSBORO TWP","nc":19,"ne":{"a":"40.26494","o":"-76.94252"},"o":"-76.94309","sw":{"a":"40.26296","o":"-76.94367"}},"type":"Feature"},
-{"geometry":{"coordinates":[-77.210288,40.184971],"type":"Point"},"properties":{"a":"40.184971","cty":"CUMBERLAND","id":8891392,"mun":"SOUTH MIDDLETON TWP","nc":2,"o":"-77.210288"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.338812,40.480685],"type":"Point"},"properties":{"a":"40.480685","cty":"BUCKS","id":8891396,"mun":"RICHLAND TWP","nc":1,"o":"-75.338812"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.207613,40.202059],"type":"Point"},"properties":{"a":"40.202059","cty":"CUMBERLAND","id":8891400,"mun":"CARLISLE BORO","nc":3,"o":"-77.207613"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.983889,40.34105],"type":"Point"},"properties":{"a":"40.34105","cty":"BERKS","id":8891427,"mun":"WYOMISSING BORO","nc":3,"o":"-75.983889"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.237779,41.053132],"type":"Point"},"properties":{"a":"41.053132","cty":"COLUMBIA","id":8891439,"mun":"BERWICK BORO","nc":51,"o":"-76.237779"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":7,"o":"-75.380119"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.902224,41.072814],"type":"Point"},"properties":{"a":"41.072814","cty":"UNION","id":8891443,"mun":"WHITE DEER TWP","nc":6,"o":"-76.902224"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":9,"o":"-75.373695"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.921361,40.283935],"type":"Point"},"properties":{"a":"40.283935","cty":"CUMBERLAND","id":8891450,"mun":"EAST PENNSBORO TWP","nc":1,"o":"-76.921361"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":7,"o":"-75.373695"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.420261,41.166288],"type":"Point"},"properties":{"a":"41.166288","cty":"COLUMBIA","id":8891463,"mun":"GREENWOOD TWP","nc":1,"o":"-76.420261"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.648727,40.260385],"type":"Point"},"properties":{"a":"40.260385","cty":"DAUPHIN","id":8891520,"mun":"DERRY TWP","nc":8,"o":"-76.648727"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.261824,41.070621],"type":"Point"},"properties":{"a":"41.070621","cty":"COLUMBIA","id":8891524,"mun":"BRIAR CREEK TWP","nc":1,"o":"-76.261824"},"type":"Feature"},
@@ -17,5 +14,7 @@
 {"geometry":{"coordinates":[-75.53647,41.744954],"type":"Point"},"properties":{"a":"41.744954","cty":"SUSQUEHANNA","id":8891529,"mun":"HERRICK TWP","nc":1,"o":"-75.53647"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.177299,41.436699],"type":"Point"},"properties":{"a":"41.436699","cty":"PIKE","id":8891534,"mun":"PALMYRA TWP","nc":6,"o":"-75.177299"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.88791,40.26434],"type":"Point"},"properties":{"a":"40.26434","cty":"DAUPHIN","id":8891542,"mun":"HARRISBURG","nc":1,"o":"-76.88791"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.037929,40.665856],"type":"Point"},"properties":{"a":"40.665856","cty":"JUNIATA","id":8891550,"mun":"MONROE TWP","nc":1,"o":"-77.037929"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.037929,40.665856],"type":"Point"},"properties":{"a":"40.665856","cty":"JUNIATA","id":8891550,"mun":"MONROE TWP","nc":1,"o":"-77.037929"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.892479,41.224729],"type":"Point"},"properties":{"a":"41.224729","cty":"LUZERNE","id":8891558,"mun":"WILKES-BARRE","nc":1,"o":"-75.892479"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.491287,41.100295],"type":"Point"},"properties":{"a":"41.100295","cty":"CLINTON","id":8891561,"mun":"MILL HALL BORO","nc":4,"o":"-77.491287"},"type":"Feature"}
 ]}
