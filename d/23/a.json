@@ -1,14 +1,11 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":2,"o":"-75.380119"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":4,"o":"-75.373695"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53647,41.744954],"type":"Point"},"properties":{"a":"41.744954","cty":"SUSQUEHANNA","id":8891529,"mun":"HERRICK TWP","nc":1,"o":"-75.53647"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.037929,40.665856],"type":"Point"},"properties":{"a":"40.665856","cty":"JUNIATA","id":8891550,"mun":"MONROE TWP","nc":1,"o":"-77.037929"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.78719,40.28853],"type":"Point"},"properties":{"a":"40.28853","cty":"DAUPHIN","hp":true,"id":8891588,"mun":"LOWER PAXTON TWP","nc":11,"ne":{"a":"40.28933","o":"-76.78661"},"o":"-76.78719","sw":{"a":"40.28772","o":"-76.78777"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.899401,40.147982],"type":"Point"},"properties":{"a":"40.147982","cty":"YORK","id":8891602,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.899401"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.89754,40.148683],"type":"Point"},"properties":{"a":"40.148683","cty":"YORK","id":8891605,"mun":"FAIRVIEW TWP","nc":1,"o":"-76.89754"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.5432,40.602556],"type":"Point"},"properties":{"a":"40.602556","cty":"LEHIGH","id":8891628,"mun":"SOUTH WHITEHALL TWP","nc":4,"o":"-75.5432"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.29023,40.041042],"type":"Point"},"properties":{"a":"40.041042","cty":"LANCASTER","id":8891661,"mun":"LANCASTER","nc":12,"o":"-76.29023"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.452291,40.796493],"type":"Point"},"properties":{"a":"40.796493","cty":"NORTHAMPTON","id":8891663,"mun":"MOORE TWP","nc":2,"o":"-75.452291"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.523123,40.967914],"type":"Point"},"properties":{"a":"40.967914","cty":"MONROE","id":8891665,"mun":"POLK TWP","nc":2,"o":"-75.523123"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.63072,40.8547],"type":"Point"},"properties":{"a":"40.8547","cty":"NORTHUMBERLAND","hp":true,"id":8891686,"mun":"SHAMOKIN TWP","nc":798,"ne":{"a":"40.88339","o":"-76.56422"},"o":"-76.63072","sw":{"a":"40.82602","o":"-76.69721"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.62588,40.8745],"type":"Point"},"properties":{"a":"40.8745","cty":"NORTHUMBERLAND","hp":true,"id":8891686,"mun":"SHAMOKIN TWP","nc":78,"ne":{"a":"40.88326","o":"-76.59248"},"o":"-76.62588","sw":{"a":"40.86575","o":"-76.65927"}},"type":"Feature"},
+{"geometry":{"coordinates":[-77.184288,40.200765],"type":"Point"},"properties":{"a":"40.200765","cty":"CUMBERLAND","id":8891689,"mun":"CARLISLE BORO","nc":1,"o":"-77.184288"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.17202,40.29714],"type":"Point"},"properties":{"a":"40.29714","cty":"PERRY","hp":true,"id":8891693,"mun":"CARROLL TWP","nc":97,"ne":{"a":"40.30145","o":"-77.16078"},"o":"-77.17202","sw":{"a":"40.29283","o":"-77.18326"}},"type":"Feature"}
 ]}
