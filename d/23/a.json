@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.78719,40.28853],"type":"Point"},"properties":{"a":"40.28853","cty":"DAUPHIN","hp":true,"id":8891588,"mun":"LOWER PAXTON TWP","nc":11,"ne":{"a":"40.28933","o":"-76.78661"},"o":"-76.78719","sw":{"a":"40.28772","o":"-76.78777"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.90022,40.14899],"type":"Point"},"properties":{"a":"40.14899","cty":"YORK","hp":true,"id":8891605,"mun":"FAIRVIEW TWP","nc":4,"ne":{"a":"40.15","o":"-76.89754"},"o":"-76.90022","sw":{"a":"40.14798","o":"-76.9029"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.5432,40.602556],"type":"Point"},"properties":{"a":"40.602556","cty":"LEHIGH","id":8891628,"mun":"SOUTH WHITEHALL TWP","nc":4,"o":"-75.5432"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.62588,40.8745],"type":"Point"},"properties":{"a":"40.8745","cty":"NORTHUMBERLAND","hp":true,"id":8891686,"mun":"SHAMOKIN TWP","nc":78,"ne":{"a":"40.88326","o":"-76.59248"},"o":"-76.62588","sw":{"a":"40.86575","o":"-76.65927"}},"type":"Feature"}
+{"geometry":{"coordinates":[-76.62588,40.8745],"type":"Point"},"properties":{"a":"40.8745","cty":"NORTHUMBERLAND","hp":true,"id":8891686,"mun":"SHAMOKIN TWP","nc":78,"ne":{"a":"40.88326","o":"-76.59248"},"o":"-76.62588","sw":{"a":"40.86575","o":"-76.65927"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.479896,40.745552],"type":"Point"},"properties":{"a":"40.745552","cty":"NORTHUMBERLAND","id":8891713,"mun":"EAST CAMERON TWP","nc":2,"o":"-76.479896"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.0463,40.49641],"type":"Point"},"properties":{"a":"40.49641","cty":"PERRY","hp":true,"id":8891714,"mun":"BUFFALO TWP","nc":5,"ne":{"a":"40.49759","o":"-77.04446"},"o":"-77.0463","sw":{"a":"40.49523","o":"-77.04814"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.24116,41.29539],"type":"Point"},"properties":{"a":"41.29539","cty":"PIKE","hp":true,"id":8891716,"mun":"GREENE TWP","nc":9,"ne":{"a":"41.29619","o":"-75.23976"},"o":"-75.24116","sw":{"a":"41.29459","o":"-75.24256"}},"type":"Feature"}
 ]}
