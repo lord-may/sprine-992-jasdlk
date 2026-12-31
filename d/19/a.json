@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.794014,44.255521],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":803,"county":"ESSEX","customers":10242,"incidents":26,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.794014,44.255521],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":718,"county":"ESSEX","customers":10242,"incidents":26,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.887691,41.333477],"type":"Point"},"properties":{"EstRest":"12/30/2026 9:00:00 PM","Outages":118,"county":"PUTNAM","customers":39595,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.889009,41.332699],"type":"Point"},"properties":{"EstRest":"12/30/2026 7:10:00 PM","Outages":1,"cause":"Tree","county":"WESTCHESTER","crewstatus":"CMPL ","customers":1,"hamlet":"LAKE PEEKSKILL","incidentnumber":"0124P3","incidents":1,"level":"street","opco":"NYSEG","street":"SUNNYSIDE PL","town":"PUTNAM VALL T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.889009,41.332699],"type":"Point"},"properties":{"EstRest":"12/30/2026 7:10:00 PM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
