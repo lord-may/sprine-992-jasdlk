@@ -1,16 +1,13 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.94309,40.26395],"type":"Point"},"properties":{"a":"40.26395","cty":"CUMBERLAND","hp":true,"id":8891376,"mun":"EAST PENNSBORO TWP","nc":19,"ne":{"a":"40.26494","o":"-76.94252"},"o":"-76.94309","sw":{"a":"40.26296","o":"-76.94367"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":7,"o":"-75.380119"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.902224,41.072814],"type":"Point"},"properties":{"a":"41.072814","cty":"UNION","id":8891443,"mun":"WHITE DEER TWP","nc":6,"o":"-76.902224"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":4,"o":"-75.373695"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.648727,40.260385],"type":"Point"},"properties":{"a":"40.260385","cty":"DAUPHIN","id":8891520,"mun":"DERRY TWP","nc":8,"o":"-76.648727"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.925411,40.740058],"type":"Point"},"properties":{"a":"40.740058","cty":"SNYDER","id":8891527,"mun":"WASHINGTON TWP","nc":6,"o":"-76.925411"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.53647,41.744954],"type":"Point"},"properties":{"a":"41.744954","cty":"SUSQUEHANNA","id":8891529,"mun":"HERRICK TWP","nc":1,"o":"-75.53647"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.88791,40.26434],"type":"Point"},"properties":{"a":"40.26434","cty":"DAUPHIN","id":8891542,"mun":"HARRISBURG","nc":1,"o":"-76.88791"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.037929,40.665856],"type":"Point"},"properties":{"a":"40.665856","cty":"JUNIATA","id":8891550,"mun":"MONROE TWP","nc":1,"o":"-77.037929"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.491287,41.100295],"type":"Point"},"properties":{"a":"41.100295","cty":"CLINTON","id":8891561,"mun":"MILL HALL BORO","nc":4,"o":"-77.491287"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.37789,40.11902],"type":"Point"},"properties":{"a":"40.11902","cty":"CUMBERLAND","hp":true,"id":8891581,"mun":"PENN TWP","nc":46,"ne":{"a":"40.12724","o":"-77.36145"},"o":"-77.37789","sw":{"a":"40.1108","o":"-77.39433"}},"type":"Feature"},
-{"geometry":{"coordinates":[-76.82729,40.866271],"type":"Point"},"properties":{"a":"40.866271","cty":"SNYDER","id":8891585,"mun":"SHAMOKIN DAM BORO","nc":3,"o":"-76.82729"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.78719,40.28853],"type":"Point"},"properties":{"a":"40.28853","cty":"DAUPHIN","hp":true,"id":8891588,"mun":"LOWER PAXTON TWP","nc":11,"ne":{"a":"40.28933","o":"-76.78661"},"o":"-76.78719","sw":{"a":"40.28772","o":"-76.78777"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.088623,41.610478],"type":"Point"},"properties":{"a":"41.610478","cty":"WAYNE","id":8891593,"mun":"DAMASCUS TWP","nc":1,"o":"-75.088623"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.08704,41.60613],"type":"Point"},"properties":{"a":"41.60613","cty":"WAYNE","hp":true,"id":8891599,"mun":"BERLIN TWP","nc":14,"ne":{"a":"41.61146","o":"-75.0852"},"o":"-75.08704","sw":{"a":"41.6008","o":"-75.08888"}},"type":"Feature"},
+{"geometry":{"coordinates":[-76.90022,40.14899],"type":"Point"},"properties":{"a":"40.14899","cty":"YORK","hp":true,"id":8891602,"mun":"FAIRVIEW TWP","nc":4,"ne":{"a":"40.15","o":"-76.89754"},"o":"-76.90022","sw":{"a":"40.14798","o":"-76.9029"}},"type":"Feature"}
 ]}
