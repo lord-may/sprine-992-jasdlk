@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.794014,44.255521],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":1125,"county":"ESSEX","customers":10242,"incidents":30,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.794014,44.255521],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:00:00 PM","Outages":1107,"county":"ESSEX","customers":10242,"incidents":31,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.888162,41.33294],"type":"Point"},"properties":{"EstRest":"12/30/2026 9:00:00 PM","Outages":118,"county":"PUTNAM","customers":39595,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.661473,41.682461],"type":"Point"},"properties":{"EstRest":"12/30/2026 9:15:00 PM","Outages":1,"cause":"","county":"SULLIVAN","crewstatus":"ONST ","customers":97,"hamlet":"KIAMESHA LAKE","incidentnumber":"0124PY","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 42","town":"THOMPSON T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.661473,41.682461],"type":"Point"},"properties":{"EstRest":"12/30/2026 9:15:00 PM","Outages":1,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
