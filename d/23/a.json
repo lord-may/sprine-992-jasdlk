@@ -8,7 +8,6 @@
 {"geometry":{"coordinates":[-77.207613,40.202059],"type":"Point"},"properties":{"a":"40.202059","cty":"CUMBERLAND","id":8891400,"mun":"CARLISLE BORO","nc":3,"o":"-77.207613"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.983889,40.34105],"type":"Point"},"properties":{"a":"40.34105","cty":"BERKS","id":8891427,"mun":"WYOMISSING BORO","nc":3,"o":"-75.983889"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.237779,41.053132],"type":"Point"},"properties":{"a":"41.053132","cty":"COLUMBIA","id":8891439,"mun":"BERWICK BORO","nc":51,"o":"-76.237779"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.9743,40.8264],"type":"Point"},"properties":{"a":"40.8264","cty":"SCHUYLKILL","hp":true,"id":8891440,"mun":"RUSH TWP","nc":15,"ne":{"a":"40.82724","o":"-75.97371"},"o":"-75.9743","sw":{"a":"40.82557","o":"-75.97488"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":7,"o":"-75.380119"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.902224,41.072814],"type":"Point"},"properties":{"a":"41.072814","cty":"UNION","id":8891443,"mun":"WHITE DEER TWP","nc":6,"o":"-76.902224"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":9,"o":"-75.373695"},"type":"Feature"},
@@ -18,7 +17,7 @@
 {"geometry":{"coordinates":[-76.916087,40.738227],"type":"Point"},"properties":{"a":"40.738227","cty":"SNYDER","id":8891456,"mun":"UNION TWP","nc":1,"o":"-76.916087"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.248993,40.182806],"type":"Point"},"properties":{"a":"40.182806","cty":"LANCASTER","id":8891461,"mun":"EPHRATA TWP","nc":2,"o":"-76.248993"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.41245,41.166525],"type":"Point"},"properties":{"a":"41.166525","cty":"COLUMBIA","id":8891463,"mun":"GREENWOOD TWP","nc":1,"o":"-76.41245"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.002506,40.314555],"type":"Point"},"properties":{"a":"40.314555","cty":"BERKS","id":8891475,"mun":"SPRING TWP","nc":32,"o":"-76.002506"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.29023,40.041042],"type":"Point"},"properties":{"a":"40.041042","cty":"LANCASTER","id":8891479,"mun":"LANCASTER","nc":12,"o":"-76.29023"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.791971,40.105924],"type":"Point"},"properties":{"a":"40.105924","cty":"CHESTER","id":8891483,"mun":"WEST NANTMEAL TWP","nc":1,"o":"-75.791971"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.791971,40.105924],"type":"Point"},"properties":{"a":"40.105924","cty":"CHESTER","id":8891483,"mun":"WEST NANTMEAL TWP","nc":1,"o":"-75.791971"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.3998,40.46526],"type":"Point"},"properties":{"a":"40.46526","cty":"BUCKS","hp":true,"id":8891501,"mun":"MILFORD TWP","nc":8,"ne":{"a":"40.46727","o":"-75.39918"},"o":"-75.3998","sw":{"a":"40.46325","o":"-75.40042"}},"type":"Feature"}
 ]}
