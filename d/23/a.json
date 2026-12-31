@@ -9,13 +9,12 @@
 {"geometry":{"coordinates":[-76.388799,40.0755],"type":"Point"},"properties":{"a":"40.0755","cty":"LANCASTER","id":8891408,"mun":"EAST HEMPFIELD TWP","nc":3,"o":"-76.388799"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.063391,41.247379],"type":"Point"},"properties":{"a":"41.247379","cty":"PIKE","id":8891413,"mun":"PORTER TWP","nc":3,"o":"-75.063391"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.322993,40.646382],"type":"Point"},"properties":{"a":"40.646382","cty":"NORTHAMPTON","id":8891417,"mun":"BETHLEHEM TWP","nc":3,"o":"-75.322993"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.499028,40.691218],"type":"Point"},"properties":{"a":"40.691218","cty":"NORTHAMPTON","id":8891418,"mun":"NORTHAMPTON BORO","nc":2,"o":"-75.499028"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.983889,40.34105],"type":"Point"},"properties":{"a":"40.34105","cty":"BERKS","id":8891427,"mun":"WYOMISSING BORO","nc":3,"o":"-75.983889"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.95785,40.731224],"type":"Point"},"properties":{"a":"40.731224","cty":"SCHUYLKILL","id":8891429,"mun":"WEST PENN TWP","nc":2,"o":"-75.95785"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.51768,40.118466],"type":"Point"},"properties":{"a":"40.118466","cty":"LANCASTER","id":8891431,"mun":"MOUNT JOY BORO","nc":4,"o":"-76.51768"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.511046,40.6099],"type":"Point"},"properties":{"a":"40.6099","cty":"LEHIGH","id":8891432,"mun":"ALLENTOWN","nc":5,"o":"-75.511046"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.877055,40.157455],"type":"Point"},"properties":{"a":"40.157455","cty":"BERKS","id":8891433,"mun":"CAERNARVON TWP","nc":1,"o":"-75.877055"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.523002,40.118265],"type":"Point"},"properties":{"a":"40.118265","cty":"LANCASTER","id":8891435,"mun":"MOUNT JOY BORO","nc":14,"o":"-76.523002"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.877055,40.157455],"type":"Point"},"properties":{"a":"40.157455","cty":"BERKS","id":8891436,"mun":"CAERNARVON TWP","nc":1,"o":"-75.877055"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.237779,41.053132],"type":"Point"},"properties":{"a":"41.053132","cty":"COLUMBIA","id":8891439,"mun":"BERWICK BORO","nc":51,"o":"-76.237779"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.237779,41.053132],"type":"Point"},"properties":{"a":"41.053132","cty":"COLUMBIA","id":8891439,"mun":"BERWICK BORO","nc":51,"o":"-76.237779"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.9743,40.8264],"type":"Point"},"properties":{"a":"40.8264","cty":"SCHUYLKILL","hp":true,"id":8891440,"mun":"RUSH TWP","nc":15,"ne":{"a":"40.82724","o":"-75.97371"},"o":"-75.9743","sw":{"a":"40.82557","o":"-75.97488"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.380119,40.42261],"type":"Point"},"properties":{"a":"40.42261","cty":"BUCKS","id":8891442,"mun":"MILFORD TWP","nc":7,"o":"-75.380119"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.902224,41.072814],"type":"Point"},"properties":{"a":"41.072814","cty":"UNION","id":8891443,"mun":"WHITE DEER TWP","nc":6,"o":"-76.902224"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.373695,40.422592],"type":"Point"},"properties":{"a":"40.422592","cty":"BUCKS","id":8891446,"mun":"MILFORD TWP","nc":9,"o":"-75.373695"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.688608,41.409692],"type":"Point"},"properties":{"a":"41.409692","cty":"LACKAWANNA","id":8891447,"mun":"SCRANTON","nc":33,"o":"-75.688608"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.921361,40.283935],"type":"Point"},"properties":{"a":"40.283935","cty":"CUMBERLAND","id":8891450,"mun":"EAST PENNSBORO TWP","nc":1,"o":"-76.921361"},"type":"Feature"}
 ]}
