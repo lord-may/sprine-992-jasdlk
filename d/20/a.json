@@ -1,3 +1,6 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-77.366147,43.225425],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:15:00 PM","Outages":1,"cause":"","county":"CAYUGA","crewstatus":"DISP ","customers":1,"hamlet":"RED CREEK","incidentnumber":"0124YC","incidents":1,"level":"street","opco":"RGE","street":"VIELE RD","town":"ONTARIO"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.366147,43.225425],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:15:00 PM","Outages":1,"county":"CAYUGA","customers":6002,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.338002,43.231552],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:15:00 PM","Outages":114,"cause":"","county":"WAYNE","crewstatus":"DISP ","customers":168,"hamlet":"ONTARIO","incidentnumber":"0124YC","incidents":1,"level":"street","opco":"RGE","street":"LAKESIDE RD","town":"ONTARIO"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.360166,43.226968],"type":"Point"},"properties":{"EstRest":"12/31/2026 6:15:00 PM","Outages":222,"county":"WAYNE","customers":26811,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
