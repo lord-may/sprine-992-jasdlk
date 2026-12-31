@@ -1,7 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.326016,39.894899],"type":"Point"},"properties":{"a":"39.894899","cty":"LANCASTER","id":8891350,"mun":"MARTIC TWP","nc":1,"o":"-76.326016"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.33919,40.4814],"type":"Point"},"properties":{"a":"40.4814","cty":"BUCKS","hp":true,"id":8891369,"mun":"RICHLAND TWP","nc":34,"ne":{"a":"40.48504","o":"-75.33411"},"o":"-75.33919","sw":{"a":"40.47775","o":"-75.34427"}},"type":"Feature"},
+{"geometry":{"coordinates":[-75.3363,40.48268],"type":"Point"},"properties":{"a":"40.48268","cty":"BUCKS","hp":true,"id":8891369,"mun":"RICHLAND TWP","nc":19,"ne":{"a":"40.48504","o":"-75.33411"},"o":"-75.3363","sw":{"a":"40.48033","o":"-75.33848"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.94309,40.26395],"type":"Point"},"properties":{"a":"40.26395","cty":"CUMBERLAND","hp":true,"id":8891376,"mun":"EAST PENNSBORO TWP","nc":19,"ne":{"a":"40.26494","o":"-76.94252"},"o":"-76.94309","sw":{"a":"40.26296","o":"-76.94367"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.985239,40.831069],"type":"Point"},"properties":{"a":"40.831069","cty":"SCHUYLKILL","id":8891384,"mun":"RUSH TWP","nc":1,"o":"-75.985239"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.210288,40.184971],"type":"Point"},"properties":{"a":"40.184971","cty":"CUMBERLAND","id":8891392,"mun":"SOUTH MIDDLETON TWP","nc":2,"o":"-77.210288"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.210288,40.184971],"type":"Point"},"properties":{"a":"40.184971","cty":"CUMBERLAND","id":8891392,"mun":"SOUTH MIDDLETON TWP","nc":2,"o":"-77.210288"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.122894,40.931736],"type":"Point"},"properties":{"a":"40.931736","cty":"LUZERNE","id":8891394,"mun":"BLACK CREEK TWP","nc":3,"o":"-76.122894"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.379284,40.111593],"type":"Point"},"properties":{"a":"40.111593","cty":"CUMBERLAND","id":8891395,"mun":"PENN TWP","nc":1,"o":"-77.379284"},"type":"Feature"}
 ]}
