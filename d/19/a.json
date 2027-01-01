@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-75.965312,42.34479],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":35,"cause":"","county":"BROOME","crewstatus":"     ","customers":176,"hamlet":"WHITNEY POINT","incidentnumber":"01251R","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 26","town":"TRIANGLE T"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.965312,42.34479],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":35,"county":"BROOME","customers":91685,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.584368,41.565626],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 AM","Outages":5,"cause":"","county":"DUTCHESS","crewstatus":"DISP ","customers":5,"hamlet":"PAWLING","incidentnumber":"01251K","incidents":1,"level":"street","opco":"NYSEG","street":"GRISTMILL LN","town":"PAWLING T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.594912,41.561217],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 AM","Outages":66,"county":"DUTCHESS","customers":16310,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
