@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.626535,43.843574],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":4,"cause":"","county":"CUMBERLAND","crewstatus":"ENRT ","customers":4,"hamlet":"SEBAGO","incidentnumber":"004VVN","incidents":1,"level":"street","opco":"CMP","street":"JOY ST","town":"SEBAGO"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.626998,43.843174],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":30,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.626998,43.843174],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:15:00 AM","Outages":80,"county":"CUMBERLAND","customers":182704,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.755234,44.236495],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:15:00 AM","Outages":3,"cause":"","county":"KENNEBEC","crewstatus":"DISP ","customers":14,"hamlet":"RANDOLPH","incidentnumber":"004VVV","incidents":1,"level":"street","opco":"CMP","street":"WOODLAWN CIR","town":"RANDOLPH"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.755234,44.236495],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:15:00 AM","Outages":5,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
