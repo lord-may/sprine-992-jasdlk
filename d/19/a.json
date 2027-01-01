@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-73.584368,41.565626],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 AM","Outages":5,"cause":"","county":"DUTCHESS","crewstatus":"     ","customers":5,"hamlet":"PAWLING","incidentnumber":"01251K","incidents":1,"level":"street","opco":"NYSEG","street":"GRISTMILL LN","town":"PAWLING T"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.584368,41.565626],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 AM","Outages":5,"cause":"","county":"DUTCHESS","crewstatus":"DISP ","customers":5,"hamlet":"PAWLING","incidentnumber":"01251K","incidents":1,"level":"street","opco":"NYSEG","street":"GRISTMILL LN","town":"PAWLING T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.594912,41.561217],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 AM","Outages":66,"county":"DUTCHESS","customers":16310,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
