@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.679664,43.08472],"type":"Point"},"properties":{"EstRest":"1/1/2027 4:30:00 AM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.679664,43.08472],"type":"Point"},"properties":{"EstRest":"1/1/2027 4:30:00 AM","Outages":1,"cause":"","county":"YORK","crewstatus":"DISP ","customers":57,"hamlet":"KITTERY","incidentnumber":"004VUW","incidents":1,"level":"street","opco":"CMP","street":"GOODWIN RD","town":"KITTERY"},"type":"Feature"},
+{"geometry":{"coordinates":[-70.679664,43.08472],"type":"Point"},"properties":{"EstRest":"1/1/2027 4:30:00 AM","Outages":1,"county":"YORK","customers":132849,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
