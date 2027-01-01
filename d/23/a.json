@@ -1,9 +1,12 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.319379,40.050958],"type":"Point"},"properties":{"a":"40.050958","cty":"LANCASTER","id":8891949,"mun":"LANCASTER","nc":1,"o":"-76.319379"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.649593,41.431224],"type":"Point"},"properties":{"a":"41.431224","cty":"LACKAWANNA","id":8891959,"mun":"SCRANTON","nc":1,"o":"-75.649593"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.378074,40.408683],"type":"Point"},"properties":{"a":"40.408683","cty":"BUCKS","id":8891960,"mun":"MILFORD TWP","nc":5,"o":"-75.378074"},"type":"Feature"},
 {"geometry":{"coordinates":[-76.33542,39.88743],"type":"Point"},"properties":{"a":"39.88743","cty":"LANCASTER","hp":true,"id":8891962,"mun":"MARTIC TWP","nc":24,"ne":{"a":"39.88965","o":"-76.33181"},"o":"-76.33542","sw":{"a":"39.8852","o":"-76.33903"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.856995,40.282399],"type":"Point"},"properties":{"a":"40.282399","cty":"DAUPHIN","id":8891986,"mun":"SUSQUEHANNA TWP","nc":8,"o":"-76.856995"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.452291,40.796493],"type":"Point"},"properties":{"a":"40.796493","cty":"NORTHAMPTON","id":8891991,"mun":"MOORE TWP","nc":2,"o":"-75.452291"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.247996,41.450996],"type":"Point"},"properties":{"a":"41.450996","cty":"WAYNE","id":8891992,"mun":"PAUPACK TWP","nc":2,"o":"-75.247996"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.247996,41.450996],"type":"Point"},"properties":{"a":"41.450996","cty":"WAYNE","id":8891992,"mun":"PAUPACK TWP","nc":2,"o":"-75.247996"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.37485,40.102759],"type":"Point"},"properties":{"a":"40.102759","cty":"LANCASTER","id":8891995,"mun":"EAST HEMPFIELD TWP","nc":1,"o":"-76.37485"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.35976,41.073589],"type":"Point"},"properties":{"a":"41.073589","cty":"MONROE","id":8891997,"mun":"POCONO TWP","nc":5,"o":"-75.35976"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.975877,40.958965],"type":"Point"},"properties":{"a":"40.958965","cty":"LUZERNE","id":8891998,"mun":"HAZLETON","nc":17,"o":"-75.975877"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.371963,40.000358],"type":"Point"},"properties":{"a":"40.000358","cty":"LANCASTER","id":8891999,"mun":"MANOR TWP","nc":5,"o":"-76.371963"},"type":"Feature"}
 ]}
