@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.975116,44.676901],"type":"Point"},"properties":{"EstRest":"1/1/2027 4:30:00 PM","Outages":1,"cause":"","county":"FRANKLIN","crewstatus":"ENRT ","customers":26,"hamlet":"NEW SHARON","incidentnumber":"004VY2","incidents":1,"level":"street","opco":"CMP","street":"BEANS CORNER RD","town":"NEW SHARON"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.975116,44.676901],"type":"Point"},"properties":{"EstRest":"1/1/2027 4:30:00 PM","Outages":1,"county":"FRANKLIN","customers":24758,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.254349,45.257606],"type":"Point"},"properties":{"EstRest":"1/1/2027 5:30:00 PM","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"     ","customers":21,"hamlet":"DOVER-FOXCROFT","incidentnumber":"004VYH","incidents":1,"level":"street","opco":"CMP","street":"CHICKEN COVE LN","town":"DOVER-FOXCROFT"},"type":"Feature"},
+{"geometry":{"coordinates":[-69.254349,45.257606],"type":"Point"},"properties":{"EstRest":"1/1/2027 5:30:00 PM","Outages":1,"cause":"","county":"PISCATAQUIS","crewstatus":"DISP ","customers":21,"hamlet":"DOVER-FOXCROFT","incidentnumber":"004VYH","incidents":1,"level":"street","opco":"CMP","street":"CHICKEN COVE LN","town":"DOVER-FOXCROFT"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.254349,45.257606],"type":"Point"},"properties":{"EstRest":"1/1/2027 5:30:00 PM","Outages":1,"county":"PISCATAQUIS","customers":10249,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
