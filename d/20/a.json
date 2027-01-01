@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.647991,43.132138],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:00:00 PM","Outages":632,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-77.647991,43.132138],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:00:00 PM","Outages":632,"county":"MONROE","customers":304787,"incidents":2,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.276949,42.873995],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:00:00 PM","Outages":20,"county":"ONTARIO","customers":35994,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.277749,42.874787],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:00:00 PM","Outages":18,"cause":"","county":"ONTARIO","crewstatus":"     ","customers":49,"hamlet":"CANANDAIGUA","incidentnumber":"01254W","incidents":1,"level":"street","opco":"RGE","street":"ISLAND LA","town":"CANANDAIGUA C"},"type":"Feature"}
 ]}
