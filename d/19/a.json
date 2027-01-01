@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.628463,41.806089],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"ORANGE","crewstatus":"     ","customers":1,"hamlet":"LOCH SHELDRAKE","incidentnumber":"01250J","incidents":1,"level":"street","opco":"NYSEG","street":"FALMOUTH CT","town":"FALLSBURG T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.628463,41.806089],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ORANGE","customers":6172,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.545351,41.430055],"type":"Point"},"properties":{"EstRest":"12/31/2026 8:55:00 PM","Outages":268,"county":"PUTNAM","customers":39595,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.536705,41.443387],"type":"Point"},"properties":{"EstRest":"12/31/2026 8:55:00 PM","Outages":268,"county":"PUTNAM","customers":39595,"incidents":4,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.629859,41.807303],"type":"Point"},"properties":{"EstRest":"","Outages":6,"cause":"","county":"SULLIVAN","crewstatus":"     ","customers":6,"hamlet":"LOCH SHELDRAKE","incidentnumber":"01250J","incidents":1,"level":"street","opco":"NYSEG","street":"HAMPSHIRE LN","town":"FALLSBURG T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.632678,41.811097],"type":"Point"},"properties":{"EstRest":"","Outages":271,"county":"SULLIVAN","customers":48967,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
