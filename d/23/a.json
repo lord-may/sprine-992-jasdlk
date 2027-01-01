@@ -1,10 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.758028,40.382147],"type":"Point"},"properties":{"a":"40.382147","cty":"DAUPHIN","id":8891804,"mun":"WEST HANOVER TWP","nc":2,"o":"-76.758028"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.474537,40.656526],"type":"Point"},"properties":{"a":"40.656526","cty":"LEHIGH","id":8891853,"mun":"CATASAUQUA BORO","nc":5,"o":"-75.474537"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.399147,41.076263],"type":"Point"},"properties":{"a":"41.076263","cty":"MONROE","id":8891868,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.399147"},"type":"Feature"},
-{"geometry":{"coordinates":[-77.353,40.54795],"type":"Point"},"properties":{"a":"40.54795","cty":"JUNIATA","hp":true,"id":8891902,"mun":"WALKER TWP","nc":300,"ne":{"a":"40.5643","o":"-77.33268"},"o":"-77.353","sw":{"a":"40.5316","o":"-77.37332"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.475123,40.656934],"type":"Point"},"properties":{"a":"40.656934","cty":"LEHIGH","id":8891905,"mun":"CATASAUQUA BORO","nc":8,"o":"-75.475123"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.344557,40.559127],"type":"Point"},"properties":{"a":"40.559127","cty":"JUNIATA","id":8891902,"mun":"WALKER TWP","nc":3,"o":"-77.344557"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.388289,41.203463],"type":"Point"},"properties":{"a":"41.203463","cty":"MONROE","id":8891913,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.388289"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.246959,41.544655],"type":"Point"},"properties":{"a":"41.544655","cty":"WAYNE","id":8891930,"mun":"TEXAS TWP","nc":8,"o":"-75.246959"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.277565,40.085501],"type":"Point"},"properties":{"a":"40.085501","cty":"LANCASTER","id":8891932,"mun":"MANHEIM TWP","nc":16,"o":"-76.277565"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.277565,40.085501],"type":"Point"},"properties":{"a":"40.085501","cty":"LANCASTER","id":8891932,"mun":"MANHEIM TWP","nc":16,"o":"-76.277565"},"type":"Feature"},
+{"geometry":{"coordinates":[-76.818878,40.259054],"type":"Point"},"properties":{"a":"40.259054","cty":"DAUPHIN","id":8891936,"mun":"SWATARA TWP","nc":9,"o":"-76.818878"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.360232,40.536706],"type":"Point"},"properties":{"a":"40.536706","cty":"JUNIATA","id":8891937,"mun":"WALKER TWP","nc":2,"o":"-77.360232"},"type":"Feature"}
 ]}
