@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.35841,41.02658],"type":"Point"},"properties":{"a":"41.02658","cty":"MONROE","hp":true,"id":8891750,"mun":"JACKSON TWP","nc":466,"ne":{"a":"41.04222","o":"-75.3277"},"o":"-75.35841","sw":{"a":"41.01095","o":"-75.38913"}},"type":"Feature"},
 {"geometry":{"coordinates":[-76.59338,40.143942],"type":"Point"},"properties":{"a":"40.143942","cty":"LANCASTER","id":8891754,"mun":"ELIZABETHTOWN BORO","nc":7,"o":"-76.59338"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.416889,40.590846],"type":"Point"},"properties":{"a":"40.590846","cty":"LEHIGH","id":8891755,"mun":"SALISBURY TWP","nc":1,"o":"-75.416889"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.484157,40.620304],"type":"Point"},"properties":{"a":"40.620304","cty":"LEHIGH","id":8891758,"mun":"WHITEHALL TWP","nc":50,"o":"-75.484157"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.484157,40.620304],"type":"Point"},"properties":{"a":"40.620304","cty":"LEHIGH","id":8891758,"mun":"WHITEHALL TWP","nc":50,"o":"-75.484157"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.363968,41.021248],"type":"Point"},"properties":{"a":"41.021248","cty":"MONROE","id":8891765,"mun":"JACKSON TWP","nc":1,"o":"-75.363968"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.331922,41.037755],"type":"Point"},"properties":{"a":"41.037755","cty":"MONROE","id":8891766,"mun":"POCONO TWP","nc":2,"o":"-75.331922"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.388847,41.025491],"type":"Point"},"properties":{"a":"41.025491","cty":"MONROE","id":8891767,"mun":"JACKSON TWP","nc":5,"o":"-75.388847"},"type":"Feature"}
 ]}
