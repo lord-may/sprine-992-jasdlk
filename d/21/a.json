@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-69.898762,44.093557],"type":"Point"},"properties":{"EstRest":"1/1/2027 1:30:00 AM","Outages":1,"cause":"","county":"SAGADAHOC","crewstatus":"DISP ","customers":192,"hamlet":"BOWDOINHAM","incidentnumber":"004VUQ","incidents":1,"level":"street","opco":"CMP","street":"POST RD","town":"BOWDOINHAM"},"type":"Feature"},
 {"geometry":{"coordinates":[-69.898762,44.093557],"type":"Point"},"properties":{"EstRest":"1/1/2027 1:30:00 AM","Outages":1,"county":"SAGADAHOC","customers":23167,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.676009,43.084856],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:01:00 AM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
+{"geometry":{"coordinates":[-70.676009,43.084856],"type":"Point"},"properties":{"EstRest":"1/1/2027 3:00:00 AM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
