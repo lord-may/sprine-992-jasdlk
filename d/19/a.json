@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.965312,42.34479],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":35,"cause":"","county":"BROOME","crewstatus":"DISP ","customers":176,"hamlet":"WHITNEY POINT","incidentnumber":"01251R","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 26","town":"TRIANGLE T"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.965312,42.34479],"type":"Point"},"properties":{"EstRest":"1/1/2027 11:00:00 AM","Outages":35,"county":"BROOME","customers":91685,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.799798,44.25009],"type":"Point"},"properties":{"EstRest":"","Outages":14,"county":"ESSEX","customers":10242,"incidents":3,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.823213,44.389042],"type":"Point"},"properties":{"EstRest":"","Outages":13,"county":"ESSEX","customers":10242,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.506149,41.236497],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:15:00 PM","Outages":1,"cause":"","county":"WESTCHESTER","crewstatus":"ENRT ","customers":9,"hamlet":"SOUTH SALEM","incidentnumber":"01252C","incidents":1,"level":"street","opco":"NYSEG","street":"ROADS END RD","town":"LEWISBORO T"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.506149,41.236497],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:15:00 PM","Outages":1,"county":"WESTCHESTER","customers":33738,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}

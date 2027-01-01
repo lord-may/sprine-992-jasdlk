@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-77.648915,43.131605],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:45:00 PM","Outages":3,"cause":"","county":"MONROE","crewstatus":"     ","customers":19,"hamlet":"ROCHESTER","incidentnumber":"01252F","incidents":1,"level":"street","opco":"RGE","street":"SHELDON TER","town":"ROCHESTER"},"type":"Feature"},
+{"geometry":{"coordinates":[-77.648915,43.131605],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:45:00 PM","Outages":3,"cause":"","county":"MONROE","crewstatus":"DISP ","customers":19,"hamlet":"ROCHESTER","incidentnumber":"01252F","incidents":1,"level":"street","opco":"RGE","street":"SHELDON TER","town":"ROCHESTER"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.649354,43.129991],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:45:00 PM","Outages":114,"county":"MONROE","customers":304787,"incidents":1,"level":"county","opco":"RGE"},"type":"Feature"}
 ]}
