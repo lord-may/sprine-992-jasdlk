@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-69.79825,44.400823],"type":"Point"},"properties":{"EstRest":"1/1/2027 2:15:00 AM","Outages":19,"cause":"","county":"KENNEBEC","crewstatus":"     ","customers":19,"hamlet":"SIDNEY","incidentnumber":"004VUR","incidents":1,"level":"street","opco":"CMP","street":"CAMERON DR","town":"SIDNEY"},"type":"Feature"},
-{"geometry":{"coordinates":[-69.79825,44.400823],"type":"Point"},"properties":{"EstRest":"1/1/2027 2:15:00 AM","Outages":19,"county":"KENNEBEC","customers":76032,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.676009,43.084856],"type":"Point"},"properties":{"EstRest":"1/1/2027 3:00:00 AM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
