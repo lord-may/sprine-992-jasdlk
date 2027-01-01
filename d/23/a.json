@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-77.344557,40.559127],"type":"Point"},"properties":{"a":"40.559127","cty":"JUNIATA","id":8891902,"mun":"WALKER TWP","nc":3,"o":"-77.344557"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.319379,40.050958],"type":"Point"},"properties":{"a":"40.050958","cty":"LANCASTER","id":8891949,"mun":"LANCASTER","nc":1,"o":"-76.319379"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.319379,40.050958],"type":"Point"},"properties":{"a":"40.050958","cty":"LANCASTER","id":8891949,"mun":"LANCASTER","nc":1,"o":"-76.319379"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.649593,41.431224],"type":"Point"},"properties":{"a":"41.431224","cty":"LACKAWANNA","id":8891959,"mun":"SCRANTON","nc":1,"o":"-75.649593"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.378074,40.408683],"type":"Point"},"properties":{"a":"40.408683","cty":"BUCKS","id":8891960,"mun":"MILFORD TWP","nc":5,"o":"-75.378074"},"type":"Feature"}
 ]}
