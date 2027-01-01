@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.601716,43.959049],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:15:00 PM","Outages":2,"cause":"","county":"CUMBERLAND","crewstatus":"ONST ","customers":2,"hamlet":"NAPLES","incidentnumber":"004VUA","incidents":1,"level":"street","opco":"CMP","street":"FAIRWAY LN","town":"NAPLES"},"type":"Feature"},
-{"geometry":{"coordinates":[-70.602086,43.959994],"type":"Point"},"properties":{"EstRest":"12/31/2026 10:15:00 PM","Outages":15,"county":"CUMBERLAND","customers":182704,"incidents":1,"level":"county","opco":"CMP"},"type":"Feature"},
 {"geometry":{"coordinates":[-70.676009,43.084856],"type":"Point"},"properties":{"EstRest":"1/1/2027 12:01:00 AM","Outages":2,"county":"YORK","customers":132849,"incidents":2,"level":"county","opco":"CMP"},"type":"Feature"}
 ]}
