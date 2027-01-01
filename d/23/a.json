@@ -1,11 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-76.758028,40.382147],"type":"Point"},"properties":{"a":"40.382147","cty":"DAUPHIN","id":8891804,"mun":"WEST HANOVER TWP","nc":2,"o":"-76.758028"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.155695,40.356791],"type":"Point"},"properties":{"a":"40.356791","cty":"BERKS","id":8891821,"mun":"HEIDELBERG TWP","nc":13,"o":"-76.155695"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.474537,40.656526],"type":"Point"},"properties":{"a":"40.656526","cty":"LEHIGH","id":8891853,"mun":"CATASAUQUA BORO","nc":5,"o":"-75.474537"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.399147,41.076263],"type":"Point"},"properties":{"a":"41.076263","cty":"MONROE","id":8891868,"mun":"TUNKHANNOCK TWP","nc":2,"o":"-75.399147"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.353,40.54795],"type":"Point"},"properties":{"a":"40.54795","cty":"JUNIATA","hp":true,"id":8891902,"mun":"WALKER TWP","nc":300,"ne":{"a":"40.5643","o":"-77.33268"},"o":"-77.353","sw":{"a":"40.5316","o":"-77.37332"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.475123,40.656934],"type":"Point"},"properties":{"a":"40.656934","cty":"LEHIGH","id":8891905,"mun":"CATASAUQUA BORO","nc":8,"o":"-75.475123"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.452291,40.796493],"type":"Point"},"properties":{"a":"40.796493","cty":"NORTHAMPTON","id":8891912,"mun":"MOORE TWP","nc":2,"o":"-75.452291"},"type":"Feature"},
 {"geometry":{"coordinates":[-75.388289,41.203463],"type":"Point"},"properties":{"a":"41.203463","cty":"MONROE","id":8891913,"mun":"COOLBAUGH TWP","nc":3,"o":"-75.388289"},"type":"Feature"},
-{"geometry":{"coordinates":[-75.535318,40.948884],"type":"Point"},"properties":{"a":"40.948884","cty":"MONROE","id":8891923,"mun":"POLK TWP","nc":3,"o":"-75.535318"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.260001,41.578045],"type":"Point"},"properties":{"a":"41.578045","cty":"WAYNE","id":8891925,"mun":"HONESDALE BORO","nc":1,"o":"-75.260001"},"type":"Feature"}
 ]}
