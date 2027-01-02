@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-74.307707,41.597928],"type":"Point"},"properties":{"EstRest":"1/2/2027 10:15:00 AM","Outages":10,"cause":"","county":"ORANGE","crewstatus":"DISP ","customers":31,"hamlet":"PINE BUSH","incidentnumber":"01256S","incidents":1,"level":"street","opco":"NYSEG","street":"STATE ROUTE 302","town":"CRAWFORD T"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.310216,41.593377],"type":"Point"},"properties":{"EstRest":"1/2/2027 10:15:00 AM","Outages":11,"county":"ORANGE","customers":6172,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.646298,41.405642],"type":"Point"},"properties":{"EstRest":"1/2/2027 10:00:00 AM","Outages":74,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.654283,41.395823],"type":"Point"},"properties":{"EstRest":"1/2/2027 10:00:00 AM","Outages":59,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":59,"hamlet":"BREWSTER","incidentnumber":"01256Y","incidents":1,"level":"street","opco":"NYSEG","street":"ENOCH CROSBY RD","town":"SOUTHEAST T"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.507113,42.459178],"type":"Point"},"properties":{"EstRest":"1/2/2027 9:30:00 AM","Outages":7,"county":"STEUBEN","customers":42774,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.527219,42.463274],"type":"Point"},"properties":{"EstRest":"1/2/2027 9:30:00 AM","Outages":1,"cause":"","county":"STEUBEN","crewstatus":"DISP ","customers":9,"hamlet":"COHOCTON","incidentnumber":"01256O","incidents":1,"level":"street","opco":"NYSEG","street":"POTTER HILL RD","town":"COHOCTON T"},"type":"Feature"}
 ]}
