@@ -166,7 +166,6 @@
 {"geometry":{"coordinates":[-71.468482,43.702538],"type":"Point"},"properties":{"id":"605769","nbrOut":1,"timeOff":1798833998885},"type":"Feature"},
 {"geometry":{"coordinates":[-71.413074,43.791644],"type":"Point"},"properties":{"id":"605773","nbrOut":1,"timeOff":1798835150049},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-71.396554,43.696244],[-71.39588,43.696426],[-71.397713,43.697284],[-71.398027,43.696933],[-71.396554,43.696244]]],"type":"Polygon"},{"coordinates":[-71.39703,43.696725],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"There is a crew on scene troubleshooting the outage affecting your area. Estimated time of restoration is not yet available.","id":"605774","nbrOut":4,"timeOff":1798836003935},"type":"Feature"},
-{"geometry":{"coordinates":[-71.527384,43.675886],"type":"Point"},"properties":{"id":"605777","nbrOut":1,"timeOff":1798836633827},"type":"Feature"},
 {"geometry":{"coordinates":[-71.363011,43.747701],"type":"Point"},"properties":{"id":"605782","nbrOut":1,"timeOff":1798837205720},"type":"Feature"},
 {"geometry":{"coordinates":[-71.486071,43.767263],"type":"Point"},"properties":{"comment":"Limited Access Island Outage. Restoration will be attempted when conditions permit. Estimated time of restoration is not yet available.","id":"605783","nbrOut":1,"timeOff":1798837351029},"type":"Feature"},
 {"geometry":{"coordinates":[-71.53794,43.724101],"type":"Point"},"properties":{"id":"605784","nbrOut":1,"timeOff":1798837397708},"type":"Feature"},
@@ -203,5 +202,6 @@
 {"geometry":{"coordinates":[-71.483834,43.719057],"type":"Point"},"properties":{"id":"605842","nbrOut":1,"timeOff":1798853640000},"type":"Feature"},
 {"geometry":{"coordinates":[-71.372793,43.685267],"type":"Point"},"properties":{"id":"605843","nbrOut":1,"timeOff":1798855517914},"type":"Feature"},
 {"geometry":{"coordinates":[-71.275039,43.684669],"type":"Point"},"properties":{"id":"605844","nbrOut":1,"timeOff":1798857499664},"type":"Feature"},
-{"geometry":{"coordinates":[-71.353641,43.654058],"type":"Point"},"properties":{"id":"605845","nbrOut":1,"timeOff":1798857562467},"type":"Feature"}
+{"geometry":{"coordinates":[-71.353641,43.654058],"type":"Point"},"properties":{"id":"605845","nbrOut":1,"timeOff":1798857562467},"type":"Feature"},
+{"geometry":{"coordinates":[-71.270107,43.621844],"type":"Point"},"properties":{"id":"605847","nbrOut":1,"timeOff":1798860724729},"type":"Feature"}
 ]}
