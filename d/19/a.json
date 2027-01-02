@@ -1,8 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.780133,42.857325],"type":"Point"},"properties":{"EstRest":"1/1/2027 8:00:00 PM","Outages":5,"cause":"","county":"ERIE","crewstatus":"DISP ","customers":17,"hamlet":"BUFFALO","incidentnumber":"01252J","incidents":1,"level":"street","opco":"NYSEG","street":"CHAPEL LN","town":"WEST SENECA T"},"type":"Feature"},
-{"geometry":{"coordinates":[-78.780133,42.857325],"type":"Point"},"properties":{"EstRest":"1/1/2027 8:00:00 PM","Outages":5,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.35049,44.300491],"type":"Point"},"properties":{"EstRest":"","Outages":1,"cause":"","county":"ESSEX","crewstatus":"DISP ","customers":81,"hamlet":"ESSEX","incidentnumber":"01253U","incidents":1,"level":"street","opco":"NYSEG","street":"LAKESHORE RD","town":"ESSEX T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.35049,44.300491],"type":"Point"},"properties":{"EstRest":"","Outages":1,"county":"ESSEX","customers":10242,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.60719,41.371621],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 PM","Outages":1,"cause":"","county":"PUTNAM","crewstatus":"DISP ","customers":62,"hamlet":"BREWSTER","incidentnumber":"012554","incidents":1,"level":"street","opco":"NYSEG","street":"TURK HILL RD","town":"SOUTHEAST T"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.60719,41.371621],"type":"Point"},"properties":{"EstRest":"1/1/2027 9:45:00 PM","Outages":1,"county":"PUTNAM","customers":39595,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
+{"geometry":{"coordinates":[-78.780133,42.857325],"type":"Point"},"properties":{"EstRest":"1/1/2027 8:00:00 PM","Outages":5,"county":"ERIE","customers":157883,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
