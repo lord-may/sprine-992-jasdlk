@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.48737,40.61742],"type":"Point"},"properties":{"a":"40.61742","cty":"LEHIGH","hp":true,"id":8892015,"mun":"ALLENTOWN","nc":85,"ne":{"a":"40.61922","o":"-75.48382"},"o":"-75.48737","sw":{"a":"40.61562","o":"-75.49092"}},"type":"Feature"},
-{"geometry":{"coordinates":[-75.788241,41.038173],"type":"Point"},"properties":{"a":"41.038173","cty":"LUZERNE","id":8892091,"mun":"FOSTER TWP","nc":4,"o":"-75.788241"},"type":"Feature"}
+{"geometry":{"coordinates":[-75.788241,41.038173],"type":"Point"},"properties":{"a":"41.038173","cty":"LUZERNE","id":8892091,"mun":"FOSTER TWP","nc":4,"o":"-75.788241"},"type":"Feature"},
+{"geometry":{"coordinates":[-75.360958,41.061543],"type":"Point"},"properties":{"a":"41.061543","cty":"MONROE","id":8892100,"mun":"POCONO TWP","nc":2,"o":"-75.360958"},"type":"Feature"}
 ]}
