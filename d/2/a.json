@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-74.24383,41.01882],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"2027-01-01T22:03:47-0500","inc_id":"576312","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.28065,41.32246],"type":"Point"},"properties":{"cause":"Single Service Incident","cluster":false,"cust_a":{"val":1},"etr":"ETR-EXP","inc_id":"576297","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-74.40164,41.33283],"type":"Point"},"properties":{"cluster":false,"cust_a":{"val":1},"etr":"ETR-NULL","inc_id":"576315","title":"Outage Information"},"type":"Feature"}
 ]}
