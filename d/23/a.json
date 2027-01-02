@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-75.39535,40.93406],"type":"Point"},"properties":{"a":"40.93406","cty":"MONROE","hp":true,"id":8892121,"mun":"CHESTNUT HILL TWP","nc":114,"ne":{"a":"40.93955","o":"-75.38974"},"o":"-75.39535","sw":{"a":"40.92857","o":"-75.40095"}},"type":"Feature"},
 {"geometry":{"coordinates":[-75.788241,41.038173],"type":"Point"},"properties":{"a":"41.038173","cty":"LUZERNE","id":8892129,"mun":"FOSTER TWP","nc":4,"o":"-75.788241"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.792807,40.510224],"type":"Point"},"properties":{"a":"40.510224","cty":"DAUPHIN","id":8892132,"mun":"JACKSON TWP","nc":2,"o":"-76.792807"},"type":"Feature"},
-{"geometry":{"coordinates":[-76.895663,40.301863],"type":"Point"},"properties":{"a":"40.301863","cty":"DAUPHIN","id":8892139,"mun":"SUSQUEHANNA TWP","nc":14,"o":"-76.895663"},"type":"Feature"}
+{"geometry":{"coordinates":[-76.64807,41.05554],"type":"Point"},"properties":{"a":"41.05554","cty":"MONTOUR","hp":true,"id":8892143,"mun":"DERRY TWP","nc":30,"ne":{"a":"41.06495","o":"-76.63535"},"o":"-76.64807","sw":{"a":"41.04613","o":"-76.66079"}},"type":"Feature"}
 ]}
