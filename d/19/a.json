@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-77.507113,42.459178],"type":"Point"},"properties":{"EstRest":"1/2/2027 9:30:00 AM","Outages":10,"county":"STEUBEN","customers":42774,"incidents":2,"level":"county","opco":"NYSEG"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.997209,42.725216],"type":"Point"},"properties":{"EstRest":"1/2/2027 9:15:00 AM","Outages":18,"cause":"","county":"WYOMING","crewstatus":"DISP ","customers":25,"hamlet":"PERRY","incidentnumber":"01256J","incidents":1,"level":"street","opco":"NYSEG","street":"OLIN AVE","town":"PERRY V"},"type":"Feature"},
 {"geometry":{"coordinates":[-77.997209,42.725216],"type":"Point"},"properties":{"EstRest":"1/2/2027 9:15:00 AM","Outages":20,"county":"WYOMING","customers":12259,"incidents":1,"level":"county","opco":"NYSEG"},"type":"Feature"}
 ]}
